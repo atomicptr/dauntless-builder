@@ -28,14 +28,14 @@ test("typed cell slots only take their own type, prismatic ones take the rest", 
     expect(cellsFit([], [0, 0, 0, 0, 0, 0])).toBe(true);
 });
 
-const expectValidBuilds = (system: LegacySystem, perks: number[], min: number) => {
-    const builds = findLegacyBuilds(system, perks, noFilter());
+const expectValidBuilds = (system: LegacySystem, perks: number[], min: number, levels: Record<number, number> = {}) => {
+    const builds = findLegacyBuilds(system, perks, noFilter(), 50, levels);
     expect(builds.length).toBeGreaterThanOrEqual(min);
     for (const build of builds) {
         expect(validateLegacy(system, build)).toStrictEqual(build);
         const perkSet = legacyBuildPerks(system.data, build);
         for (const perk of perks) {
-            expect(perkSet[perk] ?? 0).toBeGreaterThanOrEqual(system.data.perks[perk].threshold);
+            expect(perkSet[perk] ?? 0).toBeGreaterThanOrEqual(levels[perk] ?? system.data.perks[perk].threshold);
         }
     }
 
@@ -95,4 +95,19 @@ test("slots whose only allowed items add more of a covered perk still get filled
 
     expect(findLegacyBuilds(reforged, [evasion], whitelist).length).toBeGreaterThan(0);
     expect(findLegacyAvailablePerks(reforged, [], [evasion], whitelist)).toStrictEqual([evasion]);
+});
+
+test("perks can be requested at +3, which allows more perks than +6", () => {
+    // greedily add perks while +6 builds exist, then find one more that only fits at +3
+    const all = Object.values(reforged.data.perks).map((p) => p.id);
+    const full = all.reduce<number[]>(
+        (acc, p) => (findLegacyBuilds(reforged, [...acc, p], noFilter(), 1).length > 0 ? [...acc, p] : acc),
+        [],
+    );
+    const half = Object.fromEntries(all.map((p) => [p, 3]));
+    const extra = all.find(
+        (p) => !full.includes(p) && findLegacyBuilds(reforged, [...full, p], noFilter(), 1, half).length,
+    );
+    expect(extra).toBeDefined();
+    expectValidBuilds(reforged, [...full, extra as number], 1, half);
 });

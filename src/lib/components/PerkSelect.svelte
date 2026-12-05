@@ -13,6 +13,9 @@ interface Props {
     perks: number[];
     allPerks: { [id: string]: Perk };
     disabledPerks?: number[];
+    // when set, selected perks show their level (`levels`, else threshold) as pips, one per step
+    steps?: number[];
+    levels?: Record<number, number>;
     onSelect?: (perkId: number) => void;
     onClear?: () => void;
     iconBase?: string;
@@ -20,7 +23,7 @@ interface Props {
 
 let search = $state("");
 
-const { perks, allPerks, disabledPerks, onSelect, onClear, iconBase }: Props = $props();
+const { perks, allPerks, disabledPerks, steps, levels, onSelect, onClear, iconBase }: Props = $props();
 const perkGroups = $derived(Object.groupBy(Object.values(allPerks), (perk) => perk.type));
 
 const getPerksByCategoryName = (category: string) => perkGroups[category as keyof typeof perkGroups] as Perk[];
@@ -64,7 +67,20 @@ const perkTypeSort = (a: string, b: string) => $t(`perk-type-${a}`).localeCompar
                                 onclick={onSelect ? () => onSelect(perk.id) : undefined}
                                 disabled={(disabledPerks ?? []).indexOf(perk.id) > -1}
                             >
-                                {translatableString(perk.name)} ({perk.threshold})
+                                {#if steps}
+                                    {@const level = perks.includes(perk.id) ? (levels?.[perk.id] ?? perk.threshold) : 0}
+                                    <span>
+                                        {translatableString(perk.name)}
+                                        {#if level > 0}(+{level}){/if}
+                                    </span>
+                                    <span class="flex gap-1" aria-hidden="true">
+                                        {#each steps as step}
+                                            <span class="h-1.5 w-5 rounded-full bg-current" class:opacity-30={level < step}></span>
+                                        {/each}
+                                    </span>
+                                {:else}
+                                    {translatableString(perk.name)} ({perk.threshold})
+                                {/if}
 
                                 <div
                                     class="text-xs text-base-content/75 mt-2 block sm:hidden"

@@ -6,12 +6,7 @@
         "/unforged/b/*"
     ],
     "exclude": [
-        "/b/favorites",
         "/b/new",
-        "/b/progression",
-        "/b/progression/*",
-        "/b/trials",
-        "/b/trials/*",
         "/reforged/b/new",
         "/unforged/b/new",
         "/privacy",

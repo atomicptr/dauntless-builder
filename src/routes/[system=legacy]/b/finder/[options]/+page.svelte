@@ -13,8 +13,10 @@ const system = $derived(data.system);
     perks={system.data.perks}
     armours={Object.values(system.data.armours)}
     weapons={Object.values(system.data.weapons)}
-    findBuilds={(perks, whitelist) => findLegacyBuilds(system, perks, whitelist)}
-    findAvailablePerks={(selected, requested, whitelist) => findLegacyAvailablePerks(system, selected, requested, whitelist)}
+    steps={[3, 6]}
+    findBuilds={(perks, whitelist, levels) => findLegacyBuilds(system, perks, whitelist, 50, levels)}
+    findAvailablePerks={(selected, requested, whitelist, levels) =>
+        findLegacyAvailablePerks(system, selected, requested, whitelist, levels)}
 >
     {#snippet result(build)}
         <LegacyMiniBuild {system} {build} />

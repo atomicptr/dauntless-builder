@@ -25,6 +25,8 @@ export const cellDemand = (remaining: number[], types: PerkType[], maxCellValues
         cells: rem <= 0 ? 0 : maxCellValues[i] > 0 ? Math.ceil(rem / maxCellValues[i]) : Number.POSITIVE_INFINITY,
     }));
 
+const totalCells = (demand: CellDemand[]) => demand.reduce((acc, d) => acc + d.cells, 0);
+
 export const cellsFit = (demand: CellDemand[], slotCounts: number[]): boolean => {
     let overflow = 0;
     for (const [t, type] of cellTypes.slice(0, -1).entries()) {
@@ -108,6 +110,7 @@ export const findLegacyBuilds = (
     selectedPerks: number[],
     whitelist: WhitelistedItems,
     maxBuilds = 50,
+    levels: Record<number, number> = {},
 ): LegacyBuild[] => {
     const { data } = system;
     const selected = selectedPerks.filter((perk) => perk in data.perks);
@@ -116,21 +119,29 @@ export const findLegacyBuilds = (
     const lantern = finderLantern(data);
     const variants = slotNames.map((slot) => variantsFor(slotItems(data, slot, whitelist), selected));
 
-    const remaining = selected.map((perk) => data.perks[perk].threshold);
+    const remaining = selected.map((perk) => levels[perk] ?? data.perks[perk].threshold);
     const counts = cellTypes.map(() => 0);
     countCells(counts, lantern?.cell ? [lantern.cell] : [], 1);
 
+    // a variant saves at most ceil(points / max cell value) cells per perk and adds its own cell slots
+    const cellValue = (v: Variant) => v.cells.length + totalCells(cellDemand(v.perks, types, maxCellValues));
     const bestFrom = slotNames.map((_, depth) =>
         variants.slice(depth).reduce(
             (acc, slot) => ({
                 perks: acc.perks.map((p, i) => p + Math.max(0, ...slot.map((v) => v.perks[i]))),
                 cells: acc.cells + Math.max(0, ...slot.map((v) => v.cells.length)),
+                value: acc.value + Math.max(0, ...slot.map(cellValue)),
             }),
-            { perks: selected.map(() => 0), cells: 0 },
+            { perks: selected.map(() => 0), cells: 0, value: 0 },
         ),
     );
     const reachable = (depth: number) => {
         const best = bestFrom[depth];
+        const needed = totalCells(cellDemand(remaining, types, maxCellValues));
+        if (needed > counts.reduce((a, b) => a + b, 0) + best.value) {
+            return false;
+        }
+
         const rest = remaining.map((r, i) => r - best.perks[i]);
         const optimisticCounts = counts.with(-1, counts[counts.length - 1] + best.cells);
         return cellsFit(cellDemand(rest, types, maxCellValues), optimisticCounts);
@@ -228,5 +239,8 @@ export const findLegacyAvailablePerks = (
     selectedPerks: number[],
     requestedPerks: number[],
     whitelist: WhitelistedItems,
+    levels: Record<number, number> = {},
 ): number[] =>
-    requestedPerks.filter((perk) => findLegacyBuilds(system, [...selectedPerks, perk], whitelist, 1).length > 0);
+    requestedPerks.filter(
+        (perk) => findLegacyBuilds(system, [...new Set([...selectedPerks, perk])], whitelist, 1, levels).length > 0,
+    );
