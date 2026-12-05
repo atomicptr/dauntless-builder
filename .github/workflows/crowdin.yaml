@@ -1,0 +1,32 @@
+name: Crowdin Sync
+
+on:
+  schedule:
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    name: Import Crowdin translations
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/crowdin-sync.js
+        env:
+          CROWDIN_TOKEN: ${{ secrets.CROWDIN_TOKEN }}
+          CROWDIN_PROJECT: ${{ secrets.CROWDIN_PROJECT }}
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: crowdin-sync
+          commit-message: update translations from crowdin
+          title: Update translations from Crowdin
+          body: Automated daily import of translations from Crowdin.
+          add-paths: src/lib/static/*.json
+          delete-branch: true
