@@ -4,7 +4,6 @@
         "/b/*"
     ],
     "exclude": [
-        "/api/*",
         "/b/favorites",
         "/b/meta",
         "/b/meta/*",

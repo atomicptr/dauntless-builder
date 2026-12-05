@@ -1,5 +1,5 @@
 <script lang="ts">
-import { phalanxPerks } from "$lib/data/phalanx-perks";
+import { perksById } from "$lib/data";
 import { renderTemplate } from "$lib/utils/template-renderer";
 import { translatableString } from "$lib/utils/translatable-string";
 import type { Snippet } from "svelte";
@@ -12,7 +12,7 @@ interface Props {
 
 const { perkId, children, ...rest }: Props = $props();
 
-const perk = $derived(phalanxPerks[perkId]);
+const perk = $derived(perksById[perkId]);
 </script>
 
 <div class={"sm:tooltip sm:tooltip-bottom " + rest.class} data-tip={renderTemplate(translatableString(perk.effect), perk.values)}>

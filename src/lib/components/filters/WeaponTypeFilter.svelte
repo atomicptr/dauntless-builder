@@ -1,5 +1,5 @@
 <script lang="ts">
-import { weaponTypeValues } from "$lib/data/phalanx-types";
+import { weaponTypeValues } from "$lib/data/types";
 import { t } from "$lib/i18n.svelte";
 import LazyImage from "../LazyImage.svelte";
 import type { FilterData } from "../PickerModal.svelte";

@@ -1,6 +1,6 @@
 import { browser } from "$app/environment";
 import { match } from "ts-pattern";
-import { languageValues, type Language } from "./data/phalanx-types";
+import { languageValues, type Language } from "./data/types";
 
 export const nativeLanguageName = (lang: Language) =>
     match(lang)

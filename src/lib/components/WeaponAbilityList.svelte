@@ -1,20 +1,20 @@
 <script lang="ts">
 import type { BuildWeapon } from "$lib/build/Build";
-import type { Weapon, WeaponAbility } from "$lib/data/phalanx-types";
+import type { Weapon, WeaponAbility } from "$lib/data/types";
 import { translatableString } from "$lib/utils/translatable-string";
 import ValuesText from "./ValuesText.svelte";
 import { configViewWeaponAbilities } from "$lib/state.svelte";
 import MinusIcon from "./icons/MinusIcon.svelte";
 import PlusIcon from "./icons/PlusIcon.svelte";
 import { t } from "$lib/i18n.svelte";
-import { phalanxWeapons } from "$lib/data/phalanx-weapons";
+import { weaponsById } from "$lib/data";
 
 interface Props {
     selected: BuildWeapon;
 }
 
 const { selected }: Props = $props();
-const weaponData = $derived(selected.id !== 0 ? phalanxWeapons[selected.id] : null) as Weapon | null;
+const weaponData = $derived(selected.id !== 0 ? weaponsById[selected.id] : null) as Weapon | null;
 
 const toggleOpen = () => {
     configViewWeaponAbilities.set(!$configViewWeaponAbilities);

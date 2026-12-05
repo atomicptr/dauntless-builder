@@ -1,16 +1,18 @@
 import { get } from "svelte/store";
 import { language } from "./state.svelte";
-import type { Language } from "./data/phalanx-types";
+import type { I18nData, Language } from "./data/types";
 import { renderSimpleVarsTemplate, type Vars } from "./utils/template-renderer";
 import { derived } from "svelte/store";
-import { phalanxI18nData } from "./data/phalanx-i18n";
+import i18n from "./static/i18n.json";
+
+export const i18nData = i18n as unknown as I18nData;
 
 export const currentLanguage = (): Language => {
     return get(language);
 };
 
 export const format = (key: string, vars: Vars = {}): string => {
-    const data = phalanxI18nData;
+    const data = i18nData;
     const curr = get(language);
 
     if (curr in data && key in data[curr]) {

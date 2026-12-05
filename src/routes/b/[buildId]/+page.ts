@@ -1,9 +1,9 @@
+import { version } from "$app/environment";
 import { deserialize, empty, serialize } from "$lib/build/Build";
 import { redirect } from "@sveltejs/kit";
 import type { PageLoad } from "./$types";
 import { validate } from "$lib/build/validate";
 import { createETag } from "$lib/json";
-import { phalanxPatchMeta } from "$lib/data/phalanx-patch";
 
 export const load: PageLoad = async ({ parent, params, setHeaders }) => {
     const buildId = params.buildId;
@@ -20,7 +20,7 @@ export const load: PageLoad = async ({ parent, params, setHeaders }) => {
     }
 
     setHeaders({
-        ETag: createETag(buildId + phalanxPatchMeta?.buildTime.toString()),
+        ETag: createETag(buildId + version),
         "Cache-Control": "max-age=3600, must-revalidate",
     });
 

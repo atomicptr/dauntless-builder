@@ -1,0 +1,2892 @@
+{
+    "1": {
+        "id": 1,
+        "name": {
+            "de": "Säure",
+            "es": "Ácida",
+            "fr": "Acide",
+            "it": "Acidic",
+            "ja": "アシッド",
+            "pt": "Ácido",
+            "ru": "Едкость",
+            "tr": "Acidic",
+            "hu": "Acidic",
+            "zh": "刚柔并济",
+            "zx": "剛柔並濟",
+            "en": "Acidic"
+        },
+        "type": "finesse",
+        "effect": {
+            "de": "You deal {woundDamage}% increased Wound Damage as long as you have at least {might} MIGHT.",
+            "es": "Infliges {woundDamage}% más de daño hiriente mientras tengas {might} acumulación de POTENCIA.",
+            "fr": "You deal {woundDamage}% increased Wound Damage as long as you have at least {might} MIGHT.",
+            "it": "You deal {woundDamage}% increased Wound Damage as long as you have at least {might} MIGHT.",
+            "ja": "You deal {woundDamage}% increased Wound Damage as long as you have at least {might} MIGHT.",
+            "pt": "Você causa {woundDamage}% a mais de Dano de Ferida enquanto tiver pelo menos {might} de PODER.",
+            "ru": "You deal {woundDamage}% increased Wound Damage as long as you have at least {might} MIGHT.",
+            "tr": "You deal {woundDamage}% increased Wound Damage as long as you have at least {might} MIGHT.",
+            "hu": "You deal {woundDamage}% increased Wound Damage as long as you have at least {might} MIGHT.",
+            "zh": "只要拥有至少{might} 层｢力量｣，你的创裂伤害便会增加{woundDamage}%",
+            "zx": "獲得最少{might}層力量時，造成的創裂傷害提高{woundDamage}%。",
+            "en": "You deal {woundDamage}% increased Wound Damage as long as you have at least {might} MIGHT."
+        },
+        "values": [
+            {
+                "name": "woundDamage",
+                "type": "custom",
+                "value": 30
+            },
+            {
+                "name": "might",
+                "type": "stat",
+                "stat": "might",
+                "value": 1
+            }
+        ],
+        "threshold": 4
+    },
+    "2": {
+        "id": 2,
+        "name": {
+            "de": "Adrenalin",
+            "es": "Adrenalina",
+            "fr": "Adrénaline",
+            "it": "Adrenalina",
+            "ja": "根性",
+            "pt": "Adrenalina",
+            "ru": "Адреналин",
+            "tr": "Adrenaline",
+            "hu": "Adrenaline",
+            "zh": "势如破竹",
+            "zx": "勢如破竹",
+            "en": "Adrenaline"
+        },
+        "type": "alacrity",
+        "effect": {
+            "de": "You gain {might} held stack of MIGHT for every {stamina} stamina missing.",
+            "es": "Obtienes {might} acumulación de POTENCIA mantenida por cada {stamina} de aguante que te falte.",
+            "fr": "You gain {might} held stack of MIGHT for every {stamina} stamina missing.",
+            "it": "You gain {might} held stack of MIGHT for every {stamina} stamina missing.",
+            "ja": "You gain {might} held stack of MIGHT for every {stamina} stamina missing.",
+            "pt": "Você ganha {might} pilhas retidas de PODER para cada {stamina} de stamina faltando.",
+            "ru": "You gain {might} held stack of MIGHT for every {stamina} stamina missing.",
+            "tr": "You gain {might} held stack of MIGHT for every {stamina} stamina missing.",
+            "hu": "You gain {might} held stack of MIGHT for every {stamina} stamina missing.",
+            "zh": "每失去{stamina} 点耐力，你将获得 {might} 层｢力量｣",
+            "zx": "毎消耗{stamina}点體力，獲得{might}層力量。",
+            "en": "You gain {might} held stack of MIGHT for every {stamina} stamina missing."
+        },
+        "values": [
+            {
+                "name": "might",
+                "type": "stat",
+                "stat": "might",
+                "value": 1
+            },
+            {
+                "name": "stamina",
+                "type": "custom",
+                "value": 30
+            }
+        ],
+        "threshold": 7
+    },
+    "3": {
+        "id": 3,
+        "name": {
+            "de": "Aegis",
+            "es": "Égida",
+            "fr": "Égide",
+            "it": "Egida",
+            "ja": "庇護",
+            "pt": "Égide",
+            "ru": "Эгида",
+            "tr": "Aegis",
+            "hu": "Aegis",
+            "zh": "护盾之拥",
+            "zx": "護盾之擁",
+            "en": "Aegis"
+        },
+        "type": "fortitude",
+        "effect": {
+            "de": "Increases all shields received by +{shield}%.",
+            "es": "Aumenta un {shield}% la cantidad de escudos que recibes.",
+            "fr": "Increases all shields received by +{shield}%.",
+            "it": "Increases all shields received by +{shield}%.",
+            "ja": "Increases all shields received by +{shield}%.",
+            "pt": "Aumenta todos os escudos recebidos em +{shield}%.",
+            "ru": "Increases all shields received by +{shield}%.",
+            "tr": "Increases all shields received by +{shield}%.",
+            "hu": "Increases all shields received by +{shield}%.",
+            "zh": "获得的所有护盾值提高 {shield}%",
+            "zx": "獲得的所有護盾値+{shield}%。",
+            "en": "Increases all shields received by +{shield}%."
+        },
+        "values": [
+            {
+                "name": "shield",
+                "type": "custom",
+                "value": 20
+            }
+        ],
+        "threshold": 5
+    },
+    "4": {
+        "id": 4,
+        "name": {
+            "de": "Aether Syphon",
+            "es": "Absorción de Aether",
+            "fr": "Aether Syphon",
+            "it": "Aether Syphon",
+            "ja": "Aether Syphon",
+            "pt": "Aether Syphon",
+            "ru": "Aether Syphon",
+            "tr": "Aether Syphon",
+            "hu": "Aether Syphon",
+            "zh": "灵能虹吸",
+            "zx": "灵能虹吸",
+            "en": "Aether Syphon"
+        },
+        "type": "insight",
+        "effect": {
+            "de": "Destroying a Behemoth created object grants {buff} stack of MIGHT, SPEED, and ENDURANCE.",
+            "es": "Destruir un objeto creado por un Behemoth otorga {buff} acumulación de POTENCIA, VELOCIDAD y RESISTENCIA.",
+            "fr": "Destroying a Behemoth created object grants {buff} stack of MIGHT, SPEED, and ENDURANCE.",
+            "it": "Destroying a Behemoth created object grants {buff} stack of MIGHT, SPEED, and ENDURANCE.",
+            "ja": "Destroying a Behemoth created object grants {buff} stack of MIGHT, SPEED, and ENDURANCE.",
+            "pt": "Destruir um objeto criado por um Behemoth concede {buff} pilhas de MIGHT, VELOCIDADE e ENDURANCE.",
+            "ru": "Destroying a Behemoth created object grants {buff} stack of MIGHT, SPEED, and ENDURANCE.",
+            "tr": "Destroying a Behemoth created object grants {buff} stack of MIGHT, SPEED, and ENDURANCE.",
+            "hu": "Destroying a Behemoth created object grants {buff} stack of MIGHT, SPEED, and ENDURANCE.",
+            "zh": "摧毁一个巨兽创造的物体将获得{buff}层｢力量｣、｢速度｣和｢耐力｣的buff。",
+            "zx": "摧毀一个巨獸創造的物體獲得{buff}層臨時力量，速度和體力。",
+            "en": "Destroying a Behemoth created object grants {buff} stack of MIGHT, SPEED, and ENDURANCE."
+        },
+        "values": [
+            {
+                "name": "buff",
+                "type": "custom",
+                "value": 1
+            }
+        ],
+        "threshold": 6
+    },
+    "5": {
+        "id": 5,
+        "name": {
+            "de": "Aethergeburt",
+            "es": "Impulso Aethérico",
+            "fr": "Jouvence aethérée",
+            "it": "Aetherborne",
+            "ja": "大地の加護",
+            "pt": "Nascido do Éter",
+            "ru": "Эфирная усваиваимость",
+            "tr": "Aetherborne",
+            "hu": "Aetherborne",
+            "zh": "灵能受体",
+            "zx": "靈能受體",
+            "en": "Aetherborne"
+        },
+        "type": "insight",
+        "effect": {
+            "de": "When using an Aether Vent, gain an additional +{healing} healing and have a {chance}% chance to not consume a vent charge.",
+            "es": "Al usar un Respiradero de Aether, recuperas {healing} puntos de salud y tendrás un {chance}% de probabilidad de no consumir una carga del Respiradero.",
+            "fr": "When using an Aether Vent, gain an additional +{healing} healing and have a {chance}% chance to not consume a vent charge.",
+            "it": "When using an Aether Vent, gain an additional +{healing} healing and have a {chance}% chance to not consume a vent charge.",
+            "ja": "When using an Aether Vent, gain an additional +{healing} healing and have a {chance}% chance to not consume a vent charge.",
+            "pt": "Ao usar um Aether Vent, ganhe +{healing} de cura adicional e tenha {chance}% de chance de não consumir uma carga de vent.",
+            "ru": "When using an Aether Vent, gain an additional +{healing} healing and have a {chance}% chance to not consume a vent charge.",
+            "tr": "When using an Aether Vent, gain an additional +{healing} healing and have a {chance}% chance to not consume a vent charge.",
+            "hu": "When using an Aether Vent, gain an additional +{healing} healing and have a {chance}% chance to not consume a vent charge.",
+            "zh": "{chance}% 机率不消耗裂隙使用次数，同时额外回复 {healing} 点血量。",
+            "zx": "{chance}%机率不消耗裂隙使用次数，同时额外恢復{healing}点血量。",
+            "en": "When using an Aether Vent, gain an additional +{healing} healing and have a {chance}% chance to not consume a vent charge."
+        },
+        "values": [
+            {
+                "name": "healing",
+                "type": "custom",
+                "value": 200
+            },
+            {
+                "name": "chance",
+                "type": "custom",
+                "value": 25
+            }
+        ],
+        "threshold": 2
+    },
+    "6": {
+        "id": 6,
+        "name": {
+            "de": "Aetherjäger",
+            "es": "Cazadora de aether",
+            "fr": "Chasse-aether",
+            "it": "Aetherhunter",
+            "ja": "ハンター",
+            "pt": "Caça-Éter",
+            "ru": "Эфироборец",
+            "tr": "Aetherhunter",
+            "hu": "Aetherhunter",
+            "zh": "灵能猎手",
+            "zx": "靈能獵手",
+            "en": "Aetherhunter"
+        },
+        "type": "brutality",
+        "effect": {
+            "de": "Gain {might} temporary MIGHT when a Behemoth enters Aether-Charge",
+            "es": "Obtienes {might} acumulaciones de POTENCIA cuando un Behemoth se carga aethéricamente",
+            "fr": "Gain {might} temporary MIGHT when a Behemoth enters Aether-Charge",
+            "it": "Gain {might} temporary MIGHT when a Behemoth enters Aether-Charge",
+            "ja": "Gain {might} temporary MIGHT when a Behemoth enters Aether-Charge",
+            "pt": "Gain {might} de poder temporário quando um Behemoth entra em Aether-Charge",
+            "ru": "Gain {might} temporary MIGHT when a Behemoth enters Aether-Charge",
+            "tr": "Gain {might} temporary MIGHT when a Behemoth enters Aether-Charge",
+            "hu": "Gain {might} temporary MIGHT when a Behemoth enters Aether-Charge",
+            "zh": "Gain {might} temporary MIGHT when a Behemoth enters Aether-Charge",
+            "zx": "當巨獸進入灵能爆發状態時，獲得{might}層臨時力量。",
+            "en": "Gain {might} temporary MIGHT when a Behemoth enters Aether-Charge"
+        },
+        "values": [
+            {
+                "name": "might",
+                "type": "stat",
+                "stat": "might",
+                "value": 3
+            }
+        ],
+        "threshold": 6
+    },
+    "7": {
+        "id": 7,
+        "name": {
+            "de": "Aetheric Armour",
+            "es": "Armadura aethérica",
+            "fr": "Armure éthérique",
+            "it": "Aetheric Armour",
+            "ja": "Aetheric Armour",
+            "pt": "Aetheric Armour",
+            "ru": "Aetheric Armour",
+            "tr": "Aetheric Armour",
+            "hu": "Aetheric Armour",
+            "zh": "灵能装甲",
+            "zx": "灵能裝甲",
+            "en": "Aetheric Armour"
+        },
+        "type": "fortitude",
+        "effect": {
+            "de": "Give {defense} stacks of temporary DEFENSE to all nearby Slayers after drinking from an Aether Vent",
+            "es": "Otorga {defense} acumulaciones de DEFENSA a todos los Slayers cercanos tras beber de un respiradero de aether",
+            "fr": "Give {defense} stacks of temporary DEFENSE to all nearby Slayers after drinking from an Aether Vent",
+            "it": "Give {defense} stacks of temporary DEFENSE to all nearby Slayers after drinking from an Aether Vent",
+            "ja": "Give {defense} stacks of temporary DEFENSE to all nearby Slayers after drinking from an Aether Vent",
+            "pt": "Dê {defense} pilhas de DEFESA temporária para todos os Slayers próximos após beber de um Aether Vent",
+            "ru": "Give {defense} stacks of temporary DEFENSE to all nearby Slayers after drinking from an Aether Vent",
+            "tr": "Give {defense} stacks of temporary DEFENSE to all nearby Slayers after drinking from an Aether Vent",
+            "hu": "Give {defense} stacks of temporary DEFENSE to all nearby Slayers after drinking from an Aether Vent",
+            "zh": "Give {defense} stacks of temporary DEFENSE to all nearby Slayers after drinking from an Aether Vent",
+            "zx": "飲用灵能裂隙時，使範圍内獵人獲得{defense}層臨時防御。",
+            "en": "Give {defense} stacks of temporary DEFENSE to all nearby Slayers after drinking from an Aether Vent"
+        },
+        "values": [
+            {
+                "name": "defense",
+                "type": "stat",
+                "stat": "defense",
+                "value": 2
+            }
+        ],
+        "threshold": 3
+    },
+    "8": {
+        "id": 8,
+        "name": {
+            "de": "Agilität",
+            "es": "Agilidad",
+            "fr": "Agilité",
+            "it": "Agility",
+            "ja": "敏捷性",
+            "pt": "Agilidade",
+            "ru": "Ловкость",
+            "tr": "Agility",
+            "hu": "Agility",
+            "zh": "轻灵",
+            "zx": "輕靈",
+            "en": "Agility"
+        },
+        "type": "alacrity",
+        "effect": {
+            "de": "Reduce stamina cost of Dodge Roll by {staminaReduce}%",
+            "es": "-{staminaReduce}% coste de aguante al esquivar",
+            "fr": "Reduce stamina cost of Dodge Roll by {staminaReduce}%",
+            "it": "Reduce stamina cost of Dodge Roll by {staminaReduce}%",
+            "ja": "Reduce stamina cost of Dodge Roll by {staminaReduce}%",
+            "pt": "Reduza o custo de estamina do Dodge Roll em {staminaReduce}%",
+            "ru": "Reduce stamina cost of Dodge Roll by {staminaReduce}%",
+            "tr": "Reduce stamina cost of Dodge Roll by {staminaReduce}%",
+            "hu": "Reduce stamina cost of Dodge Roll by {staminaReduce}%",
+            "zh": "Reduce stamina cost of Dodge Roll by {staminaReduce}%",
+            "zx": "減少閃避所消耗的體力{staminaReduce}%",
+            "en": "Reduce stamina cost of Dodge Roll by {staminaReduce}%"
+        },
+        "values": [
+            {
+                "name": "staminaReduce",
+                "type": "custom",
+                "value": 50
+            }
+        ],
+        "threshold": 2
+    },
+    "9": {
+        "id": 9,
+        "name": {
+            "de": "Armoured",
+            "es": "Blindada",
+            "fr": "Blindée",
+            "it": "Armoured",
+            "ja": "Armoured",
+            "pt": "Armoured",
+            "ru": "Armoured",
+            "tr": "Armoured",
+            "hu": "Armoured",
+            "zh": "装甲",
+            "zx": "裝甲",
+            "en": "Armoured"
+        },
+        "type": "fortitude",
+        "effect": {
+            "de": "You have 3 Permanent stacks of DEFENSE",
+            "es": "Obtienes 3 acumulaciones mantenidas de DEFENSA",
+            "fr": "You have 3 Permanent stacks of DEFENSE",
+            "it": "You have 3 Permanent stacks of DEFENSE",
+            "ja": "You have 3 Permanent stacks of DEFENSE",
+            "pt": "Você tem 3 pilhas permanentes de DEFESA",
+            "ru": "You have 3 Permanent stacks of DEFENSE",
+            "tr": "You have 3 Permanent stacks of DEFENSE",
+            "hu": "You have 3 Permanent stacks of DEFENSE",
+            "zh": "你获得 3 层永久的 ｢防御｣ 加成",
+            "zx": "獲得3層防御。",
+            "en": "You have 3 Permanent stacks of DEFENSE"
+        },
+        "values": [],
+        "threshold": 4
+    },
+    "10": {
+        "id": 10,
+        "name": {
+            "de": "Assassin's Bulwark",
+            "es": "Baluarte del Asesino",
+            "fr": "Fortification d'assassin",
+            "it": "Assassin's Bulwark",
+            "ja": "Assassin's Bulwark",
+            "pt": "Assassin's Bulwark",
+            "ru": "Assassin's Bulwark",
+            "tr": "Assassin's Bulwark",
+            "hu": "Assassin's Bulwark",
+            "zh": "隐蔽披风",
+            "zx": "殺戮壁壘",
+            "en": "Assassin's Bulwark"
+        },
+        "type": "fortitude",
+        "effect": {
+            "de": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of DEFENSE",
+            "es": "Cada vez que rompas una parte de Behemoth o ayudes a hacerlo obtendrás 3 acumulaciones temporales de DEFENSA",
+            "fr": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of DEFENSE",
+            "it": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of DEFENSE",
+            "ja": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of DEFENSE",
+            "pt": "Cada vez que você quebrar ou ajudar a quebrar uma parte de um Behemoth, ganhe 3 pilhas temporárias de DEFESA",
+            "ru": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of DEFENSE",
+            "tr": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of DEFENSE",
+            "hu": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of DEFENSE",
+            "zh": "每次你破坏或协助破坏巨兽部位，获得3层临时｢防御｣ 加成",
+            "zx": "毎當巨獸部位破壞或協助破壞，獲得3層臨時防御。",
+            "en": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of DEFENSE"
+        },
+        "values": [],
+        "threshold": 3
+    },
+    "11": {
+        "id": 11,
+        "name": {
+            "de": "Assassin's Edge",
+            "es": "Ventaja del asesino",
+            "fr": "Assassin's Edge",
+            "it": "Assassin's Edge",
+            "ja": "Assassin's Edge",
+            "pt": "Assassin's Edge",
+            "ru": "Assassin's Edge",
+            "tr": "Assassin's Edge",
+            "hu": "Assassin's Edge",
+            "zh": "边缘行者",
+            "zx": "看破",
+            "en": "Assassin's Edge"
+        },
+        "type": "finesse",
+        "effect": {
+            "de": "Each time you break or assist breaking a Behemoth part, gain {critical} temporary stacks of CRITICAL",
+            "es": "Cada vez que rompas una parte de Behemoth o ayudes a hacerlo obtendrás {critical} acumulaciones temporales de CRÍTICO",
+            "fr": "Each time you break or assist breaking a Behemoth part, gain {critical} temporary stacks of CRITICAL",
+            "it": "Each time you break or assist breaking a Behemoth part, gain {critical} temporary stacks of CRITICAL",
+            "ja": "Each time you break or assist breaking a Behemoth part, gain {critical} temporary stacks of CRITICAL",
+            "pt": "Cada vez que você quebrar ou ajudar a quebrar uma parte de Behemoth, ganhe {critical} pilhas temporárias de CRITICAL",
+            "ru": "Each time you break or assist breaking a Behemoth part, gain {critical} temporary stacks of CRITICAL",
+            "tr": "Each time you break or assist breaking a Behemoth part, gain {critical} temporary stacks of CRITICAL",
+            "hu": "Each time you break or assist breaking a Behemoth part, gain {critical} temporary stacks of CRITICAL",
+            "zh": "Each time you break or assist breaking a Behemoth part, gain {critical} temporary stacks of CRITICAL",
+            "zx": "毎當巨獸部位破壞或協助破壞，獲得{critical}層臨時暴擊。",
+            "en": "Each time you break or assist breaking a Behemoth part, gain {critical} temporary stacks of CRITICAL"
+        },
+        "values": [
+            {
+                "name": "critical",
+                "type": "stat",
+                "stat": "critical",
+                "value": 3
+            }
+        ],
+        "threshold": 6
+    },
+    "12": {
+        "id": 12,
+        "name": {
+            "de": "Assassinenraserei",
+            "es": "Frenesí asesino",
+            "fr": "Frénésie d'assassin",
+            "it": "Frenesia dell'assassino",
+            "ja": "殺しの狂乱",
+            "pt": "Frenesi do Assassino",
+            "ru": "Неистовство ассасина",
+            "tr": "Assassin's Frenzy",
+            "hu": "Assassin's Frenzy",
+            "zh": "杀戮狂乱",
+            "zx": "殺戮狂亂",
+            "en": "Assassin's Frenzy"
+        },
+        "type": "finesse",
+        "effect": {
+            "de": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of SPEED",
+            "es": "Cada vez que rompas una parte o ayudes a hacerlo obtendrás 3 acumulaciones temporales de VELOCIDAD",
+            "fr": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of SPEED",
+            "it": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of SPEED",
+            "ja": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of SPEED",
+            "pt": "Cada vez que você quebrar ou ajudar a quebrar uma parte de um Behemoth, ganhe 3 pilhas temporárias de VELOCIDADE",
+            "ru": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of SPEED",
+            "tr": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of SPEED",
+            "hu": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of SPEED",
+            "zh": "每次你破坏或协助破坏巨兽部位，获得3层临时｢速度｣ 加成",
+            "zx": "毎當巨獸部位破壞或協助破壞，獲得3層臨時速度。",
+            "en": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of SPEED"
+        },
+        "values": [],
+        "threshold": 6
+    },
+    "13": {
+        "id": 13,
+        "name": {
+            "de": "Assassin's Momentum",
+            "es": "Inercia del asesino",
+            "fr": "Assassin's Momentum",
+            "it": "Assassin's Momentum",
+            "ja": "Assassin's Momentum",
+            "pt": "Assassin's Momentum",
+            "ru": "Assassin's Momentum",
+            "tr": "Assassin's Momentum",
+            "hu": "Assassin's Momentum",
+            "zh": "侠者动力",
+            "zx": "渾身",
+            "en": "Assassin's Momentum"
+        },
+        "type": "alacrity",
+        "effect": {
+            "de": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of ENDURANCE",
+            "es": "Cada vez que rompas una parte de Behemoth o ayudes a hacerlo obtendrás 3 acumulaciones temporales de RESISTENCIA",
+            "fr": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of ENDURANCE",
+            "it": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of ENDURANCE",
+            "ja": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of ENDURANCE",
+            "pt": "Cada vez que você quebrar ou ajudar a quebrar uma parte de um Behemoth, ganhe 3 pilhas temporárias de ENDURANCE",
+            "ru": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of ENDURANCE",
+            "tr": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of ENDURANCE",
+            "hu": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of ENDURANCE",
+            "zh": "每次你破坏或协助破坏巨兽部位，获得3层临时｢耐力｣ 加成",
+            "zx": "毎當巨獸部位破壞或協助破壞，獲得3層臨時體力。",
+            "en": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of ENDURANCE"
+        },
+        "values": [],
+        "threshold": 3
+    },
+    "14": {
+        "id": 14,
+        "name": {
+            "de": "Assassinenvitalität",
+            "es": "Vigor de asesino",
+            "fr": "Vigueur d'assassin",
+            "it": "Vigore dell' Assassino",
+            "ja": "殺しの報酬",
+            "pt": "Vigor do Assassino",
+            "ru": "Неутомимость убийцы",
+            "tr": "Assassin's Vigour",
+            "hu": "Assassin's Vigour",
+            "zh": "杀戮盛宴",
+            "zx": "殺戮盛宴",
+            "en": "Assassin's Vigour"
+        },
+        "type": "fortitude",
+        "effect": {
+            "de": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of VITALITY",
+            "es": "Cada vez que rompas una parte de Behemoth o ayudes a hacerlo obtendrás 3 acumulaciones temporales de VITALIDAD",
+            "fr": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of VITALITY",
+            "it": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of VITALITY",
+            "ja": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of VITALITY",
+            "pt": "Cada vez que você quebrar ou ajudar a quebrar uma parte de um Behemoth, ganhe 3 pilhas temporárias de VITALIDADE",
+            "ru": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of VITALITY",
+            "tr": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of VITALITY",
+            "hu": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of VITALITY",
+            "zh": "每次你破坏或协助破坏巨兽部位，获得3层临时｢活力｣ 加成",
+            "zx": "毎當巨獸部位破壞或協助破壞，獲得3層臨時生命。",
+            "en": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of VITALITY"
+        },
+        "values": [],
+        "threshold": 4
+    },
+    "15": {
+        "id": 15,
+        "name": {
+            "de": "Dornenbesetzt",
+            "es": "Espinoso",
+            "fr": "Barbelé",
+            "it": "Barbed",
+            "ja": "裂傷",
+            "pt": "Farpado",
+            "ru": "Колкость",
+            "tr": "Barbed",
+            "hu": "Barbed",
+            "zh": "歃血之怒",
+            "zx": "歃血之怒",
+            "en": "Barbed"
+        },
+        "type": "finesse",
+        "effect": {
+            "de": "After dodging through an attack, your next attack deals 400 wound damage",
+            "es": "Después de esquivar un ataque, el próximo ataque que lleves a cabo en los siguientes 5 segundos inflige 400 más de daño hiriente",
+            "fr": "After dodging through an attack, your next attack deals 400 wound damage",
+            "it": "After dodging through an attack, your next attack deals 400 wound damage",
+            "ja": "After dodging through an attack, your next attack deals 400 wound damage",
+            "pt": "Após desviar de um ataque, seu próximo ataque causa 400 de dano de ferimento",
+            "ru": "After dodging through an attack, your next attack deals 400 wound damage",
+            "tr": "After dodging through an attack, your next attack deals 400 wound damage",
+            "hu": "After dodging through an attack, your next attack deals 400 wound damage",
+            "zh": "完美闪避后下一击额外提高 400 点创裂伤害",
+            "zx": "閃避攻擊后，下一擊造成+400點創裂傷害。",
+            "en": "After dodging through an attack, your next attack deals 400 wound damage"
+        },
+        "values": [],
+        "threshold": 4
+    },
+    "16": {
+        "id": 16,
+        "name": {
+            "de": "Berserker",
+            "es": "Frenético",
+            "fr": "Berserker",
+            "it": "Berserker",
+            "ja": "狂戦士",
+            "pt": "Amoque",
+            "ru": "Берсерк",
+            "tr": "Berserker",
+            "hu": "Berserker",
+            "zh": "狂战士",
+            "zx": "狂戰士",
+            "en": "Berserker"
+        },
+        "type": "brutality",
+        "effect": {
+            "de": "Gain 4 permanent negative VITALITY. When you deal damage, gain one temporary stack of MIGHT. This can only happen once every 30 seconds",
+            "es": "Tienes 4 acumulaciones mantenidas negativas de VITALIDAD. Tras infligir daño, obtienes 1 acumulación temporal de POTENCIA. Solo puede ocurrir una vez cada 30 segundos",
+            "fr": "Gain 4 permanent negative VITALITY. When you deal damage, gain one temporary stack of MIGHT. This can only happen once every 30 seconds",
+            "it": "Gain 4 permanent negative VITALITY. When you deal damage, gain one temporary stack of MIGHT. This can only happen once every 30 seconds",
+            "ja": "Gain 4 permanent negative VITALITY. When you deal damage, gain one temporary stack of MIGHT. This can only happen once every 30 seconds",
+            "pt": "Ganhe 4 de VITALIDADE negativa permanente. Quando você causar dano, ganhe uma pilha temporária de MIGHT. Isso só pode acontecer uma vez a cada 30 segundos",
+            "ru": "Gain 4 permanent negative VITALITY. When you deal damage, gain one temporary stack of MIGHT. This can only happen once every 30 seconds",
+            "tr": "Gain 4 permanent negative VITALITY. When you deal damage, gain one temporary stack of MIGHT. This can only happen once every 30 seconds",
+            "hu": "Gain 4 permanent negative VITALITY. When you deal damage, gain one temporary stack of MIGHT. This can only happen once every 30 seconds",
+            "zh": "获得4层永久负面｢活力｣ 加成。当你造成伤害时，获得一层临时｢力量｣ 加成，每30秒触发一次",
+            "zx": "減少4層生命。造成傷害時，獲得一層臨時力量。毎30秒觸發一次。",
+            "en": "Gain 4 permanent negative VITALITY. When you deal damage, gain one temporary stack of MIGHT. This can only happen once every 30 seconds"
+        },
+        "values": [],
+        "threshold": 8
+    },
+    "17": {
+        "id": 17,
+        "name": {
+            "de": "Klingensturm",
+            "es": "Tormenta de espadas",
+            "fr": "Tempête de lames",
+            "it": "Bladestorm",
+            "ja": "斬影",
+            "pt": "Tormenta de aço",
+            "ru": "Вихрь клинков",
+            "tr": "Bladestorm",
+            "hu": "Bladestorm",
+            "zh": "剑刃风暴",
+            "zx": "劍刃風暴",
+            "en": "Bladestorm"
+        },
+        "type": "brutality",
+        "effect": {
+            "de": "+{damage} part damage.",
+            "es": "+{damage} al daño a partes.",
+            "fr": "+{damage} part damage.",
+            "it": "+{damage} part damage.",
+            "ja": "+{damage} part damage.",
+            "pt": "+{damage} de dano em partes.",
+            "ru": "+{damage} part damage.",
+            "tr": "+{damage} part damage.",
+            "hu": "+{damage} part damage.",
+            "zh": "+{damage} 破坏伤害",
+            "zx": "+{damage} 點破壞傷害。",
+            "en": "+{damage} part damage."
+        },
+        "values": [
+            {
+                "name": "damage",
+                "type": "custom",
+                "value": 30
+            }
+        ],
+        "threshold": 2
+    },
+    "18": {
+        "id": 18,
+        "name": {
+            "de": "Carve",
+            "es": "Talla",
+            "fr": "Carve",
+            "it": "Carve",
+            "ja": "Carve",
+            "pt": "Carve",
+            "ru": "Carve",
+            "tr": "Carve",
+            "hu": "Carve",
+            "zh": "刻印",
+            "zx": "重擊",
+            "en": "Carve"
+        },
+        "type": "finesse",
+        "effect": {
+            "de": "When a behemoth is staggered, gain 3 temporary CRITICAL",
+            "es": "Obtienes 3 acumulaciones temporales de CRÍTICO cuando se aturde a un Behemoth",
+            "fr": "When a behemoth is staggered, gain 3 temporary CRITICAL",
+            "it": "When a behemoth is staggered, gain 3 temporary CRITICAL",
+            "ja": "When a behemoth is staggered, gain 3 temporary CRITICAL",
+            "pt": "Quando um Behemoth for atordoado, ganhe 3 pilhas temporárias de CRÍTICO",
+            "ru": "When a behemoth is staggered, gain 3 temporary CRITICAL",
+            "tr": "When a behemoth is staggered, gain 3 temporary CRITICAL",
+            "hu": "When a behemoth is staggered, gain 3 temporary CRITICAL",
+            "zh": "当一个巨兽被击倒时，获得3层临时｢致命｣加成",
+            "zx": "當巨獸氣絕時，獲得3層臨時暴擊。",
+            "en": "When a behemoth is staggered, gain 3 temporary CRITICAL"
+        },
+        "values": [],
+        "threshold": 6
+    },
+    "19": {
+        "id": 19,
+        "name": {
+            "de": "Kaskade",
+            "es": "Cascada",
+            "fr": "Cascade",
+            "it": "Cascata",
+            "ja": "水流",
+            "pt": "Cascata",
+            "ru": "Каскад",
+            "tr": "Cascade",
+            "hu": "Cascade",
+            "zh": "助推剂",
+            "zx": "助推劑",
+            "en": "Cascade"
+        },
+        "type": "insight",
+        "effect": {
+            "de": "On Omnicell activation, randomly generate 4 of the following Boosts: Healing, Stamina, Power",
+            "es": "Al activar el núcleo de farol, generas aleatoriamente 4 de estos potenciadores: curación, aguante o poder",
+            "fr": "On Omnicell activation, randomly generate 4 of the following Boosts: Healing, Stamina, Power",
+            "it": "On Omnicell activation, randomly generate 4 of the following Boosts: Healing, Stamina, Power",
+            "ja": "On Omnicell activation, randomly generate 4 of the following Boosts: Healing, Stamina, Power",
+            "pt": "Ao ativar o Omnicell, gere aleatoriamente 4 dos seguintes Boosts: Cura, Stamina, Poder",
+            "ru": "On Omnicell activation, randomly generate 4 of the following Boosts: Healing, Stamina, Power",
+            "tr": "On Omnicell activation, randomly generate 4 of the following Boosts: Healing, Stamina, Power",
+            "hu": "On Omnicell activation, randomly generate 4 of the following Boosts: Healing, Stamina, Power",
+            "zh": "灯笼核心激活时，随机掉落4种效果的拾取球体：治疗，体力，增伤。",
+            "zx": "燈籠核心激活時，隨機掉落4種效果的拾取球體：治療，體力，增傷。",
+            "en": "On Omnicell activation, randomly generate 4 of the following Boosts: Healing, Stamina, Power"
+        },
+        "values": [],
+        "threshold": 6
+    },
+    "20": {
+        "id": 20,
+        "name": {
+            "de": "Katalysator",
+            "es": "Catalizador",
+            "fr": "Catalyse",
+            "it": "Catalizzatore",
+            "ja": "触媒",
+            "pt": "Catalisador",
+            "ru": "Катализация",
+            "tr": "Catalyst",
+            "hu": "Catalyst",
+            "zh": "生物催化",
+            "zx": "生物催化",
+            "en": "Catalyst"
+        },
+        "type": "insight",
+        "effect": {
+            "de": "Tonics grant +{amount} Stacks of the same type to other Slayers, either when consumed or when its bonus conditions are met.",
+            "es": "Cuando se consumen tónicos o se cumplen sus condiciones de bonificación, otorgan +{amount} acumulaciones del mismo tipo a otros Slayers.",
+            "fr": "Tonics grant +{amount} Stacks of the same type to other Slayers, either when consumed or when its bonus conditions are met.",
+            "it": "Tonics grant +{amount} Stacks of the same type to other Slayers, either when consumed or when its bonus conditions are met.",
+            "ja": "Tonics grant +{amount} Stacks of the same type to other Slayers, either when consumed or when its bonus conditions are met.",
+            "pt": "Os Tonics concedem +{amount} pilhas do mesmo tipo para outros Slayers, seja quando consumidos ou quando suas condições de bônus são atendidas.",
+            "ru": "Tonics grant +{amount} Stacks of the same type to other Slayers, either when consumed or when its bonus conditions are met.",
+            "tr": "Tonics grant +{amount} Stacks of the same type to other Slayers, either when consumed or when its bonus conditions are met.",
+            "hu": "Tonics grant +{amount} Stacks of the same type to other Slayers, either when consumed or when its bonus conditions are met.",
+            "zh": "补给品在消耗或满足加成条件时，给予其他猎人相同类型的+{amount}加成层数",
+            "zx": "藥劑在消耗或滿足加成條件時，使其他獵人們獲得{amount}層相同類型的效果。",
+            "en": "Tonics grant +{amount} Stacks of the same type to other Slayers, either when consumed or when its bonus conditions are met."
+        },
+        "values": [
+            {
+                "name": "amount",
+                "type": "custom",
+                "value": 2
+            }
+        ],
+        "threshold": 5
+    },
+    "21": {
+        "id": 21,
+        "name": {
+            "de": "Leitung",
+            "es": "Conducto",
+            "fr": "Conduction",
+            "it": "Conduit",
+            "ja": "共振回路",
+            "pt": "Conduíte",
+            "ru": "Проводимость",
+            "tr": "Conduit",
+            "hu": "Conduit",
+            "zh": "能量导管",
+            "zx": "能量導管",
+            "en": "Conduit"
+        },
+        "type": "alacrity",
+        "effect": {
+            "de": "Using your Weapon Active Ability also grants 2 temporary SPEED to all Slayers.",
+            "es": "Usar tu habilidad activa de tú Arma también otorga 2 acumulaciones de VELOCIDAD temporal a todos los Slayers cercanos.",
+            "fr": "Using your Weapon Active Ability also grants 2 temporary SPEED to all Slayers.",
+            "it": "Using your Weapon Active Ability also grants 2 temporary SPEED to all Slayers.",
+            "ja": "Using your Weapon Active Ability also grants 2 temporary SPEED to all Slayers.",
+            "pt": "Usar sua Habilidade Ativa de Arma também concede 2 de VELOCIDADE temporária a todos os Slayers.",
+            "ru": "Using your Weapon Active Ability also grants 2 temporary SPEED to all Slayers.",
+            "tr": "Using your Weapon Active Ability also grants 2 temporary SPEED to all Slayers.",
+            "hu": "Using your Weapon Active Ability also grants 2 temporary SPEED to all Slayers.",
+            "zh": "使用武器主动能力后，给予所有猎人2层临时｢速度｣ 加成",
+            "zx": "武器能力激活時，使範圍内所有獵人獲得2層臨時速度。",
+            "en": "Using your Weapon Active Ability also grants 2 temporary SPEED to all Slayers."
+        },
+        "values": [],
+        "threshold": 6
+    },
+    "22": {
+        "id": 22,
+        "name": {
+            "de": "Erhaltung",
+            "es": "Conservación",
+            "fr": "Conservation",
+            "it": "Conservazione",
+            "ja": "保存",
+            "pt": "Conservação",
+            "ru": "Conservation",
+            "tr": "Conservation",
+            "hu": "Conservation",
+            "zh": "坚守阵地",
+            "zx": "守恆",
+            "en": "Conservation"
+        },
+        "type": "fortitude",
+        "effect": {
+            "de": "When a stack of SPEED is lost, gain 200 Shields.",
+            "es": "Cuando pierdes una acumulación de VELOCIDAD, obtienes 200 escudos.",
+            "fr": "When a stack of SPEED is lost, gain 200 Shields.",
+            "it": "When a stack of SPEED is lost, gain 200 Shields.",
+            "ja": "When a stack of SPEED is lost, gain 200 Shields.",
+            "pt": "Quando uma pilha de VELOCIDADE for perdida, ganhe 200 de Escudo.",
+            "ru": "When a stack of SPEED is lost, gain 200 Shields.",
+            "tr": "When a stack of SPEED is lost, gain 200 Shields.",
+            "hu": "When a stack of SPEED is lost, gain 200 Shields.",
+            "zh": "当失去一层｢速度｣加成时，获得 200 点护盾",
+            "zx": "當失去一層速度時，獲得200點護盾。",
+            "en": "When a stack of SPEED is lost, gain 200 Shields."
+        },
+        "values": [],
+        "threshold": 3
+    },
+    "23": {
+        "id": 23,
+        "name": {
+            "de": "Gerissenheit",
+            "es": "Astucia",
+            "fr": "Frappe critique",
+            "it": "Astuzia",
+            "ja": "会心",
+            "pt": "Astúcia",
+            "ru": "Коварство",
+            "tr": "Cunning",
+            "hu": "Cunning",
+            "zh": "致命一击",
+            "zx": "致命一擊",
+            "en": "Cunning"
+        },
+        "type": "finesse",
+        "effect": {
+            "de": "Gain {critical} held stacks of CRITICAL.",
+            "es": "Obtienes {critical} acumulaciones mantenidas de CRÍTICO.",
+            "fr": "Gain {critical} held stacks of CRITICAL.",
+            "it": "Gain {critical} held stacks of CRITICAL.",
+            "ja": "Gain {critical} held stacks of CRITICAL.",
+            "pt": "Ganhe {critical} pilhas de CRÍTICO mantidas.",
+            "ru": "Gain {critical} held stacks of CRITICAL.",
+            "tr": "Gain {critical} held stacks of CRITICAL.",
+            "hu": "Gain {critical} held stacks of CRITICAL.",
+            "zh": "获得 {critical} 层｢致命｣加成",
+            "zx": "獲得{critical}層暴擊。",
+            "en": "Gain {critical} held stacks of CRITICAL."
+        },
+        "values": [
+            {
+                "name": "critical",
+                "type": "stat",
+                "stat": "critical",
+                "value": 3
+            }
+        ],
+        "threshold": 5
+    },
+    "24": {
+        "id": 24,
+        "name": {
+            "de": "Dekonstruktion",
+            "es": "Deconstrucción",
+            "fr": "Démolition",
+            "it": "Deconstruction",
+            "ja": "破壊",
+            "pt": "Desconstrução",
+            "ru": "Разрушительность",
+            "tr": "Deconstruction",
+            "hu": "Deconstruction",
+            "zh": "构造解析",
+            "zx": "構造解析",
+            "en": "Deconstruction"
+        },
+        "type": "brutality",
+        "effect": {
+            "de": "Deal 50% more damage to objects created by Behemoths.",
+            "es": "Inflige 50% de daño a los objetos creados por Behemoths.",
+            "fr": "Deal 50% more damage to objects created by Behemoths.",
+            "it": "Deal 50% more damage to objects created by Behemoths.",
+            "ja": "Deal 50% more damage to objects created by Behemoths.",
+            "pt": "Causa 50% a mais de dano em objetos criados por Behemoths.",
+            "ru": "Deal 50% more damage to objects created by Behemoths.",
+            "tr": "Deal 50% more damage to objects created by Behemoths.",
+            "hu": "Deal 50% more damage to objects created by Behemoths.",
+            "zh": "玩家对巨兽创造的物体造成 +50% 的伤害",
+            "zx": "對巨獸創造的物體造成的傷害提高50%。",
+            "en": "Deal 50% more damage to objects created by Behemoths."
+        },
+        "values": [],
+        "threshold": 2
+    },
+    "25": {
+        "id": 25,
+        "name": {
+            "de": "Defiance",
+            "es": "Rebeldía",
+            "fr": "Defiance",
+            "it": "Defiance",
+            "ja": "Defiance",
+            "pt": "Defiance",
+            "ru": "Defiance",
+            "tr": "Defiance",
+            "hu": "Defiance",
+            "zh": "对抗",
+            "zx": "反抗",
+            "en": "Defiance"
+        },
+        "type": "alacrity",
+        "effect": {
+            "de": "Gain 3 temp DEFENSE when a Behemoth enters Rage.",
+            "es": "Obtienes 3 acumulaciones temporales de DEFENSA cuando se enfurece un Behemoth.",
+            "fr": "Gain 3 temp DEFENSE when a Behemoth enters Rage.",
+            "it": "Gain 3 temp DEFENSE when a Behemoth enters Rage.",
+            "ja": "Gain 3 temp DEFENSE when a Behemoth enters Rage.",
+            "pt": "Ganhe 3 de DEFESA temporária quando um Behemoth entrar em Fúria.",
+            "ru": "Gain 3 temp DEFENSE when a Behemoth enters Rage.",
+            "tr": "Gain 3 temp DEFENSE when a Behemoth enters Rage.",
+            "hu": "Gain 3 temp DEFENSE when a Behemoth enters Rage.",
+            "zh": "当巨兽进入灵能状态时，获得3层临时｢防御｣加成",
+            "zx": "當巨獸進入憤怒状態時，獲得3層臨時防御。",
+            "en": "Gain 3 temp DEFENSE when a Behemoth enters Rage."
+        },
+        "values": [],
+        "threshold": 3
+    },
+    "26": {
+        "id": 26,
+        "name": {
+            "de": "Fallen",
+            "es": "Afán",
+            "fr": "Butin",
+            "it": "Rigenerazione",
+            "ja": "気力",
+            "pt": "Descida",
+            "ru": "Трофей",
+            "tr": "Drop",
+            "hu": "Drop",
+            "zh": "堕落",
+            "zx": "气力",
+            "en": "Drop"
+        },
+        "type": "finesse",
+        "effect": {
+            "de": "Gain 4 permanent negative ENDURANCE, while stamina is full, you have 4 permanent SPEED.",
+            "es": "Obtienes 4 acumulaciones mantenidas negativas de RESISTENCIA. Mientras tengas todo el aguante, obtienes 4 acumulaciones mantenidas de VELOCIDAD.",
+            "fr": "Gain 4 permanent negative ENDURANCE, while stamina is full, you have 4 permanent SPEED.",
+            "it": "Gain 4 permanent negative ENDURANCE, while stamina is full, you have 4 permanent SPEED.",
+            "ja": "Gain 4 permanent negative ENDURANCE, while stamina is full, you have 4 permanent SPEED.",
+            "pt": "Ganhe 4 de ENDURANCE negativa permanente. Enquanto a stamina estiver cheia, você tem 4 de VELOCIDADE permanente.",
+            "ru": "Gain 4 permanent negative ENDURANCE, while stamina is full, you have 4 permanent SPEED.",
+            "tr": "Gain 4 permanent negative ENDURANCE, while stamina is full, you have 4 permanent SPEED.",
+            "hu": "Gain 4 permanent negative ENDURANCE, while stamina is full, you have 4 permanent SPEED.",
+            "zh": "获得4层永久负面｢耐力｣加成，但是体力满时，你拥有4层永久｢速度｣加成",
+            "zx": "減少4層體力，體力满時，獲得4層速度。",
+            "en": "Gain 4 permanent negative ENDURANCE, while stamina is full, you have 4 permanent SPEED."
+        },
+        "values": [],
+        "threshold": 4
+    },
+    "27": {
+        "id": 27,
+        "name": {
+            "de": "Erde",
+            "es": "Tierra",
+            "fr": "Terre",
+            "it": "Earth",
+            "ja": "地",
+            "pt": "Terra",
+            "ru": "Earth",
+            "tr": "Earth",
+            "hu": "Earth",
+            "zh": "地壳崩坏",
+            "zx": "盾影",
+            "en": "Earth"
+        },
+        "type": "brutality",
+        "effect": {
+            "de": "Hitting a Behemoth with a weapon attack while shields are over 200 will detonate all your shields, depleating them and dealing damage equal to 400% of the value of the removed shield.",
+            "es": "Golpear a un Behemoth con el ataque de un arma cuando los escudos están por encima de 200 hará que tus escudos exploten. Estos se vaciarán e infligirán el daño equivalente al 400% del valor del escudo eliminado.",
+            "fr": "Hitting a Behemoth with a weapon attack while shields are over 200 will detonate all your shields, depleating them and dealing damage equal to 400% of the value of the removed shield.",
+            "it": "Hitting a Behemoth with a weapon attack while shields are over 200 will detonate all your shields, depleating them and dealing damage equal to 400% of the value of the removed shield.",
+            "ja": "Hitting a Behemoth with a weapon attack while shields are over 200 will detonate all your shields, depleating them and dealing damage equal to 400% of the value of the removed shield.",
+            "pt": "Acertar um Behemoth com um ataque de arma enquanto os escudos estiverem acima de 200 detonará todos os seus escudos, esgotando-os e causando dano igual a 400% do valor do escudo removido.",
+            "ru": "Hitting a Behemoth with a weapon attack while shields are over 200 will detonate all your shields, depleating them and dealing damage equal to 400% of the value of the removed shield.",
+            "tr": "Hitting a Behemoth with a weapon attack while shields are over 200 will detonate all your shields, depleating them and dealing damage equal to 400% of the value of the removed shield.",
+            "hu": "Hitting a Behemoth with a weapon attack while shields are over 200 will detonate all your shields, depleating them and dealing damage equal to 400% of the value of the removed shield.",
+            "zh": "护盾超过200时，攻击巨兽会引爆护盾并造成护盾量 400% 的伤害",
+            "zx": "當護盾超過200時，用武器攻擊巨獸將引爆你的所有護盾，並造成等同於被消耗的護盾値400%傷害。",
+            "en": "Hitting a Behemoth with a weapon attack while shields are over 200 will detonate all your shields, depleating them and dealing damage equal to 400% of the value of the removed shield."
+        },
+        "values": [],
+        "threshold": 6
+    },
+    "28": {
+        "id": 28,
+        "name": {
+            "de": "Ausdauer",
+            "es": "Resistencia",
+            "fr": "Endurance",
+            "it": "Tempra",
+            "ja": "「持久力」",
+            "pt": "Fôlego",
+            "ru": "Выносливость",
+            "tr": "Endurance",
+            "hu": "Endurance",
+            "zh": "战斗续行",
+            "zx": "戰鬥續行",
+            "en": "Endurance"
+        },
+        "type": "alacrity",
+        "effect": {
+            "de": "Gain 3 permanent ENDURANCE",
+            "es": "Obtienes 3 acumulaciones mantenidas de RESISTENCIA",
+            "fr": "Gain 3 permanent ENDURANCE",
+            "it": "Gain 3 permanent ENDURANCE",
+            "ja": "Gain 3 permanent ENDURANCE",
+            "pt": "Ganhe 3 de ENDURANCE permanente",
+            "ru": "Gain 3 permanent ENDURANCE",
+            "tr": "Gain 3 permanent ENDURANCE",
+            "hu": "Gain 3 permanent ENDURANCE",
+            "zh": "获得3层永久｢耐力｣加成",
+            "zx": "獲得3层體力。",
+            "en": "Gain 3 permanent ENDURANCE"
+        },
+        "values": [],
+        "threshold": 4
+    },
+    "29": {
+        "id": 29,
+        "name": {
+            "de": "Energiegeladen",
+            "es": "Energizada",
+            "fr": "Charge",
+            "it": "Energized",
+            "ja": "活性化",
+            "pt": "Energizado",
+            "ru": "Энергетичность",
+            "tr": "Energized",
+            "hu": "Energized",
+            "zh": "得心应手",
+            "zx": "得心應手",
+            "en": "Energized"
+        },
+        "type": "insight",
+        "effect": {
+            "de": "Increase weapon charge rate for weapons with meter by 30%",
+            "es": "+30% velocidad de carga del arma",
+            "fr": "Increase weapon charge rate for weapons with meter by 30%",
+            "it": "Increase weapon charge rate for weapons with meter by 30%",
+            "ja": "Increase weapon charge rate for weapons with meter by 30%",
+            "pt": "Aumente a taxa de carga da arma em 30% para armas com medidor",
+            "ru": "Increase weapon charge rate for weapons with meter by 30%",
+            "tr": "Increase weapon charge rate for weapons with meter by 30%",
+            "hu": "Increase weapon charge rate for weapons with meter by 30%",
+            "zh": "武器充能速度提高30%",
+            "zx": "武器能量的充能效率提高30%",
+            "en": "Increase weapon charge rate for weapons with meter by 30%"
+        },
+        "values": [],
+        "threshold": 4
+    },
+    "30": {
+        "id": 30,
+        "name": {
+            "de": "Ingenieur",
+            "es": "Ingeniero",
+            "fr": "Ingénieur",
+            "it": "Engineer",
+            "ja": "エンジニア",
+            "pt": "Engenheiro",
+            "ru": "Инженер",
+            "tr": "Engineer",
+            "hu": "Engineer",
+            "zh": "工程师",
+            "zx": "工程師",
+            "en": "Engineer"
+        },
+        "type": "insight",
+        "effect": {
+            "de": "Increase Pylon range by 100%",
+            "es": "+100% de aumento al rango de los pilones",
+            "fr": "Increase Pylon range by 100%",
+            "it": "Increase Pylon range by 100%",
+            "ja": "Increase Pylon range by 100%",
+            "pt": "Aumente o alcance do Pylon em 100%",
+            "ru": "Increase Pylon range by 100%",
+            "tr": "Increase Pylon range by 100%",
+            "hu": "Increase Pylon range by 100%",
+            "zh": "提升旋塔的覆盖范围 100%",
+            "zx": "旋塔的覆蓋範圍擴大100%。",
+            "en": "Increase Pylon range by 100%"
+        },
+        "values": [],
+        "threshold": 2
+    },
+    "31": {
+        "id": 31,
+        "name": {
+            "de": "Ausweichen",
+            "es": "Evasión",
+            "fr": "Évasion",
+            "it": "Evasion",
+            "ja": "回避",
+            "pt": "Evasão",
+            "ru": "Уклонение",
+            "tr": "Evasion",
+            "hu": "Evasion",
+            "zh": "移形遁影",
+            "zx": "移形遁影",
+            "en": "Evasion"
+        },
+        "type": "alacrity",
+        "effect": {
+            "de": "Increase Dodge invulnerability windows by 40%",
+            "es": "Aumenta la ventana de invulnerabilidad un 40% al esquivar",
+            "fr": "Increase Dodge invulnerability windows by 40%",
+            "it": "Increase Dodge invulnerability windows by 40%",
+            "ja": "Increase Dodge invulnerability windows by 40%",
+            "pt": "Aumente a janela de invulnerabilidade do Dodge em 40%",
+            "ru": "Increase Dodge invulnerability windows by 40%",
+            "tr": "Increase Dodge invulnerability windows by 40%",
+            "hu": "Increase Dodge invulnerability windows by 40%",
+            "zh": "+40% 闪避无敌时间",
+            "zx": "閃避動作的無敵時間延長40%。",
+            "en": "Increase Dodge invulnerability windows by 40%"
+        },
+        "values": [],
+        "threshold": 4
+    },
+    "32": {
+        "id": 32,
+        "name": {
+            "de": "Wendige Wut",
+            "es": "Furia Evasiva",
+            "fr": "Furie évasive",
+            "it": "Evasive Fury",
+            "ja": "闘争心",
+            "pt": "Fúria Evasiva",
+            "ru": "Неуловимая ярость",
+            "tr": "Evasive Fury",
+            "hu": "Evasive Fury",
+            "zh": "回马枪",
+            "zx": "回馬槍",
+            "en": "Evasive Fury"
+        },
+        "type": "alacrity",
+        "effect": {
+            "de": "After dodging through an attack, gain 1 temporary stack of SPEED",
+            "es": "Tras esquivar un ataque, obtienes 1 acumulación de VELOCIDAD",
+            "fr": "After dodging through an attack, gain 1 temporary stack of SPEED",
+            "it": "After dodging through an attack, gain 1 temporary stack of SPEED",
+            "ja": "After dodging through an attack, gain 1 temporary stack of SPEED",
+            "pt": "Após desviar de um ataque, ganhe 1 pilha temporária de VELOCIDADE",
+            "ru": "After dodging through an attack, gain 1 temporary stack of SPEED",
+            "tr": "After dodging through an attack, gain 1 temporary stack of SPEED",
+            "hu": "After dodging through an attack, gain 1 temporary stack of SPEED",
+            "zh": "完美闪避一次攻击后，获得1层临时｢速度｣加成",
+            "zx": "閃避攻擊後，獲得1層臨時速度。",
+            "en": "After dodging through an attack, gain 1 temporary stack of SPEED"
+        },
+        "values": [],
+        "threshold": 8
+    },
+    "33": {
+        "id": 33,
+        "name": {
+            "de": "Feuer",
+            "es": "Fuego",
+            "fr": "Feu",
+            "it": "Fire",
+            "ja": "火",
+            "pt": "Fogo",
+            "ru": "Fire",
+            "tr": "Fire",
+            "hu": "Fire",
+            "zh": "血神信仰",
+            "zx": "戰火",
+            "en": "Fire"
+        },
+        "type": "finesse",
+        "effect": {
+            "de": "Gain 5 permanent stacks of SPEED, but take damage equal to 5% of your max health on hitting a Behemoth",
+            "es": "Obtienes 5 acumulaciones mantenidas de VELOCIDAD. Al golpear a un Behemoth con el ataque de un arma, pierdes un 5% de tu salud máxima",
+            "fr": "Gain 5 permanent stacks of SPEED, but take damage equal to 5% of your max health on hitting a Behemoth",
+            "it": "Gain 5 permanent stacks of SPEED, but take damage equal to 5% of your max health on hitting a Behemoth",
+            "ja": "Gain 5 permanent stacks of SPEED, but take damage equal to 5% of your max health on hitting a Behemoth",
+            "pt": "Ganhe 5 pilhas permanentes de VELOCIDADE, mas receba dano igual a 5% da sua saúde máxima ao acertar um Behemoth",
+            "ru": "Gain 5 permanent stacks of SPEED, but take damage equal to 5% of your max health on hitting a Behemoth",
+            "tr": "Gain 5 permanent stacks of SPEED, but take damage equal to 5% of your max health on hitting a Behemoth",
+            "hu": "Gain 5 permanent stacks of SPEED, but take damage equal to 5% of your max health on hitting a Behemoth",
+            "zh": "获得5层永久｢速度｣加成，但在击中巨兽时造成的伤害时，失去您最大生命值的5%",
+            "zx": "获得5层速度，使用武器攻擊巨獸時，損失相當於你最大生命値5%的血量。",
+            "en": "Gain 5 permanent stacks of SPEED, but take damage equal to 5% of your max health on hitting a Behemoth"
+        },
+        "values": [],
+        "threshold": 6
+    },
+    "34": {
+        "id": 34,
+        "name": {
+            "de": "Feuerfest",
+            "es": "Ignífugo",
+            "fr": "Ignifuge",
+            "it": "Fireproof",
+            "ja": "防火",
+            "pt": "Antichamas",
+            "ru": "Огнеупорность",
+            "tr": "Fireproof",
+            "hu": "Fireproof",
+            "zh": "阻燃",
+            "zx": "阻燃",
+            "en": "Fireproof"
+        },
+        "type": "insight",
+        "effect": {
+            "de": "Immune to On Fire status.",
+            "es": "Inmune al estado ardiendo.",
+            "fr": "Immune to On Fire status.",
+            "it": "Immune to On Fire status.",
+            "ja": "炎上状態から守る。",
+            "pt": "Imune ao status \"On Fire\".",
+            "ru": "Immune to On Fire status.",
+            "tr": "Immune to On Fire status.",
+            "hu": "Immune to On Fire status.",
+            "zh": "对燃烧状态免疫",
+            "zx": "免疫着火。",
+            "en": "Immune to On Fire status."
+        },
+        "values": [],
+        "threshold": 4
+    },
+    "35": {
+        "id": 35,
+        "name": {
+            "de": "Festung",
+            "es": "Fortaleza",
+            "fr": "Forteresse",
+            "it": "Fortress",
+            "ja": "要塞",
+            "pt": "Blindada",
+            "ru": "Неприступность",
+            "tr": "Fortress",
+            "hu": "Fortress",
+            "zh": "坚石壁垒",
+            "zx": "堅石壁壘",
+            "en": "Fortress"
+        },
+        "type": "fortitude",
+        "effect": {
+            "de": "After not taking hostile damage for 10 seconds, gain a {shield} health shield. Stacks {times} times.",
+            "es": "Al no recibir daño enemigo durante 10 segundos, obtienes un escudo de {shield} de salud. Se acumula {times} veces.",
+            "fr": "After not taking hostile damage for 10 seconds, gain a {shield} health shield. Stacks {times} times.",
+            "it": "After not taking hostile damage for 10 seconds, gain a {shield} health shield. Stacks {times} times.",
+            "ja": "After not taking hostile damage for 10 seconds, gain a {shield} health shield. Stacks {times} times.",
+            "pt": "Após não sofrer dano hostil por 10 segundos, ganhe um escudo de saúde de {shield}. Acumula {times} vezes.",
+            "ru": "After not taking hostile damage for 10 seconds, gain a {shield} health shield. Stacks {times} times.",
+            "tr": "After not taking hostile damage for 10 seconds, gain a {shield} health shield. Stacks {times} times.",
+            "hu": "After not taking hostile damage for 10 seconds, gain a {shield} health shield. Stacks {times} times.",
+            "zh": "After not taking hostile damage for 10 seconds, gain a {shield} health shield. Stacks {times} times.",
+            "zx": "10秒内未受到傷害則獲得{shield}點護盾。可疊加{times}次。",
+            "en": "After not taking hostile damage for 10 seconds, gain a {shield} health shield. Stacks {times} times."
+        },
+        "values": [
+            {
+                "name": "shield",
+                "type": "custom",
+                "value": 150
+            },
+            {
+                "name": "times",
+                "type": "custom",
+                "value": 3
+            }
+        ],
+        "threshold": 4
+    },
+    "36": {
+        "id": 36,
+        "name": {
+            "de": "Schnellstart",
+            "es": "Galvanizada",
+            "fr": "Galvanisé",
+            "it": "Galvanizzato",
+            "ja": "鍍金",
+            "pt": "Galvanizado",
+            "ru": "Электризация",
+            "tr": "Galvanized",
+            "hu": "Galvanized",
+            "zh": "镀金",
+            "zx": "鍍金",
+            "en": "Galvanized"
+        },
+        "type": "finesse",
+        "effect": {
+            "de": "For every 150 shield, gain one permanent CRITICAL stack.",
+            "es": "Por cada 150 de escudo, tienes 1 acumulación mantenida de CRÍTICO.",
+            "fr": "For every 150 shield, gain one permanent CRITICAL stack.",
+            "it": "For every 150 shield, gain one permanent CRITICAL stack.",
+            "ja": "For every 150 shield, gain one permanent CRITICAL stack.",
+            "pt": "Para cada 150 de escudo, ganhe uma pilha permanente de CRÍTICO.",
+            "ru": "For every 150 shield, gain one permanent CRITICAL stack.",
+            "tr": "For every 150 shield, gain one permanent CRITICAL stack.",
+            "hu": "For every 150 shield, gain one permanent CRITICAL stack.",
+            "zh": "每有150点护盾值，可获得一层永久｢致命｣加成",
+            "zx": "毎有150點護盾，獲得一層暴擊。",
+            "en": "For every 150 shield, gain one permanent CRITICAL stack."
+        },
+        "values": [],
+        "threshold": 6
+    },
+    "37": {
+        "id": 37,
+        "name": {
+            "de": "Generator",
+            "es": "Generador",
+            "fr": "Generator",
+            "it": "Generator",
+            "ja": "Generator",
+            "pt": "Gerador",
+            "ru": "Generator",
+            "tr": "Generator",
+            "hu": "Generator",
+            "zh": "发电机",
+            "zx": "再生",
+            "en": "Generator"
+        },
+        "type": "alacrity",
+        "effect": {
+            "de": "When you gain any source of Shields, gain 1 temporary stack of ENDURANCE",
+            "es": "Cuando obtienes escudos de cualquier fuente, obtienes también 1 acumulación de RESISTENCIA",
+            "fr": "When you gain any source of Shields, gain 1 temporary stack of ENDURANCE",
+            "it": "When you gain any source of Shields, gain 1 temporary stack of ENDURANCE",
+            "ja": "When you gain any source of Shields, gain 1 temporary stack of ENDURANCE",
+            "pt": "Quando você ganhar qualquer fonte de Escudo, ganhe 1 pilha temporária de ENDURANCE",
+            "ru": "When you gain any source of Shields, gain 1 temporary stack of ENDURANCE",
+            "tr": "When you gain any source of Shields, gain 1 temporary stack of ENDURANCE",
+            "hu": "When you gain any source of Shields, gain 1 temporary stack of ENDURANCE",
+            "zh": "从任何来源获得护盾时，获得1层临时｢耐力｣加成",
+            "zx": "從任何來源獲得護盾時，獲得1層體力。",
+            "en": "When you gain any source of Shields, gain 1 temporary stack of ENDURANCE"
+        },
+        "values": [],
+        "threshold": 5
+    },
+    "38": {
+        "id": 38,
+        "name": {
+            "de": "Anmut",
+            "es": "Gracia",
+            "fr": "Grâce",
+            "it": "Grazia",
+            "ja": "瞬発",
+            "pt": "Graça",
+            "ru": "Грация",
+            "tr": "Grace",
+            "hu": "Grace",
+            "zh": "巽风之赐",
+            "zx": "巽風之賜",
+            "en": "Grace"
+        },
+        "type": "alacrity",
+        "effect": {
+            "de": "After sprinting for 4 seconds, gain 4 permanent SPEED. This speed is lost after 4 seconds.",
+            "es": "Tras esprintar durante 4 segundos, obtienes 4 acumulaciones mantenidas de VELOCIDAD. Esta VELOCIDAD se pierde a los 4 segundos.",
+            "fr": "After sprinting for 4 seconds, gain 4 permanent SPEED. This speed is lost after 4 seconds.",
+            "it": "After sprinting for 4 seconds, gain 4 permanent SPEED. This speed is lost after 4 seconds.",
+            "ja": "After sprinting for 4 seconds, gain 4 permanent SPEED. This speed is lost after 4 seconds.",
+            "pt": "Após correr por 4 segundos, ganhe 4 de VELOCIDADE permanente. Essa velocidade é perdida após 4 segundos.",
+            "ru": "After sprinting for 4 seconds, gain 4 permanent SPEED. This speed is lost after 4 seconds.",
+            "tr": "After sprinting for 4 seconds, gain 4 permanent SPEED. This speed is lost after 4 seconds.",
+            "hu": "After sprinting for 4 seconds, gain 4 permanent SPEED. This speed is lost after 4 seconds.",
+            "zh": "奔跑4秒后，获得4层永久｢速度｣加成。此加成在4秒后消失。",
+            "zx": "奔跑4秒后，獲得4層速度。此效果會在4秒后消失。",
+            "en": "After sprinting for 4 seconds, gain 4 permanent SPEED. This speed is lost after 4 seconds."
+        },
+        "values": [],
+        "threshold": 4
+    },
+    "39": {
+        "id": 39,
+        "name": {
+            "de": "Wächter",
+            "es": "Guardián",
+            "fr": "Gardien",
+            "it": "Guardiano",
+            "ja": "守護者",
+            "pt": "Guardião",
+            "ru": "Страж",
+            "tr": "Guardian",
+            "hu": "Guardian",
+            "zh": "守护天使",
+            "zx": "守護天使",
+            "en": "Guardian"
+        },
+        "type": "fortitude",
+        "effect": {
+            "de": "20% of Shields applied to you is also applied to your nearest ally for 15 seconds",
+            "es": "+20% de los escudos que se te aplican a ti también se aplicarán a tu aliado más cercano durante 15 segundos (máximo de 600)",
+            "fr": "20% of Shields applied to you is also applied to your nearest ally for 15 seconds",
+            "it": "20% of Shields applied to you is also applied to your nearest ally for 15 seconds",
+            "ja": "20% of Shields applied to you is also applied to your nearest ally for 15 seconds",
+            "pt": "20% dos Escudos aplicados a você também são aplicados ao seu aliado mais próximo por 15 segundos",
+            "ru": "20% of Shields applied to you is also applied to your nearest ally for 15 seconds",
+            "tr": "20% of Shields applied to you is also applied to your nearest ally for 15 seconds",
+            "hu": "20% of Shields applied to you is also applied to your nearest ally for 15 seconds",
+            "zh": "所获得的20%的护盾同时也会作用于最近的盟友，并持续15秒",
+            "zx": "自身所獲得的20%的護盾同時也會作用於最近的隊友，持續15秒。",
+            "en": "20% of Shields applied to you is also applied to your nearest ally for 15 seconds"
+        },
+        "values": [],
+        "threshold": 4
+    },
+    "40": {
+        "id": 40,
+        "name": {
+            "de": "Trägheit",
+            "es": "Inercia",
+            "fr": "Inertie",
+            "it": "Inertia",
+            "ja": "慣性",
+            "pt": "Inércia",
+            "ru": "Inertia",
+            "tr": "Inertia",
+            "hu": "Inertia",
+            "zh": "惯性力量",
+            "zx": "慣量",
+            "en": "Inertia"
+        },
+        "type": "alacrity",
+        "effect": {
+            "de": "After sprinting for 4 seconds, your next attack within 2 seconds be a Critical Hit",
+            "es": "Después de esprintar 4 segundos, el próximo ataque que lleves a cabo en los siguientes 2 segundos será crítico",
+            "fr": "After sprinting for 4 seconds, your next attack within 2 seconds be a Critical Hit",
+            "it": "After sprinting for 4 seconds, your next attack within 2 seconds be a Critical Hit",
+            "ja": "After sprinting for 4 seconds, your next attack within 2 seconds be a Critical Hit",
+            "pt": "Após correr por 4 segundos, seu próximo ataque dentro de 2 segundos será um Acerto Crítico",
+            "ru": "After sprinting for 4 seconds, your next attack within 2 seconds be a Critical Hit",
+            "tr": "After sprinting for 4 seconds, your next attack within 2 seconds be a Critical Hit",
+            "hu": "After sprinting for 4 seconds, your next attack within 2 seconds be a Critical Hit",
+            "zh": "奔跑4秒后，你的下一次攻击在2秒内必定暴击",
+            "zx": "奔跑4秒后，2秒内你的下一次攻擊將造成暴擊。",
+            "en": "After sprinting for 4 seconds, your next attack within 2 seconds be a Critical Hit"
+        },
+        "values": [],
+        "threshold": 7
+    },
+    "41": {
+        "id": 41,
+        "name": {
+            "de": "Isoliert",
+            "es": "Aislado",
+            "fr": "Isolant",
+            "it": "Insulated",
+            "ja": "絶縁",
+            "pt": "Para-Raios",
+            "ru": "Изолированность",
+            "tr": "Insulated",
+            "hu": "Insulated",
+            "zh": "绝缘",
+            "zx": "絶縁",
+            "en": "Insulated"
+        },
+        "type": "insight",
+        "effect": {
+            "de": "Immune to Shocked status.",
+            "es": "Inmune al estado electrización.",
+            "fr": "Immune to Shocked status.",
+            "it": "Immune to Shocked status.",
+            "ja": "Immune to Shocked status.",
+            "pt": "Imune ao status \"Shocked\".",
+            "ru": "Immune to Shocked status.",
+            "tr": "Immune to Shocked status.",
+            "hu": "Immune to Shocked status.",
+            "zh": "免疫麻痹状态",
+            "zx": "免疫麻痹。",
+            "en": "Immune to Shocked status."
+        },
+        "values": [],
+        "threshold": 4
+    },
+    "42": {
+        "id": 42,
+        "name": {
+            "de": "Iron Stomach",
+            "es": "Estómago de Hierro",
+            "fr": "Estomac de fer",
+            "it": "Iron Stomach",
+            "ja": "Iron Stomach",
+            "pt": "Iron Stomach",
+            "ru": "Iron Stomach",
+            "tr": "Iron Stomach",
+            "hu": "Iron Stomach",
+            "zh": "大快朵颐",
+            "zx": "鋼鐵之膚",
+            "en": "Iron Stomach"
+        },
+        "type": "fortitude",
+        "effect": {
+            "de": "Gain 2 temp DEFENSE after drinking a healing Flask.",
+            "es": "Obtienes 2 acumulaciones más de DEFENSA tras beber un frasco curativo.",
+            "fr": "Gain 2 temp DEFENSE after drinking a healing Flask.",
+            "it": "Gain 2 temp DEFENSE after drinking a healing Flask.",
+            "ja": "Gain 2 temp DEFENSE after drinking a healing Flask.",
+            "pt": "Ganhe 2 de DEFESA temporária após beber uma Healing Flask.",
+            "ru": "Gain 2 temp DEFENSE after drinking a healing Flask.",
+            "tr": "Gain 2 temp DEFENSE after drinking a healing Flask.",
+            "hu": "Gain 2 temp DEFENSE after drinking a healing Flask.",
+            "zh": "服用一瓶治疗剂后，可获得2层｢防御｣加成",
+            "zx": "喝下治療藥水，獲得2層臨時防御。",
+            "en": "Gain 2 temp DEFENSE after drinking a healing Flask."
+        },
+        "values": [],
+        "threshold": 3
+    },
+    "43": {
+        "id": 43,
+        "name": {
+            "de": "Knockout-König",
+            "es": "Noqueador",
+            "fr": "Assommoir",
+            "it": "Knockout King",
+            "ja": "撃墜王",
+            "pt": "Rei do Nocaute",
+            "ru": "Король оглушения",
+            "tr": "Knockout King",
+            "hu": "Knockout King",
+            "zh": "撼地者",
+            "zx": "撼地者",
+            "en": "Knockout King"
+        },
+        "type": "brutality",
+        "effect": {
+            "de": "Deal 30% increased Stagger Damage",
+            "es": "+30% daño aturdidor",
+            "fr": "Deal 30% increased Stagger Damage",
+            "it": "Deal 30% increased Stagger Damage",
+            "ja": "Deal 30% increased Stagger Damage",
+            "pt": "Causa 30% a mais de dano de atordoamento",
+            "ru": "Deal 30% increased Stagger Damage",
+            "tr": "Deal 30% increased Stagger Damage",
+            "hu": "Deal 30% increased Stagger Damage",
+            "zh": "增加 30% 失衡伤害",
+            "zx": "提高30%的氣絕傷害。",
+            "en": "Deal 30% increased Stagger Damage"
+        },
+        "values": [],
+        "threshold": 4
+    },
+    "44": {
+        "id": 44,
+        "name": {
+            "de": "Leuchtend",
+            "es": "Luminoso",
+            "fr": "Luminescente",
+            "it": "Lucent",
+            "ja": "揺らめく光",
+            "pt": "Luminosa",
+            "ru": "Яркость",
+            "tr": "Lucent",
+            "hu": "Lucent",
+            "zh": "朦胧",
+            "zx": "朦朧",
+            "en": "Lucent"
+        },
+        "type": "insight",
+        "effect": {
+            "de": "Your flask heals over 20 seconds but for 20% increased healing. It also gives this healing to nearby slayers each tick.",
+            "es": "Te cura un 20% más durante 20 segundos. Tus aliados también obtienen este efecto de curación con el tiempo.",
+            "fr": "Your flask heals over 20 seconds but for 20% increased healing. It also gives this healing to nearby slayers each tick.",
+            "it": "Your flask heals over 20 seconds but for 20% increased healing. It also gives this healing to nearby slayers each tick.",
+            "ja": "Your flask heals over 20 seconds but for 20% increased healing. It also gives this healing to nearby slayers each tick.",
+            "pt": "Sua flask cura ao longo de 20 segundos, mas com 20% de cura aumentada. Ela também concede essa cura aos slayers próximos a cada tick.",
+            "ru": "Your flask heals over 20 seconds but for 20% increased healing. It also gives this healing to nearby slayers each tick.",
+            "tr": "Your flask heals over 20 seconds but for 20% increased healing. It also gives this healing to nearby slayers each tick.",
+            "hu": "Your flask heals over 20 seconds but for 20% increased healing. It also gives this healing to nearby slayers each tick.",
+            "zh": "你的治疗剂缓慢恢复持续 20 秒，但治疗量增加20%。同时也为附近的每个猎人提供治疗",
+            "zx": "藥水的治療效果由瞬間治療改爲20秒内緩慢生效，但治療總量增加20% - 你的隊友也會獲得這個隨時間推移的治療效果。",
+            "en": "Your flask heals over 20 seconds but for 20% increased healing. It also gives this healing to nearby slayers each tick."
+        },
+        "values": [],
+        "threshold": 2
+    },
+    "45": {
+        "id": 45,
+        "name": {
+            "de": "Sanitäter",
+            "es": "Médico",
+            "fr": "Médecin",
+            "it": "Medic",
+            "ja": "メディック",
+            "pt": "Médico",
+            "ru": "Медик",
+            "tr": "Medic",
+            "hu": "Medic",
+            "zh": "妙手回春",
+            "zx": "妙手回春",
+            "en": "Medic"
+        },
+        "type": "insight",
+        "effect": {
+            "de": "When reviving an ally, they are healed an additional 40%. Increases Revive speed by 66%",
+            "es": "Al reanimar a un aliado, este recupera un 40% de salud adicional. Aumenta la velocidad de reanimación en un 66%",
+            "fr": "When reviving an ally, they are healed an additional 40%. Increases Revive speed by 66%",
+            "it": "When reviving an ally, they are healed an additional 40%. Increases Revive speed by 66%",
+            "ja": "When reviving an ally, they are healed an additional 40%. Increases Revive speed by 66%",
+            "pt": "Ao reviver um aliado, ele é curado com 40% a mais. Aumenta a velocidade de Revive em 66%",
+            "ru": "When reviving an ally, they are healed an additional 40%. Increases Revive speed by 66%",
+            "tr": "When reviving an ally, they are healed an additional 40%. Increases Revive speed by 66%",
+            "hu": "When reviving an ally, they are healed an additional 40%. Increases Revive speed by 66%",
+            "zh": "当重生盟友时，他们被治疗量额外增加40%。救援速度增加66%",
+            "zx": "復活隊友時, 隊友獲得額外的40%血量恢復。復活速度加快66%。",
+            "en": "When reviving an ally, they are healed an additional 40%. Increases Revive speed by 66%"
+        },
+        "values": [],
+        "threshold": 2
+    },
+    "46": {
+        "id": 46,
+        "name": {
+            "de": "Gnadenlos",
+            "es": "Despiadado",
+            "fr": "Impitoyable",
+            "it": "Merciless",
+            "ja": "無情",
+            "pt": "Impiedoso",
+            "ru": "Безжалостность",
+            "tr": "Merciless",
+            "hu": "Merciless",
+            "zh": "乘胜追击",
+            "zx": "乘勝追擊",
+            "en": "Merciless"
+        },
+        "type": "finesse",
+        "effect": {
+            "de": "Add 100 wound damage to attacks against staggered behemoths. Increases the duration of wounds by 40%",
+            "es": "+100 daño hiriente contra Behemoths aturdidos\nAumenta un 40% el tiempo que una parte permanece herida",
+            "fr": "Add 100 wound damage to attacks against staggered behemoths. Increases the duration of wounds by 40%",
+            "it": "Add 100 wound damage to attacks against staggered behemoths. Increases the duration of wounds by 40%",
+            "ja": "Add 100 wound damage to attacks against staggered behemoths. Increases the duration of wounds by 40%",
+            "pt": "Adiciona 100 de dano por ferimento aos ataques contra behemoths atordoados. Aumenta a duração dos ferimentos em 40%",
+            "ru": "Add 100 wound damage to attacks against staggered behemoths. Increases the duration of wounds by 40%",
+            "tr": "Add 100 wound damage to attacks against staggered behemoths. Increases the duration of wounds by 40%",
+            "hu": "Add 100 wound damage to attacks against staggered behemoths. Increases the duration of wounds by 40%",
+            "zh": "对已击倒的巨兽攻击增加 100 点创裂伤害，伤口持续时间将增加 40%",
+            "zx": "對氣絕的巨獸額外造成100點創裂傷害，傷口的持續時間延長40%。",
+            "en": "Add 100 wound damage to attacks against staggered behemoths. Increases the duration of wounds by 40%"
+        },
+        "values": [],
+        "threshold": 4
+    },
+    "47": {
+        "id": 47,
+        "name": {
+            "de": "Geschmolzen",
+            "es": "Fundido",
+            "fr": "Fondue",
+            "it": "Fusione",
+            "ja": "燃える心臓",
+            "pt": "Coração Flamejante",
+            "ru": "Пламенное сердце",
+            "tr": "Molten",
+            "hu": "Molten",
+            "zh": "熔铸",
+            "zx": "熔鑄",
+            "en": "Molten"
+        },
+        "type": "insight",
+        "effect": {
+            "de": "Dealing damage generates a Molten Heart on a 35 second cooldown. They grant immunity to burning and give 1 stack of SPEED. Cannot be collected while at max SPEED.",
+            "es": "Infligir daño genera un corazón fundido con un enfriamiento de 35 segundos que otorga inmunidad a las quemaduras y 1 acumulación de VELOCIDAD. No se puede recoger con velocidad máxima.",
+            "fr": "Dealing damage generates a Molten Heart on a 35 second cooldown. They grant immunity to burning and give 1 stack of SPEED. Cannot be collected while at max SPEED.",
+            "it": "Dealing damage generates a Molten Heart on a 35 second cooldown. They grant immunity to burning and give 1 stack of SPEED. Cannot be collected while at max SPEED.",
+            "ja": "ダメージを与えるとモルテン・ハート（クールダウン35秒）が発生し、炎上状態を防ぎ、「迅雷」のスタックが1付与される。迅雷が最大の状態では回収することができない。",
+            "pt": "Causar dano gera um Coração Derretido com um tempo de recarga de 35 segundos. Eles concedem imunidade ao fogo e dão 1 carga de VELOCIDADE. Não pode ser coletado enquanto estiver com a VELOCIDADE máxima.",
+            "ru": "Dealing damage generates a Molten Heart on a 35 second cooldown. They grant immunity to burning and give 1 stack of SPEED. Cannot be collected while at max SPEED.",
+            "tr": "Dealing damage generates a Molten Heart on a 35 second cooldown. They grant immunity to burning and give 1 stack of SPEED. Cannot be collected while at max SPEED.",
+            "hu": "Dealing damage generates a Molten Heart on a 35 second cooldown. They grant immunity to burning and give 1 stack of SPEED. Cannot be collected while at max SPEED.",
+            "zh": "造成伤害会生成一个熔岩之心35秒冷却。 拾起的猎人免于焚烧，给予1层｢速度｣加成。｢速度｣加成最高后无法拾起",
+            "zx": "造成傷害時會掉落一顆熔火之心，拾取后免疫燃燒並獲得1層臨時速度。達到上限時無法收集。冷卻時間35秒。",
+            "en": "Dealing damage generates a Molten Heart on a 35 second cooldown. They grant immunity to burning and give 1 stack of SPEED. Cannot be collected while at max SPEED."
+        },
+        "values": [],
+        "threshold": 4
+    },
+    "48": {
+        "id": 48,
+        "name": {
+            "de": "Gewandtheit",
+            "es": "Acróbata",
+            "fr": "Évasion légère",
+            "it": "Nimble",
+            "ja": "高揚",
+            "pt": "Ligeiro",
+            "ru": "Проворство",
+            "tr": "Nimble",
+            "hu": "Nimble",
+            "zh": "身轻如燕",
+            "zx": "身輕如燕",
+            "en": "Nimble"
+        },
+        "type": "alacrity",
+        "effect": {
+            "de": "After dodging through an attack, gain 30 stamina.",
+            "es": "Obtienes 30 de aguante tras esquivar un ataque.",
+            "fr": "After dodging through an attack, gain 30 stamina.",
+            "it": "After dodging through an attack, gain 30 stamina.",
+            "ja": "After dodging through an attack, gain 30 stamina.",
+            "pt": "Após desviar de um ataque, ganhe 30 de resistência.",
+            "ru": "After dodging through an attack, gain 30 stamina.",
+            "tr": "After dodging through an attack, gain 30 stamina.",
+            "hu": "After dodging through an attack, gain 30 stamina.",
+            "zh": "在闪避一次攻击后，耐力恢复 30 点",
+            "zx": "閃避攻擊后，回復30點體力。",
+            "en": "After dodging through an attack, gain 30 stamina."
+        },
+        "values": [],
+        "threshold": 2
+    },
+    "49": {
+        "id": 49,
+        "name": {
+            "de": "Neun Leben",
+            "es": "Siete vidas",
+            "fr": "Lernéen",
+            "it": "Nine Lives",
+            "ja": "強運",
+            "pt": "Sete Vidas",
+            "ru": "Девять жизней",
+            "tr": "Nine Lives",
+            "hu": "Nine Lives",
+            "zh": "九命猫",
+            "zx": "九命貓",
+            "en": "Nine Lives"
+        },
+        "type": "fortitude",
+        "effect": {
+            "de": "10% chance to half incoming damage. If you would be knocked out, stay up and heal for 400, 5 min cooldown.",
+            "es": "+10% probabilidad de reducir el daño recibido a la mitad. Cuando te derriben, no necesitarás que te reanimen y recuperarás 400 puntos de salud. Tiene un enfriamiento de 5 minutos.",
+            "fr": "10% chance to half incoming damage. If you would be knocked out, stay up and heal for 400, 5 min cooldown.",
+            "it": "10% chance to half incoming damage. If you would be knocked out, stay up and heal for 400, 5 min cooldown.",
+            "ja": "10% chance to half incoming damage. If you would be knocked out, stay up and heal for 400, 5 min cooldown.",
+            "pt": "10% de chance de reduzir pela metade o dano recebido. Se você fosse ser derrubado, permaneça de pé e cure 400, com tempo de recarga de 5 minutos.",
+            "ru": "10% chance to half incoming damage. If you would be knocked out, stay up and heal for 400, 5 min cooldown.",
+            "tr": "10% chance to half incoming damage. If you would be knocked out, stay up and heal for 400, 5 min cooldown.",
+            "hu": "10% chance to half incoming damage. If you would be knocked out, stay up and heal for 400, 5 min cooldown.",
+            "zh": "10%几率使伤害减半。如果你被击倒，将重新复活并得到 400 点治疗，5分钟冷却",
+            "zx": "10%機率使傷害減半。如果你倒地不起，自動复活并恢復400 点血量，5分钟冷却時間。",
+            "en": "10% chance to half incoming damage. If you would be knocked out, stay up and heal for 400, 5 min cooldown."
+        },
+        "values": [],
+        "threshold": 6
+    },
+    "51": {
+        "id": 51,
+        "name": {
+            "de": "Überwältigung",
+            "es": "Dominación",
+            "fr": "Domination",
+            "it": "Sopraffazione",
+            "ja": "圧倒",
+            "pt": "Dominação",
+            "ru": "Превосходство",
+            "tr": "Overpower",
+            "hu": "Overpower",
+            "zh": "无匹之力",
+            "zx": "無匹之力",
+            "en": "Overpower"
+        },
+        "type": "brutality",
+        "effect": {
+            "de": "When a behemoth is staggered, gain 3 temporary MIGHT.",
+            "es": "Obtienes 3 acumulaciones temporales de POTENCIA cuando se aturde a un Behemoth.",
+            "fr": "When a behemoth is staggered, gain 3 temporary MIGHT.",
+            "it": "When a behemoth is staggered, gain 3 temporary MIGHT.",
+            "ja": "When a behemoth is staggered, gain 3 temporary MIGHT.",
+            "pt": "Quando um behemoth for atordoado, ganhe 3 de MIGHT temporário.",
+            "ru": "When a behemoth is staggered, gain 3 temporary MIGHT.",
+            "tr": "When a behemoth is staggered, gain 3 temporary MIGHT.",
+            "hu": "When a behemoth is staggered, gain 3 temporary MIGHT.",
+            "zh": "当一个巨兽被击倒时，获得3层临时｢力量｣加成",
+            "zx": "當巨獸氣絕時，獲得3層臨時力量。",
+            "en": "When a behemoth is staggered, gain 3 temporary MIGHT."
+        },
+        "values": [],
+        "threshold": 6
+    },
+    "52": {
+        "id": 52,
+        "name": {
+            "de": "Friedensstifter",
+            "es": "Pacificador",
+            "fr": "Pacificateur",
+            "it": "Pacifier",
+            "ja": "鎮圧",
+            "pt": "Pacificador",
+            "ru": "Усмирение",
+            "tr": "Pacifier",
+            "hu": "Pacifier",
+            "zh": "息怒者",
+            "zx": "息怒者",
+            "en": "Pacifier"
+        },
+        "type": "brutality",
+        "effect": {
+            "de": "Deal 60% increased stagger damage vs. Enraged Behemoths",
+            "es": "+60% daño aturdidor contra Behemoths enfurecidos",
+            "fr": "Deal 60% increased stagger damage vs. Enraged Behemoths",
+            "it": "Deal 60% increased stagger damage vs. Enraged Behemoths",
+            "ja": "Deal 60% increased stagger damage vs. Enraged Behemoths",
+            "pt": "Causa 60% a mais de dano de atordoamento contra Behemoths Enfurecidos",
+            "ru": "Deal 60% increased stagger damage vs. Enraged Behemoths",
+            "tr": "Deal 60% increased stagger damage vs. Enraged Behemoths",
+            "hu": "Deal 60% increased stagger damage vs. Enraged Behemoths",
+            "zh": "对愤怒状态下的巨兽提升 60% 失衡伤害",
+            "zx": "對憤怒状態下的巨獸造成的氣絕傷害提高60%。",
+            "en": "Deal 60% increased stagger damage vs. Enraged Behemoths"
+        },
+        "values": [],
+        "threshold": 4
+    },
+    "53": {
+        "id": 53,
+        "name": {
+            "de": "Rudelrufer",
+            "es": "Llamada de la manada",
+            "fr": "Appel de la meute",
+            "it": "Pack Caller",
+            "ja": "獣軍",
+            "pt": "Chama-Fauna",
+            "ru": "Pack Caller",
+            "tr": "Pack Caller",
+            "hu": "Pack Caller",
+            "zh": "爪牙召唤",
+            "zx": "獸軍",
+            "en": "Pack Caller"
+        },
+        "type": "insight",
+        "effect": {
+            "de": "Spawn {chaox} Chaox when a Behemoth part is broken.",
+            "es": "Genera {chaox} Chaox cuando se rompe una parte de Behemoth.",
+            "fr": "Spawn {chaox} Chaox when a Behemoth part is broken.",
+            "it": "Spawn {chaox} Chaox when a Behemoth part is broken.",
+            "ja": "ベヒモスの部位が破壊されると、友好的な「ケイオクス」が召喚される。",
+            "pt": "Invoca {chaox} Chaox quando uma parte de um Behemoth é quebrada.",
+            "ru": "Spawn {chaox} Chaox when a Behemoth part is broken.",
+            "tr": "Spawn {chaox} Chaox when a Behemoth part is broken.",
+            "hu": "Spawn {chaox} Chaox when a Behemoth part is broken.",
+            "zh": "当巨兽部位破坏时生成 {chaox} 个爪牙",
+            "zx": "巨獸部位破壞時，召喚{chaox}只迅猛龍。",
+            "en": "Spawn {chaox} Chaox when a Behemoth part is broken."
+        },
+        "values": [
+            {
+                "name": "chaox",
+                "type": "custom",
+                "value": 1
+            }
+        ],
+        "threshold": 6
+    },
+    "54": {
+        "id": 54,
+        "name": {
+            "de": "Rudeljäger",
+            "es": "Caza de la manada",
+            "fr": "Chasseur de la meute",
+            "it": "Pack Hunter",
+            "ja": "獣狩",
+            "pt": "Caça-Fauna",
+            "ru": "Pack Hunter",
+            "tr": "Pack Hunter",
+            "hu": "Pack Hunter",
+            "zh": "狼群利刃",
+            "zx": "獸狩",
+            "en": "Pack Hunter"
+        },
+        "type": "brutality",
+        "effect": {
+            "de": "Gain 1 stack of temp MIGHT and one stack of temp DEFENSE after killing a Creature.",
+            "es": "Obtienes 1 acumulación temporal de POTENCIA y 1 de DEFENSA cuando matas a una criatura.",
+            "fr": "Gain 1 stack of temp MIGHT and one stack of temp DEFENSE after killing a Creature.",
+            "it": "Gain 1 stack of temp MIGHT and one stack of temp DEFENSE after killing a Creature.",
+            "ja": "Gain 1 stack of temp MIGHT and one stack of temp DEFENSE after killing a Creature.",
+            "pt": "Ganhe 1 carga de MIGHT temporário e uma carga de DEFESA temporária após matar uma Criatura.",
+            "ru": "Gain 1 stack of temp MIGHT and one stack of temp DEFENSE after killing a Creature.",
+            "tr": "Gain 1 stack of temp MIGHT and one stack of temp DEFENSE after killing a Creature.",
+            "hu": "Gain 1 stack of temp MIGHT and one stack of temp DEFENSE after killing a Creature.",
+            "zh": "杀死一个造物后，获得1层临时的 ｢力量｣ 与 ｢防御｣ 加成",
+            "zx": "每擊殺一個生物，獲得1層臨時力量和臨時防御。",
+            "en": "Gain 1 stack of temp MIGHT and one stack of temp DEFENSE after killing a Creature."
+        },
+        "values": [],
+        "threshold": 6
+    },
+    "55": {
+        "id": 55,
+        "name": {
+            "de": "Rudelläufer",
+            "es": "Caminante de la manada",
+            "fr": "Marcheur de meute",
+            "it": "Pack Walker",
+            "ja": "獣力",
+            "pt": "Companhia da fauna",
+            "ru": "Pack Walker",
+            "tr": "Pack Walker",
+            "hu": "Pack Walker",
+            "zh": "狩猎步伐",
+            "zx": "獸力",
+            "en": "Pack Walker"
+        },
+        "type": "alacrity",
+        "effect": {
+            "de": "Gain 3 stacks of permanent SPEED while near a Creature. This is lost when too far away from a Creature.",
+            "es": "Obtienes 3 acumulaciones mantenidas de VELOCIDAD cuando estás cerca de una criatura. Las pierdes cuando te alejas demasiado.",
+            "fr": "Gain 3 stacks of permanent SPEED while near a Creature. This is lost when too far away from a Creature.",
+            "it": "Gain 3 stacks of permanent SPEED while near a Creature. This is lost when too far away from a Creature.",
+            "ja": "Gain 3 stacks of permanent SPEED while near a Creature. This is lost when too far away from a Creature.",
+            "pt": "Ganhe 3 cargas de VELOCIDADE permanente enquanto estiver perto de uma Criatura. Isso é perdido quando você estiver muito longe de uma Criatura.",
+            "ru": "Gain 3 stacks of permanent SPEED while near a Creature. This is lost when too far away from a Creature.",
+            "tr": "Gain 3 stacks of permanent SPEED while near a Creature. This is lost when too far away from a Creature.",
+            "hu": "Gain 3 stacks of permanent SPEED while near a Creature. This is lost when too far away from a Creature.",
+            "zh": "在接近一个造物时获得3层永久｢速度｣加成，远离时会消失",
+            "zx": "在生物附近時獲得3層速度。距離生物太遠時，效果消失。",
+            "en": "Gain 3 stacks of permanent SPEED while near a Creature. This is lost when too far away from a Creature."
+        },
+        "values": [],
+        "threshold": 4
+    },
+    "56": {
+        "id": 56,
+        "name": {
+            "de": "Parasitär",
+            "es": "Parasitaria",
+            "fr": "Parasite",
+            "it": "Parasitic",
+            "ja": "寄生",
+            "pt": "Parasita",
+            "ru": "Паразит",
+            "tr": "Parasitic",
+            "hu": "Parasitic",
+            "zh": "忘却痛楚",
+            "zx": "忘卻痛楚",
+            "en": "Parasitic"
+        },
+        "type": "fortitude",
+        "effect": {
+            "de": "When you take damage, 35% of it is delayed and instead dealt over 10 seconds. While you take delayed damage, gain 5% lifesteal. Does not apply to damage under 10% of your max HP.",
+            "es": "Al recibir daño, un 35% se posterga y se inflige durante un periodo de 10 segundos. Mientras se recibe el daño postergado, se obtiene un 5% de robo de vida. No se aplica al daño por debajo del 10% de tus puntos de salud máximos.",
+            "fr": "When you take damage, 35% of it is delayed and instead dealt over 10 seconds. While you take delayed damage, gain 5% lifesteal. Does not apply to damage under 10% of your max HP.",
+            "it": "When you take damage, 35% of it is delayed and instead dealt over 10 seconds. While you take delayed damage, gain 5% lifesteal. Does not apply to damage under 10% of your max HP.",
+            "ja": "When you take damage, 35% of it is delayed and instead dealt over 10 seconds. While you take delayed damage, gain 5% lifesteal. Does not apply to damage under 10% of your max HP.",
+            "pt": "Quando você receber dano, 35% dele será retardado e causado ao longo de 10 segundos. Enquanto você recebe dano retardado, ganhe 5% de roubo de vida. Não se aplica a danos inferiores a 10% da sua HP máxima.",
+            "ru": "When you take damage, 35% of it is delayed and instead dealt over 10 seconds. While you take delayed damage, gain 5% lifesteal. Does not apply to damage under 10% of your max HP.",
+            "tr": "When you take damage, 35% of it is delayed and instead dealt over 10 seconds. While you take delayed damage, gain 5% lifesteal. Does not apply to damage under 10% of your max HP.",
+            "hu": "When you take damage, 35% of it is delayed and instead dealt over 10 seconds. While you take delayed damage, gain 5% lifesteal. Does not apply to damage under 10% of your max HP.",
+            "zh": "受到的 35% 伤害在后续 10 秒内延迟承受， 期间获得 5% 生命偷取。 低于你最大生命值10% 的伤害时无法生效",
+            "zx": "受到的35%傷害在后續10秒内延遲承受，期間獲得5%生命偸取。低於你最大生命値10%的傷害時無法生效",
+            "en": "When you take damage, 35% of it is delayed and instead dealt over 10 seconds. While you take delayed damage, gain 5% lifesteal. Does not apply to damage under 10% of your max HP."
+        },
+        "values": [],
+        "threshold": 6
+    },
+    "57": {
+        "id": 57,
+        "name": {
+            "de": "Raubtier",
+            "es": "Depredador",
+            "fr": "Prédateur",
+            "it": "Predatore",
+            "ja": "プレデター",
+            "pt": "Predador",
+            "ru": "Хищник",
+            "tr": "Predator",
+            "hu": "Predator",
+            "zh": "弱肉强食",
+            "zx": "弱肉強食",
+            "en": "Predator"
+        },
+        "type": "finesse",
+        "effect": {
+            "de": "After not taking damage for 15 seconds, gain 3 permanent MIGHT. This is lost when you take damage.",
+            "es": "Al no recibir daño durante 15 segundos, obtienes 3 acumulaciones mantenidas de POTENCIA permanente. Perderás estas acumulaciones si recibes daño.",
+            "fr": "After not taking damage for 15 seconds, gain 3 permanent MIGHT. This is lost when you take damage.",
+            "it": "After not taking damage for 15 seconds, gain 3 permanent MIGHT. This is lost when you take damage.",
+            "ja": "After not taking damage for 15 seconds, gain 3 permanent MIGHT. This is lost when you take damage.",
+            "pt": "Após não receber dano por 15 segundos, ganhe 3 de MIGHT permanente. Isso é perdido quando você recebe dano.",
+            "ru": "After not taking damage for 15 seconds, gain 3 permanent MIGHT. This is lost when you take damage.",
+            "tr": "After not taking damage for 15 seconds, gain 3 permanent MIGHT. This is lost when you take damage.",
+            "hu": "After not taking damage for 15 seconds, gain 3 permanent MIGHT. This is lost when you take damage.",
+            "zh": "在 15 秒内未遭受伤害后，获得3 层永久｢力量｣加成。当受伤害时会消失",
+            "zx": "15秒内未受到傷害，獲得3層力量。受到傷害時，失去此效果。",
+            "en": "After not taking damage for 15 seconds, gain 3 permanent MIGHT. This is lost when you take damage."
+        },
+        "values": [],
+        "threshold": 5
+    },
+    "58": {
+        "id": 58,
+        "name": {
+            "de": "Puls",
+            "es": "Pulso",
+            "fr": "Pulsation",
+            "it": "Impulso",
+            "ja": "波動",
+            "pt": "Pulso",
+            "ru": "Пульсация",
+            "tr": "Pulse",
+            "hu": "Pulse",
+            "zh": "脉冲",
+            "zx": "脈衝",
+            "en": "Pulse"
+        },
+        "type": "finesse",
+        "effect": {
+            "de": "Every 6th hit with your weapon is a Critical Strike",
+            "es": "Cada sexto golpe con el arma se inflige uno crítico",
+            "fr": "Every 6th hit with your weapon is a Critical Strike",
+            "it": "Every 6th hit with your weapon is a Critical Strike",
+            "ja": "Every 6th hit with your weapon is a Critical Strike",
+            "pt": "A cada seis golpes com sua arma, é um Golpe Crítico",
+            "ru": "Every 6th hit with your weapon is a Critical Strike",
+            "tr": "Every 6th hit with your weapon is a Critical Strike",
+            "hu": "Every 6th hit with your weapon is a Critical Strike",
+            "zh": "玩家攻击命中六次时必然造成暴击。",
+            "zx": "攻擊命中六次時必然造成暴擊。",
+            "en": "Every 6th hit with your weapon is a Critical Strike"
+        },
+        "values": [],
+        "threshold": 6
+    },
+    "59": {
+        "id": 59,
+        "name": {
+            "de": "Wutjäger",
+            "es": "Ira del cazador",
+            "fr": "Chasse-rage",
+            "it": "Ragehunter",
+            "ja": "扇動者",
+            "pt": "Esmaga-fúria",
+            "ru": "Гневоборец",
+            "tr": "Ragehunter",
+            "hu": "Ragehunter",
+            "zh": "愤怒猎手",
+            "zx": "憤怒獵手",
+            "en": "Ragehunter"
+        },
+        "type": "brutality",
+        "effect": {
+            "de": "Gain 3 temp MIGHT when a Behemoth enters Rage.",
+            "es": "Obtienes 3 acumulaciones de POTENCIA cuando se enfurece un Behemoth.",
+            "fr": "Gain 3 temp MIGHT when a Behemoth enters Rage.",
+            "it": "Gain 3 temp MIGHT when a Behemoth enters Rage.",
+            "ja": "Gain 3 temp MIGHT when a Behemoth enters Rage.",
+            "pt": "Ganhe 3 de MIGHT temporário quando um Behemoth entrar em Fúria.",
+            "ru": "Gain 3 temp MIGHT when a Behemoth enters Rage.",
+            "tr": "Gain 3 temp MIGHT when a Behemoth enters Rage.",
+            "hu": "Gain 3 temp MIGHT when a Behemoth enters Rage.",
+            "zh": "当巨兽愤怒时，获得3层临时｢力量｣加成",
+            "zx": "當巨獸進入憤怒状態時，獲得3層臨時力量。",
+            "en": "Gain 3 temp MIGHT when a Behemoth enters Rage."
+        },
+        "values": [],
+        "threshold": 7
+    },
+    "60": {
+        "id": 60,
+        "name": {
+            "de": "Recyceln",
+            "es": "Reciclaje",
+            "fr": "Recyclage",
+            "it": "Riciclo",
+            "ja": "回帰",
+            "pt": "Reciclagem",
+            "ru": "Recycle",
+            "tr": "Recycle",
+            "hu": "Recycle",
+            "zh": "精确打击",
+            "zx": "精準",
+            "en": "Recycle"
+        },
+        "type": "brutality",
+        "effect": {
+            "de": "Dealing damage to the same part 5 times in a row grants you a stack of MIGHT.",
+            "es": "Al infligir daño a la misma parte 5 veces seguidas se consigue 1 acumulación temporal de POTENCIA.",
+            "fr": "Dealing damage to the same part 5 times in a row grants you a stack of MIGHT.",
+            "it": "Dealing damage to the same part 5 times in a row grants you a stack of MIGHT.",
+            "ja": "Dealing damage to the same part 5 times in a row grants you a stack of MIGHT.",
+            "pt": "Causar dano à mesma parte 5 vezes seguidas concede uma carga de MIGHT.",
+            "ru": "Dealing damage to the same part 5 times in a row grants you a stack of MIGHT.",
+            "tr": "Dealing damage to the same part 5 times in a row grants you a stack of MIGHT.",
+            "hu": "Dealing damage to the same part 5 times in a row grants you a stack of MIGHT.",
+            "zh": "对同一部位连续造成5次伤害后，获得一层临时的｢力量｣加成",
+            "zx": "連續5次對同一部位造成傷害，獲得一層臨時力量。",
+            "en": "Dealing damage to the same part 5 times in a row grants you a stack of MIGHT."
+        },
+        "values": [],
+        "threshold": 7
+    },
+    "61": {
+        "id": 61,
+        "name": {
+            "de": "Reduzieren",
+            "es": "Reducción",
+            "fr": "Réduire",
+            "it": "Reduce",
+            "ja": "転換",
+            "pt": "Redução",
+            "ru": "Reduce",
+            "tr": "Reduce",
+            "hu": "Reduce",
+            "zh": "蓄势猛击",
+            "zx": "轉換",
+            "en": "Reduce"
+        },
+        "type": "brutality",
+        "effect": {
+            "de": "Gain 4 permanent MIGHT. Gain 4 permanent negative SPEED.",
+            "es": "Obtienes 4 acumulaciones mantenidas de POTENCIA. \nObtienes 4 acumulaciones mantenidas negativas de VELOCIDAD.",
+            "fr": "Gain 4 permanent MIGHT. Gain 4 permanent negative SPEED.",
+            "it": "Gain 4 permanent MIGHT. Gain 4 permanent negative SPEED.",
+            "ja": "Gain 4 permanent MIGHT. Gain 4 permanent negative SPEED.",
+            "pt": "Ganhe 4 de MIGHT permanente. Ganhe 4 de VELOCIDADE negativa permanente.",
+            "ru": "Gain 4 permanent MIGHT. Gain 4 permanent negative SPEED.",
+            "tr": "Gain 4 permanent MIGHT. Gain 4 permanent negative SPEED.",
+            "hu": "Gain 4 permanent MIGHT. Gain 4 permanent negative SPEED.",
+            "zh": "拥有 4 层永久｢力量｣加成，但是拥有 4 层永久负面｢速度｣加成",
+            "zx": "獲得4層力量，但減少4層速度。",
+            "en": "You gain {might} held stacks of MIGHT.\nYou gain {speed} negative held stacks of SPEED."
+        },
+        "values": [
+            {
+                "name": "might",
+                "type": "stat",
+                "stat": "might",
+                "value": 4
+            },
+            {
+                "name": "speed",
+                "type": "stat",
+                "stat": "speed",
+                "value": 4
+            }
+        ],
+        "threshold": 4
+    },
+    "62": {
+        "id": 62,
+        "name": {
+            "de": "Erbarmungslos",
+            "es": "Implacable",
+            "fr": "Implacable",
+            "it": "Relentless",
+            "ja": "Relentless",
+            "pt": "Implacável",
+            "ru": "Неумолимость",
+            "tr": "Relentless",
+            "hu": "Relentless",
+            "zh": "无情",
+            "zx": "無情",
+            "en": "Relentless"
+        },
+        "type": "finesse",
+        "effect": {
+            "de": "Increase the duration of your Aether Rush by 50%. Increases the effects of your Aether Rush by 100%",
+            "es": "Aumenta en 50% la duración del furor aethérico.\nAumenta en 100% los efectos del furor aethérico",
+            "fr": "Increase the duration of your Aether Rush by 50%. Increases the effects of your Aether Rush by 100%",
+            "it": "Increase the duration of your Aether Rush by 50%. Increases the effects of your Aether Rush by 100%",
+            "ja": "Increase the duration of your Aether Rush by 50%. Increases the effects of your Aether Rush by 100%",
+            "pt": "Aumenta a duração do seu Aether Rush em 50%. Aumenta os efeitos do seu Aether Rush em 100%",
+            "ru": "Increase the duration of your Aether Rush by 50%. Increases the effects of your Aether Rush by 100%",
+            "tr": "Increase the duration of your Aether Rush by 50%. Increases the effects of your Aether Rush by 100%",
+            "hu": "Increase the duration of your Aether Rush by 50%. Increases the effects of your Aether Rush by 100%",
+            "zh": "灵能冲刺持续时间增加50%。灵能冲刺效果增加100%",
+            "zx": "灵能衝刺的持續時間延長50%。灵能冲刺效果提高100%。",
+            "en": "Increase the duration of your Aether Rush by 50%. Increases the effects of your Aether Rush by 100%"
+        },
+        "values": [],
+        "threshold": 4
+    },
+    "63": {
+        "id": 63,
+        "name": {
+            "de": "Wiederverwenden",
+            "es": "Reutilización",
+            "fr": "Réutilisation",
+            "it": "Reuse",
+            "ja": "回心",
+            "pt": "Reutilizar",
+            "ru": "Reuse",
+            "tr": "Reuse",
+            "hu": "Reuse",
+            "zh": "见龙卸甲",
+            "zx": "回心",
+            "en": "Reuse"
+        },
+        "type": "finesse",
+        "effect": {
+            "de": "{chance}% chance on breaking a Behemoth part to grant {speed} stacks of SPEED to all allies and self. Else gain {speedSelf} stacks of SPEED yourself only.",
+            "es": "Un {chance}% de probabilidad de romper una parte de Behemoth para obtener {speed} acumulaciones de VELOCIDAD y otorgárselas a todos los aliados. De lo contrario, solo las {speedSelf} acumulaciones de VELOCIDAD las obtienes tú.",
+            "fr": "{chance}% chance on breaking a Behemoth part to grant {speed} stacks of SPEED to all allies and self. Else gain {speedSelf} stacks of SPEED yourself only.",
+            "it": "{chance}% chance on breaking a Behemoth part to grant {speed} stacks of SPEED to all allies and self. Else gain {speedSelf} stacks of SPEED yourself only.",
+            "ja": "{chance}% chance on breaking a Behemoth part to grant {speed} stacks of SPEED to all allies and self. Else gain {speedSelf} stacks of SPEED yourself only.",
+            "pt": "{chance}% de chance ao quebrar uma parte de um Behemoth de conceder {speed} cargas de VELOCIDADE a todos os aliados e a si mesmo. Caso contrário, ganhe {speedSelf} cargas de VELOCIDADE apenas para si.",
+            "ru": "{chance}% chance on breaking a Behemoth part to grant {speed} stacks of SPEED to all allies and self. Else gain {speedSelf} stacks of SPEED yourself only.",
+            "tr": "{chance}% chance on breaking a Behemoth part to grant {speed} stacks of SPEED to all allies and self. Else gain {speedSelf} stacks of SPEED yourself only.",
+            "hu": "{chance}% chance on breaking a Behemoth part to grant {speed} stacks of SPEED to all allies and self. Else gain {speedSelf} stacks of SPEED yourself only.",
+            "zh": "破坏一个巨兽部位{chance}%使所有盟友和自己获得 {speed} 层｢速度｣加成。否则你只能获得 {speedSelf} 层｢速度｣加成",
+            "zx": "巨獸部位破壞時，{chance}%的幾率使自己和所有隊友獲得{speed}層臨時速度。否則僅自身獲得{speedSelf}層臨時速度。",
+            "en": "{chance}% chance on breaking a Behemoth part to grant {speed} stacks of SPEED to all allies and self. Else gain {speedSelf} stacks of SPEED yourself only."
+        },
+        "values": [
+            {
+                "name": "chance",
+                "type": "custom",
+                "value": 30
+            },
+            {
+                "name": "speed",
+                "type": "stat",
+                "stat": "speed",
+                "value": 2
+            },
+            {
+                "name": "speedSelf",
+                "type": "stat",
+                "stat": "speed",
+                "value": 2
+            }
+        ],
+        "threshold": 5
+    },
+    "64": {
+        "id": 64,
+        "name": {
+            "de": "Rollen",
+            "es": "Rodadiza",
+            "fr": "Rouler",
+            "it": "Roll",
+            "ja": "回生",
+            "pt": "Rolamento",
+            "ru": "Кувырок",
+            "tr": "Roll",
+            "hu": "Roll",
+            "zh": "回旋",
+            "zx": "回避",
+            "en": "Roll"
+        },
+        "type": "alacrity",
+        "effect": {
+            "de": "Staggering a Behemoth grants you 5 temporary ENDURANCE stacks.",
+            "es": "Obtienes 5 acumulaciones temporales de RESISTENCIA cuando se aturde a un Behemoth.",
+            "fr": "Staggering a Behemoth grants you 5 temporary ENDURANCE stacks.",
+            "it": "Staggering a Behemoth grants you 5 temporary ENDURANCE stacks.",
+            "ja": "Staggering a Behemoth grants you 5 temporary ENDURANCE stacks.",
+            "pt": "Atordoar um Behemoth concede 5 cargas temporárias de ENDURANCE.",
+            "ru": "Staggering a Behemoth grants you 5 temporary ENDURANCE stacks.",
+            "tr": "Staggering a Behemoth grants you 5 temporary ENDURANCE stacks.",
+            "hu": "Staggering a Behemoth grants you 5 temporary ENDURANCE stacks.",
+            "zh": "击倒一个巨兽给予5层临时｢耐力｣加成",
+            "zx": "當巨獸氣絕時，獲得5層臨時體力。",
+            "en": "Staggering a Behemoth grants you 5 temporary ENDURANCE stacks."
+        },
+        "values": [],
+        "threshold": 4
+    },
+    "65": {
+        "id": 65,
+        "name": {
+            "de": "Bezwingung",
+            "es": "Precipitación",
+            "fr": "Ruée",
+            "it": "Rushdown",
+            "ja": "激流",
+            "pt": "Disparada",
+            "ru": "Наступление",
+            "tr": "Rushdown",
+            "hu": "Rushdown",
+            "zh": "化险为夷",
+            "zx": "衝刺",
+            "en": "Rushdown"
+        },
+        "type": "alacrity",
+        "effect": {
+            "de": "Interrupting a Behemoth restores 100% of maximum stamina and grants 3 temporary stacks of SPEED.",
+            "es": "Interrumpir a un Behemoth devuelve un 100% del aguante máximo y otorga 3 acumulaciones temporales de VELOCIDAD.",
+            "fr": "Interrupting a Behemoth restores 100% of maximum stamina and grants 3 temporary stacks of SPEED.",
+            "it": "Interrupting a Behemoth restores 100% of maximum stamina and grants 3 temporary stacks of SPEED.",
+            "ja": "Interrupting a Behemoth restores 100% of maximum stamina and grants 3 temporary stacks of SPEED.",
+            "pt": "Interromper um Behemoth restaura 100% da resistência máxima e concede 3 cargas temporárias de VELOCIDADE.",
+            "ru": "Interrupting a Behemoth restores 100% of maximum stamina and grants 3 temporary stacks of SPEED.",
+            "tr": "Interrupting a Behemoth restores 100% of maximum stamina and grants 3 temporary stacks of SPEED.",
+            "hu": "Interrupting a Behemoth restores 100% of maximum stamina and grants 3 temporary stacks of SPEED.",
+            "zh": "打断巨兽恢复 100% 耐力，并给予3层临时｢速度｣加成",
+            "zx": "打斷巨獸會回復100%最大體力並獲得3層臨時速度。",
+            "en": "Interrupting a Behemoth restores 100% of maximum stamina and grants 3 temporary stacks of SPEED."
+        },
+        "values": [],
+        "threshold": 7
+    },
+    "66": {
+        "id": 66,
+        "name": {
+            "de": "Grausamkeit",
+            "es": "Crueldad",
+            "fr": "Sauvagerie",
+            "it": "Savagery",
+            "ja": "残忍",
+            "pt": "Selvageria",
+            "ru": "Свирепость",
+            "tr": "Savagery",
+            "hu": "Savagery",
+            "zh": "残虐",
+            "zx": "殘虐",
+            "en": "Savagery"
+        },
+        "type": "finesse",
+        "effect": {
+            "de": "Deal {damage}% increased damage to Wounded parts.",
+            "es": "+{damage}% daño contra partes heridas.",
+            "fr": "Deal {damage}% increased damage to Wounded parts.",
+            "it": "Deal {damage}% increased damage to Wounded parts.",
+            "ja": "Deal {damage}% increased damage to Wounded parts.",
+            "pt": "Cause {damage}% de dano aumentado em partes Feridas.",
+            "ru": "Deal {damage}% increased damage to Wounded parts.",
+            "tr": "Deal {damage}% increased damage to Wounded parts.",
+            "hu": "Deal {damage}% increased damage to Wounded parts.",
+            "zh": "对创裂部位造成的伤害提高{damage}%。",
+            "zx": "對創裂部位造成的傷害提高{damage}%。",
+            "en": "Deal {damage}% increased damage to Wounded parts."
+        },
+        "values": [
+            {
+                "name": "damage",
+                "type": "custom",
+                "value": 50
+            }
+        ],
+        "threshold": 4
+    },
+    "67": {
+        "id": 67,
+        "name": {
+            "de": "Geschärft",
+            "es": "Afilado",
+            "fr": "Aiguisé",
+            "it": "Sharpened",
+            "ja": "突貫",
+            "pt": "Afiado",
+            "ru": "Отточенность",
+            "tr": "Sharpened",
+            "hu": "Sharpened",
+            "zh": "锐不可当",
+            "zx": "鋭不可當",
+            "en": "Sharpened"
+        },
+        "type": "brutality",
+        "effect": {
+            "de": "Deal 30% increased damage to unbroken parts.",
+            "es": "30% de daño contra partes.",
+            "fr": "Deal 30% increased damage to unbroken parts.",
+            "it": "Deal 30% increased damage to unbroken parts.",
+            "ja": "Deal 30% increased damage to unbroken parts.",
+            "pt": "Causa 30% a mais de dano em partes não quebradas.",
+            "ru": "Deal 30% increased damage to unbroken parts.",
+            "tr": "Deal 30% increased damage to unbroken parts.",
+            "hu": "Deal 30% increased damage to unbroken parts.",
+            "zh": "对未破坏部位提升 30% 伤害",
+            "zx": "對未破壞部位造成的傷害提高30%。",
+            "en": "Deal 30% increased damage to unbroken parts."
+        },
+        "values": [],
+        "threshold": 6
+    },
+    "68": {
+        "id": 68,
+        "name": {
+            "de": "Sprinter",
+            "es": "Velocista",
+            "fr": "Coureur",
+            "it": "Sprinter",
+            "ja": "疾走",
+            "pt": "Maratonista",
+            "ru": "Спринтер",
+            "tr": "Sprinter",
+            "hu": "Sprinter",
+            "zh": "短跑健将",
+            "zx": "短跑健將",
+            "en": "Sprinter"
+        },
+        "type": "alacrity",
+        "effect": {
+            "de": "Gain 1 permanent stack of SPEED. Cost of sprinting is reduced by 35%.",
+            "es": "Obtienes 1 acumulación mantenida de VELOCIDAD y se reduce un 35% el coste al esprintar.",
+            "fr": "Gain 1 permanent stack of SPEED. Cost of sprinting is reduced by 35%.",
+            "it": "Gain 1 permanent stack of SPEED. Cost of sprinting is reduced by 35%.",
+            "ja": "Gain 1 permanent stack of SPEED. Cost of sprinting is reduced by 35%.",
+            "pt": "Ganhe 1 carga permanente de VELOCIDADE. O custo de corrida é reduzido em 35%.",
+            "ru": "Gain 1 permanent stack of SPEED. Cost of sprinting is reduced by 35%.",
+            "tr": "Gain 1 permanent stack of SPEED. Cost of sprinting is reduced by 35%.",
+            "hu": "Gain 1 permanent stack of SPEED. Cost of sprinting is reduced by 35%.",
+            "zh": "获得 1 层永久｢速度｣加成。奔跑的耐力消耗降低 35%",
+            "zx": "獲得1層速度，並降低35%奔跑消耗。",
+            "en": "Gain 1 permanent stack of SPEED. Cost of sprinting is reduced by 35%."
+        },
+        "values": [],
+        "threshold": 4
+    },
+    "69": {
+        "id": 69,
+        "name": {
+            "de": "Stopp",
+            "es": "Detención",
+            "fr": "Arret",
+            "it": "Stop",
+            "ja": "Stop",
+            "pt": "Parar",
+            "ru": "Стоп",
+            "tr": "Stop",
+            "hu": "Stop",
+            "zh": "急停",
+            "zx": "阻止",
+            "en": "Stop"
+        },
+        "type": "brutality",
+        "effect": {
+            "de": "Dodging through a Behemoth's physical attack deals 250 stagger damage to its head.",
+            "es": "Al esquivar el ataque físico de un Behemoth, inflige 250 de daño aturdidor a su cabeza.",
+            "fr": "Dodging through a Behemoth's physical attack deals 250 stagger damage to its head.",
+            "it": "Dodging through a Behemoth's physical attack deals 250 stagger damage to its head.",
+            "ja": "Dodging through a Behemoth's physical attack deals 250 stagger damage to its head.",
+            "pt": "Desviar de um ataque físico de um Behemoth causa 250 de dano de atordoamento na sua cabeça.",
+            "ru": "Dodging through a Behemoth's physical attack deals 250 stagger damage to its head.",
+            "tr": "Dodging through a Behemoth's physical attack deals 250 stagger damage to its head.",
+            "hu": "Dodging through a Behemoth's physical attack deals 250 stagger damage to its head.",
+            "zh": "每次闪避巨兽的物理攻击，会对其头部造成250失衡伤害",
+            "zx": "閃避巨獸的物理攻擊會對其頭部造成250點氣絕傷害。",
+            "en": "Dodging through a Behemoth's physical attack deals 250 stagger damage to its head."
+        },
+        "values": [],
+        "threshold": 4
+    },
+    "70": {
+        "id": 70,
+        "name": {
+            "de": "Stratege",
+            "es": "Estratega",
+            "fr": "Stratège",
+            "it": "Stratega",
+            "ja": "戦略家",
+            "pt": "Estrategista",
+            "ru": "Стратег",
+            "tr": "Strategist",
+            "hu": "Strategist",
+            "zh": "战略家",
+            "zx": "戰略家",
+            "en": "Strategist"
+        },
+        "type": "fortitude",
+        "effect": {
+            "de": "After dodging through an attack, grant a {shield} health shield to all Slayers. Stacks up to {max} shield.",
+            "es": "Tras esquivar un ataque, otorga {shield} puntos de escudo de salud a todos los Slayers. Se acumula hasta {max}.",
+            "fr": "After dodging through an attack, grant a {shield} health shield to all Slayers. Stacks up to {max} shield.",
+            "it": "After dodging through an attack, grant a {shield} health shield to all Slayers. Stacks up to {max} shield.",
+            "ja": "After dodging through an attack, grant a {shield} health shield to all Slayers. Stacks up to {max} shield.",
+            "pt": "Após desviar de um ataque, conceda um escudo de saúde de {shield} para todos os Slayers. Empilha até {max} escudos.",
+            "ru": "After dodging through an attack, grant a {shield} health shield to all Slayers. Stacks up to {max} shield.",
+            "tr": "After dodging through an attack, grant a {shield} health shield to all Slayers. Stacks up to {max} shield.",
+            "hu": "After dodging through an attack, grant a {shield} health shield to all Slayers. Stacks up to {max} shield.",
+            "zh": "After dodging through an attack, grant a {shield} health shield to all Slayers. Stacks up to {max} shield.",
+            "zx": "閃避攻擊後，使所有隊友獲得{shield}護盾。最大{max}護盾。",
+            "en": "After dodging through an attack, grant a {shield} health shield to all Slayers. Stacks up to {max} shield."
+        },
+        "values": [
+            {
+                "name": "shield",
+                "type": "custom",
+                "value": 100
+            },
+            {
+                "name": "max",
+                "type": "custom",
+                "value": 500
+            }
+        ],
+        "threshold": 4
+    },
+    "71": {
+        "id": 71,
+        "name": {
+            "de": "Betäubende Vitalität",
+            "es": "Vigor aturdidor",
+            "fr": "Vigueur étourdissante",
+            "it": "Stunning Vigour",
+            "ja": "スタン回復",
+            "pt": "Vigor Estonteante",
+            "ru": "Сокрушительная неутомимость",
+            "tr": "Stunning Vigour",
+            "hu": "Stunning Vigour",
+            "zh": "强者气魄",
+            "zx": "強者氣魄",
+            "en": "Stunning Vigour"
+        },
+        "type": "fortitude",
+        "effect": {
+            "de": "Heal for 200 whenever a Behemoth is Staggered.",
+            "es": "Te curas 200 puntos de salud tras aturdir a un Behemoth.",
+            "fr": "Heal for 200 whenever a Behemoth is Staggered.",
+            "it": "Heal for 200 whenever a Behemoth is Staggered.",
+            "ja": "Heal for 200 whenever a Behemoth is Staggered.",
+            "pt": "Cure 200 sempre que um Behemoth for atordoado.",
+            "ru": "Heal for 200 whenever a Behemoth is Staggered.",
+            "tr": "Heal for 200 whenever a Behemoth is Staggered.",
+            "hu": "Heal for 200 whenever a Behemoth is Staggered.",
+            "zh": "巨兽倒地时，玩家恢复 200 点血量",
+            "zx": "巨獸氣絕時，自身恢復200點血量。",
+            "en": "Heal for 200 whenever a Behemoth is Staggered."
+        },
+        "values": [],
+        "threshold": 2
+    },
+    "72": {
+        "id": 72,
+        "name": {
+            "de": "Robust",
+            "es": "Robusto",
+            "fr": "Stabilité",
+            "it": "Sturdy",
+            "ja": "よろけ防止",
+            "pt": "Inabalável",
+            "ru": "Стойкость",
+            "tr": "Sturdy",
+            "hu": "Sturdy",
+            "zh": "不动如山",
+            "zx": "不動如山",
+            "en": "Sturdy"
+        },
+        "type": "insight",
+        "effect": {
+            "de": "Prevents you from being staggered on a 10 second cooldown.",
+            "es": "Evitas que seas aturdido cada 10 segundos.",
+            "fr": "Prevents you from being staggered on a 10 second cooldown.",
+            "it": "Prevents you from being staggered on a 10 second cooldown.",
+            "ja": "Prevents you from being staggered on a 10 second cooldown.",
+            "pt": "Impede que você seja atordoado com um tempo de recarga de 10 segundos.",
+            "ru": "Prevents you from being staggered on a 10 second cooldown.",
+            "tr": "Prevents you from being staggered on a 10 second cooldown.",
+            "hu": "Prevents you from being staggered on a 10 second cooldown.",
+            "zh": "玩家免疫巨兽攻击时造成的击倒效果，10 秒冷却时间",
+            "zx": "10秒內免疫巨獸攻擊時造成的失衡效果。",
+            "en": "Prevents you from being staggered on a 10 second cooldown."
+        },
+        "values": [],
+        "threshold": 3
+    },
+    "73": {
+        "id": 73,
+        "name": {
+            "de": "Schnelligkeit",
+            "es": "Veloz",
+            "fr": "Sprint",
+            "it": "Swift",
+            "ja": "迅速",
+            "pt": "Ligeira",
+            "ru": "Прыткость",
+            "tr": "Swift",
+            "hu": "Swift",
+            "zh": "临战姿态",
+            "zx": "臨戰姿態",
+            "en": "Swift"
+        },
+        "type": "alacrity",
+        "effect": {
+            "de": "While sheathed, you have 6 permanent SPEED. These stacks are lost when unsheathed.",
+            "es": "Mientras tienes el arma enfundada, obtienes 6 acumulaciones mantenidas de VELOCIDAD. Estas acumulaciones se pierden al desenfundar el arma.",
+            "fr": "While sheathed, you have 6 permanent SPEED. These stacks are lost when unsheathed.",
+            "it": "While sheathed, you have 6 permanent SPEED. These stacks are lost when unsheathed.",
+            "ja": "While sheathed, you have 6 permanent SPEED. These stacks are lost when unsheathed.",
+            "pt": "Enquanto estiver empunhada, você tem 6 de VELOCIDADE permanente. Essas cargas são perdidas quando desembainhada.",
+            "ru": "While sheathed, you have 6 permanent SPEED. These stacks are lost when unsheathed.",
+            "tr": "While sheathed, you have 6 permanent SPEED. These stacks are lost when unsheathed.",
+            "hu": "While sheathed, you have 6 permanent SPEED. These stacks are lost when unsheathed.",
+            "zh": "收起武器时，拥有 6 个永久｢速度｣加成，出刀后这些加成消失",
+            "zx": "武器收起來時，獲得6層速度。武器出鞘后此效果失效。",
+            "en": "While sheathed, you have 6 permanent SPEED. These stacks are lost when unsheathed."
+        },
+        "values": [],
+        "threshold": 4
+    },
+    "74": {
+        "id": 74,
+        "name": {
+            "de": "Taktiker",
+            "es": "Estratega",
+            "fr": "Tacticien",
+            "it": "Tactician",
+            "ja": "Tactician",
+            "pt": "Estrategista",
+            "ru": "Тактик",
+            "tr": "Tactician",
+            "hu": "Tactician",
+            "zh": "策略师",
+            "zx": "策略師",
+            "en": "Tactician"
+        },
+        "type": "finesse",
+        "effect": {
+            "de": "After dodging through an attack, all nearby slayers gain +100% wound damage based on their core damage for their next hit.",
+            "es": "Después de esquivar un ataque, otorga a todos los Slayers cercanos un 100% más de daño hiriente para el siguiente golpe en función del daño principal.",
+            "fr": "After dodging through an attack, all nearby slayers gain +100% wound damage based on their core damage for their next hit.",
+            "it": "After dodging through an attack, all nearby slayers gain +100% wound damage based on their core damage for their next hit.",
+            "ja": "After dodging through an attack, all nearby slayers gain +100% wound damage based on their core damage for their next hit.",
+            "pt": "Após desviar de um ataque, todos os slayers próximos ganham +100% de dano por ferimento com base no seu dano base para o próximo golpe.",
+            "ru": "After dodging through an attack, all nearby slayers gain +100% wound damage based on their core damage for their next hit.",
+            "tr": "After dodging through an attack, all nearby slayers gain +100% wound damage based on their core damage for their next hit.",
+            "hu": "After dodging through an attack, all nearby slayers gain +100% wound damage based on their core damage for their next hit.",
+            "zh": "完美闪避一次攻击后，给予附近所有猎人下次攻击的创裂伤害 +100% （基于其基础生命伤害）",
+            "zx": "閃避攻擊后，使附近所有獵人下一擊+100%創裂傷害。基於基礎生命傷害",
+            "en": "After dodging through an attack, all nearby slayers gain +100% wound damage based on their core damage for their next hit."
+        },
+        "values": [],
+        "threshold": 4
+    },
+    "75": {
+        "id": 75,
+        "name": {
+            "de": "Zäh",
+            "es": "Tenaz",
+            "fr": "Tenace",
+            "it": "Tenacious",
+            "ja": "強固",
+            "pt": "Tenaz",
+            "ru": "Упорство",
+            "tr": "Tenacious",
+            "hu": "Tenacious",
+            "zh": "泰坦之握",
+            "zx": "泰坦之握",
+            "en": "Tenacious"
+        },
+        "type": "brutality",
+        "effect": {
+            "de": "For every 400 HP you currently have, you have 1 Permanent MIGHT.",
+            "es": "Obtienes 1 acumulación mantenida de POTENCIA por cada 400 puntos de salud que te falten.",
+            "fr": "For every 400 HP you currently have, you have 1 Permanent MIGHT.",
+            "it": "For every 400 HP you currently have, you have 1 Permanent MIGHT.",
+            "ja": "For every 400 HP you currently have, you have 1 Permanent MIGHT.",
+            "pt": "Para cada 400 HP que você tiver no momento, você ganha 1 de MIGHT permanente.",
+            "ru": "For every 400 HP you currently have, you have 1 Permanent MIGHT.",
+            "tr": "For every 400 HP you currently have, you have 1 Permanent MIGHT.",
+            "hu": "For every 400 HP you currently have, you have 1 Permanent MIGHT.",
+            "zh": "当前血量每有400点，则获得 1 层永久 ｢力量｣ 加成",
+            "zx": "当前毎擁有400點血量，獲得1層力量。",
+            "en": "For every 400 HP you currently have, you have 1 Permanent MIGHT."
+        },
+        "values": [],
+        "threshold": 4
+    },
+    "76": {
+        "id": 76,
+        "name": {
+            "de": "Widerstandsfähig",
+            "es": "Duro",
+            "fr": "Robustesse",
+            "it": "Tough",
+            "ja": "生命力",
+            "pt": "Robusto",
+            "ru": "Живучесть",
+            "tr": "Tough",
+            "hu": "Tough",
+            "zh": "强健体魄",
+            "zx": "強健體魄",
+            "en": "Tough"
+        },
+        "type": "fortitude",
+        "effect": {
+            "de": "You have 4 Permanent stacks of VITALITY",
+            "es": "Obtienes 4 acumulaciones mantenidas de VITALIDAD",
+            "fr": "You have 4 Permanent stacks of VITALITY",
+            "it": "You have 4 Permanent stacks of VITALITY",
+            "ja": "You have 4 Permanent stacks of VITALITY",
+            "pt": "Você tem 4 cargas permanentes de VITALIDADE",
+            "ru": "You have 4 Permanent stacks of VITALITY",
+            "tr": "You have 4 Permanent stacks of VITALITY",
+            "hu": "You have 4 Permanent stacks of VITALITY",
+            "zh": "你获得 4 层永久的 ｢活力｣ 加成",
+            "zx": "獲得4層生命。",
+            "en": "You have 4 Permanent stacks of VITALITY"
+        },
+        "values": [],
+        "threshold": 3
+    },
+    "77": {
+        "id": 77,
+        "name": {
+            "de": "Vampirismus",
+            "es": "Vampírico",
+            "fr": "Vampirique",
+            "it": "Vampiric",
+            "ja": "吸血",
+            "pt": "Vampírico",
+            "ru": "Вампиризм",
+            "tr": "Vampiric",
+            "hu": "Vampiric",
+            "zh": "嗜血渇望",
+            "zx": "嗜血渇望",
+            "en": "Vampiric"
+        },
+        "type": "fortitude",
+        "effect": {
+            "de": "Heal for 300 whenever a Behemoth is wounded",
+            "es": "Te curas 300 puntos de salud tras herir a un Behemoth",
+            "fr": "Heal for 300 whenever a Behemoth is wounded",
+            "it": "Heal for 300 whenever a Behemoth is wounded",
+            "ja": "Heal for 300 whenever a Behemoth is wounded",
+            "pt": "Cure 300 sempre que um Behemoth for ferido",
+            "ru": "Heal for 300 whenever a Behemoth is wounded",
+            "tr": "Heal for 300 whenever a Behemoth is wounded",
+            "hu": "Heal for 300 whenever a Behemoth is wounded",
+            "zh": "巨兽部位创裂时玩家回复 300 点血量",
+            "zx": "巨獸部位創裂時，自身恢復300點血量。",
+            "en": "Heal for 300 whenever a Behemoth is wounded"
+        },
+        "values": [],
+        "threshold": 2
+    },
+    "78": {
+        "id": 78,
+        "name": {
+            "de": "Wärme",
+            "es": "Cálido",
+            "fr": "Chauffe",
+            "it": "Warmth",
+            "ja": "保温",
+            "pt": "Quente",
+            "ru": "Теплота",
+            "tr": "Warmth",
+            "hu": "Warmth",
+            "zh": "抗冰",
+            "zx": "抗冰",
+            "en": "Warmth"
+        },
+        "type": "insight",
+        "effect": {
+            "de": "Immune to Chilled status.",
+            "es": "Inmune al estado enfriado.",
+            "fr": "Immune to Chilled status.",
+            "it": "Immune to Chilled status.",
+            "ja": "Immune to Chilled status.",
+            "pt": "Imune ao status Congelado.",
+            "ru": "Immune to Chilled status.",
+            "tr": "Immune to Chilled status.",
+            "hu": "Immune to Chilled status.",
+            "zh": "对冷冻状态免疫",
+            "zx": "免疫凍傷。",
+            "en": "Immune to Chilled status."
+        },
+        "values": [],
+        "threshold": 4
+    },
+    "79": {
+        "id": 79,
+        "name": {
+            "de": "Wasser",
+            "es": "Agua",
+            "fr": "Eau",
+            "it": "Water",
+            "ja": "水",
+            "pt": "Água",
+            "ru": "Water",
+            "tr": "Water",
+            "hu": "Water",
+            "zh": "泥牛入海",
+            "zx": "水行",
+            "en": "Water"
+        },
+        "type": "insight",
+        "effect": {
+            "de": "After dodging through a Behemoth attack, you will be immune to stagger and take 100% less damage from the next Behemoth attack within the next 45 seconds.",
+            "es": "Después de esquivar el ataque de un Behemoth, serás inmune al aturdimiento y recibirás un 100% menos de daño del siguiente ataque de Behemoth en el plazo de 45 segundos.",
+            "fr": "After dodging through a Behemoth attack, you will be immune to stagger and take 100% less damage from the next Behemoth attack within the next 45 seconds.",
+            "it": "After dodging through a Behemoth attack, you will be immune to stagger and take 100% less damage from the next Behemoth attack within the next 45 seconds.",
+            "ja": "After dodging through a Behemoth attack, you will be immune to stagger and take 100% less damage from the next Behemoth attack within the next 45 seconds.",
+            "pt": "Após desviar de um ataque de Behemoth, você ficará imune ao atordoamento e sofrerá 100% menos dano do próximo ataque de Behemoth dentro dos próximos 45 segundos.",
+            "ru": "After dodging through a Behemoth attack, you will be immune to stagger and take 100% less damage from the next Behemoth attack within the next 45 seconds.",
+            "tr": "After dodging through a Behemoth attack, you will be immune to stagger and take 100% less damage from the next Behemoth attack within the next 45 seconds.",
+            "hu": "After dodging through a Behemoth attack, you will be immune to stagger and take 100% less damage from the next Behemoth attack within the next 45 seconds.",
+            "zh": "在完美闪避一次巨兽攻击后， 你将免于击倒，在接下来的45秒内承受的伤害将会减少100％",
+            "zx": "閃避攻擊后，你將免疫失衡，並在45秒内受到的下一次巨獸攻擊傷害降低100%。",
+            "en": "After dodging through a Behemoth attack, you will be immune to stagger and take 100% less damage from the next Behemoth attack within the next 45 seconds."
+        },
+        "values": [],
+        "threshold": 7
+    },
+    "80": {
+        "id": 80,
+        "name": {
+            "de": "Gewichtete Treffer",
+            "es": "Golpes pesados",
+            "fr": "Frappes Lourdes",
+            "it": "Weighted Strikes",
+            "ja": "粉砕",
+            "pt": "Mãos Pesadas",
+            "ru": "Увесистые удары",
+            "tr": "Weighted Strikes",
+            "hu": "Weighted Strikes",
+            "zh": "沉重打击",
+            "zx": "沉重打擊",
+            "en": "Weighted Strikes"
+        },
+        "type": "brutality",
+        "effect": {
+            "de": "After dodging through an attack, your next attack deals +{staggerDamage} stagger damage. Ranged swings and missiles can interrupt behemoth attacks.",
+            "es": "Después de esquivar un ataque, el próximo ataque que lleves a cabo inflige {staggerDamage} más de daño aturdidor. Los ataques a distancia y misiles pueden interrumpir los ataques inestables de los Behemoths.",
+            "fr": "After dodging through an attack, your next attack deals +{staggerDamage} stagger damage. Ranged swings and missiles can interrupt behemoth attacks.",
+            "it": "After dodging through an attack, your next attack deals +{staggerDamage} stagger damage. Ranged swings and missiles can interrupt behemoth attacks.",
+            "ja": "After dodging through an attack, your next attack deals +{staggerDamage} stagger damage. Ranged swings and missiles can interrupt behemoth attacks.",
+            "pt": "Após desviar de um ataque, seu próximo ataque causa +{staggerDamage} de dano de atordoamento. Golpes à distância e mísseis podem interromper os ataques de Behemoth.",
+            "ru": "After dodging through an attack, your next attack deals +{staggerDamage} stagger damage. Ranged swings and missiles can interrupt behemoth attacks.",
+            "tr": "After dodging through an attack, your next attack deals +{staggerDamage} stagger damage. Ranged swings and missiles can interrupt behemoth attacks.",
+            "hu": "After dodging through an attack, your next attack deals +{staggerDamage} stagger damage. Ranged swings and missiles can interrupt behemoth attacks.",
+            "zh": "After dodging through an attack, your next attack deals +{staggerDamage} stagger damage. Ranged swings and missiles can interrupt behemoth attacks.",
+            "zx": "閃避攻擊后，下一擊造成+{staggerDamage}%氣絕傷害。並且遠程攻擊和飛彈可以打斷巨獸。",
+            "en": "After dodging through an attack, your next attack deals +{staggerDamage} stagger damage. Ranged swings and missiles can interrupt behemoth attacks."
+        },
+        "values": [
+            {
+                "name": "staggerDamage",
+                "type": "custom",
+                "value": 200
+            }
+        ],
+        "threshold": 5
+    },
+    "81": {
+        "id": 81,
+        "name": {
+            "de": "Focus",
+            "es": "Concentración",
+            "fr": "Focus",
+            "it": "Focus",
+            "ja": "Focus",
+            "pt": "Foco",
+            "ru": "Focus",
+            "zh": "明朗之心",
+            "zx": "集中",
+            "tr": "Focus",
+            "hu": "Focus",
+            "en": "Focus"
+        },
+        "type": "insight",
+        "effect": {
+            "de": "Reduce the cooldown of your Lantern Core ability by {cooldown}%.",
+            "es": "Reduce un {cooldown}% el enfriamiento de la habilidad de tu núcleo de farol.",
+            "fr": "Reduce the cooldown of your Lantern Core ability by {cooldown}%.",
+            "it": "Reduce the cooldown of your Lantern Core ability by {cooldown}%.",
+            "ja": "Reduce the cooldown of your Lantern Core ability by {cooldown}%.",
+            "pt": "Reduz o tempo de recarga da sua habilidade do Núcleo da Lanterna em {cooldown}%.",
+            "ru": "Reduce the cooldown of your Lantern Core ability by {cooldown}%.",
+            "zh": "灯笼核心能力的冷却时间缩短{cooldown}%。",
+            "zx": "燈籠核心能力的冷卻時間縮短{cooldown}%。",
+            "tr": "Reduce the cooldown of your Lantern Core ability by {cooldown}%.",
+            "hu": "Reduce the cooldown of your Lantern Core ability by {cooldown}%.",
+            "en": "Reduce the cooldown of your Lantern Core ability by {cooldown}%."
+        },
+        "values": [
+            {
+                "name": "cooldown",
+                "type": "custom",
+                "value": 20
+            }
+        ],
+        "threshold": 4
+    }
+}

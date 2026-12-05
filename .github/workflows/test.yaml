@@ -21,15 +21,9 @@ jobs:
       - run: npm install
       - run: npm run build
       - name: Lint & Sanity Checks
-        env:
-          PHALANX_BASE_URL: https://dauntless-builder.com
-          PHALANX_API_KEY: static
         run: |
-          npm run check # TODO: add biome lint
+          npm run check # TODO: add npm run lint
       - name: Tests
-        env:
-          PHALANX_BASE_URL: https://dauntless-builder.com
-          PHALANX_API_KEY: static
         run: |
           npm run test
       # TODO: readd this

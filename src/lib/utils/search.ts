@@ -1,4 +1,4 @@
-import type { TranslatableString } from "$lib/data/phalanx-types";
+import type { TranslatableString } from "$lib/data/types";
 import { translatableString } from "./translatable-string";
 
 export const searchInStrings = (search: string, strings: string[]): boolean =>

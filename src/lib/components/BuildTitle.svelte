@@ -1,8 +1,6 @@
 <script lang="ts">
 import { deserialize, empty } from "$lib/build/Build";
-import { phalanxArmours } from "$lib/data/phalanx-armours";
-import { phalanxLanternCores } from "$lib/data/phalanx-lantern-cores";
-import { phalanxWeapons } from "$lib/data/phalanx-weapons";
+import { armoursById, lanternCoresById, weaponsById } from "$lib/data";
 import { t } from "$lib/i18n.svelte";
 import { translatableString } from "$lib/utils/translatable-string";
 
@@ -26,13 +24,13 @@ const buildTitle = $derived.by(() => {
     const ids = [build.weapon1.id, build.weapon2.id].filter((id) => id !== 0);
 
     if (ids.length === 1) {
-        return $t("page-build-one-item-title", { weapon: translatableString(phalanxWeapons[ids[0]].name) });
+        return $t("page-build-one-item-title", { weapon: translatableString(weaponsById[ids[0]].name) });
     }
 
     if (ids.length === 2) {
         return $t("page-build-two-items-title", {
-            weapon1: translatableString(phalanxWeapons[ids[0]].name),
-            weapon2: translatableString(phalanxWeapons[ids[1]].name),
+            weapon1: translatableString(weaponsById[ids[0]].name),
+            weapon2: translatableString(weaponsById[ids[1]].name),
         });
     }
 
@@ -41,20 +39,20 @@ const buildTitle = $derived.by(() => {
 
 const iconPath = $derived(
     build.weapon1.id !== 0
-        ? phalanxWeapons[build.weapon1.id].icon
+        ? weaponsById[build.weapon1.id].icon
         : build.weapon2.id !== 0
-          ? phalanxWeapons[build.weapon2.id].icon
+          ? weaponsById[build.weapon2.id].icon
           : defaultIconPath,
 );
 
 const metaDescription = $derived(
     "⚔️ " +
         [
-            build.head.id !== 0 ? translatableString(phalanxArmours[build.head.id].name) : null,
-            build.torso.id !== 0 ? translatableString(phalanxArmours[build.torso.id].name) : null,
-            build.arms.id !== 0 ? translatableString(phalanxArmours[build.arms.id].name) : null,
-            build.legs.id !== 0 ? translatableString(phalanxArmours[build.legs.id].name) : null,
-            build.lanternCore.id !== 0 ? translatableString(phalanxLanternCores[build.lanternCore.id].name) : null,
+            build.head.id !== 0 ? translatableString(armoursById[build.head.id].name) : null,
+            build.torso.id !== 0 ? translatableString(armoursById[build.torso.id].name) : null,
+            build.arms.id !== 0 ? translatableString(armoursById[build.arms.id].name) : null,
+            build.legs.id !== 0 ? translatableString(armoursById[build.legs.id].name) : null,
+            build.lanternCore.id !== 0 ? translatableString(lanternCoresById[build.lanternCore.id].name) : null,
         ]
             .filter((p) => !!p)
             .join(", "),

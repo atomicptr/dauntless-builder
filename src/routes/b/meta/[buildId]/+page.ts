@@ -1,9 +1,9 @@
 import { error } from "@sveltejs/kit";
 import type { PageLoad } from "./$types";
-import { phalanxBuilds } from "$lib/data/phalanx-builds";
+import { metaBuilds } from "$lib/data";
 
 export const load: PageLoad = async ({ params }) => {
-    const build = phalanxBuilds.meta.filter((b) => b.id.toString() === params.buildId)[0];
+    const build = metaBuilds.find((b) => b.id.toString() === params.buildId);
 
     if (!build) {
         error(404);

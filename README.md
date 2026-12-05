@@ -2,8 +2,6 @@
 
 Create and share Dauntless builds with your friends!
 
-See also: [phalanx](https://github.com/atomicptr/phalanx)
-
 ## Setup
 
 ```bash
@@ -14,24 +12,17 @@ $ cd dauntless-builder
 # Install dependencies
 $ npm install
 
-# Setup .env
-$ cp .env.example .env
-
 # Run application
 $ npm run dev
 ```
 
 Dauntless Builder should now run at: http://localhost:5173
 
-## Data Access
+## Data
 
-The data used by Dauntless Builder is available via endpoints like [dauntless-builder.com/api/data.json](https://dauntless-builder.com/api/data.json) and [dauntless-builder.com/api/builds.json](https://dauntless-builder.com/api/builds.json)
+The game data lives in static JSON files in [`src/lib/static`](src/lib/static).
 
-See also:
-
-- [PHP Dauntless Builder SDK](https://github.com/atomicptr/php-dauntless-builder-sdk)
-
-for how to access the data, parse build strings or make your own.
+See also [PHP Dauntless Builder SDK](https://github.com/atomicptr/php-dauntless-builder-sdk) for parsing build strings.
 
 ## Assets
 

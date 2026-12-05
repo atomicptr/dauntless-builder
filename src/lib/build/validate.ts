@@ -1,21 +1,18 @@
 import { BuildFlags, type Build } from "./Build";
 import { talentEmpty } from "./talents";
 import { armourMaxLevel, weaponMaxLevel } from "$lib/data/static-data";
-import type { ArmourType } from "$lib/data/phalanx-types";
-import { phalanxWeapons } from "$lib/data/phalanx-weapons";
-import { phalanxArmours } from "$lib/data/phalanx-armours";
-import { phalanxPerks } from "$lib/data/phalanx-perks";
-import { phalanxLanternCores } from "$lib/data/phalanx-lantern-cores";
+import type { ArmourType } from "$lib/data/types";
+import { weaponsById, armoursById, perksById, lanternCoresById } from "$lib/data";
 
 export const validate = (build: Build): Build => {
     const newBuild = structuredClone(build);
 
     const levelIsInRange = (level: number, maxLevel: number) => level >= 1 && level <= maxLevel;
-    const weaponExists = (id: number) => (id === 0 ? true : id in phalanxWeapons);
-    const armourExists = (id: number) => (id === 0 ? true : id in phalanxArmours);
-    const armourIs = (id: number, type: ArmourType) => (id === 0 ? true : phalanxArmours[id].type === type);
-    const lanternCoreExists = (id: number) => (id === 0 ? true : id in phalanxLanternCores);
-    const perkExists = (id: number) => (id === 0 ? true : id in phalanxPerks);
+    const weaponExists = (id: number) => (id === 0 ? true : id in weaponsById);
+    const armourExists = (id: number) => (id === 0 ? true : id in armoursById);
+    const armourIs = (id: number, type: ArmourType) => (id === 0 ? true : armoursById[id].type === type);
+    const lanternCoreExists = (id: number) => (id === 0 ? true : id in lanternCoresById);
+    const perkExists = (id: number) => (id === 0 ? true : id in perksById);
     const hasInvalidCell = (cells: number[]) => !cells.some(perkExists);
 
     // weapon 1

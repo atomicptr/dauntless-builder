@@ -1,5 +1,5 @@
 import { translatableString } from "$lib/utils/translatable-string";
-import type { Armour, Perk, PerkSet } from "./phalanx-types";
+import type { Armour, Perk, PerkSet } from "./types";
 import { armourMaxLevel } from "./static-data";
 
 export const armourStatsForLevel = (armourPiece: Armour | null, level: number): PerkSet | null => {

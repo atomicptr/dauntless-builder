@@ -1,6 +1,6 @@
 <script lang="ts">
 import PageTitle from "$lib/components/PageTitle.svelte";
-import { languageValues, type Language } from "$lib/data/phalanx-types";
+import { languageValues, type Language } from "$lib/data/types";
 import { nativeLanguageName } from "$lib/i18n";
 import { t } from "$lib/i18n.svelte";
 import { configViewWeaponAbilities, configViewWeaponTalents, language, theme } from "$lib/state.svelte";

@@ -1,5 +1,5 @@
 <script lang="ts">
-import { perkTypeValues } from "$lib/data/phalanx-types";
+import { perkTypeValues } from "$lib/data/types";
 import { perkIcon } from "$lib/data/static-data";
 import { t } from "$lib/i18n.svelte";
 import LazyImage from "../LazyImage.svelte";

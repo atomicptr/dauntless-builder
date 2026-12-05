@@ -1,9 +1,9 @@
 <script lang="ts">
-import { type Perk } from "$lib/data/phalanx-types";
+import { type Perk } from "$lib/data/types";
 import { translatableString } from "$lib/utils/translatable-string";
 import type { Snippet } from "svelte";
 import PerkTooltip from "./PerkTooltip.svelte";
-import { phalanxPerks } from "$lib/data/phalanx-perks";
+import { perksById } from "$lib/data";
 
 interface Props {
     perkId: string;
@@ -20,5 +20,5 @@ const { perkId, amount, item }: Props = $props();
 {/snippet}
 
 <PerkTooltip {perkId}>
-    {@render (item ?? genericItem)(phalanxPerks[perkId], amount)}
+    {@render (item ?? genericItem)(perksById[perkId], amount)}
 </PerkTooltip>

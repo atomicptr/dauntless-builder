@@ -1,9 +1,8 @@
 <script lang="ts">
 import type { Build } from "$lib/build/Build";
 import { armourStatsForLevel, getCellPerks, mergePerksArray, sortPerkSetByName } from "$lib/data/levels";
-import { phalanxArmours } from "$lib/data/phalanx-armours";
-import { phalanxPerks } from "$lib/data/phalanx-perks";
-import { type Perk } from "$lib/data/phalanx-types";
+import { armoursById, perksById } from "$lib/data";
+import { type Perk } from "$lib/data/types";
 import { perkIcon } from "$lib/data/static-data";
 import { t } from "$lib/i18n.svelte";
 import { translatableString } from "$lib/utils/translatable-string";
@@ -20,23 +19,17 @@ const { build }: PerkListProps = $props();
 
 const perkSet = $derived(
     sortPerkSetByName(
-        phalanxPerks,
+        perksById,
         mergePerksArray([
-            phalanxArmours[build.head.id]
-                ? (armourStatsForLevel(phalanxArmours[build.head.id], build.head.level) ?? {})
-                : {},
+            armoursById[build.head.id] ? (armourStatsForLevel(armoursById[build.head.id], build.head.level) ?? {}) : {},
             getCellPerks(build.head.cells),
-            phalanxArmours[build.torso.id]
-                ? (armourStatsForLevel(phalanxArmours[build.torso.id], build.torso.level) ?? {})
+            armoursById[build.torso.id]
+                ? (armourStatsForLevel(armoursById[build.torso.id], build.torso.level) ?? {})
                 : {},
             getCellPerks(build.torso.cells),
-            phalanxArmours[build.arms.id]
-                ? (armourStatsForLevel(phalanxArmours[build.arms.id], build.arms.level) ?? {})
-                : {},
+            armoursById[build.arms.id] ? (armourStatsForLevel(armoursById[build.arms.id], build.arms.level) ?? {}) : {},
             getCellPerks(build.arms.cells),
-            phalanxArmours[build.legs.id]
-                ? (armourStatsForLevel(phalanxArmours[build.legs.id], build.legs.level) ?? {})
-                : {},
+            armoursById[build.legs.id] ? (armourStatsForLevel(armoursById[build.legs.id], build.legs.level) ?? {}) : {},
             getCellPerks(build.legs.cells),
         ]),
     ),

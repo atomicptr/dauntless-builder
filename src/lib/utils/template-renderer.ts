@@ -1,4 +1,4 @@
-import type { ValuesType } from "$lib/data/phalanx-types";
+import type { ValuesType } from "$lib/data/types";
 
 export interface Vars {
     [key: string]: string | number;

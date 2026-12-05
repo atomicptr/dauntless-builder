@@ -43,15 +43,12 @@ import {
     type Weapon,
     type WeaponType,
     type Element,
-} from "$lib/data/phalanx-types.js";
+} from "$lib/data/types";
 import { armourMaxLevel, perkIcon, weaponMaxLevel } from "$lib/data/static-data.js";
 import { finderDefaultData, finderPageDataSerialize } from "$lib/finder/initial";
 import { t } from "$lib/i18n.svelte.js";
 import { translatableString } from "$lib/utils/translatable-string.js";
-import { phalanxWeapons } from "$lib/data/phalanx-weapons";
-import { phalanxArmours } from "$lib/data/phalanx-armours.js";
-import { phalanxPerks } from "$lib/data/phalanx-perks.js";
-import { phalanxLanternCores } from "$lib/data/phalanx-lantern-cores.js";
+import { weaponsById, armoursById, perksById, lanternCoresById } from "$lib/data";
 
 const { data } = $props();
 
@@ -167,51 +164,51 @@ const elementClass = (item: FilterItem): string =>
 
 const isCopyButtonVisible = () => {
     const perks = mergePerksArray([
-        phalanxArmours[data.build.head.id]
-            ? (armourStatsForLevel(phalanxArmours[data.build.head.id], data.build.head.level) ?? {})
+        armoursById[data.build.head.id]
+            ? (armourStatsForLevel(armoursById[data.build.head.id], data.build.head.level) ?? {})
             : {},
         getCellPerks(data.build.head.cells),
-        phalanxArmours[data.build.torso.id]
-            ? (armourStatsForLevel(phalanxArmours[data.build.torso.id], data.build.torso.level) ?? {})
+        armoursById[data.build.torso.id]
+            ? (armourStatsForLevel(armoursById[data.build.torso.id], data.build.torso.level) ?? {})
             : {},
         getCellPerks(data.build.torso.cells),
-        phalanxArmours[data.build.arms.id]
-            ? (armourStatsForLevel(phalanxArmours[data.build.arms.id], data.build.arms.level) ?? {})
+        armoursById[data.build.arms.id]
+            ? (armourStatsForLevel(armoursById[data.build.arms.id], data.build.arms.level) ?? {})
             : {},
         getCellPerks(data.build.arms.cells),
-        phalanxArmours[data.build.legs.id]
-            ? (armourStatsForLevel(phalanxArmours[data.build.legs.id], data.build.legs.level) ?? {})
+        armoursById[data.build.legs.id]
+            ? (armourStatsForLevel(armoursById[data.build.legs.id], data.build.legs.level) ?? {})
             : {},
         getCellPerks(data.build.legs.cells),
     ]);
 
-    return Object.entries(perks).filter(([perkId, amount]) => phalanxPerks[perkId].threshold <= amount).length > 0;
+    return Object.entries(perks).filter(([perkId, amount]) => perksById[perkId].threshold <= amount).length > 0;
 };
 
 const gotoFinderPageUsingCurrentPerks = () => {
     const finderData = finderDefaultData();
 
     const perks = mergePerksArray([
-        phalanxArmours[data.build.head.id]
-            ? (armourStatsForLevel(phalanxArmours[data.build.head.id], data.build.head.level) ?? {})
+        armoursById[data.build.head.id]
+            ? (armourStatsForLevel(armoursById[data.build.head.id], data.build.head.level) ?? {})
             : {},
         getCellPerks(data.build.head.cells),
-        phalanxArmours[data.build.torso.id]
-            ? (armourStatsForLevel(phalanxArmours[data.build.torso.id], data.build.torso.level) ?? {})
+        armoursById[data.build.torso.id]
+            ? (armourStatsForLevel(armoursById[data.build.torso.id], data.build.torso.level) ?? {})
             : {},
         getCellPerks(data.build.torso.cells),
-        phalanxArmours[data.build.arms.id]
-            ? (armourStatsForLevel(phalanxArmours[data.build.arms.id], data.build.arms.level) ?? {})
+        armoursById[data.build.arms.id]
+            ? (armourStatsForLevel(armoursById[data.build.arms.id], data.build.arms.level) ?? {})
             : {},
         getCellPerks(data.build.arms.cells),
-        phalanxArmours[data.build.legs.id]
-            ? (armourStatsForLevel(phalanxArmours[data.build.legs.id], data.build.legs.level) ?? {})
+        armoursById[data.build.legs.id]
+            ? (armourStatsForLevel(armoursById[data.build.legs.id], data.build.legs.level) ?? {})
             : {},
         getCellPerks(data.build.legs.cells),
     ]);
 
     finderData.perks = Object.entries(perks)
-        .filter(([perkId, amount]) => phalanxPerks[perkId].threshold <= amount)
+        .filter(([perkId, amount]) => perksById[perkId].threshold <= amount)
         .map(([perkId, _]) => Number(perkId));
 
     goto(`/b/finder/${finderPageDataSerialize(finderData)}`);
@@ -285,7 +282,7 @@ const gotoFinderPageUsingCurrentPerks = () => {
 
 {#if dialog.open === "weapon"}
     <PickerModal
-        items={Object.values(phalanxWeapons)}
+        items={Object.values(weaponsById)}
         filters={[
             dialog.filters.weaponType ? filterWeaponType(dialog.filters.weaponType as WeaponType) : null,
             dialog.filters.element ? filterElementType(dialog.filters.element as Element) : null
@@ -322,7 +319,7 @@ const gotoFinderPageUsingCurrentPerks = () => {
     />
 {:else if dialog.open === "armour"}
     <PickerModal
-        items={Object.values(phalanxArmours)}
+        items={Object.values(armoursById)}
         filters={[
             filterArmourType(dialog.filters.type as ArmourType),
             dialog.filters.perkType ? filterArmourByPerk(dialog.filters.perkType as number) : null,
@@ -355,7 +352,7 @@ const gotoFinderPageUsingCurrentPerks = () => {
     </PickerModal>
 {:else if dialog.open === "lantern_core"}
     <PickerModal
-        items={Object.values(phalanxLanternCores)}
+        items={Object.values(lanternCoresById)}
         onSelected={onItemSelected}
         onClose={onDialogClosed}
     >
@@ -375,7 +372,7 @@ const gotoFinderPageUsingCurrentPerks = () => {
     </PickerModal>
 {:else if dialog.open === "cells"}
     <PickerModal
-        items={Object.values(phalanxPerks)}
+        items={Object.values(perksById)}
         filters={[
             dialog.filters.perkType ? filterPerkByPerkType(dialog.filters.perkType as PerkType) : null
         ]}

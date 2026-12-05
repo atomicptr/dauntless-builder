@@ -1,6 +1,6 @@
 <script lang="ts">
-import { phalanxPerks } from "$lib/data/phalanx-perks";
-import type { Perk } from "$lib/data/phalanx-types";
+import { perksById } from "$lib/data";
+import type { Perk } from "$lib/data/types";
 import { perkIcon } from "$lib/data/static-data";
 import { t } from "$lib/i18n.svelte";
 import { searchInTranslatableStrings } from "$lib/utils/search";
@@ -20,7 +20,7 @@ interface Props {
 let search = $state("");
 
 const { perks, disabledPerks, onSelect, onClear }: Props = $props();
-const perkGroups = Object.groupBy(Object.values(phalanxPerks) as Perk[], (perk) => perk.type);
+const perkGroups = Object.groupBy(Object.values(perksById) as Perk[], (perk) => perk.type);
 
 const getPerksByCategoryName = (category: string) => perkGroups[category as keyof typeof perkGroups] as Perk[];
 

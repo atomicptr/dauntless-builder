@@ -1,7 +1,6 @@
 <script lang="ts">
-import { phalanxArmours } from "$lib/data/phalanx-armours";
-import { phalanxPerks } from "$lib/data/phalanx-perks";
-import { type Armour, type Perk } from "$lib/data/phalanx-types";
+import { armoursById, perksById } from "$lib/data";
+import { type Armour, type Perk } from "$lib/data/types";
 import { t } from "$lib/i18n.svelte";
 import { translatableString } from "$lib/utils/translatable-string";
 import type { FilterData } from "../PickerModal.svelte";
@@ -13,9 +12,9 @@ interface Props {
 
 const { filterData, updateFilter }: Props = $props();
 
-const perks = Object.values<Perk>(phalanxPerks)
+const perks = Object.values<Perk>(perksById)
     .filter((perk) =>
-        Object.values<Armour>(phalanxArmours)
+        Object.values<Armour>(armoursById)
             .filter((armour) => armour.type === filterData.type)
             .some((armour) => armour.stats.some((stats) => perk.id in stats.perks)),
     )

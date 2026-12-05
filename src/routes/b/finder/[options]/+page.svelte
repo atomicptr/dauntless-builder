@@ -5,8 +5,8 @@ import ExclamationTriangle from "$lib/components/icons/ExclamationTriangle.svelt
 import MiniBuild from "$lib/components/MiniBuild.svelte";
 import PageTitle from "$lib/components/PageTitle.svelte";
 import PerkSelect from "$lib/components/PerkSelect.svelte";
-import { phalanxPerks } from "$lib/data/phalanx-perks.js";
-import type { Perk } from "$lib/data/phalanx-types";
+import { perksById } from "$lib/data";
+import type { Perk } from "$lib/data/types";
 import { findBuilds, findAvailablePerks, type WhitelistedItems } from "$lib/finder/finder.svelte";
 import { finderPageDataSerialize, type FinderInitialData } from "$lib/finder/initial";
 import { t } from "$lib/i18n.svelte.js";
@@ -27,8 +27,8 @@ const whitelist: WhitelistedItems = $derived({
 
 const metaDescription = $derived(
     selectedPerks
-        .filter((perk) => perk in phalanxPerks)
-        .map((perk) => phalanxPerks[perk] as Perk)
+        .filter((perk) => perk in perksById)
+        .map((perk) => perksById[perk] as Perk)
         .map((perk) => translatableString(perk.name))
         .sort((a, b) => a.localeCompare(b))
         .join(", "),
@@ -46,7 +46,7 @@ const updateFinderState = (perks: number[], whitelist: WhitelistedItems) => {
 const builds = $derived(findBuilds(selectedPerks, whitelist));
 
 const calculateDisabledPerks = () => {
-    const allPerks = Object.values<Perk>(phalanxPerks).map((perk) => perk.id);
+    const allPerks = Object.values<Perk>(perksById).map((perk) => perk.id);
 
     const availablePerks = findAvailablePerks(
         selectedPerks.filter((a) => a),

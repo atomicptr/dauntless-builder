@@ -8,7 +8,7 @@ import type {
     TranslatableString,
     Weapon,
     WeaponType,
-} from "$lib/data/phalanx-types";
+} from "$lib/data/types";
 import { searchInTranslatableStrings } from "$lib/utils/search";
 import { translatableString } from "$lib/utils/translatable-string";
 

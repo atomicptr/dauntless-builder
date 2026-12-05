@@ -1,4 +1,4 @@
-import type { TranslatableString } from "$lib/data/phalanx-types";
+import type { TranslatableString } from "$lib/data/types";
 import { currentLanguage } from "$lib/i18n.svelte";
 
 export const translatableString = (str: TranslatableString | null): string => {

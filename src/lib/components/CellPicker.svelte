@@ -1,6 +1,6 @@
 <script lang="ts">
-import { phalanxPerks } from "$lib/data/phalanx-perks";
-import type { ArmourType } from "$lib/data/phalanx-types";
+import { perksById } from "$lib/data";
+import type { ArmourType } from "$lib/data/types";
 import { perkIcon } from "$lib/data/static-data";
 import { translatableString } from "$lib/utils/translatable-string";
 import LazyImage from "./LazyImage.svelte";
@@ -13,7 +13,7 @@ interface CellPickerProps {
 }
 
 const { type, selected, index, onClick }: CellPickerProps = $props();
-const perk = $derived(selected !== 0 ? phalanxPerks[selected] : null);
+const perk = $derived(selected !== 0 ? perksById[selected] : null);
 const disabled = $derived(onClick === undefined);
 </script>
 

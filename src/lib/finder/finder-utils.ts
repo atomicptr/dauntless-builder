@@ -1,4 +1,4 @@
-import type { Perk, PerkSet } from "$lib/data/phalanx-types";
+import type { Perk, PerkSet } from "$lib/data/types";
 
 export const getCurrentPerkValues = (perkList: number[], allPerks: { [id: string]: Perk }): PerkSet => {
     const currentPerkValues: { [id: number]: number } = [];

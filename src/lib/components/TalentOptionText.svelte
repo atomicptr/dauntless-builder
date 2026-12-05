@@ -1,5 +1,5 @@
 <script lang="ts">
-import type { WeaponTalentOption } from "$lib/data/phalanx-types";
+import type { WeaponTalentOption } from "$lib/data/types";
 import { t } from "$lib/i18n.svelte";
 import ValuesText from "./ValuesText.svelte";
 

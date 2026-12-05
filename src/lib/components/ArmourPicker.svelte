@@ -1,8 +1,8 @@
 <script lang="ts">
 import type { BuildArmourPiece } from "$lib/build/Build";
 import { itemIconSize } from "$lib/constants";
-import { phalanxArmours } from "$lib/data/phalanx-armours";
-import type { ArmourType } from "$lib/data/phalanx-types";
+import { armoursById } from "$lib/data";
+import type { ArmourType } from "$lib/data/types";
 import { t } from "$lib/i18n.svelte";
 import { translatableString } from "$lib/utils/translatable-string";
 import ArmourPerks from "./ArmourPerks.svelte";
@@ -19,7 +19,7 @@ interface ArmourPiecePickerProps {
 }
 
 const { type, selected, onArmourPieceClick, onCellClick }: ArmourPiecePickerProps = $props();
-const armour = $derived(selected.id !== 0 ? phalanxArmours[selected.id] : null);
+const armour = $derived(selected.id !== 0 ? armoursById[selected.id] : null);
 const icon = $derived(armour?.icon ?? `/icons/${type}.png`);
 const disabled = $derived(onArmourPieceClick === undefined);
 </script>

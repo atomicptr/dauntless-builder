@@ -6,7 +6,7 @@ import {
     type FinderData,
     type Perk,
     type PerkSet,
-} from "$lib/data/phalanx-types";
+} from "$lib/data/types";
 import { armourMaxLevel } from "$lib/data/static-data";
 import { getCurrentPerkValues, increaseCurrentPerkValues, reduceCurrentPerkValues } from "./finder-utils";
 

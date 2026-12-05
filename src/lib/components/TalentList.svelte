@@ -1,6 +1,6 @@
 <script lang="ts">
 import type { BuildWeapon } from "$lib/build/Build";
-import { phalanxWeapons } from "$lib/data/phalanx-weapons";
+import { weaponsById } from "$lib/data";
 import { t } from "$lib/i18n.svelte";
 import { configViewWeaponTalents } from "$lib/state.svelte";
 import { translatableString } from "$lib/utils/translatable-string";
@@ -13,7 +13,7 @@ interface Props {
 }
 
 const { selected }: Props = $props();
-const weaponData = $derived(selected.id !== 0 ? phalanxWeapons[selected.id] : null);
+const weaponData = $derived(selected.id !== 0 ? weaponsById[selected.id] : null);
 const available = $derived(selected.talents.some((options) => options.some((v) => v)));
 
 const toggleOpen = () => {

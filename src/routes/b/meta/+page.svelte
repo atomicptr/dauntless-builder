@@ -4,14 +4,11 @@ import { deserialize, empty } from "$lib/build/Build";
 import MiniBuild from "$lib/components/MiniBuild.svelte";
 import WeaponTypeFilter from "$lib/components/filters/WeaponTypeFilter.svelte";
 import type { FilterData } from "$lib/components/PickerModal.svelte";
-import type { Build } from "$lib/data/phalanx-types";
 import LanternCoreFilter from "$lib/components/filters/LanternCoreFilter.svelte";
 import ExclamationTriangle from "$lib/components/icons/ExclamationTriangle.svelte";
 import { translatableString } from "$lib/utils/translatable-string";
 import { t } from "$lib/i18n.svelte";
-import { phalanxBuilds } from "$lib/data/phalanx-builds";
-import { phalanxWeapons } from "$lib/data/phalanx-weapons";
-import { phalanxLanternCores } from "$lib/data/phalanx-lantern-cores";
+import { metaBuilds, weaponsById, lanternCoresById } from "$lib/data";
 
 let filterData = $state<FilterData>({
     weaponType: null,
@@ -19,15 +16,15 @@ let filterData = $state<FilterData>({
 });
 
 const builds = $derived(
-    ((phalanxBuilds.meta ?? []) as Build[])
+    metaBuilds
         .filter((build) => {
             if (!filterData.weaponType) {
                 return true;
             }
 
             const b = deserialize(build.buildId).unwrapOr(empty());
-            const w1 = b.weapon1.id in phalanxWeapons ? phalanxWeapons[b.weapon1.id] : null;
-            const w2 = b.weapon2.id in phalanxWeapons ? phalanxWeapons[b.weapon2.id] : null;
+            const w1 = b.weapon1.id in weaponsById ? weaponsById[b.weapon1.id] : null;
+            const w2 = b.weapon2.id in weaponsById ? weaponsById[b.weapon2.id] : null;
 
             // if no weapon is set just assume this build is for every weapon
             if (!w1 && !w2) {
@@ -44,7 +41,7 @@ const builds = $derived(
             const b = deserialize(build.buildId).unwrapOr(empty());
 
             // if no lantern core is set just assume this build is for every lantern core
-            if (!(b.lanternCore.id in phalanxLanternCores)) {
+            if (!(b.lanternCore.id in lanternCoresById)) {
                 return true;
             }
 

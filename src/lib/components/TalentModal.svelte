@@ -1,6 +1,6 @@
 <script lang="ts">
 import type { BuildWeapon } from "$lib/build/Build";
-import { phalanxWeapons } from "$lib/data/phalanx-weapons";
+import { weaponsById } from "$lib/data";
 import { translatableString } from "$lib/utils/translatable-string";
 import LazyImage from "./LazyImage.svelte";
 import Shape from "./Shape.svelte";
@@ -13,7 +13,7 @@ interface TalentModalProps {
 }
 
 const { weapon, onSelected, onClose }: TalentModalProps = $props();
-const weaponData = $derived(phalanxWeapons[weapon.id] ?? null);
+const weaponData = $derived(weaponsById[weapon.id] ?? null);
 const cellColor = (rowIndex: number, value: boolean): string =>
     value ? (rowIndex % 2 === 0 ? " btn-primary" : " btn-secondary") : "";
 const cellTextColor = (rowIndex: number, value: boolean): string =>

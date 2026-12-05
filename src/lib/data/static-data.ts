@@ -1,5 +1,5 @@
 import { match } from "ts-pattern";
-import type { Element, Perk } from "./phalanx-types";
+import type { Element, Perk } from "./types";
 
 export const weaponMaxLevel = 60;
 export const armourMaxLevel = 20;

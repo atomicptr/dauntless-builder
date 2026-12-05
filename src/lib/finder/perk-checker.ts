@@ -5,7 +5,7 @@ import {
     type FinderData,
     type Perk,
     type PerkSet,
-} from "$lib/data/phalanx-types";
+} from "$lib/data/types";
 import { getCurrentPerkValues, increaseCurrentPerkValues, reduceCurrentPerkValues } from "./finder-utils";
 
 const maxEmptyCellSlots = 6;

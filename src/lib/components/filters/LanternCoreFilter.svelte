@@ -1,6 +1,6 @@
 <script lang="ts">
-import { phalanxLanternCores } from "$lib/data/phalanx-lantern-cores";
-import { type LanternCore } from "$lib/data/phalanx-types";
+import { lanternCoresById } from "$lib/data";
+import { type LanternCore } from "$lib/data/types";
 import { translatableString } from "$lib/utils/translatable-string";
 import LazyImage from "../LazyImage.svelte";
 import type { FilterData } from "../PickerModal.svelte";
@@ -11,7 +11,7 @@ interface Props {
 }
 
 const { filterData, updateFilter }: Props = $props();
-const lanternCores = Object.values<LanternCore>(phalanxLanternCores).sort((a, b) =>
+const lanternCores = Object.values<LanternCore>(lanternCoresById).sort((a, b) =>
     translatableString(a.name).localeCompare(translatableString(b.name)),
 );
 </script>

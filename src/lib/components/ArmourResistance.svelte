@@ -1,5 +1,5 @@
 <script lang="ts">
-import type { Element } from "$lib/data/phalanx-types";
+import type { Element } from "$lib/data/types";
 import { elementResistanceLevel, oppositeElement, resistanceLevel } from "$lib/data/static-data";
 
 interface Props {

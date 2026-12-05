@@ -5,12 +5,11 @@ import type {
     FinderBasicArmour2LevelPerkMap,
     FinderBasicArmour3LevelPerkMap,
     FinderData,
-} from "$lib/data/phalanx-types";
+} from "$lib/data/types";
 import { findAvailablePerksImplementation } from "./perk-checker";
 import { findBuildsImplementation } from "./build-finder";
 import { match } from "ts-pattern";
-import { phalanxFinderData } from "$lib/data/phalanx-finder-data";
-import { phalanxPerks } from "$lib/data/phalanx-perks";
+import { armourFinderData, perksById } from "$lib/data";
 
 export interface WhitelistedItems {
     heads: number[];
@@ -87,9 +86,9 @@ const filterWhitelistedItems = (finderData: FinderData, whitelist?: WhitelistedI
 };
 
 export const findBuilds = (selectedPerks: number[], whitelist?: WhitelistedItems): Build[] => {
-    const allPerks = phalanxPerks;
+    const allPerks = perksById;
 
-    return findBuildsImplementation(selectedPerks, 50, filterWhitelistedItems(phalanxFinderData, whitelist), allPerks);
+    return findBuildsImplementation(selectedPerks, 50, filterWhitelistedItems(armourFinderData, whitelist), allPerks);
 };
 
 export const findAvailablePerks = (
@@ -97,12 +96,12 @@ export const findAvailablePerks = (
     requestedPerks: number[],
     whitelist?: WhitelistedItems,
 ): number[] => {
-    const allPerks = phalanxPerks;
+    const allPerks = perksById;
 
     return findAvailablePerksImplementation(
         selectedPerks,
         requestedPerks,
-        filterWhitelistedItems(phalanxFinderData, whitelist),
+        filterWhitelistedItems(armourFinderData, whitelist),
         allPerks,
     );
 };

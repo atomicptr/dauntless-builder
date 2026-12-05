@@ -1,39 +1,3 @@
-export interface HasMetaData {
-    __meta?: {
-        commit: string;
-        buildTime: number;
-    };
-}
-
-export type WeaponsData = HasMetaData & {
-    items: { [id: string]: Weapon };
-};
-
-export type ArmoursData = HasMetaData & {
-    items: { [id: string]: Armour };
-};
-
-export type PerksData = HasMetaData & {
-    items: { [id: string]: Perk };
-};
-
-export type LanternCoresData = HasMetaData & {
-    items: { [id: string]: LanternCore };
-};
-
-export type PatchData = HasMetaData & {
-    item: Patch;
-};
-
-export interface Patch {
-    name: string;
-    version: {
-        major: number;
-        minor: number;
-        patch: number;
-    };
-}
-
 export interface TranslatableString {
     [langIdent: string]: string;
 }
@@ -163,10 +127,6 @@ export interface LanternCoreAbility {
     values: ValuesType[];
 }
 
-export interface BuildsData extends HasMetaData {
-    meta: Build[];
-}
-
 export interface Build {
     id: number;
     name: TranslatableString | null;
@@ -175,7 +135,7 @@ export interface Build {
     youtube: string | null;
 }
 
-export interface FinderData extends HasMetaData {
+export interface FinderData {
     head: FinderBasicArmour3LevelPerkMap;
     torso: FinderBasicArmour2LevelPerkMap;
     arms: FinderBasicArmour3LevelPerkMap;
@@ -206,7 +166,7 @@ export const languageValues: Language[] = ["en", "de", "es", "fr", "it", "ja", "
 
 interface HasI18nStats {
     __stats: {
-        [lang in Language]: {
+        [lang in Language]?: {
             total: number;
             translated: number;
             approved: number;
@@ -219,5 +179,4 @@ export type I18nData = {
     [lang in Language]: {
         [key: string]: string;
     };
-} & HasMetaData &
-    HasI18nStats;
+} & HasI18nStats;

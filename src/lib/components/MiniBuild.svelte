@@ -1,10 +1,7 @@
 <script lang="ts">
 import { empty, serialize, type Build } from "$lib/build/Build";
 import { armourStatsForLevel, getCellPerks, mergePerksArray, sortPerkSetByName } from "$lib/data/levels";
-import { phalanxArmours } from "$lib/data/phalanx-armours";
-import { phalanxLanternCores } from "$lib/data/phalanx-lantern-cores";
-import { phalanxPerks } from "$lib/data/phalanx-perks";
-import { phalanxWeapons } from "$lib/data/phalanx-weapons";
+import { armoursById, lanternCoresById, perksById, weaponsById } from "$lib/data";
 import { translatableString } from "$lib/utils/translatable-string";
 import LazyImage from "./LazyImage.svelte";
 
@@ -21,23 +18,17 @@ const buildId = $derived(serialize(build));
 // same as in PerkList
 const perkSet = $derived(
     sortPerkSetByName(
-        phalanxPerks,
+        perksById,
         mergePerksArray([
-            phalanxArmours[build.head.id]
-                ? (armourStatsForLevel(phalanxArmours[build.head.id], build.head.level) ?? {})
-                : {},
+            armoursById[build.head.id] ? (armourStatsForLevel(armoursById[build.head.id], build.head.level) ?? {}) : {},
             getCellPerks(build.head.cells),
-            phalanxArmours[build.torso.id]
-                ? (armourStatsForLevel(phalanxArmours[build.torso.id], build.torso.level) ?? {})
+            armoursById[build.torso.id]
+                ? (armourStatsForLevel(armoursById[build.torso.id], build.torso.level) ?? {})
                 : {},
             getCellPerks(build.torso.cells),
-            phalanxArmours[build.arms.id]
-                ? (armourStatsForLevel(phalanxArmours[build.arms.id], build.arms.level) ?? {})
-                : {},
+            armoursById[build.arms.id] ? (armourStatsForLevel(armoursById[build.arms.id], build.arms.level) ?? {}) : {},
             getCellPerks(build.arms.cells),
-            phalanxArmours[build.legs.id]
-                ? (armourStatsForLevel(phalanxArmours[build.legs.id], build.legs.level) ?? {})
-                : {},
+            armoursById[build.legs.id] ? (armourStatsForLevel(armoursById[build.legs.id], build.legs.level) ?? {}) : {},
             getCellPerks(build.legs.cells),
         ]),
     ),
@@ -51,44 +42,44 @@ const imgClasses = "w-12 h-12";
         {#if title}
             {title}
         {:else if build.weapon1.id !== 0 || build.weapon2.id !== 0}
-            {translatableString(phalanxWeapons[build.weapon1.id].name)}
+            {translatableString(weaponsById[build.weapon1.id].name)}
             {#if build.weapon1.id !== 0 && build.weapon2.id !== 0}
                 &nbsp;/&nbsp;
             {/if}
-            {translatableString(phalanxWeapons[build.weapon2.id].name)}
+            {translatableString(weaponsById[build.weapon2.id].name)}
         {/if}
     </div>
     <div class="flex flex-row flex-wrap gap-2 justify-center sm:justify-start max-w-64 sm:max-w-full mb-2">
         {#if build.weapon1.id !== 0}
-            <LazyImage class={imgClasses} src={phalanxWeapons[build.weapon1.id]?.icon ?? `/icons/${phalanxWeapons[build.weapon1.id].type}.png`} alt={translatableString(phalanxWeapons[build.weapon1.id].name)} />
+            <LazyImage class={imgClasses} src={weaponsById[build.weapon1.id]?.icon ?? `/icons/${weaponsById[build.weapon1.id].type}.png`} alt={translatableString(weaponsById[build.weapon1.id].name)} />
         {/if}
         {#if build.weapon2.id !== 0}
-            <LazyImage class={imgClasses} src={phalanxWeapons[build.weapon2.id]?.icon ?? `/icons/${phalanxWeapons[build.weapon2.id].type}.png`} alt={translatableString(phalanxWeapons[build.weapon2.id].name)} />
+            <LazyImage class={imgClasses} src={weaponsById[build.weapon2.id]?.icon ?? `/icons/${weaponsById[build.weapon2.id].type}.png`} alt={translatableString(weaponsById[build.weapon2.id].name)} />
         {/if}
         {#if build.head.id !== 0}
-            <LazyImage class={imgClasses} src={phalanxArmours[build.head.id]?.icon ?? `/icons/${phalanxArmours[build.head.id].type}.png`} alt={translatableString(phalanxArmours[build.head.id].name)} />
+            <LazyImage class={imgClasses} src={armoursById[build.head.id]?.icon ?? `/icons/${armoursById[build.head.id].type}.png`} alt={translatableString(armoursById[build.head.id].name)} />
         {/if}
         {#if build.torso.id !== 0}
-            <LazyImage class={imgClasses} src={phalanxArmours[build.torso.id]?.icon ?? `/icons/${phalanxArmours[build.torso.id].type}.png`} alt={translatableString(phalanxArmours[build.torso.id].name)} />
+            <LazyImage class={imgClasses} src={armoursById[build.torso.id]?.icon ?? `/icons/${armoursById[build.torso.id].type}.png`} alt={translatableString(armoursById[build.torso.id].name)} />
         {/if}
         {#if build.arms.id !== 0}
-            <LazyImage class={imgClasses} src={phalanxArmours[build.arms.id]?.icon ?? `/icons/${phalanxArmours[build.arms.id].type}.png`} alt={translatableString(phalanxArmours[build.arms.id].name)} />
+            <LazyImage class={imgClasses} src={armoursById[build.arms.id]?.icon ?? `/icons/${armoursById[build.arms.id].type}.png`} alt={translatableString(armoursById[build.arms.id].name)} />
         {/if}
         {#if build.legs.id !== 0}
-            <LazyImage class={imgClasses} src={phalanxArmours[build.legs.id]?.icon ?? `/icons/${phalanxArmours[build.legs.id].type}.png`} alt={translatableString(phalanxArmours[build.legs.id].name)} />
+            <LazyImage class={imgClasses} src={armoursById[build.legs.id]?.icon ?? `/icons/${armoursById[build.legs.id].type}.png`} alt={translatableString(armoursById[build.legs.id].name)} />
         {/if}
         {#if build.lanternCore.id !== 0}
-            <LazyImage class={imgClasses} src={phalanxLanternCores[build.lanternCore.id].icon ?? `/icons/lantern.png`} alt={translatableString(phalanxLanternCores[build.lanternCore.id].name)} />
+            <LazyImage class={imgClasses} src={lanternCoresById[build.lanternCore.id].icon ?? `/icons/lantern.png`} alt={translatableString(lanternCoresById[build.lanternCore.id].name)} />
         {/if}
     </div>
     <div class="flex flex-row flex-wrap gap-2 justify-center">
         {#each Object.entries(perkSet) as [perkId, amount]}
             <div 
                 class="badge" 
-                class:badge-primary={amount >= phalanxPerks[perkId].threshold}
+                class:badge-primary={amount >= perksById[perkId].threshold}
             >
-                {translatableString(phalanxPerks[perkId].name)}
-                {amount}/{phalanxPerks[perkId].threshold}
+                {translatableString(perksById[perkId].name)}
+                {amount}/{perksById[perkId].threshold}
             </div>
         {/each}
     </div>

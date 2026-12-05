@@ -9,20 +9,12 @@ import { afterNavigate } from "$app/navigation";
 import { onMount } from "svelte";
 import { browser } from "$app/environment";
 import ExclamationTriangle from "$lib/components/icons/ExclamationTriangle.svelte";
-import { t } from "$lib/i18n.svelte";
+import { i18nData, t } from "$lib/i18n.svelte";
 import { crowdinLink } from "$lib/constants";
-import { phalanxI18nData } from "$lib/data/phalanx-i18n";
-import { phalanxPatch } from "$lib/data/phalanx-patch";
 
 const { children } = $props();
 
-const hasSufficientLanguageProgress = $derived(
-    "__stats" in phalanxI18nData
-        ? $language in phalanxI18nData.__stats
-            ? phalanxI18nData.__stats[$language].progress >= 95
-            : false
-        : false,
-);
+const hasSufficientLanguageProgress = $derived((i18nData.__stats[$language]?.progress ?? 0) >= 95);
 
 afterNavigate(() => {
     if (!$drawerOpen) {
@@ -92,7 +84,7 @@ theme.subscribe((theme) => {
 
             <button class="drawer-overlay" onclick={() => drawerOpen.set(false)} aria-label="close drawer"></button>
 
-            <DrawerMenu patch={phalanxPatch} />
+            <DrawerMenu />
         </div>
     </div>
 </main>

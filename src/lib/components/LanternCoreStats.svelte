@@ -1,6 +1,6 @@
 <script lang="ts">
 import type { BuildLanternCore } from "$lib/build/Build";
-import { phalanxLanternCores } from "$lib/data/phalanx-lantern-cores";
+import { lanternCoresById } from "$lib/data";
 import { t } from "$lib/i18n.svelte";
 import { translatableString } from "$lib/utils/translatable-string";
 import LazyImage from "./LazyImage.svelte";
@@ -11,7 +11,7 @@ interface Props {
 }
 
 const { selected }: Props = $props();
-const lanternCore = $derived(selected.id !== 0 ? phalanxLanternCores[selected.id] : null);
+const lanternCore = $derived(selected.id !== 0 ? lanternCoresById[selected.id] : null);
 </script>
 
 {#if lanternCore?.passive}

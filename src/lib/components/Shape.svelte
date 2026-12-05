@@ -28,11 +28,11 @@ const getShapeStyle = () => {
     }
 };
 
-const shapeClasses = {
+const shapeClasses = $derived({
     container: "relative w-full h-full p-4 " + (extraClasses?.container ?? ""),
     shape: "absolute inset-0 bg-base-100 " + (extraClasses?.shape ?? ""),
     content: "relative z-10 flex items-center justify-center w-full h-full " + (extraClasses?.content ?? ""),
-};
+});
 </script>
 
 <div class={shapeClasses.container}>

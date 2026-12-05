@@ -1,9 +1,8 @@
 <script lang="ts">
 import type { BuildArmourPiece } from "$lib/build/Build";
 import { armourStatsForLevel, getCellPerks, mergePerks, sortPerkSetByName } from "$lib/data/levels";
-import { phalanxArmours } from "$lib/data/phalanx-armours";
-import { phalanxPerks } from "$lib/data/phalanx-perks";
-import { type Perk } from "$lib/data/phalanx-types";
+import { armoursById, perksById } from "$lib/data";
+import { type Perk } from "$lib/data/types";
 import { perkIcon } from "$lib/data/static-data";
 import { translatableString } from "$lib/utils/translatable-string";
 import LazyImage from "./LazyImage.svelte";
@@ -15,9 +14,9 @@ interface Props {
 }
 
 const { selected }: Props = $props();
-const armour = $derived(selected.id !== 0 ? phalanxArmours[selected.id] : null);
+const armour = $derived(selected.id !== 0 ? armoursById[selected.id] : null);
 const perks = $derived(armourStatsForLevel(armour, selected.level) ?? {});
-const perkSet = $derived(sortPerkSetByName(phalanxPerks, mergePerks(perks, getCellPerks(selected.cells))));
+const perkSet = $derived(sortPerkSetByName(perksById, mergePerks(perks, getCellPerks(selected.cells))));
 </script>
 
 {#if Object.keys(perkSet).length > 0}
