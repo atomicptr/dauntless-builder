@@ -136,11 +136,17 @@ export const oppositeElement = (element: Element): Element =>
         .with("radiant", () => "umbral" as Element)
         .run();
 
-export const perkIcon = (perk: Perk | string): string =>
-    match(typeof perk === "string" ? perk : perk.type)
+export const perkIcon = (perk: Perk | string, base = ""): string => {
+    const type = typeof perk === "string" ? perk : perk.type;
+    if (base) {
+        return `/icons${base}/perks/${type}.png`;
+    }
+
+    return match(type)
         .with("alacrity", () => "/icons/mobility.svg")
         .with("brutality", () => "/icons/power.svg")
         .with("finesse", () => "/icons/technique.svg")
         .with("fortitude", () => "/icons/defense.svg")
         .with("insight", () => "/icons/utility.svg")
         .run();
+};

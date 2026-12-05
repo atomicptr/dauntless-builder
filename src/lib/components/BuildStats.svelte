@@ -104,8 +104,8 @@ const elementalResistancesList = $derived(
 
 {#if hasArmour && elementalResistancesList.length > 0}
     <div class="flex flex-col gap-2 card bg-base-200/50 shadow">
-        <div class="card-body">
-            <div class="card-title">{$t("term-elemental-res")}</div>
+        <div class="card-body p-5 gap-2">
+            <div class="card-title text-lg">{$t("term-elemental-res")}</div>
         
             {#each elementalResistancesList as [element, value]}
                 <div class={`flex flex-row gap-2 justify-between element-text-${element}`}>

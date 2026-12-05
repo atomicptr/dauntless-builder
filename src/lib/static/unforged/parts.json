@@ -1,0 +1,1127 @@
+{
+    "aether_strikers": {
+        "1": {
+            "id": 1,
+            "name": {
+                "en": "Adamant Bolt",
+                "de": "Eisenblitz",
+                "es": "Rayo adamante",
+                "fr": "Explosion implacable",
+                "ja": "アダマントボルト",
+                "pt": "Raio Adamantino",
+                "ru": "Неумолимый поток",
+                "zh": "煌吼崩星炮",
+                "zx": "煌吼崩星炮"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/aetherstrikers/specials/AdamantBolt.png",
+            "slot": "special",
+            "effect": {
+                "en": "Unleash energy in a focused blast, dealing 900 damage to the first enemy hit. Deals up to +100% damage when Tempest Form and Karma Breaker's effects are active."
+            },
+            "values": [],
+            "element": null
+        },
+        "2": {
+            "id": 2,
+            "name": {
+                "en": "Cyclonic Strikeplate"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/aetherstrikers/mods/CyclonicStrikeplate.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Tempest Form duration increased by 10 seconds. When Tempest Form has less than 10 seconds remaining, deal +15% damage."
+            },
+            "values": [],
+            "element": null
+        },
+        "3": {
+            "id": 3,
+            "name": {
+                "en": "Titan's Crash"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/aetherstrikers/specials/TitansCrash.png",
+            "slot": "special",
+            "effect": {
+                "en": "Unleash energy forward in a pressure wave, dealing 500 damage to the closest target and 166 damage to nearby target. Deals up to +100% damage when Tempest Form and Karma Breaker's effects are active."
+            },
+            "values": [],
+            "element": null
+        },
+        "4": {
+            "id": 4,
+            "name": {
+                "en": "Echo Bracedriver"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/aetherstrikers/mods/EchoBracedriver.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Critical strikes increase the damage dealt by Karma Breaker's damage over time by 5% until the debuff ends or is refreshed."
+            },
+            "values": [],
+            "element": null
+        },
+        "5": {
+            "id": 5,
+            "name": {
+                "en": "Inertial Fistguard"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/aetherstrikers/mods/InertialFistguard.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Surge deals +25% damage. After surging, gain +5% movespeed for 8 seconds. Stacks up to 3 times."
+            },
+            "values": [],
+            "element": null
+        }
+    },
+    "axe": {
+        "1": {
+            "id": 1,
+            "name": {
+                "en": "Lightweight Haft"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/axe/mods/LightweightHaft.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Movespeed while charging Horizontal Attacks is now increased instead of decreased and costs no stamina to maintain."
+            },
+            "values": [],
+            "element": null
+        },
+        "2": {
+            "id": 2,
+            "name": {
+                "en": "Overcharged Cylinder"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/axe/mods/OverchargedCylinder.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Determination can now stack up to 4 times."
+            },
+            "values": [],
+            "element": null
+        },
+        "3": {
+            "id": 3,
+            "name": {
+                "en": "Volatile Axecore"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/axe/mods/VolatileAxecore.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Charging attack deals aoe damage to nearby enemies at each charge level."
+            },
+            "values": [],
+            "element": null
+        },
+        "4": {
+            "id": 4,
+            "name": {
+                "en": "Flight of Ruin"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/axe/specials/FlightOfRuin.png",
+            "slot": "special",
+            "effect": {
+                "en": "Throw the axe forward, damaging enemies while thrown. Reactivate to call the axe and perform a powerful overhand swing that can generate determination."
+            },
+            "values": [],
+            "element": null
+        },
+        "5": {
+            "id": 5,
+            "name": {
+                "en": "Grim Onslaught",
+                "de": "Finsterer Ansturm",
+                "es": "Embate siniestro",
+                "fr": "Assaut Sinistre",
+                "ja": "アックスオンスロート",
+                "pt": "Investida Sombria",
+                "ru": "Беспощадный натиск",
+                "zh": "风暴投掷",
+                "zx": "風暴投擲"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/axe/specials/GrimOnslaught.png",
+            "slot": "special",
+            "effect": {
+                "en": "Throw the axe forward, damaging enemies in its path before landing a distance away. Hitting a Behemoth can generate Resolve and will bounce the axe back towards the user."
+            },
+            "values": [],
+            "element": null
+        },
+        "6": {
+            "id": 6,
+            "name": {
+                "en": "Railsplitter's Canteen"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/axe/mods/RailsplittersCanteen.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Tonics consumed while your axe is thrown have +50% effectiveness."
+            },
+            "values": [],
+            "element": null
+        },
+        "7": {
+            "id": 7,
+            "name": {
+                "en": "Relentless Onslaught",
+                "de": "Unerbittlicher Ansturm",
+                "es": "Embate incesante",
+                "fr": "Assaul implacable",
+                "it": "Assalto spietato",
+                "ja": "ランブルオンスロート",
+                "pt": "Investida implacável",
+                "ru": "Безжалостный натиск",
+                "zh": "风暴投掷·龙卷",
+                "zx": "風暴投擲·龍捲"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/axe/specials/RelentlessOnslaught.png",
+            "slot": "special",
+            "effect": {
+                "en": "Hurl the axe forward, damaging enemies in its path. Catch the axe to throw it again up to 2 more times in the next 5 seconds, dealing 500/600/1000 damage (further increased by determination). Does not build meter."
+            },
+            "values": [],
+            "element": null
+        },
+        "8": {
+            "id": 8,
+            "name": {
+                "en": "Furious Axecore"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/axe/mods/FuriousAxecore.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Perfectly charged attacks grants +15 meter on hit, but no longer grant resolve."
+            },
+            "values": [],
+            "element": null
+        }
+    },
+    "chain_blades": {
+        "1": {
+            "id": 1,
+            "name": {
+                "en": "Hurricane Blades"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/chainblades/mods/HurricaneBlades.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Using Blade Spin grants stacking on-next hit damage that is consumed when using other attacks."
+            },
+            "values": [],
+            "element": null
+        },
+        "2": {
+            "id": 2,
+            "name": {
+                "en": "Lightweight Chain"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/chainblades/mods/LightweightChain.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Dashing towards a Behemoth reduces stamina cost of the dash by 50%."
+            },
+            "values": [],
+            "element": null
+        },
+        "3": {
+            "id": 3,
+            "name": {
+                "en": "Serrated Blades"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/chainblades/mods/SerratedBlades.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Bladed attacks have a chance to cause your next swinging blades to be a critical strike."
+            },
+            "values": [],
+            "element": null
+        },
+        "4": {
+            "id": 4,
+            "name": {
+                "en": "Cruel Riftstrike",
+                "de": "Grausamer Kluftschlag",
+                "es": "Ataque cruel de fisura",
+                "fr": "Frappe-faille cruelle",
+                "ja": "クルーエル・リフトストライク",
+                "pt": "Ataque da Fissura Cruel",
+                "ru": "Коварный удар бездны",
+                "zh": "虚空残杀",
+                "zx": "虚空殘殺"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/chainblades/specials/CruelRiftstrike.png",
+            "slot": "special",
+            "effect": {
+                "en": "Use to teleport forward, damaging enemies if present. Can teleport through Behemoths."
+            },
+            "values": [],
+            "element": null
+        },
+        "5": {
+            "id": 5,
+            "name": {
+                "en": "Reaper's Dance",
+                "de": "Tanz des Schnitters",
+                "es": "Danza del segador",
+                "fr": "Danse de la Faucheuse",
+                "it": "Danza del Mietitore",
+                "ja": "リーパーズ・ダンス",
+                "pt": "Dança do Ceifador",
+                "ru": "Танец жнеца",
+                "zh": "死神之舞",
+                "zx": "死神之舞"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/chainblades/specials/ReapersDance.png",
+            "slot": "special",
+            "effect": {
+                "en": "From afar: Pull to targets and grant a stack of Reaper's Dance. While close: Push off targets, then use primary or secondary attacks to perform a followup. Primary followup grants a stack of Reaper's Dance. Secondary followup expends stacks to deal +40% damage per stack."
+            },
+            "values": [],
+            "element": null
+        },
+        "6": {
+            "id": 6,
+            "name": {
+                "en": "Momentum Blades"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/chainblades/mods/MomentumBlades.png",
+            "slot": "mod",
+            "effect": {
+                "en": "After using a special, your next special use within 4 seconds is free."
+            },
+            "values": [],
+            "element": null
+        },
+        "7": {
+            "id": 7,
+            "name": {
+                "en": "Insatiable Dance",
+                "de": "Unstillbarer Tanz",
+                "es": "Danza insaciable",
+                "fr": "Danse insatiable",
+                "ja": "インサティアブルダンス",
+                "pt": "Dança Insaciável",
+                "ru": "Ненасытная пляска",
+                "zh": "贪欲之舞",
+                "zx": "貪慾之舞"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/chainblades/specials/InsatiableDance.png",
+            "slot": "special",
+            "effect": {
+                "en": "From afar: Pull to targets and grant a stack of Insatiable Dance. While close: Push off targets, then use primary or secondary attacks to perform a followup. Primary followup grants a stack of Insatiable Dance. Secondary followup expends stacks and creates a 50 health healing orb per stack."
+            },
+            "values": [],
+            "element": null
+        },
+        "8": {
+            "id": 8,
+            "name": {
+                "en": "Demolition Blades"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/chainblades/mods/DemolitionBlades.png",
+            "slot": "mod",
+            "effect": {
+                "en": "After using a special, deal +100% damage to objects created by Behemoths for 6 seconds."
+            },
+            "values": [],
+            "element": null
+        }
+    },
+    "hammer": {
+        "1": {
+            "id": 1,
+            "name": {
+                "en": "Extended Clip"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/hammer/mods/ExtendedClip.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Ammo increased to 6."
+            },
+            "values": [],
+            "element": null
+        },
+        "2": {
+            "id": 2,
+            "name": {
+                "en": "Impulse Crown"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/hammer/mods/ImpulseCrown.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Aerial Strike grants increased damage dealt for 10 seconds. Bonus is doubled if a Behemoth's head is struck."
+            },
+            "values": [],
+            "element": null
+        },
+        "3": {
+            "id": 3,
+            "name": {
+                "en": "Weighted Crown"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/hammer/mods/WeightedCrown.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Stagger damage is no longer halved when attacking Behemoth legs."
+            },
+            "values": [],
+            "element": null
+        },
+        "4": {
+            "id": 4,
+            "name": {
+                "en": "Concussive Salvo"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/hammer/specials/ConcussiveSalvo.png",
+            "slot": "special",
+            "effect": {
+                "en": "Loads ammo into the hammer before releasing, damage and interrupting behemoths."
+            },
+            "values": [],
+            "element": null
+        },
+        "5": {
+            "id": 5,
+            "name": {
+                "en": "Mighty Landbreaker",
+                "de": "Mächtiger Landbrecher",
+                "es": "Rompetierras poderoso",
+                "fr": "Scinde-terre majestueux",
+                "ja": "マイティ・ランドブレイカー",
+                "pt": "Quebra-terra Poderoso",
+                "ru": "Могучий землелом",
+                "zh": "灵能激素",
+                "zx": "靈能激素"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/hammer/specials/MightyLandbreaker.png",
+            "slot": "special",
+            "effect": {
+                "en": "Loads ammo into the hammer before releasing, creating an aether vent that buffs players."
+            },
+            "values": [],
+            "element": null
+        },
+        "6": {
+            "id": 6,
+            "name": {
+                "en": "Antique Clip"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/hammer/mods/AntiqueClip.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Ammo decreased to 2, but bonus from aethercharged ammo is increased by 300%."
+            },
+            "values": [],
+            "element": null
+        },
+        "7": {
+            "id": 7,
+            "name": {
+                "en": "Ironheart Landbreaker"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/hammer/specials/IronheartLandbreaker.png",
+            "slot": "special",
+            "effect": {
+                "en": "Hold to load ammo into the hammer. Release to create an aether vent that buffs players who step over it, granting them +40% damage reduction and up to 155 healing over 30 seconds when aethercharged."
+            },
+            "values": [],
+            "element": null
+        },
+        "8": {
+            "id": 8,
+            "name": {
+                "en": "Turbine Trigger"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/hammer/mods/TurbineTrigger.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Priming attacks increases attack speed by 10% until the combo ends. Stacks."
+            },
+            "values": [],
+            "element": null
+        }
+    },
+    "ostian_repeaters": {
+        "1": {
+            "id": 1,
+            "name": {
+                "en": "Inferno Barrel"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/barrels/InfernoBarrel.png",
+            "slot": "barrel",
+            "effect": {
+                "en": "Shots and abilities deal blaze damage."
+            },
+            "values": [],
+            "element": "blaze"
+        },
+        "2": {
+            "id": 2,
+            "name": {
+                "en": "Dawnstar Barrel"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/barrels/DawnstarBarrel.png",
+            "slot": "barrel",
+            "effect": {
+                "en": "Shots and abilities deal radiant damage."
+            },
+            "values": [],
+            "element": "radiant"
+        },
+        "3": {
+            "id": 3,
+            "name": {
+                "en": "Blizzard Barrel"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/barrels/BlizzardBarrel.png",
+            "slot": "barrel",
+            "effect": {
+                "en": "Shots and abilities deal frost damage."
+            },
+            "values": [],
+            "element": "frost"
+        },
+        "4": {
+            "id": 4,
+            "name": {
+                "en": "Storm Barrel"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/barrels/StormBarrel.png",
+            "slot": "barrel",
+            "effect": {
+                "en": "Shots and abilities deal shock damage."
+            },
+            "values": [],
+            "element": "shock"
+        },
+        "5": {
+            "id": 5,
+            "name": {
+                "en": "Standard Barrel"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/barrels/StandardBarrel.png",
+            "slot": "barrel",
+            "effect": {
+                "en": "Shots and abilities deal physical damage."
+            },
+            "values": [],
+            "element": null
+        },
+        "6": {
+            "id": 6,
+            "name": {
+                "en": "Twilight Barrel"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/barrels/TwilightBarrel.png",
+            "slot": "barrel",
+            "effect": {
+                "en": "Shots and abilities deal umbral damage."
+            },
+            "values": [],
+            "element": "umbral"
+        },
+        "7": {
+            "id": 7,
+            "name": {
+                "en": "Marksman Chamber"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/chambers/MarksmanChamber.png",
+            "slot": "chamber",
+            "effect": {
+                "en": "Fires a shot in a line, dealing 250 damage to the first Behemoth hit. If a part is struck, that part takes 40% more damage from Shots for 10 seconds.\n\nEmpowered: Damage bonus increased to 80%, and 25% to all allies."
+            },
+            "values": [],
+            "element": null
+        },
+        "8": {
+            "id": 8,
+            "name": {
+                "en": "Salvo Chamber"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/chambers/SalvoChamber.png",
+            "slot": "chamber",
+            "effect": {
+                "en": "Fires an explosive missile in a line, dealing 400 damage in an area upon impact.\n\nEmpowered: Fires 3 missiles in a spread."
+            },
+            "values": [],
+            "element": null
+        },
+        "9": {
+            "id": 9,
+            "name": {
+                "en": "Captain's Grip"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/grips/CaptainsGrip.png",
+            "slot": "grip",
+            "effect": {
+                "en": "Launches a collectible buff a short distance, granting 15% increased attack speed for 15 seconds when collected.\n\nEmpowered: Grants the same buff to all Slayers."
+            },
+            "values": [],
+            "element": null
+        },
+        "10": {
+            "id": 10,
+            "name": {
+                "en": "Saboteur's Grip"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/grips/SaboteursGrip.png",
+            "slot": "grip",
+            "effect": {
+                "en": "Launches an explosive mine that deals 400 damage. Mine charges after a short period, increasing damage to 700.\n\nEmpowered: Deals 900 damage when charged and can interrupt Behemoths."
+            },
+            "values": [],
+            "element": null
+        },
+        "11": {
+            "id": 11,
+            "name": {
+                "en": "Capacitive Magazine"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/mods/CapacitiveMagazine.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Using an ability returns 4 ammo to the magazine."
+            },
+            "values": [],
+            "element": null
+        },
+        "12": {
+            "id": 12,
+            "name": {
+                "en": "Extraction Catalyst"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/mods/ExtractionCatalyst.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Reduce both ability cooldowns by 2 seconds when dodging through Behemoth attacks."
+            },
+            "values": [],
+            "element": null
+        },
+        "13": {
+            "id": 13,
+            "name": {
+                "en": "Lightweight Frame"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/mods/LightweightFrame.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Gain 20% increased movespeed when at 6 or less ammo."
+            },
+            "values": [],
+            "element": null
+        },
+        "14": {
+            "id": 14,
+            "name": {
+                "en": "Lucky Magazine"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/mods/LuckyMagazine.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Grants 2% critical strike chance for each round missing from the magazine."
+            },
+            "values": [],
+            "element": null
+        },
+        "15": {
+            "id": 15,
+            "name": {
+                "en": "Precision Sights"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/mods/PrecisionSights.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Deal 5 increased damage when attacking the same part multiple times. Stacks up to 8 times."
+            },
+            "values": [],
+            "element": null
+        },
+        "16": {
+            "id": 16,
+            "name": {
+                "en": "Brilliant Prism"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/prisms/BrilliantPrism.png",
+            "slot": "prism",
+            "effect": {
+                "en": "Once charged, your next attack will deal 550 bonus radiant damage. Charge rate increases with current health."
+            },
+            "values": [],
+            "element": null
+        },
+        "17": {
+            "id": 17,
+            "name": {
+                "en": "Eclipse Prism"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/prisms/EclipsePrism.png",
+            "slot": "prism",
+            "effect": {
+                "en": "Dealing damage has a chance (based on damage dealt) to generate a shadow orb that increases damage dealt by 2.25% for 5 seconds. If 5 or more orbs are present, the bonus doubles."
+            },
+            "values": [],
+            "element": null
+        },
+        "18": {
+            "id": 18,
+            "name": {
+                "en": "Glacial Prism"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/prisms/GlacialPrism.png",
+            "slot": "prism",
+            "effect": {
+                "en": "Evading drops 6 Ice Mines on a 30 second cooldown."
+            },
+            "values": [],
+            "element": null
+        },
+        "19": {
+            "id": 19,
+            "name": {
+                "en": "Searing Prism"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/prisms/SearingPrism.png",
+            "slot": "prism",
+            "effect": {
+                "en": "The tenth hit in quick succession deals 225 bonus damage and major blaze damage"
+            },
+            "values": [],
+            "element": null
+        },
+        "20": {
+            "id": 20,
+            "name": {
+                "en": "Snowdrift Prism"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/prisms/SnowdriftPrism.png",
+            "slot": "prism",
+            "effect": {
+                "en": "The last 4 shots in your magazine generate a Frost Sprite that cause your next attack to deal 60 bonus damage and minor frost damage. Max 4 Sprites."
+            },
+            "values": [],
+            "element": null
+        },
+        "21": {
+            "id": 21,
+            "name": {
+                "en": "Stoneheart Prism"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/prisms/StoneheartPrism.png",
+            "slot": "prism",
+            "effect": {
+                "en": "Dealing damage has a chance (based on damage dealt) to grant a stacking, refreshing 40 health shield that lasts for 12s."
+            },
+            "values": [],
+            "element": null
+        },
+        "22": {
+            "id": 22,
+            "name": {
+                "en": "Scoped Sights"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/mods/ScopedSights.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Increases damage falloff range by 25%"
+            },
+            "values": [],
+            "element": null
+        },
+        "23": {
+            "id": 23,
+            "name": {
+                "en": "Sylvan Barrel"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/barrels/SylvanBarrel.png",
+            "slot": "barrel",
+            "effect": {
+                "en": "Shots and abilities deal terra damage."
+            },
+            "values": [],
+            "element": "terra"
+        },
+        "24": {
+            "id": 24,
+            "name": {
+                "en": "Full-Bore Chamber"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/chambers/FullBoreChamber.png",
+            "slot": "chamber",
+            "effect": {
+                "en": "Fires a piercing bolt in a line, dealing damage that falls as it travels.\n\nEmpowered: Deals greatly increased damage and pushes the slayer backwards."
+            },
+            "values": [],
+            "element": null
+        },
+        "25": {
+            "id": 25,
+            "name": {
+                "en": "Tactician's Magazine"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/mods/TacticiansMagazine.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Empowered Reloading at exactly 0 ammo decreases the cooldown of both abilities by 4 seconds."
+            },
+            "values": [],
+            "element": null
+        },
+        "26": {
+            "id": 26,
+            "name": {
+                "en": "Demolition Sights"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/mods/DemolitionSights.png",
+            "slot": "mod",
+            "effect": {
+                "en": "While empowered, deal +50% damage to objects created by Behemoths."
+            },
+            "values": [],
+            "element": null
+        },
+        "27": {
+            "id": 27,
+            "name": {
+                "en": "Dynamic Carbine"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/barrels/DynamicCarbine.png",
+            "slot": "barrel",
+            "effect": {
+                "en": "Legendary Ability: Teleport to a Behemoth, dealing Shock damage. Usable once, but resets on Behemoth kill.\n\nShots and abilities deal shock damage."
+            },
+            "values": [],
+            "element": "shock"
+        },
+        "28": {
+            "id": 28,
+            "name": {
+                "en": "Volcanic Barrel"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/barrels/VolcanicBarrel.png",
+            "slot": "barrel",
+            "effect": {
+                "en": "Legendary Ability: Enter a rage, gaining new attacks for 15 seconds. Deals +25% damage when the target is below 50% health. Usable once, but resets on Behemoth kill.\n\nShots and abilities deal blaze damage."
+            },
+            "values": [],
+            "element": "blaze"
+        },
+        "29": {
+            "id": 29,
+            "name": {
+                "en": "Firestorm Prism"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/prisms/FirestormPrism.png",
+            "slot": "prism",
+            "effect": {
+                "en": "After spending 150 stamina, next attack emits a cone of flame that deals +200 blaze damage to each unique target within the cone."
+            },
+            "values": [],
+            "element": null
+        },
+        "30": {
+            "id": 30,
+            "name": {
+                "en": "Eldritch Barrel"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/barrels/EldritchBarrel.png",
+            "slot": "barrel",
+            "effect": {
+                "en": "Legendary Ability: Deal umbral damage to nearby enemies and teleport high into the sky. Then choose a spot to slam down on to, dealing additional umbral damage. Usable once, but resets on Behemoth kill.\n\nShots and abilities deal umbral damage."
+            },
+            "values": [],
+            "element": "umbral"
+        },
+        "31": {
+            "id": 31,
+            "name": {
+                "en": "Animus Barrel"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/barrels/AnimusBarrel.png",
+            "slot": "barrel",
+            "effect": {
+                "en": "Legendary Ability: Revive all Slayers in a large radius, granting them healing over time and immunity to stagger. Usable while downed.\n\nShots and abilities deal terra damage."
+            },
+            "values": [],
+            "element": "terra"
+        },
+        "32": {
+            "id": 32,
+            "name": {
+                "en": "Ferocious Prism"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/prisms/FerociousPrism.png",
+            "slot": "prism",
+            "effect": {
+                "en": "Periodically enter a rage, dealing +5% damage and gaining immunity to stagger. Taking damage causes you to enrage more quickly."
+            },
+            "values": [],
+            "element": null
+        },
+        "33": {
+            "id": 33,
+            "name": {
+                "en": "Frostbite Prism"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/prisms/FrostbitePrism.png",
+            "slot": "prism",
+            "effect": {
+                "en": "Once charged, your next attack places a frost brand that deals 1,000 frost damage after 30 seconds. Slayers can destroy the brand, prematurely detonating it for 50% increased damage. Charges every 90 seconds."
+            },
+            "values": [],
+            "element": null
+        },
+        "34": {
+            "id": 34,
+            "name": {
+                "en": "Primal Prism"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/prisms/PrimalPrism.png",
+            "slot": "prism",
+            "effect": {
+                "en": "Once charged, your next attack unleases whirling blades that deal 25 terra damage. Additional attacks speed up the blades, which explode at the end of the duration and deal damage based on blade speed."
+            },
+            "values": [],
+            "element": null
+        }
+    },
+    "sword": {
+        "4": {
+            "id": 4,
+            "name": {
+                "en": "Ardent Cyclone",
+                "de": "Glühernder Zyklon",
+                "es": "Ciclón ardiente",
+                "fr": "Cyclone ardent",
+                "it": "Vortice tagliente",
+                "ja": "アーデントサイクロン",
+                "pt": "Ciclone Ardente",
+                "ru": "Безумный вихрь",
+                "zh": "烈风回旋",
+                "zx": "烈風迴旋",
+                "tr": "Alevli Kasırga"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/sword/specials/ArdentCyclone.png",
+            "slot": "special",
+            "effect": {
+                "en": "Activate at full meter to spin, dealing 70 damage constantly to nearby enemies. Grants 1 Valour every 4 seconds. Reactivate to slash in a direction, dealing 500 + (10 x number of spin hits) to the first enemy hit."
+            },
+            "values": [],
+            "element": null
+        },
+        "5": {
+            "id": 5,
+            "name": {
+                "en": "Valiant Overdrive"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/sword/specials/ValiantOverdrive.png",
+            "slot": "special",
+            "effect": {
+                "en": "Activate at full meter to enter Overdrive, gaining +20% attack speed and causing attacks to deal +60-80 aoe damage. Grants 1 Valour immediately and then 1 Valour every 4 seconds. Reactivate to dash in a direction (Costs 1 Valour)."
+            },
+            "values": [],
+            "element": null
+        },
+        "7": {
+            "id": 7,
+            "name": {
+                "en": "Avenging Overdrive",
+                "de": "Rächende Überladung",
+                "es": "Sobrecarga vengadora",
+                "fr": "Surcharge vengeresse",
+                "ja": "復讐のオーバードライブ",
+                "pt": "Sobrecarga Vingativa",
+                "ru": "Раж мстителя",
+                "zh": "剑心解放·御",
+                "zx": "劍心解放·御"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/sword/specials/AvengingOverdrive.png",
+            "slot": "special",
+            "effect": {
+                "en": "Activate at full meter to enter Overdrive, gaining +20% attacks speed and causing attacks to deal +60-80 aoe damage. Reactivate to parry and riposte a Behemoth attack, dealing 800 damage and granting 1 Valour when successful (2 second cooldown)"
+            },
+            "values": [],
+            "element": null
+        },
+        "9": {
+            "id": 9,
+            "name": {
+                "en": "Dynamic Bladecore"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/sword/mods/DynamicBladecore.png",
+            "slot": "mod",
+            "effect": {
+                "en": "After using any Valour combo, your next Valour combo within 5 seconds deals +30% damage."
+            },
+            "values": [],
+            "element": null
+        },
+        "10": {
+            "id": 10,
+            "name": {
+                "en": "Keen Edge"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/sword/mods/KeenEdge.png",
+            "slot": "mod",
+            "effect": {
+                "en": "After the Bladesurge projectile travels a short distance, the damage is increased by 100%."
+            },
+            "values": [],
+            "element": null
+        },
+        "11": {
+            "id": 11,
+            "name": {
+                "en": "Mending Bladecore"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/sword/mods/MendingBladecore.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Each Valour gained or spent restores 30 health"
+            },
+            "values": [],
+            "element": null
+        },
+        "12": {
+            "id": 12,
+            "name": {
+                "en": "Charged Swordfocus"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/sword/mods/ChargedSwordfocus.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Instead of dealing damage over time, Resounding Echo deals damage once after it expires and deals +50% total damage."
+            },
+            "values": [],
+            "element": null
+        },
+        "13": {
+            "id": 13,
+            "name": {
+                "en": "Recursive Hilt"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/sword/mods/RecursiveHilt.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Dealing damage with Bladerush restores 20 stamina and generates 3 Valour over 9 seconds. Does not stack."
+            },
+            "values": [],
+            "element": null
+        }
+    },
+    "war_pike": {
+        "1": {
+            "id": 1,
+            "name": {
+                "en": "Balanced Spearhead"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/warpike/mods/BalancedSpearhead.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Increases damage dealt by 3% each time Piercing and Harvesting attacks are alternated. Resets upon combo end."
+            },
+            "values": [],
+            "element": null
+        },
+        "2": {
+            "id": 2,
+            "name": {
+                "en": "Lightweight Shaft"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/warpike/mods/LightweightShaft.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Pike charge attack no longer costs stamina and always critically strikes."
+            },
+            "values": [],
+            "element": null
+        },
+        "3": {
+            "id": 3,
+            "name": {
+                "en": "Munitions Amplifier"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/warpike/mods/MunitionsAmplifier.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Stored ammo quality increases slowly over time, up to max."
+            },
+            "values": [],
+            "element": null
+        },
+        "4": {
+            "id": 4,
+            "name": {
+                "en": "Concussive Payload"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/warpike/specials/ConcussivePayload.png",
+            "slot": "special",
+            "effect": {
+                "en": "Use to convert meter into ammo. Hold to spend ammo to fire a missile that damages and can interrupt Behemoths."
+            },
+            "values": [],
+            "element": null
+        },
+        "5": {
+            "id": 5,
+            "name": {
+                "en": "Savage Wellspring"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/warpike/specials/SavageWellspring.png",
+            "slot": "special",
+            "effect": {
+                "en": "Use to convert meter into ammo. Hold to spend ammo to create an aura that buffs nearby allies with critical strike chance. Duration increases with ammo quality."
+            },
+            "values": [],
+            "element": null
+        },
+        "6": {
+            "id": 6,
+            "name": {
+                "en": "Barbed Spearhead"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/warpike/mods/BarbedSpearhead.png",
+            "slot": "mod",
+            "effect": {
+                "en": "After a dodge piercing attack, gain +50% wound damage for 8 seconds."
+            },
+            "values": [],
+            "element": null
+        },
+        "7": {
+            "id": 7,
+            "name": {
+                "en": "Reckless Leap",
+                "de": "Tollkühner Sprung",
+                "es": "Salto imprudente",
+                "fr": "Charge Téméraire",
+                "ja": "レックレス・リープ",
+                "pt": "Salto Imprudente",
+                "ru": "Безрассудный прыжок",
+                "zh": "神兵天降",
+                "zx": "神兵天降"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/warpike/specials/RecklessLeap.png",
+            "slot": "special",
+            "effect": {
+                "en": "Press to convert meter into ammo. Hold to spend ammo and perform a flying lunge attack that deals up to 1200 damage based on distance and ammo quality."
+            },
+            "values": [],
+            "element": null
+        },
+        "8": {
+            "id": 8,
+            "name": {
+                "en": "Executioner's Spearhead"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/warpike/mods/ExecutionersSpearhead.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Each time the Behemoth is wounded, gain +6% damage"
+            },
+            "values": [],
+            "element": null
+        }
+    }
+}

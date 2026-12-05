@@ -36,8 +36,13 @@ export const filterElementType = (element: Element) => (item: FilterItem) =>
 
 export const filterPerkByPerkType = (perkType: PerkType) => (item: FilterItem) => (item as Perk).type === perkType;
 
-export const filterArmourByPerk = (perkId: number) => (item: FilterItem) =>
-    (item as Armour).stats.some((stats) => perkId in stats.perks);
+export const filterByPerks = (perkIds: number[]) => (item: FilterItem) =>
+    (item as Armour).stats.some((stats) => perkIds.some((id) => id in stats.perks));
 
 export const filterItemCompare = (a: FilterItem, b: FilterItem) =>
     translatableString(a.name).localeCompare(translatableString(b.name));
+
+export const elementClass = (item: FilterItem): string =>
+    "element" in item && item.element ? `element-border element-border-${item.element}` : "";
+
+export type FilterableItem = GenericItem & { type: string };

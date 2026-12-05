@@ -1,0 +1,4053 @@
+{
+    "1": {
+        "id": 1,
+        "name": {
+            "en": "+1 Assassin's Vigour Cell",
+            "de": "+1 Zelle der Assassinenvitalität",
+            "es": "Célula de Vigor Asesino +1",
+            "fr": "Vigueur d'assassin +1",
+            "it": "+1 Vigore assassino",
+            "ja": "+1 殺しの報酬",
+            "pt": "Célula Vigor Assassino +1",
+            "ru": "+1 Ген Неутомимости убийцы"
+        },
+        "icon": null,
+        "perk": 8,
+        "value": 1,
+        "slot": "fortitude"
+    },
+    "2": {
+        "id": 2,
+        "name": {
+            "en": "+2 Assassin's Vigour Cell",
+            "de": "+2 Zelle der Assassinenvitalität",
+            "es": "Célula de Vigor Asesino +2",
+            "fr": "Vigueur d'assassin +2",
+            "it": "+2 Vigore assassino",
+            "ja": "+2 殺しの報酬",
+            "pt": "Célula Vigor Assassino +2",
+            "ru": "+2 Ген Неутомимости убийцы"
+        },
+        "icon": null,
+        "perk": 8,
+        "value": 2,
+        "slot": "fortitude"
+    },
+    "3": {
+        "id": 3,
+        "name": {
+            "en": "+3 Assassin's Vigour Cell",
+            "de": "+3 Zelle der Assassinenvitalität",
+            "es": "Célula de Vigor Asesino +3",
+            "fr": "Vigueur d'assassin +3",
+            "it": "+3 Vigore assassino",
+            "ja": "+3 殺しの報酬",
+            "pt": "Célula Vigor Assassino +3",
+            "ru": "+3 Ген Неутомимости убийцы"
+        },
+        "icon": null,
+        "perk": 8,
+        "value": 3,
+        "slot": "fortitude"
+    },
+    "4": {
+        "id": 4,
+        "name": {
+            "en": "+1 Bloodless Cell",
+            "de": "+1 Zelle der Blutlosigkeit",
+            "es": "Célula incruenta +1",
+            "fr": "Coagulante +1",
+            "it": "+1 Coagulante",
+            "ja": "+1 止血",
+            "pt": "Célula Sangue Grosso +1",
+            "ru": "+1 Ген Бескровия"
+        },
+        "icon": null,
+        "perk": 11,
+        "value": 1,
+        "slot": "fortitude"
+    },
+    "5": {
+        "id": 5,
+        "name": {
+            "en": "+2 Bloodless Cell",
+            "de": "+2 Zelle der Blutlosigkeit",
+            "es": "Célula incruenta +2",
+            "fr": "Coagulante +2",
+            "it": "+2 Coagulante",
+            "ja": "+2 止血",
+            "pt": "Célula Sangue Grosso +2",
+            "ru": "+2 Ген Бескровия"
+        },
+        "icon": null,
+        "perk": 11,
+        "value": 2,
+        "slot": "fortitude"
+    },
+    "6": {
+        "id": 6,
+        "name": {
+            "en": "+3 Bloodless Cell",
+            "de": "+3 Zelle der Blutlosigkeit",
+            "es": "Célula incruenta +3",
+            "fr": "Coagulante +3",
+            "it": "+3 Coagulante",
+            "ja": "+3 止血",
+            "pt": "Célula Sangue Grosso +3",
+            "ru": "+3 Ген Бескровия"
+        },
+        "icon": null,
+        "perk": 11,
+        "value": 3,
+        "slot": "fortitude"
+    },
+    "7": {
+        "id": 7,
+        "name": {
+            "en": "+1 Fireproof Cell",
+            "de": "+1 Zelle der Feuerfestigkeit",
+            "es": "Célula ignífuga +1",
+            "fr": "Ignifuge +1",
+            "it": "+1 Cella Ignifuga",
+            "ja": "+1 防火",
+            "pt": "Célula Antichamas +1",
+            "ru": "+1 Ген Огнеупорности"
+        },
+        "icon": null,
+        "perk": 20,
+        "value": 1,
+        "slot": "fortitude"
+    },
+    "8": {
+        "id": 8,
+        "name": {
+            "en": "+2 Fireproof Cell",
+            "de": "+2 Zelle der Feuerfestigkeit",
+            "es": "Célula ignífuga +2",
+            "fr": "Ignifuge +2",
+            "it": "+2 Cella Ignifuga",
+            "ja": "+2 防火",
+            "pt": "Célula Antichamas +2",
+            "ru": "+2 Ген Огнеупорности"
+        },
+        "icon": null,
+        "perk": 20,
+        "value": 2,
+        "slot": "fortitude"
+    },
+    "9": {
+        "id": 9,
+        "name": {
+            "en": "+3 Fireproof Cell",
+            "de": "+3 Zelle der Feuerfestigkeit",
+            "es": "Célula ignífuga +3",
+            "fr": "Ignifuge +3",
+            "it": "+3 Cella Ignifuga",
+            "ja": "+3 防火",
+            "pt": "Célula Antichamas +3",
+            "ru": "+3 Ген Огнеупорности"
+        },
+        "icon": null,
+        "perk": 20,
+        "value": 3,
+        "slot": "fortitude"
+    },
+    "10": {
+        "id": 10,
+        "name": {
+            "en": "+1 Fortress Cell",
+            "de": "+1 Zelle der Festung",
+            "es": "Célula de fortaleza +1",
+            "fr": "Forteresse +1",
+            "it": "Cella della fortezza +1",
+            "ja": "+1 要塞",
+            "pt": "Célula Blindada +1",
+            "ru": "+1 Ген Неприступности"
+        },
+        "icon": null,
+        "perk": 22,
+        "value": 1,
+        "slot": "fortitude"
+    },
+    "11": {
+        "id": 11,
+        "name": {
+            "en": "+2 Fortress Cell",
+            "de": "+2 Zelle der Festung",
+            "es": "Célula de fortaleza +2",
+            "fr": "Forteresse +2",
+            "it": "Cella della fortezza +2",
+            "ja": "+2 要塞",
+            "pt": "Célula Blindada +2",
+            "ru": "+2 Ген Неприступности"
+        },
+        "icon": null,
+        "perk": 22,
+        "value": 2,
+        "slot": "fortitude"
+    },
+    "12": {
+        "id": 12,
+        "name": {
+            "en": "+3 Fortress Cell",
+            "de": "+3 Zelle der Festung",
+            "es": "Célula de fortaleza +3",
+            "fr": "Forteresse +3",
+            "it": "Cella della fortezza +3",
+            "ja": "+3 要塞",
+            "pt": "Célula Blindada +3",
+            "ru": "+3 Ген Неприступности"
+        },
+        "icon": null,
+        "perk": 22,
+        "value": 3,
+        "slot": "fortitude"
+    },
+    "13": {
+        "id": 13,
+        "name": {
+            "en": "+1 Guardian Cell",
+            "de": "+1 Zelle des Wächters",
+            "es": "Célula de guardián +1",
+            "fr": "Gardien +1",
+            "it": "Cella guardiana +1",
+            "ja": "+1 守護者",
+            "pt": "Célula Guardiã +1",
+            "ru": "+1 Ген Стража"
+        },
+        "icon": null,
+        "perk": 23,
+        "value": 1,
+        "slot": "fortitude"
+    },
+    "14": {
+        "id": 14,
+        "name": {
+            "en": "+2 Guardian Cell",
+            "de": "+2 Zelle des Wächters",
+            "es": "Célula de guardián +2",
+            "fr": "Gardien +2",
+            "it": "Cella guardiana +2",
+            "ja": "+2 守護者",
+            "pt": "Célula Guardiã +2",
+            "ru": "+2 Ген Стража"
+        },
+        "icon": null,
+        "perk": 23,
+        "value": 2,
+        "slot": "fortitude"
+    },
+    "15": {
+        "id": 15,
+        "name": {
+            "en": "+3 Guardian Cell",
+            "de": "+3 Zelle des Wächters",
+            "es": "Célula de guardián +3",
+            "fr": "Gardien +3",
+            "it": "Cella guardiana +3",
+            "ja": "+3 守護者",
+            "pt": "Célula Guardiã +3",
+            "ru": "+3 Ген Стража"
+        },
+        "icon": null,
+        "perk": 23,
+        "value": 3,
+        "slot": "fortitude"
+    },
+    "16": {
+        "id": 16,
+        "name": {
+            "en": "+1 Galvanized Cell",
+            "de": "+1 Zelle des Schnellstarts",
+            "es": "Célula Galvanizada +1",
+            "fr": "Galvanisé +1",
+            "it": "Celle galvanizzate +1",
+            "ja": "+鍍金",
+            "pt": "Célula Galvanizada +1",
+            "ru": "+1 Ген Электризации"
+        },
+        "icon": null,
+        "perk": 24,
+        "value": 1,
+        "slot": "finesse"
+    },
+    "17": {
+        "id": 17,
+        "name": {
+            "en": "+2 Galvanized Cell",
+            "de": "+2 Zelle des Schnellstarts",
+            "es": "Célula Galvanizada +2",
+            "fr": "Galvanisé +2",
+            "it": "Celle galvanizzate +2",
+            "ja": "+鍍金",
+            "pt": "Célula Galvanizada +2",
+            "ru": "+2 Ген Электризации"
+        },
+        "icon": null,
+        "perk": 24,
+        "value": 2,
+        "slot": "finesse"
+    },
+    "18": {
+        "id": 18,
+        "name": {
+            "en": "+3 Galvanized Cell",
+            "de": "+3 Zelle des Schnellstarts",
+            "es": "Célula Galvanizada +3",
+            "fr": "Galvanisé +3",
+            "it": "Cella galvanizzata +3",
+            "ja": "+鍍金",
+            "pt": "Célula Galvanizada +3",
+            "ru": "+3 Ген Электризации"
+        },
+        "icon": null,
+        "perk": 24,
+        "value": 3,
+        "slot": "finesse"
+    },
+    "19": {
+        "id": 19,
+        "name": {
+            "en": "+1 Insulated Cell",
+            "de": "+1 Zelle der Isolierung",
+            "es": "Célula aislante +1",
+            "fr": "Isolante +1",
+            "it": "Cella isolante +1",
+            "ja": "+1 絶縁",
+            "pt": "Célula Isolamento +1",
+            "ru": "+1 Ген Изолированности"
+        },
+        "icon": null,
+        "perk": 25,
+        "value": 1,
+        "slot": "fortitude"
+    },
+    "20": {
+        "id": 20,
+        "name": {
+            "en": "+2 Insulated Cell",
+            "de": "+2 Zelle der Isolierung",
+            "es": "Célula aislante +2",
+            "fr": "Isolante +2",
+            "it": "Cella isolante +2",
+            "ja": "+2 絶縁",
+            "pt": "Célula Isolamento +2",
+            "ru": "+2 Ген Изолированности"
+        },
+        "icon": null,
+        "perk": 25,
+        "value": 2,
+        "slot": "fortitude"
+    },
+    "21": {
+        "id": 21,
+        "name": {
+            "en": "+3 Insulated Cell",
+            "de": "+3 Zelle der Isolierung",
+            "es": "Célula aislante +3",
+            "fr": "Isolante +3",
+            "it": "Cella isolante +3",
+            "ja": "+3 絶縁",
+            "pt": "Célula Isolamento +3",
+            "ru": "+3 Ген Изолированности"
+        },
+        "icon": null,
+        "perk": 25,
+        "value": 3,
+        "slot": "fortitude"
+    },
+    "22": {
+        "id": 22,
+        "name": {
+            "en": "+1 Nine Lives Cell",
+            "de": "+1 Zelle der neun Leben",
+            "es": "Célula de las siete vidas +1",
+            "fr": "Lernéenne +1",
+            "it": "Cella delle nove vite +1",
+            "ja": "+1 強運",
+            "pt": "Célula Sete Vidas +1",
+            "ru": "+1 Ген Девяти жизней"
+        },
+        "icon": null,
+        "perk": 32,
+        "value": 1,
+        "slot": "fortitude"
+    },
+    "23": {
+        "id": 23,
+        "name": {
+            "en": "+2 Nine Lives Cell",
+            "de": "+2 Zelle der neun Leben",
+            "es": "Célula de las siete vidas +2",
+            "fr": "Lernéenne +2",
+            "it": "Cella delle nove vite +2",
+            "ja": "+2 強運",
+            "pt": "Célula Sete Vidas +2",
+            "ru": "+2 Ген Девяти жизней"
+        },
+        "icon": null,
+        "perk": 32,
+        "value": 2,
+        "slot": "fortitude"
+    },
+    "24": {
+        "id": 24,
+        "name": {
+            "en": "+3 Nine Lives Cell",
+            "de": "+3 Zelle der neun Leben",
+            "es": "Célula de las siete vidas +3",
+            "fr": "Lernéenne +3",
+            "it": "Cella delle nove vite +3",
+            "ja": "+3 強運",
+            "pt": "Célula Sete Vidas +3",
+            "ru": "+3 Ген Девяти жизней"
+        },
+        "icon": null,
+        "perk": 32,
+        "value": 3,
+        "slot": "fortitude"
+    },
+    "25": {
+        "id": 25,
+        "name": {
+            "en": "+1 Shellshock Resist Cell",
+            "de": "+1 Zelle der Sprengtraumaresistenz",
+            "es": "Célula anticonmoción +1",
+            "fr": "Résiliente +1",
+            "it": "Cella antitrauma +1",
+            "ja": "+1 めまい耐性",
+            "pt": "Célula Resistente a Concussão +1",
+            "ru": "+1 Ген Сопротивления контузии"
+        },
+        "icon": null,
+        "perk": 40,
+        "value": 1,
+        "slot": "fortitude"
+    },
+    "26": {
+        "id": 26,
+        "name": {
+            "en": "+2 Shellshock Resist Cell",
+            "de": "+2 Zelle der Sprengtraumaresistenz",
+            "es": "Célula anticonmoción +2",
+            "fr": "Résiliente +2",
+            "it": "Cella antitrauma +2",
+            "ja": "+2 めまい耐性",
+            "pt": "Célula Resistente a Concussão +2",
+            "ru": "+2 Ген Сопротивления контузии"
+        },
+        "icon": null,
+        "perk": 40,
+        "value": 2,
+        "slot": "fortitude"
+    },
+    "27": {
+        "id": 27,
+        "name": {
+            "en": "+3 Shellshock Resist Cell",
+            "de": "+3 Zelle der Sprengtraumaresistenz",
+            "es": "Célula anticonmoción +3",
+            "fr": "Résiliente +3",
+            "it": "Cella antitrauma +3",
+            "ja": "+3 めまい耐性",
+            "pt": "Célula Resistente a Concussão +3",
+            "ru": "+3 Ген Сопротивления контузии"
+        },
+        "icon": null,
+        "perk": 40,
+        "value": 3,
+        "slot": "fortitude"
+    },
+    "28": {
+        "id": 28,
+        "name": {
+            "en": "+1 Sturdy Cell",
+            "de": "+1 Zelle der Standhaftigkeit",
+            "es": "Célula robusta +1",
+            "fr": "Stabilisante +1",
+            "it": "Cella della fermezza +1",
+            "ja": "+1 よろけ防止",
+            "pt": "Célula Inabalável +1",
+            "ru": "+1 Ген Стойкости"
+        },
+        "icon": null,
+        "perk": 42,
+        "value": 1,
+        "slot": "fortitude"
+    },
+    "29": {
+        "id": 29,
+        "name": {
+            "en": "+2 Sturdy Cell",
+            "de": "+2 Zelle der Standhaftigkeit",
+            "es": "Célula robusta +2",
+            "fr": "Stabilisante +2",
+            "it": "Cella della fermezza +2",
+            "ja": "+2 よろけ防止",
+            "pt": "Célula Inabalável +2",
+            "ru": "+2 Ген Стойкости"
+        },
+        "icon": null,
+        "perk": 42,
+        "value": 2,
+        "slot": "fortitude"
+    },
+    "30": {
+        "id": 30,
+        "name": {
+            "en": "+3 Sturdy Cell",
+            "de": "+3 Zelle der Standhaftigkeit",
+            "es": "Célula robusta +3",
+            "fr": "Stabilisante +3",
+            "it": "Cella della fermezza +3",
+            "ja": "+3 よろけ防止",
+            "pt": "Célula Inabalável +3",
+            "ru": "+3 Ген Стойкости"
+        },
+        "icon": null,
+        "perk": 42,
+        "value": 3,
+        "slot": "fortitude"
+    },
+    "31": {
+        "id": 31,
+        "name": {
+            "en": "+1 Tough Cell",
+            "de": "+1 Zelle der Gesundheit",
+            "es": "Célula dura +1",
+            "fr": "Robustesse +1",
+            "it": "Cella rinforzata +1",
+            "ja": "+1 生命力",
+            "pt": "Célula Robusta +1",
+            "ru": "+1 Ген Живучести"
+        },
+        "icon": null,
+        "perk": 44,
+        "value": 1,
+        "slot": "fortitude"
+    },
+    "32": {
+        "id": 32,
+        "name": {
+            "en": "+2 Tough Cell",
+            "de": "+2 Zelle der Gesundheit",
+            "es": "Célula dura +2",
+            "fr": "Robustesse +2",
+            "it": "Cella rinforzata +2",
+            "ja": "+2 生命力",
+            "pt": "Célula Robusta +2",
+            "ru": "+2 Ген Живучести"
+        },
+        "icon": null,
+        "perk": 44,
+        "value": 2,
+        "slot": "fortitude"
+    },
+    "33": {
+        "id": 33,
+        "name": {
+            "en": "+3 Tough Cell",
+            "de": "+3 Zelle der Gesundheit",
+            "es": "Célula dura +3",
+            "fr": "Robustesse +3",
+            "it": "Cella rinforzata +3",
+            "ja": "+3 生命力",
+            "pt": "Célula Robusta +3",
+            "ru": "+3 Ген Живучести"
+        },
+        "icon": null,
+        "perk": 44,
+        "value": 3,
+        "slot": "fortitude"
+    },
+    "34": {
+        "id": 34,
+        "name": {
+            "en": "+1 Warmth Cell",
+            "de": "+1 Zelle der Wärme",
+            "es": "Célula cálida +1",
+            "fr": "Chauffante +1",
+            "it": "Cella antigelo +1",
+            "ja": "+1 保温",
+            "pt": "Célula Quente +1",
+            "ru": "+1 Ген Теплоты"
+        },
+        "icon": null,
+        "perk": 46,
+        "value": 1,
+        "slot": "fortitude"
+    },
+    "35": {
+        "id": 35,
+        "name": {
+            "en": "+2 Warmth Cell",
+            "de": "+2 Zelle der Wärme",
+            "es": "Célula cálida +2",
+            "fr": "Chauffante +2",
+            "it": "Cella antigelo +2",
+            "ja": "+2 保温",
+            "pt": "Célula Quente +2",
+            "ru": "+2 Ген Теплоты"
+        },
+        "icon": null,
+        "perk": 46,
+        "value": 2,
+        "slot": "fortitude"
+    },
+    "36": {
+        "id": 36,
+        "name": {
+            "en": "+3 Warmth Cell",
+            "de": "+3 Zelle der Wärme",
+            "es": "Célula cálida +3",
+            "fr": "Chauffante +3",
+            "it": "Cella antigelo +3",
+            "ja": "+3 保温",
+            "pt": "Célula Quente +3",
+            "ru": "+3 Ген Теплоты"
+        },
+        "icon": null,
+        "perk": 46,
+        "value": 3,
+        "slot": "fortitude"
+    },
+    "37": {
+        "id": 37,
+        "name": {
+            "en": "+1 Agility Cell",
+            "de": "+1 Zelle der Agilität",
+            "es": "Célula ágil +1",
+            "fr": "Agilité +1",
+            "it": "+1 di Agilità",
+            "ja": "+1 敏捷性",
+            "pt": "Célula Agilidade +1",
+            "ru": "+1 Ген Ловкости"
+        },
+        "icon": null,
+        "perk": 7,
+        "value": 1,
+        "slot": "alacrity"
+    },
+    "38": {
+        "id": 38,
+        "name": {
+            "en": "+2 Agility Cell",
+            "de": "+2 Zelle der Agilität",
+            "es": "Célula ágil +2",
+            "fr": "Agilité +2",
+            "it": "+2 di Agilità",
+            "ja": "+2 敏捷性",
+            "pt": "Célula Agilidade +2",
+            "ru": "+2 Ген Ловкости"
+        },
+        "icon": null,
+        "perk": 7,
+        "value": 2,
+        "slot": "alacrity"
+    },
+    "39": {
+        "id": 39,
+        "name": {
+            "en": "+3 Agility Cell",
+            "de": "+3 Zelle der Agilität",
+            "es": "Célula ágil +3",
+            "fr": "Agilité +3",
+            "it": "+3 di Agilità",
+            "ja": "+3 敏捷性",
+            "pt": "Célula Agilidade +3",
+            "ru": "+3 Ген Ловкости"
+        },
+        "icon": null,
+        "perk": 7,
+        "value": 3,
+        "slot": "alacrity"
+    },
+    "40": {
+        "id": 40,
+        "name": {
+            "en": "+1 Conditioning Cell",
+            "de": "+1 Zelle der Kondition",
+            "es": "Célula condicionante +1",
+            "fr": "Constitution +1",
+            "it": "Cella condizionante +1",
+            "ja": "+1 疲労回復",
+            "pt": "Célula Condicionante +1",
+            "ru": "+1 Ген Передышки"
+        },
+        "icon": null,
+        "perk": 12,
+        "value": 1,
+        "slot": "alacrity"
+    },
+    "41": {
+        "id": 41,
+        "name": {
+            "en": "+2 Conditioning Cell",
+            "de": "+2 Zelle der Kondition",
+            "es": "Célula condicionante +2",
+            "fr": "Constitution +2",
+            "it": "Cella condizionante +2",
+            "ja": "+2 疲労回復",
+            "pt": "Célula Condicionante +2",
+            "ru": "+2 Ген Передышки"
+        },
+        "icon": null,
+        "perk": 12,
+        "value": 2,
+        "slot": "alacrity"
+    },
+    "42": {
+        "id": 42,
+        "name": {
+            "en": "+3 Conditioning Cell",
+            "de": "+3 Zelle der Kondition",
+            "es": "Célula condicionante +3",
+            "fr": "Constitution +3",
+            "it": "Cella condizionante +3",
+            "ja": "+3 疲労回復",
+            "pt": "Célula Condicionante +3",
+            "ru": "+3 Ген Передышки"
+        },
+        "icon": null,
+        "perk": 12,
+        "value": 3,
+        "slot": "alacrity"
+    },
+    "43": {
+        "id": 43,
+        "name": {
+            "en": "+1 Endurance Cell",
+            "de": "+1 Zelle der Ausdauer",
+            "es": "Célula de aguante +1",
+            "fr": "Endurance +1",
+            "it": "Cella della tempra +1",
+            "ja": "+1 持久力",
+            "pt": "Célula Fôlego +1",
+            "ru": "+1 Ген Выносливости"
+        },
+        "icon": null,
+        "perk": 16,
+        "value": 1,
+        "slot": "alacrity"
+    },
+    "44": {
+        "id": 44,
+        "name": {
+            "en": "+2 Endurance Cell",
+            "de": "+2 Zelle der Ausdauer",
+            "es": "Célula de aguante +2",
+            "fr": "Endurance +2",
+            "it": "Cella della tempra +2",
+            "ja": "+2 持久力",
+            "pt": "Célula Fôlego +2",
+            "ru": "+2 Ген Выносливости"
+        },
+        "icon": null,
+        "perk": 16,
+        "value": 2,
+        "slot": "alacrity"
+    },
+    "45": {
+        "id": 45,
+        "name": {
+            "en": "+3 Endurance Cell",
+            "de": "+3 Zelle der Ausdauer",
+            "es": "Célula de aguante +3",
+            "fr": "Endurance +3",
+            "it": "Cella della tempra +3",
+            "ja": "+3 持久力",
+            "pt": "Célula Fôlego +3",
+            "ru": "+3 Ген Выносливости"
+        },
+        "icon": null,
+        "perk": 16,
+        "value": 3,
+        "slot": "alacrity"
+    },
+    "46": {
+        "id": 46,
+        "name": {
+            "en": "+1 Evasion Cell",
+            "de": "+1 Zelle des Ausweichens",
+            "es": "Célula evasiva +1",
+            "fr": "Évasion améliorée +1",
+            "it": "Cella di evasione +1",
+            "ja": "+1 回避",
+            "pt": "Célula Evasão +1",
+            "ru": "+1 Ген Уклонения"
+        },
+        "icon": null,
+        "perk": 18,
+        "value": 1,
+        "slot": "alacrity"
+    },
+    "47": {
+        "id": 47,
+        "name": {
+            "en": "+2 Evasion Cell",
+            "de": "+2 Zelle des Ausweichens",
+            "es": "Célula evasiva +2",
+            "fr": "Évasion améliorée +2",
+            "it": "Cella di evasione +2",
+            "ja": "+2 回避",
+            "pt": "Célula Evasão +2",
+            "ru": "+2 Ген Уклонения"
+        },
+        "icon": null,
+        "perk": 18,
+        "value": 2,
+        "slot": "alacrity"
+    },
+    "48": {
+        "id": 48,
+        "name": {
+            "en": "+3 Evasion Cell",
+            "de": "+3 Zelle des Ausweichens",
+            "es": "Célula evasiva +3",
+            "fr": "Évasion améliorée +3",
+            "it": "Cella di evasione +3",
+            "ja": "+3 回避",
+            "pt": "Célula Evasão +3",
+            "ru": "+3 Ген Уклонения"
+        },
+        "icon": null,
+        "perk": 18,
+        "value": 3,
+        "slot": "alacrity"
+    },
+    "49": {
+        "id": 49,
+        "name": {
+            "en": "+1 Fleet Footed Cell",
+            "de": "+1 Zelle der Leichtfüßigkeit",
+            "es": "Célula de paso ligero +1",
+            "fr": "Sprint évasif +1",
+            "it": "Cella gran passo +1",
+            "ja": "+1 早業",
+            "pt": "Célula Pé-de-valsa +1",
+            "ru": "+1 Ген Быстроходности"
+        },
+        "icon": null,
+        "perk": 21,
+        "value": 1,
+        "slot": "alacrity"
+    },
+    "50": {
+        "id": 50,
+        "name": {
+            "en": "+2 Fleet Footed Cell",
+            "de": "+2 Zelle der Leichtfüßigkeit",
+            "es": "Célula de paso ligero +2",
+            "fr": "Sprint évasif +2",
+            "it": "Cella gran passo +2",
+            "ja": "+2 早業",
+            "pt": "Célula Pé-de-valsa +2",
+            "ru": "+2 Ген Быстроходности"
+        },
+        "icon": null,
+        "perk": 21,
+        "value": 2,
+        "slot": "alacrity"
+    },
+    "51": {
+        "id": 51,
+        "name": {
+            "en": "+3 Fleet Footed Cell",
+            "de": "+3 Zelle der Leichtfüßigkeit",
+            "es": "Célula de paso ligero +3",
+            "fr": "Sprint évasif +3",
+            "it": "Cella gran passo +3",
+            "ja": "+3 早業",
+            "pt": "Célula Pé-de-valsa +3",
+            "ru": "+3 Ген Быстроходности"
+        },
+        "icon": null,
+        "perk": 21,
+        "value": 3,
+        "slot": "alacrity"
+    },
+    "52": {
+        "id": 52,
+        "name": {
+            "en": "+1 Nimble Cell",
+            "de": "+1 Zelle der Gewandtheit",
+            "es": "Célula acrobática +1",
+            "fr": "Évasion légère +1",
+            "it": "+1 Cellula Imbiliabile",
+            "ja": "+1 高揚",
+            "pt": "Célula Ligeira +1",
+            "ru": "+1 Ген Проворства"
+        },
+        "icon": null,
+        "perk": 31,
+        "value": 1,
+        "slot": "alacrity"
+    },
+    "53": {
+        "id": 53,
+        "name": {
+            "en": "+2 Nimble Cell",
+            "de": "+2 Zelle der Gewandtheit",
+            "es": "Célula acrobática +2",
+            "fr": "Évasion légère +2",
+            "it": "Cella acrobatica +2",
+            "ja": "+2 高揚",
+            "pt": "Célula Ligeira +2",
+            "ru": "+2 Ген Проворства"
+        },
+        "icon": null,
+        "perk": 31,
+        "value": 2,
+        "slot": "alacrity"
+    },
+    "54": {
+        "id": 54,
+        "name": {
+            "en": "+3 Nimble Cell",
+            "de": "+3 Zelle der Gewandtheit",
+            "es": "Célula acrobática +3",
+            "fr": "Évasion légère +3",
+            "it": "Cella acrobatica +3",
+            "ja": "+3 高揚",
+            "pt": "Célula Ligeira +3",
+            "ru": "+3 Ген Проворства"
+        },
+        "icon": null,
+        "perk": 31,
+        "value": 3,
+        "slot": "alacrity"
+    },
+    "55": {
+        "id": 55,
+        "name": {
+            "en": "+1 Swift Cell",
+            "de": "+1 Zelle der Schnelligkeit",
+            "es": "Célula veloz +1",
+            "fr": "Sprint +1",
+            "it": "Cella della rapidità +1",
+            "ja": "+1 迅速",
+            "pt": "Célula Ligeira +1",
+            "ru": "+1 Ген Прыткости"
+        },
+        "icon": null,
+        "perk": 43,
+        "value": 1,
+        "slot": "alacrity"
+    },
+    "56": {
+        "id": 56,
+        "name": {
+            "en": "+2 Swift Cell",
+            "de": "+2 Zelle der Schnelligkeit",
+            "es": "Célula veloz +2",
+            "fr": "Sprint +2",
+            "it": "Cella della rapidità",
+            "ja": "+2 迅速",
+            "pt": "Célula Ligeira +2",
+            "ru": "+2 Ген Прыткости"
+        },
+        "icon": null,
+        "perk": 43,
+        "value": 2,
+        "slot": "alacrity"
+    },
+    "57": {
+        "id": 57,
+        "name": {
+            "en": "+3 Swift Cell",
+            "de": "+3 Zelle der Schnelligkeit",
+            "es": "Célula veloz +3",
+            "fr": "Sprint +3",
+            "it": "Cella della rapidità +3",
+            "ja": "+3 迅速",
+            "pt": "Célula Ligeira +3",
+            "ru": "+3 Ген Прыткости"
+        },
+        "icon": null,
+        "perk": 43,
+        "value": 3,
+        "slot": "alacrity"
+    },
+    "58": {
+        "id": 58,
+        "name": {
+            "en": "+1 Aetherhunter Cell",
+            "de": "+1 Zelle der Aetherjagd",
+            "es": "Célula cazadora de aether +1",
+            "fr": "Chasse-aether +1",
+            "it": "Cella del cercatore di aether +1",
+            "ja": "+1 ハンター",
+            "pt": "Célula Caça-Aether +1",
+            "ru": "+1 Ген Эфироборец"
+        },
+        "icon": null,
+        "perk": 4,
+        "value": 1,
+        "slot": "brutality"
+    },
+    "59": {
+        "id": 59,
+        "name": {
+            "en": "+2 Aetherhunter Cell",
+            "de": "+2 Zelle der Aetherjagd",
+            "es": "Célula cazadora de aether +2",
+            "fr": "Chasse-aether +2",
+            "it": "Cella del cercatore di aether +2",
+            "ja": "+2 ハンター",
+            "pt": "Célula Caça-Aether +2",
+            "ru": "+2 Ген Эфироборец"
+        },
+        "icon": null,
+        "perk": 4,
+        "value": 2,
+        "slot": "brutality"
+    },
+    "60": {
+        "id": 60,
+        "name": {
+            "en": "+3 Aetherhunter Cell",
+            "de": "+3 Zelle der Aetherjagd",
+            "es": "Célula cazadora de aether +3",
+            "fr": "Chasse-aether +3",
+            "it": "Cella del cercatore di aether +3",
+            "ja": "+3 ハンター",
+            "pt": "Célula Caça-Aether +3",
+            "ru": "+3 Ген Эфироборец"
+        },
+        "icon": null,
+        "perk": 4,
+        "value": 3,
+        "slot": "brutality"
+    },
+    "61": {
+        "id": 61,
+        "name": {
+            "en": "+1 Deconstruction Cell",
+            "de": "+1 Zelle der Dekonstruktion",
+            "es": "Célula de deconstrucción +1",
+            "fr": "Démolition +1",
+            "it": "+1 Cella di Demolizione",
+            "ja": "+1 破壊",
+            "pt": "Célula Desconstrução +1",
+            "ru": "+1 Ген Разрушительности"
+        },
+        "icon": null,
+        "perk": 15,
+        "value": 1,
+        "slot": "brutality"
+    },
+    "62": {
+        "id": 62,
+        "name": {
+            "en": "+2 Deconstruction Cell",
+            "de": "+2 Zelle der Dekonstruktion",
+            "es": "Célula de deconstrucción +2",
+            "fr": "Démolition +2",
+            "it": "+2 Cella di Demolizione",
+            "ja": "+2 破壊",
+            "pt": "Célula Desconstrução +2",
+            "ru": "+2 Ген Разрушительности"
+        },
+        "icon": null,
+        "perk": 15,
+        "value": 2,
+        "slot": "brutality"
+    },
+    "63": {
+        "id": 63,
+        "name": {
+            "en": "+3 Deconstruction Cell",
+            "de": "+3 Zelle der Dekonstruktion",
+            "es": "Célula de deconstrucción +3",
+            "fr": "Démolition +3",
+            "it": "+3 Cella di Demolizione",
+            "ja": "+3 破壊",
+            "pt": "Célula Desconstrução +3",
+            "ru": "+3 Ген Разрушительности"
+        },
+        "icon": null,
+        "perk": 15,
+        "value": 3,
+        "slot": "brutality"
+    },
+    "64": {
+        "id": 64,
+        "name": {
+            "en": "+1 Knockout King Cell",
+            "de": "+1 Knockout-König",
+            "es": "Célula noqueadora +1",
+            "fr": "Assommoir +1",
+            "it": "Cella re del knockout +1",
+            "ja": "+1 撃墜王",
+            "pt": "Célula Rei do Nocaute +1",
+            "ru": "+1 Ген Короля оглушения"
+        },
+        "icon": null,
+        "perk": 26,
+        "value": 1,
+        "slot": "brutality"
+    },
+    "65": {
+        "id": 65,
+        "name": {
+            "en": "+2 Knockout King Cell",
+            "de": "+2 Knockout-König",
+            "es": "Célula noqueadora +2",
+            "fr": "Assommoir +2",
+            "it": "Cella re del knockout +2",
+            "ja": "+2 撃墜王",
+            "pt": "Célula Rei do Nocaute +2",
+            "ru": "+2 Ген Короля оглушения"
+        },
+        "icon": null,
+        "perk": 26,
+        "value": 2,
+        "slot": "brutality"
+    },
+    "66": {
+        "id": 66,
+        "name": {
+            "en": "+3 Knockout King Cell",
+            "de": "+3 Knockout-König",
+            "es": "Célula noqueadora +3",
+            "fr": "Assommoir +3",
+            "it": "Cella re del knockout +3",
+            "ja": "+3 撃墜王",
+            "pt": "Célula Rei do Nocaute +3",
+            "ru": "+3 Ген Короля оглушения"
+        },
+        "icon": null,
+        "perk": 26,
+        "value": 3,
+        "slot": "brutality"
+    },
+    "67": {
+        "id": 67,
+        "name": {
+            "en": "+1 Overpower Cell",
+            "de": "+1 Zelle der Überwältigung",
+            "es": "Célula dominante +1",
+            "fr": "Domination +1",
+            "it": "+1 Cella della Sopraffazione",
+            "ja": "+1 圧倒",
+            "pt": "Célula Dominação +1",
+            "ru": "+1 Ген Превосходства"
+        },
+        "icon": null,
+        "perk": 33,
+        "value": 1,
+        "slot": "brutality"
+    },
+    "68": {
+        "id": 68,
+        "name": {
+            "en": "+2 Overpower Cell",
+            "de": "+2 Zelle der Überwältigung",
+            "es": "Célula dominante +2",
+            "fr": "Domination +2",
+            "it": "+2 Cella della Sopraffazione",
+            "ja": "+2 圧倒",
+            "pt": "Célula Dominação +2",
+            "ru": "+2 Ген Превосходства"
+        },
+        "icon": null,
+        "perk": 33,
+        "value": 2,
+        "slot": "brutality"
+    },
+    "69": {
+        "id": 69,
+        "name": {
+            "en": "+3 Overpower Cell",
+            "de": "+3 Zelle der Überwältigung",
+            "es": "Célula dominante +3",
+            "fr": "Domination +3",
+            "it": "+3 Cella della Sopraffazione",
+            "ja": "+3 圧倒",
+            "pt": "Célula Dominação +3",
+            "ru": "+3 Ген Превосходства"
+        },
+        "icon": null,
+        "perk": 33,
+        "value": 3,
+        "slot": "brutality"
+    },
+    "70": {
+        "id": 70,
+        "name": {
+            "en": "+1 Pacifier Cell",
+            "de": "+1 Zelle der Betäubung",
+            "es": "Célula pacificadora +1",
+            "fr": "Pacificateur +1",
+            "it": "Cella pacificatrice +1",
+            "ja": "+1 鎮圧",
+            "pt": "Célula Pacificador +1",
+            "ru": "+1 Ген Усмирителя"
+        },
+        "icon": null,
+        "perk": 34,
+        "value": 1,
+        "slot": "brutality"
+    },
+    "71": {
+        "id": 71,
+        "name": {
+            "en": "+2 Pacifier Cell",
+            "de": "+2 Zelle der Betäubung",
+            "es": "Célula pacificadora +2",
+            "fr": "Pacificateur +2",
+            "it": "Cella pacificatrice +2",
+            "ja": "+2 鎮圧",
+            "pt": "Célula Pacificador +2",
+            "ru": "+2 Ген Усмирителя"
+        },
+        "icon": null,
+        "perk": 34,
+        "value": 2,
+        "slot": "brutality"
+    },
+    "72": {
+        "id": 72,
+        "name": {
+            "en": "+3 Pacifier Cell",
+            "de": "+3 Zelle der Betäubung",
+            "es": "Célula pacificadora +3",
+            "fr": "Pacificateur +3",
+            "it": "Cella pacificatrice +3",
+            "ja": "+3 鎮圧",
+            "pt": "Célula Pacificador +3",
+            "ru": "+3 Ген Усмирителя"
+        },
+        "icon": null,
+        "perk": 34,
+        "value": 3,
+        "slot": "brutality"
+    },
+    "73": {
+        "id": 73,
+        "name": {
+            "en": "+1 Rage Cell",
+            "de": "+1 Zelle der Wut",
+            "es": "Célula iracunda +1",
+            "fr": "Rage +1",
+            "it": "Cella della furia +1",
+            "ja": "+1 逆上",
+            "pt": "Célula Ira +1",
+            "ru": "+1 Ген Ярости"
+        },
+        "icon": null,
+        "perk": 36,
+        "value": 1,
+        "slot": "brutality"
+    },
+    "74": {
+        "id": 74,
+        "name": {
+            "en": "+2 Rage Cell",
+            "de": "+2 Zelle der Wut",
+            "es": "Célula iracunda +2",
+            "fr": "Rage +2",
+            "it": "Cella della furia +2",
+            "ja": "+2 逆上",
+            "pt": "Célula Ira +2",
+            "ru": "+2 Ген Ярости"
+        },
+        "icon": null,
+        "perk": 36,
+        "value": 2,
+        "slot": "brutality"
+    },
+    "75": {
+        "id": 75,
+        "name": {
+            "en": "+3 Rage Cell",
+            "de": "+3 Zelle der Wut",
+            "es": "Célula iracunda +3",
+            "fr": "Rage +3",
+            "it": "Cella della furia +3",
+            "ja": "+3 逆上",
+            "pt": "Célula Ira +3",
+            "ru": "+3 Ген Ярости"
+        },
+        "icon": null,
+        "perk": 36,
+        "value": 3,
+        "slot": "brutality"
+    },
+    "76": {
+        "id": 76,
+        "name": {
+            "en": "+1 Ragehunter Cell",
+            "de": "+1 Zelle des Wutjägers",
+            "es": "Célula ira del cazador +1",
+            "fr": "Chasse-rage +1",
+            "it": "Cella del cacciatore furioso +1",
+            "ja": "+1 扇動者",
+            "pt": "Célula Esmaga-fúria +1",
+            "ru": "+1 Ген Гневоборца"
+        },
+        "icon": null,
+        "perk": 37,
+        "value": 1,
+        "slot": "brutality"
+    },
+    "77": {
+        "id": 77,
+        "name": {
+            "en": "+2 Ragehunter Cell",
+            "de": "+2 Zelle des Wutjägers",
+            "es": "Célula ira del cazador +2",
+            "fr": "Chasse-rage +2",
+            "it": "Cella del cacciatore furioso +2",
+            "ja": "+2 扇動者",
+            "pt": "Célula Esmaga-fúria +2",
+            "ru": "+2 Ген Гневоборца"
+        },
+        "icon": null,
+        "perk": 37,
+        "value": 2,
+        "slot": "brutality"
+    },
+    "78": {
+        "id": 78,
+        "name": {
+            "en": "+3 Ragehunter Cell",
+            "de": "+3 Zelle des Wutjägers",
+            "es": "Célula ira del cazador +3",
+            "fr": "Chasse-rage +3",
+            "it": "Cella del cacciatore furioso +3",
+            "ja": "+3 扇動者",
+            "pt": "Célula Esmaga-fúria +3",
+            "ru": "+3 Ген Гневоборца"
+        },
+        "icon": null,
+        "perk": 37,
+        "value": 3,
+        "slot": "brutality"
+    },
+    "79": {
+        "id": 79,
+        "name": {
+            "en": "+1 Sharpened Cell",
+            "de": "+1 Zelle der Schärfung",
+            "es": "Célula afilada +1",
+            "fr": "Aiguisée +1",
+            "it": "Cella affilata +1",
+            "ja": "+1 突貫",
+            "pt": "Célula Afiada +1",
+            "ru": "+1 Ген Отточенности"
+        },
+        "icon": null,
+        "perk": 39,
+        "value": 1,
+        "slot": "brutality"
+    },
+    "80": {
+        "id": 80,
+        "name": {
+            "en": "+2 Sharpened Cell",
+            "de": "+2 Zelle der Schärfung",
+            "es": "Célula afilada +2",
+            "fr": "Aiguisée +2",
+            "it": "Cella affilata +2",
+            "ja": "+2 突貫",
+            "pt": "Célula Afiada +2",
+            "ru": "+2 Ген Отточенности"
+        },
+        "icon": null,
+        "perk": 39,
+        "value": 2,
+        "slot": "brutality"
+    },
+    "81": {
+        "id": 81,
+        "name": {
+            "en": "+3 Sharpened Cell",
+            "de": "+3 Zelle der Schärfung",
+            "es": "Célula afilada +3",
+            "fr": "Aiguisée +3",
+            "it": "Cella affilata +3",
+            "ja": "+3 突貫",
+            "pt": "Célula Afiada +3",
+            "ru": "+3 Ген Отточенности"
+        },
+        "icon": null,
+        "perk": 39,
+        "value": 3,
+        "slot": "brutality"
+    },
+    "82": {
+        "id": 82,
+        "name": {
+            "en": "+1 Acidic Cell",
+            "de": "+1 Zelle der Säure",
+            "es": "Célula ácida +1",
+            "fr": "Acide +1",
+            "it": "Cella corrosiva +1",
+            "ja": "アシッド+1",
+            "pt": "Célula Ácida +1",
+            "ru": "+1 Ген Едкости"
+        },
+        "icon": null,
+        "perk": 1,
+        "value": 1,
+        "slot": "finesse"
+    },
+    "83": {
+        "id": 83,
+        "name": {
+            "en": "+2 Acidic Cell",
+            "de": "+2 Zelle der Säure",
+            "es": "Célula ácida +2",
+            "fr": "Acide +2",
+            "it": "Cella corrosiva +2",
+            "ja": "アシッド+2",
+            "pt": "Célula Ácida +2",
+            "ru": "+2 Ген Едкости"
+        },
+        "icon": null,
+        "perk": 1,
+        "value": 2,
+        "slot": "finesse"
+    },
+    "84": {
+        "id": 84,
+        "name": {
+            "en": "+3 Acidic Cell",
+            "de": "+3 Zelle der Säure",
+            "es": "Célula ácida +3",
+            "fr": "Acide +3",
+            "it": "Cella corrosiva +3",
+            "ja": "アシッド+3",
+            "pt": "Célula Ácida +3",
+            "ru": "+3 Ген Едкости"
+        },
+        "icon": null,
+        "perk": 1,
+        "value": 3,
+        "slot": "finesse"
+    },
+    "85": {
+        "id": 85,
+        "name": {
+            "en": "+1 Adrenaline Cell",
+            "de": "+1 Zelle des Adrenalins",
+            "es": "Célula de Adrenalina +1",
+            "fr": "Adrénaline +1",
+            "it": "Cella di adrenalina +1",
+            "ja": "+1 根性",
+            "pt": "Célula Adrenalina +1",
+            "ru": "+1 Ген Адреналина"
+        },
+        "icon": null,
+        "perk": 2,
+        "value": 1,
+        "slot": "alacrity"
+    },
+    "86": {
+        "id": 86,
+        "name": {
+            "en": "+2 Adrenaline Cell",
+            "de": "+2 Zelle des Adrenalins",
+            "es": "Célula de Adrenalina +2",
+            "fr": "Adrénaline +2",
+            "it": "Cella di adrenalina +2",
+            "ja": "+2 根性",
+            "pt": "Célula Adrenalina +2",
+            "ru": "+2 Ген Адреналина"
+        },
+        "icon": null,
+        "perk": 2,
+        "value": 2,
+        "slot": "alacrity"
+    },
+    "87": {
+        "id": 87,
+        "name": {
+            "en": "+3 Adrenaline Cell",
+            "de": "+3 Zelle des Adrenalins",
+            "es": "Célula de Adrenalina +3",
+            "fr": "Adrénaline +3",
+            "it": "Cella di adrenalina +3",
+            "ja": "+3 根性",
+            "pt": "Célula Adrenalina +3",
+            "ru": "+3 Ген Адреналина"
+        },
+        "icon": null,
+        "perk": 2,
+        "value": 3,
+        "slot": "alacrity"
+    },
+    "88": {
+        "id": 88,
+        "name": {
+            "en": "+1 Barbed Cell",
+            "de": "+1 Zelle der Dornen",
+            "es": "Célula espinosa +1",
+            "fr": "Barbelée +1",
+            "it": "+1 Spinato",
+            "ja": "+1 裂傷",
+            "pt": "Célula Farpada +1",
+            "ru": "+1 Ген Колкости"
+        },
+        "icon": null,
+        "perk": 9,
+        "value": 1,
+        "slot": "finesse"
+    },
+    "89": {
+        "id": 89,
+        "name": {
+            "en": "+2 Barbed Cell",
+            "de": "+2 Zelle der Dornen",
+            "es": "Célula espinosa +2",
+            "fr": "Barbelée +2",
+            "it": "+2 Spinato",
+            "ja": "+2 裂傷",
+            "pt": "Célula Farpada +2",
+            "ru": "+2 Ген Колкости"
+        },
+        "icon": null,
+        "perk": 9,
+        "value": 2,
+        "slot": "finesse"
+    },
+    "90": {
+        "id": 90,
+        "name": {
+            "en": "+3 Barbed Cell",
+            "de": "+3 Zelle der Dornen",
+            "es": "Célula espinosa +3",
+            "fr": "Barbelée +3",
+            "it": "+3 Spinato",
+            "ja": "+3 裂傷",
+            "pt": "Célula Farpada +3",
+            "ru": "+3 Ген Колкости"
+        },
+        "icon": null,
+        "perk": 9,
+        "value": 3,
+        "slot": "finesse"
+    },
+    "91": {
+        "id": 91,
+        "name": {
+            "en": "+1 Bladestorm Cell",
+            "de": "+1 Zelle des Klingensturms",
+            "es": "Célula de tormenta de espadas +1",
+            "fr": "Tempête de lames +1",
+            "it": "+1 Tempesta di lame",
+            "ja": "+1 斬影",
+            "pt": "Célula Tormenta de aço +1",
+            "ru": "+1 Ген Вихря клинков"
+        },
+        "icon": null,
+        "perk": 10,
+        "value": 1,
+        "slot": "brutality"
+    },
+    "92": {
+        "id": 92,
+        "name": {
+            "en": "+2 Bladestorm Cell",
+            "de": "+2 Zelle des Klingensturms",
+            "es": "Célula de tormenta de espadas +2",
+            "fr": "Tempête de lames +2",
+            "it": "+2 Tempesta di Lame",
+            "ja": "+2 斬影",
+            "pt": "Célula Tormenta de aço +2",
+            "ru": "+2 Ген Вихря клинков"
+        },
+        "icon": null,
+        "perk": 10,
+        "value": 2,
+        "slot": "brutality"
+    },
+    "93": {
+        "id": 93,
+        "name": {
+            "en": "+3 Bladestorm Cell",
+            "de": "+3 Zelle des Klingensturms",
+            "es": "Célula de tormenta de espadas +3",
+            "fr": "Tempête de lames +3",
+            "it": "+3 Tempesta di Lame",
+            "ja": "+3 斬影",
+            "pt": "Célula Tormenta de aço +3",
+            "ru": "+3 Ген Вихря клинков"
+        },
+        "icon": null,
+        "perk": 10,
+        "value": 3,
+        "slot": "brutality"
+    },
+    "94": {
+        "id": 94,
+        "name": {
+            "en": "+1 Cunning Cell",
+            "de": "+1 Zelle der Gerissenheit",
+            "es": "Célula Astuta +1",
+            "fr": "Frappe critique +1",
+            "it": "Cella astuzia +1",
+            "ja": "+1 会心",
+            "pt": "Célula Astúcia +1",
+            "ru": "+1 Ген Коварства"
+        },
+        "icon": null,
+        "perk": 14,
+        "value": 1,
+        "slot": "finesse"
+    },
+    "95": {
+        "id": 95,
+        "name": {
+            "en": "+2 Cunning Cell",
+            "de": "+2 Zelle der Gerissenheit",
+            "es": "Célula Astuta +2",
+            "fr": "Frappe critique +2",
+            "it": "Cella astuzia +2",
+            "ja": "+2 会心",
+            "pt": "Célula Astúcia +2",
+            "ru": "+2 Ген Коварства"
+        },
+        "icon": null,
+        "perk": 14,
+        "value": 2,
+        "slot": "finesse"
+    },
+    "96": {
+        "id": 96,
+        "name": {
+            "en": "+3 Cunning Cell",
+            "de": "+3 Zelle der Gerissenheit",
+            "es": "Célula Astuta +3",
+            "fr": "Frappe critique +3",
+            "it": "Cella astuzia +3",
+            "ja": "+3 会心",
+            "pt": "Célula Astúcia +3",
+            "ru": "+3 Ген Коварства"
+        },
+        "icon": null,
+        "perk": 14,
+        "value": 3,
+        "slot": "finesse"
+    },
+    "97": {
+        "id": 97,
+        "name": {
+            "en": "+1 Evasive Fury Cell",
+            "de": "+1 Zelle der wendigen Wut",
+            "es": "Célula de Furia Evasiva +1",
+            "fr": "Furie évasive +1",
+            "it": "Cella della furia sfuggente +1",
+            "ja": "+1 闘争心",
+            "pt": "Célula Fúria Evasiva +1",
+            "ru": "+1 Ген Неуловимой ярости"
+        },
+        "icon": null,
+        "perk": 19,
+        "value": 1,
+        "slot": "alacrity"
+    },
+    "98": {
+        "id": 98,
+        "name": {
+            "en": "+2 Evasive Fury Cell",
+            "de": "+2 Zelle der wendigen Wut",
+            "es": "Célula de Furia Evasiva +2",
+            "fr": "Furie évasive +2",
+            "it": "Cella della furia sfuggente +2",
+            "ja": "+2 闘争心",
+            "pt": "Célula Fúria Evasiva +2",
+            "ru": "+2 Ген Неуловимой ярости"
+        },
+        "icon": null,
+        "perk": 19,
+        "value": 2,
+        "slot": "alacrity"
+    },
+    "99": {
+        "id": 99,
+        "name": {
+            "en": "+3 Evasive Fury Cell",
+            "de": "+3 Zelle der wendigen Wut",
+            "es": "Célula de Furia Evasiva +3",
+            "fr": "Furie évasive +3",
+            "it": "Cella della furia sfuggente +3",
+            "ja": "+3 闘争心",
+            "pt": "Célula Fúria Evasiva +3",
+            "ru": "+3 Ген Неуловимой ярости"
+        },
+        "icon": null,
+        "perk": 19,
+        "value": 3,
+        "slot": "alacrity"
+    },
+    "100": {
+        "id": 100,
+        "name": {
+            "en": "+1 Merciless Cell",
+            "de": "+1 Zelle der Gnadenlosigkeit",
+            "es": "Célula despiadada +1",
+            "fr": "Impitoyable +1",
+            "it": "Cella spietata +1",
+            "ja": "+1 無情",
+            "pt": "Célula Impiedoso +1",
+            "ru": "+1 Ген Безжалостности"
+        },
+        "icon": null,
+        "perk": 29,
+        "value": 1,
+        "slot": "finesse"
+    },
+    "101": {
+        "id": 101,
+        "name": {
+            "en": "+2 Merciless Cell",
+            "de": "+2 Zelle der Gnadenlosigkeit",
+            "es": "Célula despiadada +2",
+            "fr": "Impitoyable +2",
+            "it": "Cella spietata +2",
+            "ja": "+2 無情",
+            "pt": "Célula Impiedoso +2",
+            "ru": "+2 Ген Безжалостности"
+        },
+        "icon": null,
+        "perk": 29,
+        "value": 2,
+        "slot": "finesse"
+    },
+    "102": {
+        "id": 102,
+        "name": {
+            "en": "+3 Merciless Cell",
+            "de": "+3 Zelle der Gnadenlosigkeit",
+            "es": "Célula despiadada +3",
+            "fr": "Impitoyable +3",
+            "it": "Cella spietata +3",
+            "ja": "+3 無情",
+            "pt": "Célula Impiedoso +3",
+            "ru": "+3 Ген Безжалостности"
+        },
+        "icon": null,
+        "perk": 29,
+        "value": 3,
+        "slot": "finesse"
+    },
+    "103": {
+        "id": 103,
+        "name": {
+            "en": "+1 Molten Cell",
+            "de": "+1 Geschmolzene Zelle",
+            "es": "Célula fundida +1",
+            "fr": "Fondue +1",
+            "it": "Cella di fusione +1",
+            "ja": "+1 燃える心臓",
+            "pt": "Célula Coração Flamejante +1",
+            "ru": "+1 Ген Пламенного сердца"
+        },
+        "icon": null,
+        "perk": 30,
+        "value": 1,
+        "slot": "insight"
+    },
+    "104": {
+        "id": 104,
+        "name": {
+            "en": "+2 Molten Cell",
+            "de": "+2 Geschmolzene Zelle",
+            "es": "Célula fundida +2",
+            "fr": "Fondue +2",
+            "it": "Cella di fusione +2",
+            "ja": "+2 燃える心臓",
+            "pt": "Célula Coração Flamejante +2",
+            "ru": "+2 Ген Пламенного сердца"
+        },
+        "icon": null,
+        "perk": 30,
+        "value": 2,
+        "slot": "insight"
+    },
+    "105": {
+        "id": 105,
+        "name": {
+            "en": "+3 Molten Cell",
+            "de": "+3 Geschmolzene Zelle",
+            "es": "Célula fundida +3",
+            "fr": "Fondue +3",
+            "it": "Cella di fusione +3",
+            "ja": "+3 燃える心臓",
+            "pt": "Célula Coração Flamejante +3",
+            "ru": "+3 Ген Пламенного сердца"
+        },
+        "icon": null,
+        "perk": 30,
+        "value": 3,
+        "slot": "insight"
+    },
+    "106": {
+        "id": 106,
+        "name": {
+            "en": "+1 Predator Cell",
+            "de": "+1 Zelle des Raubtiers",
+            "es": "Célula de Depredador +1",
+            "fr": "Prédateur +1",
+            "it": "Cella del predatore +1",
+            "ja": "+1 プレデター",
+            "pt": "Célula Predador +1",
+            "ru": "+1 Ген Хищника"
+        },
+        "icon": null,
+        "perk": 35,
+        "value": 1,
+        "slot": "finesse"
+    },
+    "107": {
+        "id": 107,
+        "name": {
+            "en": "+2 Predator Cell",
+            "de": "+2 Zelle des Raubtiers",
+            "es": "Célula de Depredador +2",
+            "fr": "Prédateur +2",
+            "it": "Cella del predatore +2",
+            "ja": "+2 プレデター",
+            "pt": "Célula Predador +2",
+            "ru": "+2 Ген Хищника"
+        },
+        "icon": null,
+        "perk": 35,
+        "value": 2,
+        "slot": "finesse"
+    },
+    "108": {
+        "id": 108,
+        "name": {
+            "en": "+3 Predator Cell",
+            "de": "+3 Zelle des Raubtiers",
+            "es": "Célula de Depredador +3",
+            "fr": "Prédateur +3",
+            "it": "Cella del predatore +3",
+            "ja": "+3 プレデター",
+            "pt": "Célula Predador +3",
+            "ru": "+3 Ген Хищника"
+        },
+        "icon": null,
+        "perk": 35,
+        "value": 3,
+        "slot": "finesse"
+    },
+    "109": {
+        "id": 109,
+        "name": {
+            "en": "+1 Savagery Cell",
+            "de": "+1 Zelle der Grausamkeit",
+            "es": "Célula de la Crueldad +1",
+            "fr": "Sauvagerie +1",
+            "it": "Cella della ferocia +1",
+            "ja": "+1 残忍",
+            "pt": "Célula Selvageria +1",
+            "ru": "+1 Ген Свирепости"
+        },
+        "icon": null,
+        "perk": 38,
+        "value": 1,
+        "slot": "finesse"
+    },
+    "110": {
+        "id": 110,
+        "name": {
+            "en": "+2 Savagery Cell",
+            "de": "+2 Zelle der Grausamkeit",
+            "es": "Célula de la Crueldad +2",
+            "fr": "Sauvagerie +2",
+            "it": "Cella della ferocia +2",
+            "ja": "+2 残忍",
+            "pt": "Célula Selvageria +2",
+            "ru": "+2 Ген Свирепости"
+        },
+        "icon": null,
+        "perk": 38,
+        "value": 2,
+        "slot": "finesse"
+    },
+    "111": {
+        "id": 111,
+        "name": {
+            "en": "+3 Savagery Cell",
+            "de": "+3 Zelle der Grausamkeit",
+            "es": "Célula de la Crueldad +3",
+            "fr": "Sauvagerie +3",
+            "it": "Cella della ferocia +3",
+            "ja": "+3 残忍",
+            "pt": "Célula Selvageria +3",
+            "ru": "+3 Ген Свирепости"
+        },
+        "icon": null,
+        "perk": 38,
+        "value": 3,
+        "slot": "finesse"
+    },
+    "112": {
+        "id": 112,
+        "name": {
+            "en": "+1 Weighted Strikes Cell",
+            "de": "+1 Zelle der gewichteten Treffer",
+            "es": "Célula de golpes pesados +1",
+            "fr": "Frappes lourdes +1",
+            "it": "Cella dei colpi pesanti +1",
+            "ja": "+1 粉砕",
+            "pt": "Célula Mãos Pesadas +1",
+            "ru": "+1 Ген Увесистых ударов"
+        },
+        "icon": null,
+        "perk": 47,
+        "value": 1,
+        "slot": "brutality"
+    },
+    "113": {
+        "id": 113,
+        "name": {
+            "en": "+2 Weighted Strikes Cell",
+            "de": "+2 Zelle der gewichteten Treffer",
+            "es": "Célula de golpes pesados +2",
+            "fr": "Frappes lourdes +2",
+            "it": "Cella dei colpi pesanti +2",
+            "ja": "+2 粉砕",
+            "pt": "Célula Mãos Pesadas +2",
+            "ru": "+2 Ген Увесистых ударов"
+        },
+        "icon": null,
+        "perk": 47,
+        "value": 2,
+        "slot": "brutality"
+    },
+    "114": {
+        "id": 114,
+        "name": {
+            "en": "+3 Weighted Strikes Cell",
+            "de": "+3 Zelle der gewichteten Treffer",
+            "es": "Célula de golpes pesados +3",
+            "fr": "Frappes lourdes +3",
+            "it": "Cella dei colpi pesanti +3",
+            "ja": "+3 粉砕",
+            "pt": "Célula Mãos Pesadas +3",
+            "ru": "+3 Ген Увесистых ударов"
+        },
+        "icon": null,
+        "perk": 47,
+        "value": 3,
+        "slot": "brutality"
+    },
+    "115": {
+        "id": 115,
+        "name": {
+            "en": "+1 Assassin's Frenzy Cell",
+            "de": "+1 Zelle der Assassinenraserei",
+            "es": "Célula de frenesí asesino +1",
+            "fr": "Frénésie d'assassin +1",
+            "it": "+1 Frenesia dell'assassino",
+            "ja": "+1 殺しの報酬セル",
+            "pt": "Célula Frenesi de Assassino +1",
+            "ru": "+1 Ген Неистовства ассасина"
+        },
+        "icon": null,
+        "perk": 48,
+        "value": 1,
+        "slot": "alacrity"
+    },
+    "116": {
+        "id": 116,
+        "name": {
+            "en": "+2 Assassin's Frenzy Cell",
+            "de": "+2 Zelle der Assassinenraserei",
+            "es": "Célula de frenesí asesino +2",
+            "fr": "Frénésie d'assassin +2",
+            "it": "+2 Frenesia dell'assassino",
+            "ja": "+2 殺しの報酬セル",
+            "pt": "Célula Frenesi de Assassino +2",
+            "ru": "+2 Ген Неистовства ассасина"
+        },
+        "icon": null,
+        "perk": 48,
+        "value": 2,
+        "slot": "alacrity"
+    },
+    "117": {
+        "id": 117,
+        "name": {
+            "en": "+3 Assassin's Frenzy Cell",
+            "de": "+3 Zelle der Assassinenraserei",
+            "es": "Célula de frenesí asesino +3",
+            "fr": "Frénésie d'assassin +3",
+            "it": "+3 Frenesia dell'assassino",
+            "ja": "+3 殺しの報酬セル",
+            "pt": "Célula Frenesi de Assassino +3",
+            "ru": "+3 Ген Неистовства ассасина"
+        },
+        "icon": null,
+        "perk": 48,
+        "value": 3,
+        "slot": "alacrity"
+    },
+    "118": {
+        "id": 118,
+        "name": {
+            "en": "+1 Aetherborne Cell",
+            "de": "+1 Zelle der Aethergeburt",
+            "es": "Celula de Impulso aetherico +1",
+            "fr": "Jouvence aethérée +1",
+            "it": "Cella di supporto aetherico +1",
+            "ja": "+1 大地の加護",
+            "pt": "Célula Nascido do Aether +1",
+            "ru": "+1 Ген Эфирная усваиваимость"
+        },
+        "icon": null,
+        "perk": 3,
+        "value": 1,
+        "slot": "insight"
+    },
+    "119": {
+        "id": 119,
+        "name": {
+            "en": "+2 Aetherborne Cell",
+            "de": "+2 Zelle der Aethergeburt",
+            "es": "Celula de Impulso aetherico +2",
+            "fr": "Jouvence aethérée +2",
+            "it": "Cella di supporto aetherico +2",
+            "ja": "+2 大地の加護",
+            "pt": "Célula Nascido do Aether +2",
+            "ru": "+2 Ген Эфирная усваиваимость"
+        },
+        "icon": null,
+        "perk": 3,
+        "value": 2,
+        "slot": "insight"
+    },
+    "120": {
+        "id": 120,
+        "name": {
+            "en": "+3 Aetherborne Cell",
+            "de": "+3 Zelle der Aethergeburt",
+            "es": "Celula de Impulso aetherico +3",
+            "fr": "Jouvence aethérée +3",
+            "it": "Cella di supporto aetherico +3",
+            "ja": "+3 大地の加護",
+            "pt": "Célula Nascido do Aether +3",
+            "ru": "+3 Ген Эфирная усваиваимость"
+        },
+        "icon": null,
+        "perk": 3,
+        "value": 3,
+        "slot": "insight"
+    },
+    "121": {
+        "id": 121,
+        "name": {
+            "en": "+1 Aetheric Attunement Cell",
+            "de": "+1 Zelle der aetherischen Regulation",
+            "es": "Célula de afinación Aethérica +1",
+            "fr": "Harmonisation aethérée +1",
+            "it": "Cella sincronia aetherica +1",
+            "ja": "+1 大型回路",
+            "pt": "Célula Sintonia Aethérica +1",
+            "ru": "+1 Ген Эфирной гармонии"
+        },
+        "icon": null,
+        "perk": 5,
+        "value": 1,
+        "slot": "insight"
+    },
+    "122": {
+        "id": 122,
+        "name": {
+            "en": "+2 Aetheric Attunement Cell",
+            "de": "+2 Zelle der aetherischen Regulation",
+            "es": "Célula de afinación Aethérica +2",
+            "fr": "Harmonisation aethérée +2",
+            "it": "Cella sincronia aetherica +2",
+            "ja": "+2 大型回路",
+            "pt": "Célula Sintonia Aethérica +2",
+            "ru": "+2 Ген Эфирной гармонии"
+        },
+        "icon": null,
+        "perk": 5,
+        "value": 2,
+        "slot": "insight"
+    },
+    "123": {
+        "id": 123,
+        "name": {
+            "en": "+3 Aetheric Attunement Cell",
+            "de": "+3 Zelle der aetherischen Regulation",
+            "es": "Célula de afinación Aethérica +3",
+            "fr": "Harmonisation aethérée +3",
+            "it": "Cella sincronia aetherica +3",
+            "ja": "+3 大型回路",
+            "pt": "Célula Sintonia Aethérica +3",
+            "ru": "+3 Ген Эфирной гармонии"
+        },
+        "icon": null,
+        "perk": 5,
+        "value": 3,
+        "slot": "insight"
+    },
+    "124": {
+        "id": 124,
+        "name": {
+            "en": "+1 Aetheric Evasion Cell",
+            "de": "+1 Zelle des aetherischen Ausweichens",
+            "es": "Célula de evasión atherica +1",
+            "fr": "Esquive aethérée +1",
+            "it": "Cella evasione aetherica +1",
+            "ja": "+1 エーテル回避セル",
+            "pt": "Célula Evasão Aethérica +1",
+            "ru": "+1 Ген Эфирного уклонения"
+        },
+        "icon": null,
+        "perk": 6,
+        "value": 1,
+        "slot": "insight"
+    },
+    "125": {
+        "id": 125,
+        "name": {
+            "en": "+2 Aetheric Evasion Cell",
+            "de": "+2 Zelle des aetherischen Ausweichens",
+            "es": "Célula de evasión atherica +2",
+            "fr": "Esquive aethérée +2",
+            "it": "Cella evasione aetherica +2",
+            "ja": "+2 エーテル回避セル",
+            "pt": "Célula Evasão Aethérica +2",
+            "ru": "+2 Ген Эфирного уклонения"
+        },
+        "icon": null,
+        "perk": 6,
+        "value": 2,
+        "slot": "insight"
+    },
+    "126": {
+        "id": 126,
+        "name": {
+            "en": "+3 Aetheric Evasion Cell",
+            "de": "+3 Zelle des aetherischen Ausweichens",
+            "es": "Célula de evasión atherica +3",
+            "fr": "Esquive aethérée +3",
+            "it": "Cella evasione aetherica +3",
+            "ja": "+3 エーテル回避セル",
+            "pt": "Célula Evasão Aethérica +3",
+            "ru": "+3 Ген Эфирного уклонения"
+        },
+        "icon": null,
+        "perk": 6,
+        "value": 3,
+        "slot": "insight"
+    },
+    "127": {
+        "id": 127,
+        "name": {
+            "en": "+1 Conduit Cell",
+            "de": "+1 Zelle der Leitung",
+            "es": "Célula de conducto +1",
+            "fr": "Conduction +1",
+            "it": "+1 Cella Induzione",
+            "ja": "+1 共振回路",
+            "pt": "Célula Conduíte +1",
+            "ru": "+1 Ген Проводимости"
+        },
+        "icon": null,
+        "perk": 13,
+        "value": 1,
+        "slot": "insight"
+    },
+    "128": {
+        "id": 128,
+        "name": {
+            "en": "+2 Conduit Cell",
+            "de": "+2 Zelle der Leitung",
+            "es": "Célula de conducto +2",
+            "fr": "Conduction +2",
+            "it": "+2 Cella Induzione",
+            "ja": "+2 共振回路",
+            "pt": "Célula Conduíte +2",
+            "ru": "+2 Ген Проводимости"
+        },
+        "icon": null,
+        "perk": 13,
+        "value": 2,
+        "slot": "insight"
+    },
+    "129": {
+        "id": 129,
+        "name": {
+            "en": "+3 Conduit Cell",
+            "de": "+3 Zelle der Leitung",
+            "es": "Célula de conducto +3",
+            "fr": "Conduction +3",
+            "it": "+3 Cella Induzione",
+            "ja": "+3 共振回路",
+            "pt": "Célula Conduíte +3",
+            "ru": "+3 Ген Проводимости"
+        },
+        "icon": null,
+        "perk": 13,
+        "value": 3,
+        "slot": "insight"
+    },
+    "130": {
+        "id": 130,
+        "name": {
+            "en": "+1 Energized Cell",
+            "de": "+1 Zelle der Energiespende",
+            "es": "Célula energizada +1",
+            "fr": "Charge +1",
+            "it": "Cella energizzata +1",
+            "ja": "+1 活性化",
+            "pt": "Célula Energização +1",
+            "ru": "+1 Ген Энергетичности"
+        },
+        "icon": null,
+        "perk": 17,
+        "value": 1,
+        "slot": "insight"
+    },
+    "131": {
+        "id": 131,
+        "name": {
+            "en": "+2 Energized Cell",
+            "de": "+2 Zelle der Energiespende",
+            "es": "Célula energizada +2",
+            "fr": "Charge +2",
+            "it": "Cella energizzata +2",
+            "ja": "+2 活性化",
+            "pt": "Célula Energização +2",
+            "ru": "+2 Ген Энергетичности"
+        },
+        "icon": null,
+        "perk": 17,
+        "value": 2,
+        "slot": "insight"
+    },
+    "132": {
+        "id": 132,
+        "name": {
+            "en": "+3 Energized Cell",
+            "de": "+3 Zelle der Energiespende",
+            "es": "Célula energizada +3",
+            "fr": "Charge +3",
+            "it": "Cella energizzata +3",
+            "ja": "+3 活性化",
+            "pt": "Célula Energização +3",
+            "ru": "+3 Ген Энергетичности"
+        },
+        "icon": null,
+        "perk": 17,
+        "value": 3,
+        "slot": "insight"
+    },
+    "133": {
+        "id": 133,
+        "name": {
+            "en": "+1 Lucent Cell",
+            "de": "+1 Zelle des Leuchtens",
+            "es": "Célula luminosa +1",
+            "fr": "Luminescente +1",
+            "it": "Cella lucente +1",
+            "ja": "+1 揺らめく光",
+            "pt": "Célula Luzente +1",
+            "ru": "+1 Ген Яркости"
+        },
+        "icon": null,
+        "perk": 27,
+        "value": 1,
+        "slot": "insight"
+    },
+    "134": {
+        "id": 134,
+        "name": {
+            "en": "+2 Lucent Cell",
+            "de": "+2 Zelle des Leuchtens",
+            "es": "Célula luminosa +2",
+            "fr": "Luminescente +2",
+            "it": "Cella lucente +2",
+            "ja": "+2 揺らめく光",
+            "pt": "Célula Luzente +2",
+            "ru": "+2 Ген Яркости"
+        },
+        "icon": null,
+        "perk": 27,
+        "value": 2,
+        "slot": "insight"
+    },
+    "135": {
+        "id": 135,
+        "name": {
+            "en": "+3 Lucent Cell",
+            "de": "+3 Zelle des Leuchtens",
+            "es": "Célula luminosa +3",
+            "fr": "Luminescente +3",
+            "it": "Cella lucente +3",
+            "ja": "+3 揺らめく光",
+            "pt": "Célula Luzente +3",
+            "ru": "+3 Ген Яркости"
+        },
+        "icon": null,
+        "perk": 27,
+        "value": 3,
+        "slot": "insight"
+    },
+    "136": {
+        "id": 136,
+        "name": {
+            "en": "+1 Medic Cell",
+            "de": "+1 Zelle des Sanitäters",
+            "es": "Célula médica +1",
+            "fr": "Médecin +1",
+            "it": "Cella medica +1",
+            "ja": "+1 メディック",
+            "pt": "Célula Médico +1",
+            "ru": "+1 Ген Медика"
+        },
+        "icon": null,
+        "perk": 28,
+        "value": 1,
+        "slot": "insight"
+    },
+    "137": {
+        "id": 137,
+        "name": {
+            "en": "+2 Medic Cell",
+            "de": "+2 Zelle des Sanitäters",
+            "es": "Célula médica +2",
+            "fr": "Médecin +2",
+            "it": "Cella medica +2",
+            "ja": "+2 メディック",
+            "pt": "Célula Médico +2",
+            "ru": "+2 Ген Медика"
+        },
+        "icon": null,
+        "perk": 28,
+        "value": 2,
+        "slot": "insight"
+    },
+    "138": {
+        "id": 138,
+        "name": {
+            "en": "+3 Medic Cell",
+            "de": "+3 Zelle des Sanitäters",
+            "es": "Célula médica +3",
+            "fr": "Médecin +3",
+            "it": "Cella medica +3",
+            "ja": "+3 メディック",
+            "pt": "Célula Médico +3",
+            "ru": "+3 Ген Медика"
+        },
+        "icon": null,
+        "perk": 28,
+        "value": 3,
+        "slot": "insight"
+    },
+    "139": {
+        "id": 139,
+        "name": {
+            "en": "+1 Stunning Vigour Cell",
+            "de": "+1 Lebhafte Zelle der Betäubung",
+            "es": "Célula oportunista +1",
+            "fr": "Vigueur étourdissante +1",
+            "it": "Cella dello stordimento rinvigorente +1",
+            "ja": "+1 スタン回復",
+            "pt": "Célula Vigor Estonteante +1",
+            "ru": "+1 Ген Сокрушительной неутомимости"
+        },
+        "icon": null,
+        "perk": 41,
+        "value": 1,
+        "slot": "fortitude"
+    },
+    "140": {
+        "id": 140,
+        "name": {
+            "en": "+2 Stunning Vigour Cell",
+            "de": "+2 Lebhafte Zelle der Betäubung",
+            "es": "Célula oportunista +2",
+            "fr": "Vigueur étourdissante +2",
+            "it": "Cella dello stordimento rinvigorente +2",
+            "ja": "+2 スタン回復",
+            "pt": "Célula Vigor Estonteante +2",
+            "ru": "+2 Ген Сокрушительной неутомимости"
+        },
+        "icon": null,
+        "perk": 41,
+        "value": 2,
+        "slot": "fortitude"
+    },
+    "141": {
+        "id": 141,
+        "name": {
+            "en": "+3 Stunning Vigour Cell",
+            "de": "+3 Lebhafte Zelle der Betäubung",
+            "es": "Célula oportunista +3",
+            "fr": "Vigueur étourdissante +3",
+            "it": "Cella dello stordimento rinvigorente +3",
+            "ja": "+3 スタン回復",
+            "pt": "Célula Vigor Estonteante +3",
+            "ru": "+3 Ген Сокрушительной неутомимости"
+        },
+        "icon": null,
+        "perk": 41,
+        "value": 3,
+        "slot": "fortitude"
+    },
+    "142": {
+        "id": 142,
+        "name": {
+            "en": "+1 Vampiric Cell",
+            "de": "+1 Zelle des Vampirismus",
+            "es": "Célula vampírica +1",
+            "fr": "Vampirique +1",
+            "it": "Cella vampirica +1",
+            "ja": "+1 吸血",
+            "pt": "Célula Vampírica +1",
+            "ru": "+1 Ген Вампиризма"
+        },
+        "icon": null,
+        "perk": 45,
+        "value": 1,
+        "slot": "fortitude"
+    },
+    "143": {
+        "id": 143,
+        "name": {
+            "en": "+2 Vampiric Cell",
+            "de": "+2 Zelle des Vampirismus",
+            "es": "Célula vampírica +2",
+            "fr": "Vampirique +2",
+            "it": "Cella vampirica +2",
+            "ja": "+2 吸血",
+            "pt": "Célula Vampírica +2",
+            "ru": "+2 Ген Вампиризма"
+        },
+        "icon": null,
+        "perk": 45,
+        "value": 2,
+        "slot": "fortitude"
+    },
+    "144": {
+        "id": 144,
+        "name": {
+            "en": "+3 Vampiric Cell",
+            "de": "+3 Zelle des Vampirismus",
+            "es": "Célula vampírica +3",
+            "fr": "Vampirique +3",
+            "it": "Cella vampirica +3",
+            "ja": "+3 吸血",
+            "pt": "Célula Vampírica +3",
+            "ru": "+3 Ген Вампиризма"
+        },
+        "icon": null,
+        "perk": 45,
+        "value": 3,
+        "slot": "fortitude"
+    },
+    "145": {
+        "id": 145,
+        "name": {
+            "en": "+1 Berserker Cell",
+            "de": "+1 Berserker Zelle",
+            "es": "Célula frenética +1",
+            "fr": "Berserker +1",
+            "it": "+1 Berserker",
+            "ja": "+1 狂戦士",
+            "pt": "Célula Amoque +1",
+            "ru": "+1 Ген Берсерка"
+        },
+        "icon": null,
+        "perk": 49,
+        "value": 1,
+        "slot": "brutality"
+    },
+    "146": {
+        "id": 146,
+        "name": {
+            "en": "+2 Berserker Cell",
+            "de": "+2 Berserker Zelle",
+            "es": "Célula frenética +2",
+            "fr": "Berserker +2",
+            "it": "+2 Berserker",
+            "ja": "+2 狂戦士",
+            "pt": "Célula Amoque +2",
+            "ru": "+2 Ген Берсерка"
+        },
+        "icon": null,
+        "perk": 49,
+        "value": 2,
+        "slot": "brutality"
+    },
+    "147": {
+        "id": 147,
+        "name": {
+            "en": "+3 Berserker Cell",
+            "de": "+3 Berserker Zelle",
+            "es": "Célula frenética +3",
+            "fr": "Berserker +3",
+            "it": "+3 Berserker",
+            "ja": "+3 狂戦士",
+            "pt": "Célula Amoque +3",
+            "ru": "+3 Ген Берсерка"
+        },
+        "icon": null,
+        "perk": 49,
+        "value": 3,
+        "slot": "brutality"
+    },
+    "148": {
+        "id": 148,
+        "name": {
+            "en": "+1 Strategist Cell",
+            "de": "+1 Zelle des Strategen",
+            "es": "Célula de estratega +1",
+            "fr": "Stratège +1",
+            "it": "Cella stratega +1",
+            "ja": "+1 戦略家",
+            "pt": "Célula Estrategista +1",
+            "ru": "+1 Ген Стратега"
+        },
+        "icon": null,
+        "perk": 51,
+        "value": 1,
+        "slot": "fortitude"
+    },
+    "149": {
+        "id": 149,
+        "name": {
+            "en": "+2 Strategist Cell",
+            "de": "+2 Zelle des Strategen",
+            "es": "Célula de estratega +2",
+            "fr": "Stratège +2",
+            "it": "Cella stratega +2",
+            "ja": "+2 戦略家",
+            "pt": "Célula Estrategista +2",
+            "ru": "+2 Ген Стратега"
+        },
+        "icon": null,
+        "perk": 51,
+        "value": 2,
+        "slot": "fortitude"
+    },
+    "150": {
+        "id": 150,
+        "name": {
+            "en": "+3 Strategist Cell",
+            "de": "+3 Zelle des Strategen",
+            "es": "Célula de estratega +3",
+            "fr": "Stratège +3",
+            "it": "Cella stratega +3",
+            "ja": "+3 戦略家",
+            "pt": "Célula Estrategista +3",
+            "ru": "+3 Ген Стратега"
+        },
+        "icon": null,
+        "perk": 51,
+        "value": 3,
+        "slot": "fortitude"
+    },
+    "151": {
+        "id": 151,
+        "name": {
+            "en": "+1 Engineer Cell",
+            "de": "+1 Zelle des Ingenieurs",
+            "es": "Célula de ingeniero +1",
+            "fr": "Ingénieur +1",
+            "it": "Cella genere +1",
+            "ja": "+1 エンジニア",
+            "pt": "Célula Engenheiro +1",
+            "ru": "+1 Ген Инженера"
+        },
+        "icon": null,
+        "perk": 50,
+        "value": 1,
+        "slot": "insight"
+    },
+    "152": {
+        "id": 152,
+        "name": {
+            "en": "+2 Engineer Cell",
+            "de": "+2 Zelle des Ingenieurs",
+            "es": "Célula de ingeniero +2",
+            "fr": "Ingénieur +2",
+            "it": "Cella geniere +2",
+            "ja": "+2 エンジニア",
+            "pt": "Célula Engenheiro +2",
+            "ru": "+2 Ген Инженера"
+        },
+        "icon": null,
+        "perk": 50,
+        "value": 2,
+        "slot": "insight"
+    },
+    "153": {
+        "id": 153,
+        "name": {
+            "en": "+3 Engineer Cell",
+            "de": "+3 Zelle des Ingenieurs",
+            "es": "Célula de ingeniero +3",
+            "fr": "Ingénieur +3",
+            "it": "Cella geniere +3",
+            "ja": "+3 エンジニア",
+            "pt": "Célula Engenheiro +3",
+            "ru": "+3 Ген Инженера"
+        },
+        "icon": null,
+        "perk": 50,
+        "value": 3,
+        "slot": "insight"
+    },
+    "154": {
+        "id": 154,
+        "name": {
+            "en": "+1 Omnisurge Cell",
+            "de": "+1 Omniladungszelle",
+            "es": "Célula de omniaumento +1",
+            "fr": "Omniflux +1",
+            "it": "Celle Omnipotenza +1",
+            "ja": "+1 高潮",
+            "pt": "Célula de Omnisurto +1",
+            "ru": "+1 Ген Омнивсплеска"
+        },
+        "icon": null,
+        "perk": 52,
+        "value": 1,
+        "slot": "insight"
+    },
+    "155": {
+        "id": 155,
+        "name": {
+            "en": "+2 Omnisurge Cell",
+            "de": "+2 Omniladungszelle",
+            "es": "Célula de omniaumento +2",
+            "fr": "Omniflux +2",
+            "it": "Celle Omnipotenza +2",
+            "ja": "+2 高潮",
+            "pt": "Célula Omnisurto +2",
+            "ru": "+2 Ген Омнивсплеска"
+        },
+        "icon": null,
+        "perk": 52,
+        "value": 2,
+        "slot": "insight"
+    },
+    "156": {
+        "id": 156,
+        "name": {
+            "en": "+3 Omnisurge Cell",
+            "de": "+3 Omniladungszelle",
+            "es": "Célula de Omniaumento +3",
+            "fr": "Omniflux +3",
+            "it": "Celle Omnipotenza +3",
+            "ja": "+3 高潮",
+            "pt": "Célula Omnisurto +3",
+            "ru": "+3 Ген Омнивсплеска"
+        },
+        "icon": null,
+        "perk": 52,
+        "value": 3,
+        "slot": "insight"
+    },
+    "157": {
+        "id": 157,
+        "name": {
+            "en": "+1 Sprinter Cell",
+            "de": "+1 Zelle des Sprintens",
+            "es": "Célula de velocista +1",
+            "fr": "Coureur +1",
+            "it": "Cella scattante +1",
+            "ja": "+1 疾走",
+            "pt": "Célula do Maratonista +1",
+            "ru": "+1 Ген Спринтера"
+        },
+        "icon": null,
+        "perk": 54,
+        "value": 1,
+        "slot": "alacrity"
+    },
+    "158": {
+        "id": 158,
+        "name": {
+            "en": "+2 Sprinter Cell",
+            "de": "+2 Zelle des Sprintens",
+            "es": "Célula de velocista +2",
+            "fr": "Coureur +2",
+            "it": "Cella scattante +2",
+            "ja": "+2 疾走",
+            "pt": "Célula do Maratonista +2",
+            "ru": "+2 Ген Спринтера"
+        },
+        "icon": null,
+        "perk": 54,
+        "value": 2,
+        "slot": "alacrity"
+    },
+    "159": {
+        "id": 159,
+        "name": {
+            "en": "+3 Sprinter Cell",
+            "de": "+3 Zelle des Sprintens",
+            "es": "Célula de velocista +3",
+            "fr": "Coureur +3",
+            "it": "Cella scattante +3",
+            "ja": "+3 疾走",
+            "pt": "Célula do Maratonista +3",
+            "ru": "+3 Ген Спринтера"
+        },
+        "icon": null,
+        "perk": 54,
+        "value": 3,
+        "slot": "alacrity"
+    },
+    "160": {
+        "id": 160,
+        "name": {
+            "en": "+1 Mender Cell",
+            "de": "+1 Zelle des Heilers",
+            "es": "Célula de sanador +1",
+            "fr": "Guérisseur +1",
+            "it": "Cella del chirurgo +1",
+            "ja": "+1 修復",
+            "pt": "Célula Curandeiro +1",
+            "ru": "+1 Ген Целителя"
+        },
+        "icon": null,
+        "perk": 53,
+        "value": 1,
+        "slot": "insight"
+    },
+    "161": {
+        "id": 161,
+        "name": {
+            "en": "+2 Mender Cell",
+            "de": "+2 Zelle des Heilers",
+            "es": "Célula de sanador +2",
+            "fr": "Guérisseur +2",
+            "it": "Cella del chirurgo +2",
+            "ja": "+2 修復",
+            "pt": "Célula Curandeiro +2",
+            "ru": "+2 Ген Целителя"
+        },
+        "icon": null,
+        "perk": 53,
+        "value": 2,
+        "slot": "insight"
+    },
+    "162": {
+        "id": 162,
+        "name": {
+            "en": "+3 Mender Cell",
+            "de": "+3 Zelle des Heilers",
+            "es": "Célula de sanador +3",
+            "fr": "Guérisseur +3",
+            "it": "Cella del chirurgo +3",
+            "ja": "+3 修復",
+            "pt": "Célula Curandeiro +3",
+            "ru": "+3 Ген Целителя"
+        },
+        "icon": null,
+        "perk": 53,
+        "value": 3,
+        "slot": "insight"
+    },
+    "163": {
+        "id": 163,
+        "name": {
+            "en": "+1 Grace Cell",
+            "de": "+1 Zelle der Anmut",
+            "es": "Célula de gracia +1",
+            "fr": "Grâce +1",
+            "it": "Cella della grazia +1",
+            "ja": "+1 瞬発",
+            "pt": "Célula Graça +1",
+            "ru": "+1 Ген Грации"
+        },
+        "icon": null,
+        "perk": 55,
+        "value": 1,
+        "slot": "alacrity"
+    },
+    "164": {
+        "id": 164,
+        "name": {
+            "en": "+2 Grace Cell",
+            "de": "+2 Zelle der Anmut",
+            "es": "Célula de gracia +2",
+            "fr": "Grâce +2",
+            "it": "Cella della grazia +2",
+            "ja": "+2 瞬発",
+            "pt": "Célula Graça +2",
+            "ru": "+2 Ген Грации"
+        },
+        "icon": null,
+        "perk": 55,
+        "value": 2,
+        "slot": "alacrity"
+    },
+    "165": {
+        "id": 165,
+        "name": {
+            "en": "+3 Grace Cell",
+            "de": "+3 Zelle der Anmut",
+            "es": "Célula de gracia +3",
+            "fr": "Grâce +3",
+            "it": "Cella della grazia +3",
+            "ja": "+3 瞬発",
+            "pt": "Célula Graça +3",
+            "ru": "+3 Ген Грации"
+        },
+        "icon": null,
+        "perk": 55,
+        "value": 3,
+        "slot": "alacrity"
+    },
+    "166": {
+        "id": 166,
+        "name": {
+            "en": "+1 Zeal Cell",
+            "de": "+1 Zelle des Eifers",
+            "es": "Célula de fervor +1",
+            "fr": "Zèle +1",
+            "it": "Cella dello zelo +1",
+            "ja": "+1 熱意",
+            "pt": "Célula Zelo +1",
+            "ru": "+1 Ген Рвения"
+        },
+        "icon": null,
+        "perk": 56,
+        "value": 1,
+        "slot": "insight"
+    },
+    "167": {
+        "id": 167,
+        "name": {
+            "en": "+2 Zeal Cell",
+            "de": "+2 Zelle des Eifers",
+            "es": "Célula de fervor +2",
+            "fr": "Zèle +2",
+            "it": "Cella dello zelo +2",
+            "ja": "+2 熱意",
+            "pt": "Célula Zelo +2",
+            "ru": "+2 Ген Рвения"
+        },
+        "icon": null,
+        "perk": 56,
+        "value": 2,
+        "slot": "insight"
+    },
+    "168": {
+        "id": 168,
+        "name": {
+            "en": "+3 Zeal Cell",
+            "de": "+3 Zelle des Eifers",
+            "es": "Célula de fervor +3",
+            "fr": "Zèle +3",
+            "it": "Cella dello zelo +3",
+            "ja": "+3 熱意",
+            "pt": "Célula Zelo +3",
+            "ru": "+3 Ген Рвения"
+        },
+        "icon": null,
+        "perk": 56,
+        "value": 3,
+        "slot": "insight"
+    },
+    "169": {
+        "id": 169,
+        "name": {
+            "en": "+1 Catalyst Cell",
+            "de": "+1 Katalysatorzelle",
+            "es": "Célula de catalizador +1",
+            "fr": "Catalyse +1",
+            "it": "+1 Catalizzatrice",
+            "ja": "+1 触媒",
+            "pt": "Célula Catalisador +1",
+            "ru": "+1 Ген Катализации"
+        },
+        "icon": null,
+        "perk": 57,
+        "value": 1,
+        "slot": "insight"
+    },
+    "170": {
+        "id": 170,
+        "name": {
+            "en": "+2 Catalyst Cell",
+            "de": "+2 Katalysatorzelle",
+            "es": "Célula de catalizador +2",
+            "fr": "Catalyse +2",
+            "it": "+2 Catalizzatrice",
+            "ja": "+2 触媒",
+            "pt": "Célula Catalisador +2",
+            "ru": "+2 Ген Катализации"
+        },
+        "icon": null,
+        "perk": 57,
+        "value": 2,
+        "slot": "insight"
+    },
+    "171": {
+        "id": 171,
+        "name": {
+            "en": "+3 Catalyst Cell",
+            "de": "+3 Katalysatorzelle",
+            "es": "Célula de catalizador +3",
+            "fr": "Catalyse +3",
+            "it": "+3 Catalizzatrice",
+            "ja": "+3 触媒",
+            "pt": "Célula Catalisador +3",
+            "ru": "+3 Ген Катализации"
+        },
+        "icon": null,
+        "perk": 57,
+        "value": 3,
+        "slot": "insight"
+    },
+    "172": {
+        "id": 172,
+        "name": {
+            "en": "+1 Tenacious Cell",
+            "de": "+1 Zelle der Hartnäckigkeit",
+            "es": "Célula tenaz +1",
+            "fr": "Tenace +1",
+            "it": "Cella della Tenacia +1",
+            "ja": "+1 強固",
+            "pt": "Célula Tenaz +1",
+            "ru": "+1 Ген Упорства"
+        },
+        "icon": null,
+        "perk": 58,
+        "value": 1,
+        "slot": "brutality"
+    },
+    "173": {
+        "id": 173,
+        "name": {
+            "en": "+2 Tenacious Cell",
+            "de": "+2 Zelle der Hartnäckigkeit",
+            "es": "Célula tenaz +2",
+            "fr": "Tenace +2",
+            "it": "Cella della Tenacia +2",
+            "ja": "+2 強固",
+            "pt": "Célula Tenaz +2",
+            "ru": "+2 Ген Упорства"
+        },
+        "icon": null,
+        "perk": 58,
+        "value": 2,
+        "slot": "brutality"
+    },
+    "174": {
+        "id": 174,
+        "name": {
+            "en": "+3 Tenacious Cell",
+            "de": "+3 Zelle der Hartnäckigkeit",
+            "es": "Célula tenaz +3",
+            "fr": "Tenace +3",
+            "it": "Cella della Tenacia +3",
+            "ja": "+3 強固",
+            "pt": "Célula Tenaz +3",
+            "ru": "+3 Ген Упорства"
+        },
+        "icon": null,
+        "perk": 58,
+        "value": 3,
+        "slot": "brutality"
+    },
+    "175": {
+        "id": 175,
+        "name": {
+            "en": "+1 Parasitic Cell",
+            "de": "+1 Zelle des Parasitismus",
+            "es": "Célula parasitaria +1",
+            "fr": "Parasite +1",
+            "it": "Cella parassita +1",
+            "ja": "+1 寄生",
+            "pt": "Célula Parasítico +1",
+            "ru": "+1 Ген Паразита"
+        },
+        "icon": null,
+        "perk": 59,
+        "value": 1,
+        "slot": "fortitude"
+    },
+    "176": {
+        "id": 176,
+        "name": {
+            "en": "+2 Parasitic Cell",
+            "de": "+2 Zelle des Parasitismus",
+            "es": "Célula parasitaria +2",
+            "fr": "Parasite +2",
+            "it": "Cella parassita +2",
+            "ja": "+2 寄生",
+            "pt": "Célula Parasítico +2",
+            "ru": "+2 Ген Паразита"
+        },
+        "icon": null,
+        "perk": 59,
+        "value": 2,
+        "slot": "fortitude"
+    },
+    "177": {
+        "id": 177,
+        "name": {
+            "en": "+3 Parasitic Cell",
+            "de": "+3 Zelle des Parasitismus",
+            "es": "Célula parasitaria +3",
+            "fr": "Parasite +3",
+            "it": "Cella parassita +3",
+            "ja": "+3 寄生",
+            "pt": "Célula Parasítico +3",
+            "ru": "+3 Ген Паразита"
+        },
+        "icon": null,
+        "perk": 59,
+        "value": 3,
+        "slot": "fortitude"
+    },
+    "178": {
+        "id": 178,
+        "name": {
+            "en": "+1 Cascade Cell",
+            "de": "+1 Zelle der Kaskade",
+            "es": "Célula de cascada +1",
+            "fr": "Cascade +1",
+            "it": "Cella cascata +1",
+            "ja": "+1 水流",
+            "pt": "Célula de Exurrada +1",
+            "ru": "+1 Ген Каскада"
+        },
+        "icon": null,
+        "perk": 60,
+        "value": 1,
+        "slot": "insight"
+    },
+    "179": {
+        "id": 179,
+        "name": {
+            "en": "+2 Cascade Cell",
+            "de": "+2 Zelle der Kaskade",
+            "es": "Célula de cascada +2",
+            "fr": "Cascade +2",
+            "it": "Cella cascata +2",
+            "ja": "+2 水流",
+            "pt": "Célula de Exurrada +2",
+            "ru": "+2 Ген Каскада"
+        },
+        "icon": null,
+        "perk": 60,
+        "value": 2,
+        "slot": "insight"
+    },
+    "180": {
+        "id": 180,
+        "name": {
+            "en": "+3 Cascade Cell",
+            "de": "+3 Zelle der Kaskade",
+            "es": "Célula de cascada +3",
+            "fr": "Cascade +3",
+            "it": "Cella cascata +3",
+            "ja": "+3 水流",
+            "pt": "Célula de Exurrada +3",
+            "ru": "+3 Ген Каскада"
+        },
+        "icon": null,
+        "perk": 60,
+        "value": 3,
+        "slot": "insight"
+    },
+    "181": {
+        "id": 181,
+        "name": {
+            "en": "+1 Relentless Cell",
+            "de": "+1 Zelle der Erbarmungslosigkeit",
+            "es": "Célula implacable +1",
+            "fr": "Implacable +1",
+            "it": "Cella Implacabile +1",
+            "pt": "Célula Implacável +1",
+            "ru": "+1 Ген Неумолимости"
+        },
+        "icon": null,
+        "perk": 61,
+        "value": 1,
+        "slot": "finesse"
+    },
+    "182": {
+        "id": 182,
+        "name": {
+            "en": "+2 Relentless Cell",
+            "de": "+2 Zelle der Erbarmungslosigkeit",
+            "es": "Célula implacable +2",
+            "fr": "Implacable +2",
+            "it": "Cella Implacabile +2",
+            "pt": "Célula Implacável +2",
+            "ru": "+2 Ген Неумолимости"
+        },
+        "icon": null,
+        "perk": 61,
+        "value": 2,
+        "slot": "finesse"
+    },
+    "183": {
+        "id": 183,
+        "name": {
+            "en": "+3 Relentless Cell",
+            "de": "+3 Zelle der Erbarmungslosigkeit",
+            "es": "Célula implacable +3",
+            "fr": "Implacable +3",
+            "it": "Cella Implacabile +3",
+            "pt": "Célula Implacável +3",
+            "ru": "+3 Ген Неумолимости"
+        },
+        "icon": null,
+        "perk": 61,
+        "value": 3,
+        "slot": "finesse"
+    },
+    "184": {
+        "id": 184,
+        "name": {
+            "en": "+1 Pulse Cell",
+            "de": "+1 Pulszelle",
+            "es": "Célula de Pulso + 1",
+            "fr": "Pulsation +1",
+            "it": "+1 Cella dell'Impulso",
+            "ja": "+波動",
+            "pt": "Célula Pulso +1",
+            "ru": "+1 Ген Пульсации"
+        },
+        "icon": null,
+        "perk": 62,
+        "value": 1,
+        "slot": "finesse"
+    },
+    "185": {
+        "id": 185,
+        "name": {
+            "en": "+2 Pulse Cell",
+            "de": "+2 Pulszelle",
+            "es": "Célula de Pulso + 2",
+            "fr": "Pulsation +2",
+            "it": "+2 Cella dell'Impulso",
+            "ja": "+波動",
+            "pt": "Célula Pulso +2",
+            "ru": "+2 Ген Пульсации"
+        },
+        "icon": null,
+        "perk": 62,
+        "value": 2,
+        "slot": "finesse"
+    },
+    "186": {
+        "id": 186,
+        "name": {
+            "en": "+3 Pulse Cell",
+            "de": "+3 Pulszelle",
+            "es": "Célula de Pulso + 3",
+            "fr": "Pulsation +3",
+            "it": "+3 Cella dell'Impulso",
+            "ja": "+波動",
+            "pt": "Célula Pulso +3",
+            "ru": "+3 Ген Пульсации"
+        },
+        "icon": null,
+        "perk": 62,
+        "value": 3,
+        "slot": "finesse"
+    },
+    "187": {
+        "id": 187,
+        "name": {
+            "en": "+1 Tactician Cell",
+            "de": "+1 Zelle des Taktikers",
+            "es": "Célula táctica +1",
+            "fr": "Tacticien +1",
+            "it": "Cella del tattico +1",
+            "pt": "Célula Tático +1",
+            "ru": "+1 Ген Тактика"
+        },
+        "icon": null,
+        "perk": 64,
+        "value": 1,
+        "slot": "finesse"
+    },
+    "188": {
+        "id": 188,
+        "name": {
+            "en": "+2 Tactician Cell",
+            "de": "+2 Zelle des Taktikers",
+            "es": "Célula táctica +2",
+            "fr": "Tacticien +2",
+            "it": "Cella del tattico +2",
+            "pt": "Célula Tático +2",
+            "ru": "+2 Ген Тактика"
+        },
+        "icon": null,
+        "perk": 64,
+        "value": 2,
+        "slot": "finesse"
+    },
+    "189": {
+        "id": 189,
+        "name": {
+            "en": "+3 Tactician Cell",
+            "de": "+3 Zelle des Taktikers",
+            "es": "Célula táctica +3",
+            "fr": "Tacticien +3",
+            "it": "Cella del tattico +3",
+            "pt": "Célula Tático +3",
+            "ru": "+3 Ген Тактика"
+        },
+        "icon": null,
+        "perk": 64,
+        "value": 3,
+        "slot": "finesse"
+    },
+    "190": {
+        "id": 190,
+        "name": {
+            "en": "+1 Aegis Cell",
+            "de": "+1 Zelle der Aegis",
+            "es": "Célula de égida +1",
+            "fr": "Égide +1",
+            "it": "Cella egida +1",
+            "ja": "+1 庇護",
+            "pt": "Célula Égide +1",
+            "ru": "+1 Ген Эгиды"
+        },
+        "icon": null,
+        "perk": 65,
+        "value": 1,
+        "slot": "fortitude"
+    },
+    "191": {
+        "id": 191,
+        "name": {
+            "en": "+2 Aegis Cell",
+            "de": "+2 Zelle der Aegis",
+            "es": "Célula de égida +2",
+            "fr": "Égide +2",
+            "it": "Cella egida +2",
+            "ja": "+2 庇護",
+            "pt": "Célula Égide +2",
+            "ru": "+2 Ген Эгиды"
+        },
+        "icon": null,
+        "perk": 65,
+        "value": 2,
+        "slot": "fortitude"
+    },
+    "192": {
+        "id": 192,
+        "name": {
+            "en": "+3 Aegis Cell",
+            "de": "+3 Zelle der Aegis",
+            "es": "Célula de égida +3",
+            "fr": "Égide +3",
+            "it": "Cella egida +3",
+            "ja": "+3 庇護",
+            "pt": "Célula Égide +3",
+            "ru": "+3 Ген Эгиды"
+        },
+        "icon": null,
+        "perk": 65,
+        "value": 3,
+        "slot": "fortitude"
+    },
+    "193": {
+        "id": 193,
+        "name": {
+            "en": "+1 Invigorated Cell",
+            "de": "+1 Gekräftigte Zelle",
+            "es": "Célula de vigor +1",
+            "fr": "Vivifié +1",
+            "it": "+1 Cella Rinvigorita",
+            "ja": "+1 生気",
+            "pt": "Célula Revigoramento +1",
+            "ru": "+1 Ген Воодушевления"
+        },
+        "icon": null,
+        "perk": 66,
+        "value": 1,
+        "slot": "alacrity"
+    },
+    "194": {
+        "id": 194,
+        "name": {
+            "en": "+2 Invigorated Cell",
+            "de": "+2 Gekräftigte Zelle",
+            "es": "Célula de vigor +2",
+            "fr": "Vivifié +2",
+            "it": "+2 Cella Rinvigorita",
+            "ja": "+2 生気",
+            "pt": "Célula Revigoramento +2",
+            "ru": "+2 Ген Воодушевления"
+        },
+        "icon": null,
+        "perk": 66,
+        "value": 2,
+        "slot": "alacrity"
+    },
+    "195": {
+        "id": 195,
+        "name": {
+            "en": "+3 Invigorated Cell",
+            "de": "+3 Gekräftigte Zelle",
+            "es": "Célula de vigor +3",
+            "fr": "Vivifié +3",
+            "it": "+3 Cella Rinvigorita",
+            "ja": "+3 生気",
+            "pt": "Célula Revigoramento +3",
+            "ru": "+3 Ген Воодушевления"
+        },
+        "icon": null,
+        "perk": 66,
+        "value": 3,
+        "slot": "alacrity"
+    },
+    "196": {
+        "id": 196,
+        "name": {
+            "en": "+1 Rushdown Cell",
+            "de": "+1 Zelle der Bezwingung",
+            "es": "Célula de precipitación +1",
+            "it": "Cella Massacro +1",
+            "pt": "Célula Retomada +1",
+            "ru": "+1 Ген Наступления"
+        },
+        "icon": null,
+        "perk": 67,
+        "value": 1,
+        "slot": "finesse"
+    },
+    "197": {
+        "id": 197,
+        "name": {
+            "en": "+2 Rushdown Cell",
+            "de": "+2 Zelle der Bezwingung",
+            "es": "Célula de precipitación +2",
+            "it": "Cella Massacro +2",
+            "pt": "Célula Disparada +2",
+            "ru": "+2 Ген Наступления"
+        },
+        "icon": null,
+        "perk": 67,
+        "value": 2,
+        "slot": "finesse"
+    },
+    "198": {
+        "id": 198,
+        "name": {
+            "en": "+3 Rushdown Cell",
+            "de": "+3 Zelle der Bezwingung",
+            "es": "Célula de precipitación +3",
+            "it": "Cella Massacro +3",
+            "pt": "Célula Retomada +3",
+            "ru": "+3 Ген Наступления"
+        },
+        "icon": null,
+        "perk": 67,
+        "value": 3,
+        "slot": "finesse"
+    },
+    "199": {
+        "id": 199,
+        "name": {
+            "en": "+1 Roll Cell",
+            "de": "+1 Rollzelle",
+            "es": "Célula Rodadiza +1",
+            "it": "Cella rotolata +1",
+            "pt": "Célula de Rolamento +1",
+            "ru": "+1 Ген-кувырок"
+        },
+        "icon": null,
+        "perk": 69,
+        "value": 1,
+        "slot": "alacrity"
+    },
+    "200": {
+        "id": 200,
+        "name": {
+            "en": "+2 Roll Cell",
+            "de": "+2 Rollzelle",
+            "es": "Célula Rodadiza +2",
+            "it": "Cella rotolata +2",
+            "pt": "Célula de Rolamento +2",
+            "ru": "+2 Ген-кувырок"
+        },
+        "icon": null,
+        "perk": 69,
+        "value": 2,
+        "slot": "alacrity"
+    },
+    "201": {
+        "id": 201,
+        "name": {
+            "en": "+3 Roll Cell",
+            "de": "+3 Rollzelle",
+            "es": "Célula Rodadiza +3",
+            "it": "Cella rotolata +3",
+            "pt": "Célula de Rolamento +3",
+            "ru": "+3 Ген-кувырок"
+        },
+        "icon": null,
+        "perk": 69,
+        "value": 3,
+        "slot": "alacrity"
+    },
+    "202": {
+        "id": 202,
+        "name": {
+            "en": "+1 Stop Cell",
+            "de": "+1 Stoppzelle",
+            "es": "Célula Detención +1",
+            "fr": "Cellule d'arrêt +1",
+            "it": "Cella stop +1",
+            "pt": "Célula de Parada +1",
+            "ru": "+1 Стоп-ген"
+        },
+        "icon": null,
+        "perk": 70,
+        "value": 1,
+        "slot": "brutality"
+    },
+    "203": {
+        "id": 203,
+        "name": {
+            "en": "+2 Stop Cell",
+            "de": "+2 Stoppzelle",
+            "es": "Célula Detención +2",
+            "fr": "Cellule d'arrêt +2",
+            "it": "Cella stop +2",
+            "pt": "Célula de Parada +2",
+            "ru": "+2 Стоп-ген"
+        },
+        "icon": null,
+        "perk": 70,
+        "value": 2,
+        "slot": "brutality"
+    },
+    "204": {
+        "id": 204,
+        "name": {
+            "en": "+3 Stop Cell",
+            "de": "+3 Stoppzelle",
+            "es": "Célula Detención +3",
+            "fr": "Cellule d'arrêt +3",
+            "it": "Cella stop +3",
+            "pt": "Célula de Parada +3",
+            "ru": "+3 Стоп-ген"
+        },
+        "icon": null,
+        "perk": 70,
+        "value": 3,
+        "slot": "brutality"
+    },
+    "205": {
+        "id": 205,
+        "name": {
+            "en": "+1 Drop Cell",
+            "de": "+1 Fallzelle",
+            "es": "Célula de afán +1",
+            "fr": "Cellule de butin +1",
+            "it": "+1 Cella Rigenerazione",
+            "ja": "+1 気力",
+            "pt": "Célula de descida +1",
+            "ru": "+1 Трофей-ген"
+        },
+        "icon": null,
+        "perk": 68,
+        "value": 1,
+        "slot": "insight"
+    },
+    "206": {
+        "id": 206,
+        "name": {
+            "en": "+2 Drop Cell",
+            "de": "+2 Fallzelle",
+            "es": "Célula de afán+2",
+            "fr": "Cellule de butin +2",
+            "it": "+2 Cella Rigenerazione",
+            "ja": "+2 気力",
+            "pt": "Célula de descida +2",
+            "ru": "+2 Трофей-ген"
+        },
+        "icon": null,
+        "perk": 68,
+        "value": 2,
+        "slot": "insight"
+    },
+    "207": {
+        "id": 207,
+        "name": {
+            "en": "+3 Drop Cell",
+            "de": "+3 Fallzelle",
+            "es": "Célula de afán+3",
+            "fr": "Cellule de butin +3",
+            "it": "+3 Cella Rigenerazione",
+            "ja": "+3 気力",
+            "pt": "Célula de descida +3",
+            "ru": "+3 Трофей-ген"
+        },
+        "icon": null,
+        "perk": 68,
+        "value": 3,
+        "slot": "insight"
+    },
+    "208": {
+        "id": 208,
+        "name": {
+            "en": "+1 Reduce Cell",
+            "de": "+1 Reduzieren-Zelle",
+            "es": "Célula de reducción +1",
+            "fr": "+1 Cellule Réduction",
+            "it": "Cella Riduzione +1",
+            "pt": "Célula de Redução +1"
+        },
+        "icon": null,
+        "perk": 72,
+        "value": 1,
+        "slot": "brutality"
+    },
+    "209": {
+        "id": 209,
+        "name": {
+            "en": "+2 Reduce Cell",
+            "de": "+2 Reduzieren-Zelle",
+            "es": "Célula de reducción +2",
+            "fr": "+2 Cellule Réduction",
+            "it": "Cella Riduzione +2",
+            "pt": "Célula de Redução +2"
+        },
+        "icon": null,
+        "perk": 72,
+        "value": 2,
+        "slot": "brutality"
+    },
+    "210": {
+        "id": 210,
+        "name": {
+            "en": "+3 Reduce Cell",
+            "de": "+3 Reduzieren-Zelle",
+            "es": "Célula de reducción +3",
+            "fr": "+3 Cellule Réduction",
+            "it": "Cella Riduzione +3",
+            "pt": "Célula de Redução +3"
+        },
+        "icon": null,
+        "perk": 72,
+        "value": 3,
+        "slot": "brutality"
+    },
+    "211": {
+        "id": 211,
+        "name": {
+            "en": "+1 Recycle Cell",
+            "de": "+1 Recyceln-Zelle",
+            "es": "Célula de reciclaje +1",
+            "fr": "Cellule Recyclage +1",
+            "it": "Cella Riciclo +1",
+            "ja": "回帰セル",
+            "pt": "Célula de Reciclagem +1"
+        },
+        "icon": null,
+        "perk": 71,
+        "value": 1,
+        "slot": "finesse"
+    },
+    "212": {
+        "id": 212,
+        "name": {
+            "en": "+2 Recycle Cell",
+            "de": "+2 Recyceln-Zelle",
+            "es": "Célula de reciclaje +2",
+            "fr": "Cellule Recyclage +2",
+            "it": "Cella Riciclo +2",
+            "pt": "Célula de Reciclagem +2"
+        },
+        "icon": null,
+        "perk": 71,
+        "value": 2,
+        "slot": "finesse"
+    },
+    "213": {
+        "id": 213,
+        "name": {
+            "en": "+3 Recycle Cell",
+            "de": "+3 Recyceln-Zelle",
+            "es": "Célula de reciclaje +3",
+            "fr": "Cellule Recyclage +3",
+            "it": "Cella Riciclo +3",
+            "pt": "Célula de Reciclagem +3"
+        },
+        "icon": null,
+        "perk": 71,
+        "value": 3,
+        "slot": "finesse"
+    },
+    "214": {
+        "id": 214,
+        "name": {
+            "en": "+1 Reuse Cell",
+            "de": "+1 Wiederverwenden-Zelle",
+            "es": "Célula de reutilización +1",
+            "fr": "Cellule de réutilisation +1",
+            "it": "Cella riutilizzo +1",
+            "pt": "Célula Reutilização +1"
+        },
+        "icon": null,
+        "perk": 73,
+        "value": 1,
+        "slot": "insight"
+    },
+    "215": {
+        "id": 215,
+        "name": {
+            "en": "+2 Reuse Cell",
+            "de": "+2 Wiederverwenden-Zelle",
+            "es": "Célula de reutilización +2",
+            "fr": "Cellule de réutilisation +2",
+            "it": "Cella riutilizzo +2",
+            "pt": "Célula Reutilização +2"
+        },
+        "icon": null,
+        "perk": 73,
+        "value": 2,
+        "slot": "insight"
+    },
+    "216": {
+        "id": 216,
+        "name": {
+            "en": "+3 Reuse Cell",
+            "de": "+3 Wiederverwenden-Zelle",
+            "es": "Célula de reutilización +3",
+            "fr": "Cellule de réutilisation +3",
+            "it": "Cella riutilizzo +3",
+            "pt": "Célula Reutilização +3"
+        },
+        "icon": null,
+        "perk": 73,
+        "value": 3,
+        "slot": "insight"
+    },
+    "217": {
+        "id": 217,
+        "name": {
+            "en": "+1 Water Cell",
+            "de": "+1 Wasserzelle",
+            "es": "Célula de agua +1",
+            "fr": "+1 eau",
+            "it": "Cella acqua +1",
+            "ja": "+1 水",
+            "pt": "+1 Célula de Água",
+            "ru": "+1 Ген Воды"
+        },
+        "icon": null,
+        "perk": 76,
+        "value": 1,
+        "slot": "fortitude"
+    },
+    "218": {
+        "id": 218,
+        "name": {
+            "en": "+2 Water Cell",
+            "de": "+2 Wasserzelle",
+            "es": "Célula de agua +2",
+            "fr": "+2 eau",
+            "it": "Cella acqua +2",
+            "ja": "+2 水",
+            "pt": "+2 Célula de Água",
+            "ru": "+2 Ген Воды"
+        },
+        "icon": null,
+        "perk": 76,
+        "value": 2,
+        "slot": "fortitude"
+    },
+    "219": {
+        "id": 219,
+        "name": {
+            "en": "+3 Water Cell",
+            "de": "+3 Wasserzelle",
+            "es": "Célula de agua +3",
+            "fr": "+3 eau",
+            "it": "Cella acqua +3",
+            "ja": "+3 水",
+            "pt": "+3 Célula de Água",
+            "ru": "+3 Ген Воды"
+        },
+        "icon": null,
+        "perk": 76,
+        "value": 3,
+        "slot": "fortitude"
+    },
+    "220": {
+        "id": 220,
+        "name": {
+            "en": "+1 Fire Cell",
+            "de": "+1 Feuerzelle",
+            "es": "Célula de fuego +1",
+            "fr": "Cellule de feu +1",
+            "it": "+1 Cella Fuoco",
+            "ja": "+1 火",
+            "pt": "+1 Célula de Fogo",
+            "ru": "+1 Ген Огня"
+        },
+        "icon": null,
+        "perk": 74,
+        "value": 1,
+        "slot": "finesse"
+    },
+    "221": {
+        "id": 221,
+        "name": {
+            "en": "+2 Fire Cell",
+            "de": "+2 Feuerzelle",
+            "es": "Célula de fuego +2",
+            "fr": "Cellule de feu +2",
+            "it": "+2 Cella Fuoco",
+            "ja": "+2 火",
+            "pt": "+2 Célula de Fogo",
+            "ru": "+2 Ген Огня"
+        },
+        "icon": null,
+        "perk": 74,
+        "value": 2,
+        "slot": "finesse"
+    },
+    "222": {
+        "id": 222,
+        "name": {
+            "en": "+3 Fire Cell",
+            "de": "+3 Feuerzelle",
+            "es": "Célula de fuego +3",
+            "fr": "Cellule de feu +3",
+            "it": "+3 Cella Fuoco",
+            "ja": "+3 火",
+            "pt": "+3 Célula de Fogo",
+            "ru": "+3 Ген Огня"
+        },
+        "icon": null,
+        "perk": 74,
+        "value": 3,
+        "slot": "finesse"
+    },
+    "223": {
+        "id": 223,
+        "name": {
+            "en": "+1 Earth Cell",
+            "de": "+1 Erdzelle",
+            "es": "Célula de tierra +1",
+            "fr": "Cellule de terre +1",
+            "it": "+1 Cella Terra",
+            "ja": "+1 地",
+            "pt": "+1 Célula de Terra",
+            "ru": "+1 Ген Земли"
+        },
+        "icon": null,
+        "perk": 75,
+        "value": 1,
+        "slot": "brutality"
+    },
+    "224": {
+        "id": 224,
+        "name": {
+            "en": "+2 Earth Cell",
+            "de": "+2 Erdzelle",
+            "es": "Célula de tierra +2",
+            "fr": "Cellule de terre +2",
+            "it": "+2 Cella Terra",
+            "ja": "+2 地",
+            "pt": "+2 Célula de Terra",
+            "ru": "+2 Ген Земли"
+        },
+        "icon": null,
+        "perk": 75,
+        "value": 2,
+        "slot": "brutality"
+    },
+    "225": {
+        "id": 225,
+        "name": {
+            "en": "+3 Earth Cell",
+            "de": "+3 Erdzelle",
+            "es": "Célula de tierra +3",
+            "fr": "Cellule de terre +3",
+            "it": "+3 Cella Terra",
+            "ja": "+3 地",
+            "pt": "+3 Célula de Terra",
+            "ru": "+3 Ген Земли"
+        },
+        "icon": null,
+        "perk": 75,
+        "value": 3,
+        "slot": "brutality"
+    },
+    "226": {
+        "id": 226,
+        "name": {
+            "en": "+1 Conservation Cell",
+            "de": "+1 Zelle der Erhaltung",
+            "fr": "Cellule de conservation +1",
+            "it": "+1 Cella Conservazione",
+            "ja": "+1 保存",
+            "pt": "+1 Célula de Conservação",
+            "ru": "+1 Ген \"Сохранение\""
+        },
+        "icon": null,
+        "perk": 79,
+        "value": 1,
+        "slot": "fortitude"
+    },
+    "227": {
+        "id": 227,
+        "name": {
+            "en": "+2 Conservation Cell",
+            "de": "+2 Zelle der Erhaltung",
+            "fr": "Cellule de conservation +2",
+            "it": "+2 Cella Conservazione",
+            "ja": "+2 保存",
+            "pt": "+2 Célula de Conservação",
+            "ru": "+2 Ген \"Сохранение\""
+        },
+        "icon": null,
+        "perk": 79,
+        "value": 2,
+        "slot": "fortitude"
+    },
+    "228": {
+        "id": 228,
+        "name": {
+            "en": "+3 Conservation Cell",
+            "de": "+3 Zelle der Erhaltung",
+            "fr": "Cellule de conservation +3",
+            "it": "+3 Cella Conservazione",
+            "ja": "+3 保存",
+            "pt": "+3 Célula de Conservação",
+            "ru": "+3 Ген \"Сохранение\""
+        },
+        "icon": null,
+        "perk": 79,
+        "value": 3,
+        "slot": "fortitude"
+    },
+    "229": {
+        "id": 229,
+        "name": {
+            "en": "+1 Impulse Cell",
+            "de": "Impuls Zelle",
+            "fr": "Cellule impulsion +1",
+            "it": "+1 Cella Impulso",
+            "ja": "+1 力積",
+            "pt": "+1 Célula de Impulso",
+            "ru": "+1 Ген Импульса"
+        },
+        "icon": null,
+        "perk": 78,
+        "value": 1,
+        "slot": "finesse"
+    },
+    "230": {
+        "id": 230,
+        "name": {
+            "en": "+2 Impulse Cell",
+            "de": "+2 Impuls-Zelle",
+            "fr": "Cellule impulsion +2",
+            "it": "+2 Cella Impulso",
+            "ja": "+2 力積",
+            "pt": "+2 Célula de Impulso",
+            "ru": "+2 Ген Импульса"
+        },
+        "icon": null,
+        "perk": 78,
+        "value": 2,
+        "slot": "finesse"
+    },
+    "231": {
+        "id": 231,
+        "name": {
+            "en": "+3 Impulse Cell",
+            "de": "+3 Impuls-Zelle",
+            "fr": "Cellule impulsion +3",
+            "it": "+3 Cella Impulso",
+            "ja": "+3 力積",
+            "pt": "+3 Célula de Impulso",
+            "ru": "+3 Ген Импульса"
+        },
+        "icon": null,
+        "perk": 78,
+        "value": 3,
+        "slot": "finesse"
+    },
+    "232": {
+        "id": 232,
+        "name": {
+            "en": "+1 Inertia Cell",
+            "de": "+1 Zelle der Trägheit",
+            "fr": "+1 Inertie",
+            "it": "Cella inerzia +1",
+            "ja": "+1 慣性",
+            "pt": "+1 Célula de Inércia",
+            "ru": "+1 Ген Инерции"
+        },
+        "icon": null,
+        "perk": 77,
+        "value": 1,
+        "slot": "alacrity"
+    },
+    "233": {
+        "id": 233,
+        "name": {
+            "en": "+2 Inertia Cell",
+            "de": "+2 Zelle der Trägheit",
+            "fr": "+2 Inertie",
+            "it": "Cella inerzia +2",
+            "ja": "+2 慣性",
+            "pt": "+2 Célula de Inércia",
+            "ru": "+2 Ген Инерции"
+        },
+        "icon": null,
+        "perk": 77,
+        "value": 2,
+        "slot": "alacrity"
+    },
+    "234": {
+        "id": 234,
+        "name": {
+            "en": "+3 Inertia Cell",
+            "de": "+3 Zelle der Trägheit",
+            "fr": "+3 Inertie",
+            "it": "Cella inerzia +3",
+            "ja": "+3 慣性",
+            "pt": "+3 Célula de Inércia",
+            "ru": "+3 Ген Инерции"
+        },
+        "icon": null,
+        "perk": 77,
+        "value": 3,
+        "slot": "alacrity"
+    },
+    "235": {
+        "id": 235,
+        "name": {
+            "en": "+1 Pack Caller Cell",
+            "de": "+1 Rudelruferzelle",
+            "it": "Cella Richiamo del branco +1",
+            "ja": "+1 回心",
+            "pt": "Célula Chama-Fauna +1"
+        },
+        "icon": null,
+        "perk": 82,
+        "value": 1,
+        "slot": "insight"
+    },
+    "236": {
+        "id": 236,
+        "name": {
+            "en": "+2 Pack Caller Cell",
+            "de": "+2 Rudelruferzelle",
+            "it": "Cella Richiamo del branco +2",
+            "ja": "+2 回心",
+            "pt": "Célula Chama-Fauna +2"
+        },
+        "icon": null,
+        "perk": 82,
+        "value": 2,
+        "slot": "insight"
+    },
+    "237": {
+        "id": 237,
+        "name": {
+            "en": "+3 Pack Caller Cell",
+            "de": "+3 Rudelruferzelle",
+            "it": "Cella Richiamo del branco +3",
+            "ja": "+3 回心",
+            "pt": "Célula Chama-Fauna +3"
+        },
+        "icon": null,
+        "perk": 82,
+        "value": 3,
+        "slot": "insight"
+    },
+    "238": {
+        "id": 238,
+        "name": {
+            "en": "+1 Pack Walker Cell",
+            "de": "+1 Rudelläuferzelle",
+            "it": "Cella Passo del branco +1",
+            "pt": "Célula Companhia da Fauna +1"
+        },
+        "icon": null,
+        "perk": 81,
+        "value": 1,
+        "slot": "alacrity"
+    },
+    "239": {
+        "id": 239,
+        "name": {
+            "en": "+2 Pack Walker Cell",
+            "de": "+2 Rudelläuferzelle",
+            "it": "Cella Passo del branco +2",
+            "pt": "Célula Companhia da Fauna +2"
+        },
+        "icon": null,
+        "perk": 81,
+        "value": 2,
+        "slot": "alacrity"
+    },
+    "240": {
+        "id": 240,
+        "name": {
+            "en": "+3 Pack Walker Cell",
+            "de": "+3 Rudelläuferzelle",
+            "it": "Cella Passo del branco +3",
+            "pt": "Célula Companhia da Fauna +3"
+        },
+        "icon": null,
+        "perk": 81,
+        "value": 3,
+        "slot": "alacrity"
+    },
+    "241": {
+        "id": 241,
+        "name": {
+            "en": "+1 Pack Hunter Cell",
+            "de": "+1 Rudeljägerzelle",
+            "it": "Cella Caccia del branco +1",
+            "pt": "Célula Caça-Fauna +1"
+        },
+        "icon": null,
+        "perk": 80,
+        "value": 1,
+        "slot": "brutality"
+    },
+    "242": {
+        "id": 242,
+        "name": {
+            "en": "+2 Pack Hunter Cell",
+            "de": "+2 Rudeljägerzelle",
+            "it": "Cella Caccia del branco +2",
+            "pt": "Célula Caça-Fauna +2"
+        },
+        "icon": null,
+        "perk": 80,
+        "value": 2,
+        "slot": "brutality"
+    },
+    "243": {
+        "id": 243,
+        "name": {
+            "en": "+3 Pack Hunter Cell",
+            "de": "+3 Rudeljägerzelle",
+            "it": "Cella Caccia del branco +3",
+            "pt": "Célula Caça-Fauna +3"
+        },
+        "icon": null,
+        "perk": 80,
+        "value": 3,
+        "slot": "brutality"
+    }
+}

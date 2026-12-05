@@ -1,8 +1,30 @@
+<script lang="ts" module>
+import showdown from "showdown";
+
+const converters = new Map<string, showdown.Converter>();
+
+const converterFor = (classMap: { [key: string]: string }) => {
+    const key = JSON.stringify(classMap);
+    let converter = converters.get(key);
+    if (!converter) {
+        converter = new showdown.Converter({
+            extensions: Object.keys(classMap).map((tag) => ({
+                type: "output",
+                regex: new RegExp(`<${tag}(.*)>`, "g"),
+                replace: `<${tag} class="${classMap[tag]}" $1>`,
+            })),
+        });
+        converters.set(key, converter);
+    }
+
+    return converter;
+};
+</script>
+
 <script lang="ts">
 import type { TranslatableString, ValuesType } from "$lib/data/types";
 import { renderTemplate } from "$lib/utils/template-renderer";
 import { translatableString } from "$lib/utils/translatable-string";
-import showdown from "showdown";
 import RawHtml from "./RawHtml.svelte";
 
 interface ValuesTextProps {
@@ -14,21 +36,8 @@ interface ValuesTextProps {
 
 const { text, values, classOverwrite, ...rest }: ValuesTextProps = $props();
 
-const classMap: { [key: string]: string } = $derived({
-    ol: "list-decimal pl-8 my-2",
-    ul: "list-disc pl-8 my-2",
-    p: "py-2",
-    ...(classOverwrite ?? {}),
-});
-
 const converter = $derived(
-    new showdown.Converter({
-        extensions: Object.keys(classMap).map((key) => ({
-            type: "output",
-            regex: new RegExp(`<${key}(.*)>`, "g"),
-            replace: `<${key} class="${classMap[key]}" $1>`,
-        })),
-    }),
+    converterFor({ ol: "list-decimal pl-8 my-2", ul: "list-disc pl-8 my-2", p: "py-2", ...classOverwrite }),
 );
 </script>
 

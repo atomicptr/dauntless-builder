@@ -48,7 +48,7 @@ const cellIconShape = (colIndex: number): "square" | "pentagon" | "hexagon" | "o
                         >
                             <div>
                                 <Shape type={cellIconShape(colIndex)}>
-                                    <LazyImage class="w-6 h-6 dark:invert" src="/icons/noicon.png" alt={"Talent"} />
+                                    <LazyImage class="w-6 h-6" src="/icons/placeholder.svg" alt={"Talent"} />
                                 </Shape>
                             </div>
                             <TalentOptionText class={cellTextColor(rowIndex, col)} option={weaponData.talents[rowIndex].options[colIndex]} />

@@ -10,13 +10,7 @@ import { findAvailablePerksImplementation } from "./perk-checker";
 import { findBuildsImplementation } from "./build-finder";
 import { match } from "ts-pattern";
 import { armourFinderData, perksById } from "$lib/data";
-
-export interface WhitelistedItems {
-    heads: number[];
-    torsos: number[];
-    arms: number[];
-    legs: number[];
-}
+import type { WhitelistedItems } from "./initial";
 
 const filterWhitelistedItems = (finderData: FinderData, whitelist?: WhitelistedItems): FinderData => {
     if (whitelist === undefined) {

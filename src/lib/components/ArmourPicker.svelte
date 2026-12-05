@@ -1,7 +1,8 @@
 <script lang="ts">
 import type { BuildArmourPiece } from "$lib/build/Build";
 import { itemIconSize } from "$lib/constants";
-import { armoursById } from "$lib/data";
+import { armoursById, perksById } from "$lib/data";
+import { perkIcon } from "$lib/data/static-data";
 import type { ArmourType } from "$lib/data/types";
 import { t } from "$lib/i18n.svelte";
 import { translatableString } from "$lib/utils/translatable-string";
@@ -25,17 +26,22 @@ const disabled = $derived(onArmourPieceClick === undefined);
 </script>
 
 {#if armour}
-    <div class="flex flex-col sm:flex-row gap-2 min-h-20 flex-wrap">
-        <button class="card-btn grow element-border element-border-{armour.element}" onclick={onArmourPieceClick ? () => onArmourPieceClick(type) : undefined} {disabled}>
+    <div class="flex flex-col sm:flex-row gap-2 min-h-20">
+        <button class="card-btn grow !shrink min-w-0 element-border element-border-{armour.element}" onclick={onArmourPieceClick ? () => onArmourPieceClick(type) : undefined} {disabled}>
             <LazyImage class={`${itemIconSize} ml-2`} src={icon} alt={translatableString(armour.name)} />
-            <div class="grow">
+            <div class="grow text-left">
                 {translatableString(armour.name)}
                 <Level level={selected.level} />
             </div>
             <ArmourResistance level={selected.level} element={armour.element} />
         </button>
         {#each selected.cells as cellId, index}
-            <CellPicker type={type} index={index} selected={cellId} onClick={onCellClick} />
+            {@const perk = perksById[cellId]}
+            <CellPicker
+                name={perk ? translatableString(perk.name) : null}
+                icon={perk ? perkIcon(perk) : "/icons/prismatic.png"}
+                onClick={onCellClick ? () => onCellClick(type, index) : undefined}
+            />
         {/each}
     </div>
 
@@ -44,7 +50,7 @@ const disabled = $derived(onArmourPieceClick === undefined);
     <div class="flex flex-row gap-2 min-h-20">
         <button class="card-btn grow" onclick={onArmourPieceClick ? () => onArmourPieceClick(type) : undefined}>
             <LazyImage src={`/icons/${type}.png`} alt={$t(`term-${type}`)} class={`${itemIconSize} ml-2 light:invert`} />
-            <div class="grow">
+            <div class="grow text-left">
                 { $t("page-build-select-armour") }
             </div>
         </button>

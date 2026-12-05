@@ -1,5 +1,4 @@
 <script lang="ts">
-import { perksById } from "$lib/data";
 import type { Perk } from "$lib/data/types";
 import { perkIcon } from "$lib/data/static-data";
 import { t } from "$lib/i18n.svelte";
@@ -12,15 +11,17 @@ import ValuesText from "./ValuesText.svelte";
 
 interface Props {
     perks: number[];
+    allPerks: { [id: string]: Perk };
     disabledPerks?: number[];
     onSelect?: (perkId: number) => void;
     onClear?: () => void;
+    iconBase?: string;
 }
 
 let search = $state("");
 
-const { perks, disabledPerks, onSelect, onClear }: Props = $props();
-const perkGroups = Object.groupBy(Object.values(perksById) as Perk[], (perk) => perk.type);
+const { perks, allPerks, disabledPerks, onSelect, onClear, iconBase }: Props = $props();
+const perkGroups = $derived(Object.groupBy(Object.values(allPerks), (perk) => perk.type));
 
 const getPerksByCategoryName = (category: string) => perkGroups[category as keyof typeof perkGroups] as Perk[];
 
@@ -49,14 +50,14 @@ const perkTypeSort = (a: string, b: string) => $t(`perk-type-${a}`).localeCompar
             <div class="flex flex-col gap-2 grow basis-0">
                 {#if getPerksByCategoryName(perkGroupName).filter(inSearch).length > 0}
                     <div class="flex flex-col items-center gap-2">
-                        <img class="w-8 h-8 light:invert" src={perkIcon(perkGroupName)} alt={perkGroupName} />
+                        <img class="w-8 h-8 light:invert" src={perkIcon(perkGroupName, iconBase)} alt={perkGroupName} />
                         <div>{$t(`perk-type-${perkGroupName}`)}</div>
                     </div>
                 {/if}
 
                 <div class="flex flex-col sm:gap-1">
                     {#each getPerksByCategoryName(perkGroupName).filter(inSearch).sort(sort) as perk}
-                        <PerkTooltip perkId={perk.id} class="flex flex-col">
+                        <PerkTooltip {perk} class="flex flex-col">
                             <button
                                 class="card-btn disabled:hidden sm:disabled:flex flex-col w-full my-1 sm:my-0" 
                                 class:btn-primary={perks.indexOf(perk.id) > -1}

@@ -1,136 +1,43 @@
 <script lang="ts">
-import { armourTypeValues, type Armour, type ArmourType } from "$lib/data/types";
+import { armourTypeValues } from "$lib/data/types";
 import { translatableString } from "$lib/utils/translatable-string";
-import { match } from "ts-pattern";
 import LazyImage from "./LazyImage.svelte";
 import Search from "./Search.svelte";
 import { onMount } from "svelte";
 import CloseIcon from "./icons/CloseIcon.svelte";
 import CheckCircle from "./icons/CheckCircle.svelte";
-import { filterItemCompare } from "$lib/build/filters";
-import type { WhitelistedItems } from "$lib/finder/finder.svelte";
+import { filterItemCompare, type FilterableItem } from "$lib/build/filters";
+import { whitelistKey, type WhitelistedItems } from "$lib/finder/initial";
 import { searchInTranslatableStrings } from "$lib/utils/search";
 import { t } from "$lib/i18n.svelte";
-import { armoursById } from "$lib/data";
 
 interface Props {
-    heads: number[];
-    torsos: number[];
-    arms: number[];
-    legs: number[];
+    whitelist: WhitelistedItems;
+    armours: FilterableItem[];
+    weapons?: FilterableItem[];
     onChange: (items: WhitelistedItems) => void;
 }
 
-let { heads, torsos, arms, legs, onChange }: Props = $props();
+const { whitelist, armours, weapons, onChange }: Props = $props();
 
-const filtersCount = $derived(heads.length + torsos.length + arms.length + legs.length);
+const columns = $derived([
+    ...(weapons ? [{ key: "weapons" as const, label: $t("term-weapon"), items: weapons }] : []),
+    ...armourTypeValues.map((type) => ({
+        key: whitelistKey[type],
+        label: $t(`term-${type}`),
+        items: armours.filter((armour) => armour.type === type),
+    })),
+]);
+
+const filtersCount = $derived(Object.values(whitelist).reduce((acc, ids) => acc + ids.length, 0));
 
 let filtersSearch = $state("");
 let filtersOpen = $state(false);
 
-const armours = Object.values<Armour>(armoursById);
-const armoursByType = Object.groupBy(armours, (item) => item.type);
+const update = (key: keyof WhitelistedItems, ids: number[]) => onChange({ ...whitelist, [key]: ids });
 
-const collectionByType = (type: ArmourType) =>
-    match(type)
-        .with("head", () => heads)
-        .with("torso", () => torsos)
-        .with("arms", () => arms)
-        .with("legs", () => legs)
-        .run();
-
-const isWhitelisted = (type: ArmourType, id: number) => collectionByType(type).indexOf(id) > -1;
-
-const toggleWhitelisted = (type: ArmourType, id: number) => {
-    switch (type) {
-        case "head":
-            onChange({
-                heads: isWhitelisted(type, id) ? heads.filter((item) => item !== id) : [...heads, id],
-                torsos,
-                arms,
-                legs,
-            });
-            break;
-        case "torso":
-            onChange({
-                heads,
-                torsos: isWhitelisted(type, id) ? torsos.filter((item) => item !== id) : [...torsos, id],
-                arms,
-                legs,
-            });
-            break;
-        case "arms":
-            onChange({
-                heads,
-                torsos,
-                arms: isWhitelisted(type, id) ? arms.filter((item) => item !== id) : [...arms, id],
-                legs,
-            });
-            break;
-        case "legs":
-            onChange({
-                heads,
-                torsos,
-                arms,
-                legs: isWhitelisted(type, id) ? legs.filter((item) => item !== id) : [...legs, id],
-            });
-            break;
-    }
-};
-
-const selectAllByType = (armourType: ArmourType) => {
-    switch (armourType) {
-        case "head":
-            onChange({
-                heads: armours.filter((item) => item.type === armourType).map((item) => item.id),
-                torsos,
-                arms,
-                legs,
-            });
-            break;
-        case "torso":
-            onChange({
-                heads,
-                torsos: armours.filter((item) => item.type === armourType).map((item) => item.id),
-                arms,
-                legs,
-            });
-            break;
-        case "arms":
-            onChange({
-                heads,
-                torsos,
-                arms: armours.filter((item) => item.type === armourType).map((item) => item.id),
-                legs,
-            });
-            break;
-        case "legs":
-            onChange({
-                heads,
-                torsos,
-                arms,
-                legs: armours.filter((item) => item.type === armourType).map((item) => item.id),
-            });
-            break;
-    }
-};
-
-const unselectAllByType = (armourType: ArmourType) => {
-    switch (armourType) {
-        case "head":
-            onChange({ heads: [], torsos, arms, legs });
-            break;
-        case "torso":
-            onChange({ heads, torsos: [], arms, legs });
-            break;
-        case "arms":
-            onChange({ heads, torsos, arms: [], legs });
-            break;
-        case "legs":
-            onChange({ heads, torsos, arms, legs: [] });
-            break;
-    }
-};
+const toggle = (key: keyof WhitelistedItems, id: number) =>
+    update(key, whitelist[key].includes(id) ? whitelist[key].filter((item) => item !== id) : [...whitelist[key], id]);
 
 onMount(() => {
     if (filtersCount > 0) {
@@ -158,25 +65,25 @@ onMount(() => {
     </div>
 
     <div class="flex flex-col lg:flex-row gap-2">
-        {#each armourTypeValues as armourType}
+        {#each columns as column}
             <div class="flex flex-col gap-2 grow">
                 <div class="flex flex-row gap-2 items-center">
-                    <div class="text-xl">{$t(`term-${armourType}`)}</div>
-                    <button class="btn btn-ghost" title={$t("page-finder-select-all")} onclick={() => selectAllByType(armourType)}>
+                    <div class="text-xl">{column.label}</div>
+                    <button class="btn btn-ghost" title={$t("page-finder-select-all")} onclick={() => update(column.key, column.items.map((item) => item.id))}>
                         <CheckCircle />
                     </button>
-                    <button class="btn btn-ghost" title={$t("page-finder-unselect-all")} class:hidden={collectionByType(armourType).length === 0} onclick={() => unselectAllByType(armourType)}>
+                    <button class="btn btn-ghost" title={$t("page-finder-unselect-all")} class:hidden={whitelist[column.key].length === 0} onclick={() => update(column.key, [])}>
                         <CloseIcon />
                     </button>
                 </div>
 
-                {#each armoursByType[armourType]?.toSorted(filterItemCompare) ?? [] as armour}
-                    <div class="form-control" class:hidden={!searchInTranslatableStrings(filtersSearch, [armour.name])}>
+                {#each column.items.toSorted(filterItemCompare) as item}
+                    <div class="form-control" class:hidden={!searchInTranslatableStrings(filtersSearch, [item.name])}>
                         <label class="label cursor-pointer h-12">
-                            <input type="checkbox" checked={isWhitelisted(armourType, armour.id)} class="checkbox" onchange={() => toggleWhitelisted(armourType, armour.id)} />
+                            <input type="checkbox" checked={whitelist[column.key].includes(item.id)} class="checkbox" onchange={() => toggle(column.key, item.id)} />
                             <div class="flex flex-row gap-2 grow ml-4 items-center">
-                                <LazyImage class="w-6 h-6" src={armour.icon ?? `/icons/${armourType}.png`} />
-                                <div class="label-text">{translatableString(armour.name)}</div>
+                                <LazyImage class="w-6 h-6" src={item.icon ?? `/icons/${item.type}.png`} />
+                                <div class="label-text">{translatableString(item.name)}</div>
                             </div>
                         </label>
                     </div>

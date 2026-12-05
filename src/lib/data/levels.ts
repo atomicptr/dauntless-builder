@@ -57,11 +57,16 @@ export const mergePerks = (base: PerkSet, other: PerkSet): PerkSet => {
 
 export const mergePerksArray = (sets: PerkSet[]): PerkSet => sets.reduce((prev, curr) => mergePerks(prev, curr), {});
 
-export const sortPerkSetByName = (perks: { [id: string]: Perk }, perkSet: PerkSet): PerkSet =>
-    Object.fromEntries(
-        Object.entries(perkSet)
-            .filter(([id, _amount]) => id in perks)
-            .sort(([aId, _aAmount], [bId, _bAmount]) =>
+export const sortPerkSet = (perks: { [id: string]: Perk }, perkSet: PerkSet): [string, number][] =>
+    Object.entries(perkSet)
+        .filter(([id]) => id in perks)
+        .toSorted(
+            ([aId, aAmount], [bId, bAmount]) =>
+                Number(bAmount >= perks[bId].threshold) - Number(aAmount >= perks[aId].threshold) ||
                 translatableString(perks[aId].name).localeCompare(translatableString(perks[bId].name)),
-            ),
-    );
+        );
+
+export const completedPerks = (perks: { [id: string]: Perk }, perkSet: PerkSet): number[] =>
+    Object.entries(perkSet)
+        .filter(([id, amount]) => id in perks && perks[id].threshold <= amount)
+        .map(([id]) => Number(id));

@@ -27,7 +27,7 @@ const disabled = $derived(onWeaponClick === undefined);
     <div class="flex flex-col sm:flex-row gap-2 min-h-20">
         <button class="card-btn grow element-border element-border-{weapon.element}" onclick={onWeaponClick} {disabled}>
             <LazyImage class={`${itemIconSize} ml-2`} src={icon} alt={translatableString(weapon.name)} />
-            <div class="grow">
+            <div class="grow text-left">
                 {translatableString(weapon.name)}
                 <Level level={selected.level} />
             </div>
@@ -44,7 +44,7 @@ const disabled = $derived(onWeaponClick === undefined);
     <div class="flex flex-row gap-2 min-h-20">
         <button class="card-btn grow" onclick={onWeaponClick}>
             <LazyImage class={`${itemIconSize} ml-2 light:invert`} src="/icons/weapons.png" alt={ $t("term-weapon") } />
-            <div class="grow">
+            <div class="grow text-left">
                 { $t("page-build-select-weapon") }
             </div>
         </button>

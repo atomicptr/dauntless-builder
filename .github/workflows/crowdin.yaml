@@ -28,5 +28,5 @@ jobs:
           commit-message: update translations from crowdin
           title: Update translations from Crowdin
           body: Automated daily import of translations from Crowdin.
-          add-paths: src/lib/static/*.json
+          add-paths: src/lib/static/**/*.json
           delete-branch: true

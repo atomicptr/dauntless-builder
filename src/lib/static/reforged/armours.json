@@ -1,0 +1,6403 @@
+{
+    "1": {
+        "id": 1,
+        "name": {
+            "en": "Boreal Epiphany",
+            "de": "Boreale Erleuchtung",
+            "es": "Epifanía boreal",
+            "fr": "Épiphanie boréale",
+            "it": "Miraggio boreale",
+            "ja": "ボレアルエピファニー",
+            "pt": "Epifania Boreal",
+            "ru": "Откровение севера",
+            "zh": "北方的顿悟",
+            "zx": "北方的頓悟"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/boreus/BorealEpiphany.png",
+        "element": "frost",
+        "weakness": "blaze",
+        "cell": "insight",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "12": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "12": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 5,
+            "2": 30
+        }
+    },
+    "2": {
+        "id": 2,
+        "name": {
+            "en": "Boreal March",
+            "de": "Borealer Marsch",
+            "es": "Marcha boreal",
+            "fr": "Marche boréale",
+            "it": "Marcia boreale",
+            "ja": "ボレアルマーチ",
+            "pt": "Marchadoras Boreal",
+            "ru": "Марш севера",
+            "zh": "冰霜的蔓延",
+            "zx": "冰霜的蔓延"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/boreus/BorealMarch.png",
+        "element": "frost",
+        "weakness": "blaze",
+        "cell": "finesse",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "58": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "58": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 5,
+            "2": 30
+        }
+    },
+    "3": {
+        "id": 3,
+        "name": {
+            "en": "Boreal Might",
+            "de": "Boreale Macht",
+            "es": "Poderío boreal",
+            "fr": "Puissance boréale",
+            "it": "Possanza boreale",
+            "ja": "ボレアルマイト",
+            "pt": "Força Boreal",
+            "ru": "Могущество севера",
+            "zh": "彻骨的强权",
+            "zx": "徹骨的強權"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/boreus/BorealMight.png",
+        "element": "frost",
+        "weakness": "blaze",
+        "cell": "brutality",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "58": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "58": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 5,
+            "2": 30
+        }
+    },
+    "4": {
+        "id": 4,
+        "name": {
+            "en": "Boreal Resolve",
+            "de": "Boreale Entschlossenheit",
+            "es": "Resolución boreal",
+            "fr": "Fermeté boréale",
+            "it": "Volontà boreale",
+            "ja": "ボレアルリゾルヴ",
+            "pt": "Determinação Boreal",
+            "ru": "Решимость севера",
+            "zh": "冰原的决心",
+            "zx": "冰原的決心"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/boreus/BorealResolve.png",
+        "element": "frost",
+        "weakness": "blaze",
+        "cell": "fortitude",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "36": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "36": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 5,
+            "2": 30
+        }
+    },
+    "5": {
+        "id": 5,
+        "name": {
+            "en": "The Skullforge",
+            "de": "Die Schädelschmiede",
+            "es": "La Forja Cadavérica",
+            "fr": "Le Forgecrâne",
+            "it": "Il Forgiateschi",
+            "ja": "スカルフォージ",
+            "pt": "A Fornalha Vulcânica",
+            "ru": "Черепной горн"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/charrogg/TheSkullforge.png",
+        "element": "blaze",
+        "weakness": "frost",
+        "cell": "fortitude",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "30": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "30": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": [
+                    {
+                        "title": null,
+                        "description": {
+                            "en": "{damage}% of all damage dealt becomes a stamina shield (max {staminaShieldMax}) that depletes first when spending stamina. Depletes slowly after {staminaShieldTime} seconds not dealing damage.",
+                            "de": "{damage}% des verursachten Schadens wird zu einem Ausdauerschild (max. {staminaShieldMax}) der langsam Abnimmt, wenn {staminaShieldTime} Sekunden kein Schaden verursacht wurde.",
+                            "es": "{damage}% del daño causado se convierte en un escudo de aguante (Límite {staminaShieldMax}) que se agota cuando gastas aguante. Se vacía lentamente tras {staminaShieldTime} segundos de no infligir daño.",
+                            "fr": "{damage}% des dégâts infligés se convertissent en un bouclier d'endurance ({staminaShieldMax} max) qui s'épuise lentement après une courte période sans avoir infligé de dégâts.",
+                            "hu": "{damage} Az összes elszenvedett sebzés százaléka állóképesség pajsz lesz (maximum {staminaShieldMax}) ami kimerül amikor először elfogy az állóképesség. Lassan kimerül miután {staminaShieldTime} másodpercig nem okoz kárt.",
+                            "it": "L'{damage}% del danno inflitto diventa una riserva di stamina (massimo {staminaShieldMax}) che si esaurisce per prima quando viene spesa stamina. Si consuma lentamente dopo non aver inflitto danni per {staminaShieldTime} secondi.",
+                            "ja": "与ダメージの{damage}%がスタミナシールドとなり（最大 {staminaShieldMax} ）スタミナを消費するときに優先的に消費される。ダメージを{staminaShieldTime} 秒間与えないと次第に消滅する。",
+                            "pt": "{damage}% de todo o dano causado se torna um escudo de estamina (máx {staminaShieldMax}) que se esgota primeiro ao gastar estamina. Esgota lentamente após {staminaShieldTime} segundos sem causar dano.",
+                            "ru": "{damage}% от наносимого вами урона конвертируются (превращаются) в щит выносливости (максимум {staminaShieldMax}), который расходуется при использовании выносливости. Медленно уменьшается через {staminaShieldTime} секунд, если не наносится урон."
+                        },
+                        "values": [
+                            {
+                                "name": "damage",
+                                "type": "custom",
+                                "value": 1.5
+                            },
+                            {
+                                "name": "staminaShieldMax",
+                                "type": "custom",
+                                "value": 50
+                            },
+                            {
+                                "name": "staminaShieldTime",
+                                "type": "custom",
+                                "value": 5
+                            }
+                        ]
+                    }
+                ]
+            }
+        ],
+        "resistance": {
+            "1": 10,
+            "2": 30
+        }
+    },
+    "6": {
+        "id": 6,
+        "name": {
+            "en": "Volcanic Aegis",
+            "de": "Vulkanische Ägide",
+            "es": "Égida Volcánica",
+            "fr": "Égide volcaniques",
+            "it": "Piastra ignea",
+            "ja": "ヴォルカニックイージス",
+            "pt": "Égide Vulcânica",
+            "ru": "Вулканическая эгида",
+            "zh": "火山圣盾",
+            "zx": "火山聖盾"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/charrogg/VolcanicAegis.png",
+        "element": "blaze",
+        "weakness": "frost",
+        "cell": "insight",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "4": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "4": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 10,
+            "2": 30
+        }
+    },
+    "7": {
+        "id": 7,
+        "name": {
+            "en": "Volcanic Grips",
+            "de": "Vulkanische Handschuhe",
+            "es": "Agarres volcánicos",
+            "fr": "Gants volcaniques",
+            "it": "Guanti ignei",
+            "ja": "ヴォルカニックグリップ",
+            "pt": "Garras Vulcânicas",
+            "ru": "Вулканические наручи",
+            "zh": "火山铁拳",
+            "zx": "火山鐵拳"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/charrogg/VolcanicGrips.png",
+        "element": "blaze",
+        "weakness": "frost",
+        "cell": "insight",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "36": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "36": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 10,
+            "2": 30
+        }
+    },
+    "8": {
+        "id": 8,
+        "name": {
+            "en": "Volcanic Helm",
+            "de": "Vulkanischer Helm",
+            "es": "Yelmo volcánico",
+            "fr": "Galea volcanique",
+            "it": "Casco igneo",
+            "ja": "ヴォルカニックヘルム",
+            "pt": "Elmo Vulcânico",
+            "ru": "Вулканический шлем",
+            "zh": "火山顶盖",
+            "zx": "火山頂蓋"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/charrogg/VolcanicHelm.png",
+        "element": "blaze",
+        "weakness": "frost",
+        "cell": "fortitude",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "42": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "42": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 10,
+            "2": 30
+        }
+    },
+    "9": {
+        "id": 9,
+        "name": {
+            "en": "Volcanic Treads",
+            "de": "Vulkanische Stiefel",
+            "es": "Pasos volcánicos",
+            "fr": "Pas volcaniques",
+            "it": "Gambali ignei",
+            "ja": "ヴォルカニックトレッド",
+            "pt": "Grevas Vulcânicas",
+            "ru": "Вулканические наголенники",
+            "zh": "火山踏板",
+            "zx": "火山踏板"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/charrogg/VolcanicTreads.png",
+        "element": "blaze",
+        "weakness": "frost",
+        "cell": "brutality",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "58": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "58": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 10,
+            "2": 30
+        }
+    },
+    "10": {
+        "id": 10,
+        "name": {
+            "en": "Draskscale Gauntlets",
+            "de": "Draskschuppen-Stulpen",
+            "es": "Guanteletes de escamas de Drask",
+            "fr": "Gantelets en écailles de Drask",
+            "it": "Guanti di draskaglie",
+            "ja": "ドラスクの鱗手甲",
+            "pt": "Manoplas de Escamas",
+            "ru": "Наручьи из чешуи Драска",
+            "zh": "鳞片护手",
+            "zx": "鱗片護手"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/drask/DraskscaleGauntlets.png",
+        "element": "shock",
+        "weakness": "terra",
+        "cell": "insight",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "39": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "39": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 5,
+            "2": 30
+        }
+    },
+    "11": {
+        "id": 11,
+        "name": {
+            "en": "Draskscale Greaves",
+            "de": "Draskschuppen-Beinschienen",
+            "es": "Grebas de escamas de Drask",
+            "fr": "Grèves en écailles de Drask",
+            "it": "Schinieri di draskaglie",
+            "ja": "ドラスクの鱗脛当",
+            "pt": "Grevas de Escamas",
+            "ru": "Наголенники из чешуи Драска",
+            "zh": "鳞片护胫",
+            "zx": "鱗片護脛"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/drask/DraskscaleGreaves.png",
+        "element": "shock",
+        "weakness": "terra",
+        "cell": "insight",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "21": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "21": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 5,
+            "2": 30
+        }
+    },
+    "12": {
+        "id": 12,
+        "name": {
+            "en": "Draskscale Helmet",
+            "de": "Draskschuppen-Helm",
+            "es": "Yelmo de escamas de Drask",
+            "fr": "Casque en écailles de Drask",
+            "it": "Elmo di draskaglie",
+            "ja": "ドラスクの鱗兜",
+            "pt": "Capacete de Escamas",
+            "ru": "Шлем из чешуи Драска",
+            "zh": "鳞片头盔",
+            "zx": "鱗片頭盔"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/drask/DraskscaleHelmet.png",
+        "element": "shock",
+        "weakness": "terra",
+        "cell": "brutality",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "5": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "5": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 5,
+            "2": 30
+        }
+    },
+    "13": {
+        "id": 13,
+        "name": {
+            "en": "Draskscale Plate",
+            "de": "Draskschuppen-Brustpanzer",
+            "es": "Cota de escamas de Drask",
+            "fr": "Plastron en écailles de Drask",
+            "it": "Piastra di draskaglie",
+            "ja": "ドラスクの鱗鎧",
+            "pt": "Couraça Escamada",
+            "ru": "Нагрудник из чешуи Драска",
+            "zh": "鳞片板甲",
+            "zx": "鱗片板甲"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/drask/DraskscalePlate.png",
+        "element": "shock",
+        "weakness": "terra",
+        "cell": "brutality",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "5": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "5": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 5,
+            "2": 30
+        }
+    },
+    "14": {
+        "id": 14,
+        "name": {
+            "en": "Fiery Breastplate",
+            "de": "Feuriger Brustpanzer",
+            "es": "Coraza llameante",
+            "fr": "Plastron ardent",
+            "it": "Piastra divampante",
+            "ja": "フレイムプレート",
+            "pt": "Peitoral Ardente",
+            "ru": "Пламенный нагрудник",
+            "zh": "炽热胸甲",
+            "zx": "熾熱胸甲"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/embermane/FieryBreastplate.png",
+        "element": "blaze",
+        "weakness": "frost",
+        "cell": "alacrity",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "19": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "19": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 5,
+            "2": 30
+        }
+    },
+    "15": {
+        "id": 15,
+        "name": {
+            "en": "Fiery Gauntlets",
+            "de": "Feurige Handschuhe",
+            "es": "Guanteletes llameantes",
+            "fr": "Gantelets ardents",
+            "it": "Guanti divampanti",
+            "ja": "フレイムガントレット",
+            "pt": "Manoplas Ardentes",
+            "ru": "Пламенные рукавицы",
+            "zh": "炽烈护手",
+            "zx": "熾烈護手"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/embermane/FieryGauntlets.png",
+        "element": "blaze",
+        "weakness": "frost",
+        "cell": "finesse",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "16": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "16": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 5,
+            "2": 30
+        }
+    },
+    "16": {
+        "id": 16,
+        "name": {
+            "en": "Fiery Greaves",
+            "de": "Feurige Beinschienen",
+            "es": "Grebas llameantes",
+            "fr": "Grèves ardentes",
+            "it": "Schinieri divampanti",
+            "ja": "フレイムグリーヴ",
+            "pt": "Grevas Ardentes",
+            "ru": "Пламенные поножи",
+            "zh": "炽烈胫甲",
+            "zx": "熾烈脛甲"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/embermane/FieryGreaves.png",
+        "element": "blaze",
+        "weakness": "frost",
+        "cell": "fortitude",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "18": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "18": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 5,
+            "2": 30
+        }
+    },
+    "17": {
+        "id": 17,
+        "name": {
+            "en": "Fiery Helm",
+            "de": "Feuriger Helm",
+            "es": "Yelmo llameante",
+            "fr": "Heaume ardent",
+            "it": "Criniera divampante",
+            "ja": "フレイムヘルム",
+            "pt": "Elmo Ardente",
+            "ru": "Пламенный шлем",
+            "zh": "炽烈头盔",
+            "zx": "熾烈頭盔"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/embermane/FieryHelm.png",
+        "element": "blaze",
+        "weakness": "frost",
+        "cell": "alacrity",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "19": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "19": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 5,
+            "2": 30
+        }
+    },
+    "18": {
+        "id": 18,
+        "name": {
+            "en": "Recruit's Breastplate",
+            "de": "Jacke des Rekruten",
+            "es": "Coraza de reclutamiento",
+            "fr": "Plastron de recrue",
+            "it": "Giacchetta da recluta",
+            "ja": "リクルートプレート",
+            "pt": "Peitoral do Recruta",
+            "ru": "Рубаха новобранца"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/generic/RecruitsBreastplate.png",
+        "element": null,
+        "weakness": null,
+        "cell": null,
+        "min_level": 1,
+        "max_level": 1,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {}
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 20
+        }
+    },
+    "19": {
+        "id": 19,
+        "name": {
+            "en": "Recruit's Gloves",
+            "de": "Handschuhe des Rekruten",
+            "es": "Guantes de reclutamiento",
+            "fr": "Gants de recrue",
+            "it": "Guanti da recluta",
+            "ja": "リクルートグローブ",
+            "pt": "Luvas do Recruta",
+            "ru": "Перчатки новобранца"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/generic/RecruitsGloves.png",
+        "element": null,
+        "weakness": null,
+        "cell": null,
+        "min_level": 1,
+        "max_level": 1,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {}
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 20
+        }
+    },
+    "20": {
+        "id": 20,
+        "name": {
+            "en": "Recruit's Greaves",
+            "de": "Hose des Rekruten",
+            "es": "Guantes de reclutamiento",
+            "fr": "Grèves de recrue",
+            "it": "Gambali da recluta",
+            "ja": "リクルートグリーヴ",
+            "pt": "Grevas do Recruta",
+            "ru": "Штаны новобранца"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/generic/RecruitsGreaves.png",
+        "element": null,
+        "weakness": null,
+        "cell": null,
+        "min_level": 1,
+        "max_level": 1,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {}
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 20
+        }
+    },
+    "21": {
+        "id": 21,
+        "name": {
+            "en": "Recruit's Mask",
+            "de": "Maske des Rekruten",
+            "es": "Máscara de reclutamiento",
+            "fr": "Masque de recrue",
+            "it": "Maschera da recluta",
+            "ja": "リクルートマスク",
+            "pt": "Máscara do Recruta",
+            "ru": "Маска новобранца"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/generic/RecruitsMask.png",
+        "element": null,
+        "weakness": null,
+        "cell": null,
+        "min_level": 1,
+        "max_level": 1,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {}
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 20
+        }
+    },
+    "22": {
+        "id": 22,
+        "name": {
+            "en": "Gnasher Cap",
+            "de": "Gnashermütze",
+            "es": "Gorro de Gnasher",
+            "fr": "Chapka Gnasher",
+            "it": "Colbacco di Gnasher",
+            "ja": "ナッシャーキャップ",
+            "pt": "Capuz de Gnasher",
+            "ru": "Шапка из Гнашера",
+            "zh": "啮牙狸帽子",
+            "zx": "齧牙狸帽子"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/gnasher/GnasherCap.png",
+        "element": null,
+        "weakness": null,
+        "cell": "fortitude",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "58": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "58": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 10,
+            "2": 30
+        }
+    },
+    "23": {
+        "id": 23,
+        "name": {
+            "en": "Gnasher Cloak",
+            "de": "Gnasher-Umhang",
+            "es": "Capa de Gnasher",
+            "fr": "Manteau Gnasher",
+            "it": "Pelliccia di Gnasher",
+            "ja": "ナッシャーマント",
+            "pt": "Manto de Gnasher",
+            "ru": "Шуба из Гнашера",
+            "zh": "啮牙狸披风",
+            "zx": "齧牙狸披風"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/gnasher/GnasherCloak.png",
+        "element": null,
+        "weakness": null,
+        "cell": "fortitude",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "44": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "44": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 10,
+            "2": 30
+        }
+    },
+    "24": {
+        "id": 24,
+        "name": {
+            "en": "Gnasher Grips",
+            "de": "Gnasher-Greifer",
+            "es": "Empuñaduras de Gnasher",
+            "fr": "Poignée Gnasher",
+            "it": "Moffole di Gnasher",
+            "ja": "ナッシャーグリップ",
+            "pt": "Luvas de Gnasher",
+            "ru": "Перчатки из Гнашера",
+            "zh": "啮牙狸之握",
+            "zx": "齧牙狸之握"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/gnasher/GnasherGrips.png",
+        "element": null,
+        "weakness": null,
+        "cell": "brutality",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "37": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "37": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 10,
+            "2": 30
+        }
+    },
+    "25": {
+        "id": 25,
+        "name": {
+            "en": "Gnasher Treads",
+            "de": "Gnasher-Treter",
+            "es": "Pasos de Gnasher",
+            "fr": "Foulée du Gnasher",
+            "it": "Scarponi di Gnasher",
+            "ja": "ナッシャートレッド",
+            "pt": "Botas de Gnasher",
+            "ru": "Ботинки из Гнашера",
+            "zh": "啮牙狸战靴",
+            "zx": "齧牙狸戰靴"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/gnasher/GnasherTreads.png",
+        "element": null,
+        "weakness": null,
+        "cell": "brutality",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "44": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "44": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 10,
+            "2": 30
+        }
+    },
+    "26": {
+        "id": 26,
+        "name": {
+            "en": "Hellplate Bracers",
+            "de": "Hellplattenarmschienen",
+            "es": "Brazales de placa infernal",
+            "fr": "Brassards infernaux",
+            "it": "Guanti d'arme vulcanici",
+            "ja": "ヘルプレートブレイサー",
+            "pt": "Braçadeiras de Placa Infernal",
+            "ru": "Адские Наручи",
+            "zh": "狱鳞护臂",
+            "zx": "獄鱗護臂"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/hellion/HellplateBracers.png",
+        "element": "blaze",
+        "weakness": "frost",
+        "cell": "brutality",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "30": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "30": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "27": {
+        "id": 27,
+        "name": {
+            "en": "Hellplate Casque",
+            "de": "Hellplattenhelm",
+            "es": "Casco de placa infernal",
+            "fr": "Casque infernal",
+            "it": "Corona vulcanica",
+            "ja": "ヘルプレートカスク",
+            "pt": "Elmo de Placa Infernal",
+            "ru": "Адский шлем",
+            "zh": "狱鳞头盔",
+            "zx": "獄鱗頭盔"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/hellion/HellplateCasque.png",
+        "element": "blaze",
+        "weakness": "frost",
+        "cell": "finesse",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "37": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "37": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "28": {
+        "id": 28,
+        "name": {
+            "en": "Hellplate Cuirass",
+            "de": "Hellplattenbrustpanzer",
+            "es": "Coraza de placa infernal",
+            "fr": "Cuirasse infernale",
+            "it": "Corazza vulcanica",
+            "ja": "ヘルプレートキュイラス",
+            "pt": "Couraça de Placa Infernal",
+            "ru": "Адская кираса",
+            "zh": "狱鳞胸甲",
+            "zx": "獄鱗胸甲"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/hellion/HellplateCuirass.png",
+        "element": "blaze",
+        "weakness": "frost",
+        "cell": "finesse",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "30": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "30": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "29": {
+        "id": 29,
+        "name": {
+            "en": "Hellplate Greaves",
+            "de": "Hellplattenbeinschienen",
+            "es": "Grebas de placa infernal",
+            "fr": "Grèves infernales",
+            "it": "Schinieri vulcanici",
+            "ja": "ヘルプレートグリーヴ",
+            "pt": "Grevas de Placa Infernal",
+            "ru": "Адские поножи",
+            "zh": "狱鳞护腿",
+            "zx": "獄鱗護腿"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/hellion/HellplateGreaves.png",
+        "element": "blaze",
+        "weakness": "frost",
+        "cell": "brutality",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "22": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "22": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "30": {
+        "id": 30,
+        "name": {
+            "en": "Clutches of the Swarm",
+            "de": "Klauen des Schwarms",
+            "es": "Garras del enjambre",
+            "fr": "Griffes de l'essaim",
+            "it": "Zampe dello sciame",
+            "ja": "クラッチオブスウォーム",
+            "pt": "Garras do Enxame",
+            "ru": "Тиски роя",
+            "zh": "蜂群之爪",
+            "zx": "蜂群之爪"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/kharabak/ClutchesOfTheSwarm.png",
+        "element": "terra",
+        "weakness": "shock",
+        "cell": "alacrity",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "12": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "12": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 10,
+            "2": 30
+        }
+    },
+    "31": {
+        "id": 31,
+        "name": {
+            "en": "Dance of the Swarm",
+            "de": "Tanz des Schwarms",
+            "es": "Danza del enjambre",
+            "fr": "Danse de l'essaim",
+            "it": "Volo dello sciame",
+            "ja": "ダンスオブスウォーム",
+            "pt": "Dança do Enxame",
+            "ru": "Танец роя",
+            "zh": "蜂群之舞",
+            "zx": "蜂群之舞"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/kharabak/DanceOfTheSwarm.png",
+        "element": "terra",
+        "weakness": "shock",
+        "cell": "brutality",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "12": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "12": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 10,
+            "2": 30
+        }
+    },
+    "32": {
+        "id": 32,
+        "name": {
+            "en": "Eye of the Swarm",
+            "de": "Auge des Schwarms",
+            "es": "Ojo del enjambre",
+            "fr": "Oeil de l'essaim",
+            "it": "Occhio dell sciame",
+            "ja": "アイオブスウォーム",
+            "pt": "Olho do Enxame",
+            "ru": "Око роя",
+            "zh": "蜂群之眼",
+            "zx": "蜂群之眼"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/kharabak/EyeOfTheSwarm.png",
+        "element": "terra",
+        "weakness": "shock",
+        "cell": "alacrity",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "48": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "48": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 10,
+            "2": 30
+        }
+    },
+    "33": {
+        "id": 33,
+        "name": {
+            "en": "Shell of the Swarm",
+            "de": "Panzer des Schwarms",
+            "es": "Ojo del enjambre",
+            "fr": "Carapace de l'essaim",
+            "it": "Chitina dello sciame",
+            "ja": "シェルオブスウォーム",
+            "pt": "Couraça do Enxame",
+            "ru": "Панцирь роя",
+            "zh": "蜂群之壳",
+            "zx": "蜂群之殼"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/kharabak/ShellOfTheSwarm.png",
+        "element": "terra",
+        "weakness": "shock",
+        "cell": "finesse",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "10": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "10": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 10,
+            "2": 30
+        }
+    },
+    "34": {
+        "id": 34,
+        "name": {
+            "en": "Grasp of Thorns",
+            "de": "Dornengreifer",
+            "es": "Agarre de espinas",
+            "fr": "Gantelets de ronces",
+            "it": "Guanto di rovi",
+            "ja": "グラスプオブソーン",
+            "pt": "Garra de Espinhos",
+            "ru": "Тернистые путы",
+            "zh": "荆棘之治",
+            "zx": "荊棘之治"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/koshai/GraspOfThorns.png",
+        "element": "terra",
+        "weakness": "shock",
+        "cell": "brutality",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "19": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "19": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 15,
+            "2": 30
+        }
+    },
+    "35": {
+        "id": 35,
+        "name": {
+            "en": "Mantle of Thorns",
+            "de": "Dornenmantel",
+            "es": "Manto de espinas",
+            "fr": "Manteau épineux",
+            "it": "Manto di rovi",
+            "ja": "マントルオブソーン",
+            "pt": "Manto de Espinhos",
+            "ru": "Тернистая мантия",
+            "zh": "荆棘之覆",
+            "zx": "荊棘之覆"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/koshai/MantleOfThorns.png",
+        "element": "terra",
+        "weakness": "shock",
+        "cell": "insight",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "35": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "35": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 15,
+            "2": 30
+        }
+    },
+    "36": {
+        "id": 36,
+        "name": {
+            "en": "Stride of Thorns",
+            "de": "Dornenschritt",
+            "es": "Marcha de espinas",
+            "fr": "Foulée de ronces",
+            "it": "Gambali di rovi",
+            "ja": "ストライドオブソーン",
+            "pt": "Marcha de Espinhos",
+            "ru": "Тернистая поросль",
+            "zh": "荆棘之立",
+            "zx": "荊棘之立"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/koshai/StrideOfThorns.png",
+        "element": "terra",
+        "weakness": "shock",
+        "cell": "insight",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "35": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "35": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 15,
+            "2": 30
+        }
+    },
+    "37": {
+        "id": 37,
+        "name": {
+            "en": "Visage of Thorns",
+            "de": "Dornenantlitz",
+            "es": "Rostro de espinas",
+            "fr": "Masque de ronces",
+            "it": "Corona tirannica",
+            "ja": "ヴィセイジオブソーン",
+            "pt": "Visão de Espinhos",
+            "ru": "Тернистая корона",
+            "zh": "荆棘之面",
+            "zx": "荊棘之面"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/koshai/VisageOfThorns.png",
+        "element": "terra",
+        "weakness": "shock",
+        "cell": "finesse",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "7": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "7": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 15,
+            "2": 30
+        }
+    },
+    "38": {
+        "id": 38,
+        "name": {
+            "en": "Shocking Gaze",
+            "de": "Schockierender Blick",
+            "es": "Mirada electrificante",
+            "fr": "Oeil électrifié",
+            "it": "Casco spinavolt",
+            "ja": "ショッキングゲイズ",
+            "pt": "Olhar Chocante",
+            "ru": "Диэлектрическая маска",
+            "zh": "震撼之视",
+            "zx": "震撼之視"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/nayzaga/ShockingGaze.png",
+        "element": "shock",
+        "weakness": "terra",
+        "cell": "insight",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "28": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "28": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 10,
+            "2": 30
+        }
+    },
+    "39": {
+        "id": 39,
+        "name": {
+            "en": "Shocking Grasp",
+            "de": "Schockierender Griff",
+            "es": "Agarre electrificante",
+            "fr": "Étreinte électrifiée",
+            "it": "Guanti spinavolt",
+            "ja": "ショッキンググラスプ",
+            "pt": "Aperto Chocante",
+            "ru": "Диэлектрическая перчатки",
+            "zh": "震撼之握",
+            "zx": "震撼之握"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/nayzaga/ShockingGrasp.png",
+        "element": "shock",
+        "weakness": "terra",
+        "cell": "insight",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "5": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "5": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 10,
+            "2": 30
+        }
+    },
+    "40": {
+        "id": 40,
+        "name": {
+            "en": "Shocking Heart",
+            "de": "Schockierendes Herz",
+            "es": "Corazon electrificante",
+            "fr": "Coeur électrifié",
+            "it": "Camice spinavolt",
+            "ja": "ショッキングハート",
+            "pt": "Coração Chocante",
+            "ru": "Диэлектрическая сюртук",
+            "zh": "震撼之心",
+            "zx": "震撼之心"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/nayzaga/ShockingHeart.png",
+        "element": "shock",
+        "weakness": "terra",
+        "cell": "fortitude",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "28": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "28": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 10,
+            "2": 30
+        }
+    },
+    "41": {
+        "id": 41,
+        "name": {
+            "en": "Shocking Stride",
+            "de": "Schockierender Schritt",
+            "es": "Trancada electrificante",
+            "fr": "Foulée électrifiée",
+            "it": "Gambali spinavolt",
+            "ja": "ショッキングストライド",
+            "pt": "Passo Chocante",
+            "ru": "Диэлектрическая сапоги",
+            "zh": "震撼之歩",
+            "zx": "震撼之歩"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/nayzaga/ShockingStride.png",
+        "element": "shock",
+        "weakness": "terra",
+        "cell": "fortitude",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "17": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "17": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 10,
+            "2": 30
+        }
+    },
+    "42": {
+        "id": 42,
+        "name": {
+            "en": "Arms of Ice",
+            "de": "Arme des Eises",
+            "es": "Brazos de hielo",
+            "fr": "Étreinte gelée",
+            "it": "Guanti di crioscaglie",
+            "ja": "アームオブアイス",
+            "pt": "Braços de Gelo",
+            "ru": "Десницы льда",
+            "zh": "攀冰之臂",
+            "zx": "攀冰之臂"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/pangar/ArmsOfIce.png",
+        "element": "frost",
+        "weakness": "blaze",
+        "cell": "fortitude",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "26": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "26": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 10,
+            "2": 30
+        }
+    },
+    "43": {
+        "id": 43,
+        "name": {
+            "en": "Brow of Ice",
+            "de": "Braue des Eises",
+            "es": "Frente de hielo",
+            "fr": "Sommet gelé",
+            "it": "Maschera di crioscaglie",
+            "ja": "ブロウオブアイス",
+            "pt": "Testa de Gelo",
+            "ru": "Чело льда",
+            "zh": "攀冰之眉",
+            "zx": "攀冰之眉"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/pangar/BrowOfIce.png",
+        "element": "frost",
+        "weakness": "blaze",
+        "cell": "brutality",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "26": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "26": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 10,
+            "2": 30
+        }
+    },
+    "44": {
+        "id": 44,
+        "name": {
+            "en": "Core of Ice",
+            "de": "Kern des Eises",
+            "es": "Núcleo de hielo",
+            "fr": "Coeur gelé",
+            "it": "Corazza di crioscaglie",
+            "ja": "コアオブアイス",
+            "pt": "Cerne de Gelo",
+            "ru": "Незыблемость льда",
+            "zh": "攀冰之芯",
+            "zx": "攀冰之芯"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/pangar/CoreOfIce.png",
+        "element": "frost",
+        "weakness": "blaze",
+        "cell": "brutality",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "22": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "22": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 10,
+            "2": 30
+        }
+    },
+    "45": {
+        "id": 45,
+        "name": {
+            "en": "Feet of Ice",
+            "de": "Füße aus Eis",
+            "es": "Pies de hielo",
+            "fr": "Versants gelés",
+            "it": "Stivali di crioscaglie",
+            "ja": "フィートオブアイス",
+            "pt": "Pé de Gelo",
+            "ru": "Стопы льда",
+            "zh": "攀冰之足",
+            "zx": "攀冰之足"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/pangar/FeetOfIce.png",
+        "element": "frost",
+        "weakness": "blaze",
+        "cell": "fortitude",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "33": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "33": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 10,
+            "2": 30
+        }
+    },
+    "46": {
+        "id": 46,
+        "name": {
+            "en": "Quillspike Boots",
+            "de": "Quillspike-Schuhe",
+            "es": "Botas de púas",
+            "fr": "Bottes du quillperceur",
+            "it": "Stivali borchiati",
+            "ja": "クイルスパイクブーツ",
+            "pt": "Botas de Espinhos",
+            "ru": "Шипастые сапоги",
+            "zh": "尖刺长靴",
+            "zx": "尖刺長靴"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/quillshot/QuillspikeBoots.png",
+        "element": null,
+        "weakness": null,
+        "cell": "finesse",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "9": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "9": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 10,
+            "2": 30
+        }
+    },
+    "47": {
+        "id": 47,
+        "name": {
+            "en": "Quillspike Grips",
+            "de": "Quillspike-Greifer",
+            "es": "Guantes de Quillshot",
+            "fr": "Poignets du quillperceur",
+            "it": "Guanti borchiati",
+            "ja": "クイルスパイクグリップ",
+            "pt": "Luvas de Espinhos",
+            "ru": "Шипастые перчатки",
+            "zh": "尖刺钉握",
+            "zx": "尖刺釘握"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/quillshot/QuillspikeGrips.png",
+        "element": null,
+        "weakness": null,
+        "cell": "finesse",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "9": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "9": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 10,
+            "2": 30
+        }
+    },
+    "48": {
+        "id": 48,
+        "name": {
+            "en": "Quillspike Jacket",
+            "de": "Quillspike-Jacke",
+            "es": "Chaqueta de Quillshot",
+            "fr": "Gilet du quillperceur",
+            "it": "Giacca borchiata",
+            "ja": "クイルスパイクジャケット",
+            "pt": "Jaqueta de Espinhos",
+            "ru": "Шипастый жилет",
+            "zh": "尖刺外套",
+            "zx": "尖刺外套"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/quillshot/QuillspikeJacket.png",
+        "element": null,
+        "weakness": null,
+        "cell": "finesse",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "38": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "38": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 10,
+            "2": 30
+        }
+    },
+    "49": {
+        "id": 49,
+        "name": {
+            "en": "Quillspike Mask",
+            "de": "Quillspike-Maske",
+            "es": "Máscara de púas",
+            "fr": "Masque du quillperceur",
+            "it": "Fauci borchiate",
+            "ja": "クイルスパイクマスク",
+            "pt": "Máscara de Espinhos",
+            "ru": "Шипастая маска",
+            "zh": "尖刺面具",
+            "zx": "尖刺面具"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/quillshot/QuillspikeMask.png",
+        "element": null,
+        "weakness": null,
+        "cell": "fortitude",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "38": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "38": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 10,
+            "2": 30
+        }
+    },
+    "50": {
+        "id": 50,
+        "name": {
+            "en": "Light's Crown",
+            "de": "Krone des Lichts",
+            "es": "Corona de Luz",
+            "fr": "Couronne de lumière",
+            "it": "Corona splendente",
+            "ja": "極光の頭冠",
+            "pt": "Coroa da Luz",
+            "ru": "Средоточие света",
+            "zh": "光之皇冠",
+            "zx": "光之皇冠"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/rezakiri/LightsCrown.png",
+        "element": "radiant",
+        "weakness": "umbral",
+        "cell": "finesse",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "13": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "13": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "51": {
+        "id": 51,
+        "name": {
+            "en": "Light's Refuge",
+            "de": "Zuflucht des Lichts",
+            "es": "Refugio de la luz",
+            "fr": "Refuge de lumière",
+            "it": "Onore splendente",
+            "ja": "極光の篭手",
+            "pt": "Refúgio da Luz",
+            "ru": "Пристанище света",
+            "zh": "光之庇护",
+            "zx": "光之庇護"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/rezakiri/LightsRefuge.png",
+        "element": "radiant",
+        "weakness": "umbral",
+        "cell": "finesse",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "13": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "13": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "52": {
+        "id": 52,
+        "name": {
+            "en": "Light's Virtue",
+            "de": "Tugend des Lichts",
+            "es": "Virtud de la luz",
+            "fr": "Vertu de lumière",
+            "it": "Coraggio splendente",
+            "ja": "極光の羽鎧",
+            "pt": "Virtude da Luz",
+            "ru": "Добродетель света",
+            "zh": "光之美德",
+            "zx": "光之美德"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/rezakiri/LightsVirtue.png",
+        "element": "radiant",
+        "weakness": "umbral",
+        "cell": "insight",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "14": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "14": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "53": {
+        "id": 53,
+        "name": {
+            "en": "Light's Walk",
+            "de": "Lauf des Lichts",
+            "es": "Camino de Luz",
+            "fr": "Chemin de lumière",
+            "it": "Prontezza splendente",
+            "ja": "極光の足甲",
+            "pt": "Caminhada da Luz",
+            "ru": "Вознесение света",
+            "zh": "光之歩伐",
+            "zx": "光之歩伐"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/rezakiri/LightsWalk.png",
+        "element": "radiant",
+        "weakness": "umbral",
+        "cell": "alacrity",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "7": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "7": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "54": {
+        "id": 54,
+        "name": {
+            "en": "Prismatic Grace",
+            "de": "Prismatische Anmut",
+            "es": "Gracia prismática",
+            "fr": "Grâce Prismatique",
+            "it": "Grazia prismatica",
+            "ja": "プリズムグレース",
+            "pt": "Graça Prismática",
+            "ru": "Призматическое милосердие"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/rezakiri/PrismaticGrace.png",
+        "element": "radiant",
+        "weakness": "umbral",
+        "cell": "finesse",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "28": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "28": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": [
+                    {
+                        "title": null,
+                        "description": {
+                            "en": "After reviving another player, grant them a Radiant Prism that blocks incoming damage for {prismTime} seconds.",
+                            "de": "Nachdem du einen anderen Spieler wiederbelebt hast, gewähre ihm ein Strahlendes Prisma, das eingehenden Schaden für {prismTime} Sekunden blockiert.",
+                            "es": "Después de revivir a otro jugador, concédale un Prisma Radiante que bloquea el daño entrante durante {prismTime} segundos.",
+                            "fr": "Après avoir réanimé un autre joueur, lui donne un prisme rayonnant qui bloque les dégâts reçus pendant {prismTime} secondes.",
+                            "hu": "Egy másik játékos újraélesztése után egy sugárzó prizmát ad a játékosnak, ami {prismTime} másodpercig blokkolja a sebződést.",
+                            "it": "Dopo aver rianimato un compagno, gli fornisci un Prisma radiante che blocca tutti i danni per {prismTime} secondi.",
+                            "ja": "他のプレイヤーを蘇生させた後、 {prismTime} 秒間ダメージをブロックする光プリズムを付与します。",
+                            "pt": "Após reviver outro jogador, concede a ele um Prisma Radiante que bloqueia dano recebido por {prismTime} segundos.",
+                            "ru": "Приведя другого игрока в чувство, вы создаете вокруг него сияющую призму, блокирующую весь входящий урон в течении {prismTime} секунд.",
+                            "tr": "Başka bir oyuncuyu dirilttikten sonra ona, {prismTime} saniye boyunca gelen hasarı engelleyen bir Radiant Prizma verin."
+                        },
+                        "values": [
+                            {
+                                "name": "prismTime",
+                                "type": "custom",
+                                "value": 5
+                            }
+                        ]
+                    },
+                    {
+                        "title": null,
+                        "description": {
+                            "en": "The first time you take lethal damage, gain a Radiant Prism that blocks incoming damage for {prismTime} seconds.",
+                            "de": "Erhalte, nachdem du das erste Mal tödlichen Schaden erlitten hast, ein Strahlendes Prisma, das eingehenden Schaden {prismTime} Sekunden lang blockiert.",
+                            "es": "La primera vez que recibas daño letal, gana un Prisma Radiante que bloquea el daño entrante durante {prismTime} segundos.",
+                            "fr": "La première fois que vous devriez être à terre, recevez un prisme rayonnant qui bloque les dégâts reçus pendant {prismTime} secondes. Lorsqu'il est actif, le prisme vous\npermet de réanimer un autre joueur, même au niveau de danger maximum, et vous soigne tous les deux entièrement mais disparaît après utilisation. Se réinitialise à la mort d'un Behemoth ou au bout de 5 minutes.",
+                            "hu": "Amikor először kapsz halálos sebzést, akkor egy sugárzó prizmát szerzel, ami a bejövő sebzést blokkolja {prismTime} másodpercig.",
+                            "it": "La prima volta che stai per morire ottieni un Prisma radiante che blocca tutti i danni per {prismTime} secondi.",
+                            "ja": "初めて致死ダメージを受けた時、 {prismTime} 秒間ダメージをブロックする光プリズムが得られます。",
+                            "pt": "Na primeira vez que você sofrer um dano letal, ganha um Prisma Radiante que bloqueia danos por {prismTime} segundos.",
+                            "ru": "При вашей первой потере сознания вы получаете сияющую призму, блокирующую входящий урон в течении {prismTime} секунд.",
+                            "tr": "İlk kez ölümcül hasar aldığında, {prismTime} saniye boyunca gelen hasarı engelleyen bir Radiant Prizma kazanırsın."
+                        },
+                        "values": [
+                            {
+                                "name": "prismTime",
+                                "type": "custom",
+                                "value": 10
+                            }
+                        ]
+                    },
+                    {
+                        "title": null,
+                        "description": {
+                            "en": "While active, reviving another player fully restores both players but removes the Prism even at full danger.",
+                            "de": "Während der Effekt aktiv ist, stellt das Wiederbeleben eines anderen Spielers das Leben beider Spieler vollständig wieder her, entfernt aber das Prisma, sogar bei voller Gefahr.",
+                            "es": "Mientras está activo, revivir a otro jugador restaura a ambos jugadores, pero elimina el Prisma incluso en pleno peligro.",
+                            "fr": "Lorsqu'il est actif, le prisme vous permet de réanimer un autre joueur, même au niveau de danger maximum, et vous soigne tous les deux entièrement mais disparait après utilisation.",
+                            "hu": "Amíg aktív, addig egy másik játékos újraélesztése teljesen helyreállítja mindkét játékost de utána eltávolítja a prizmát még teljes veszély esetén is.",
+                            "it": "Quando è attivo, anche a pericolo massimo, rianimare un compagno ripristina la salute a entrambi i giocatori e sacrifica il Prisma.",
+                            "ja": "生存中に他のプレイヤーを復活させると、両方のプレイヤーは完全回復しますが、危険な状態でもプリズムは削除されます。",
+                            "pt": "Enquanto ativo, reviver outro jogador restaura completamente ambos os jogadores, mas remove o Prisma mesmo em pleno perigo.",
+                            "ru": "Пока способность активна, приведение в чувство другого игрока полностью восстанавливает здоровье вам обоим, но убирает защитную призму (даже при максимальном уровне опасности).",
+                            "tr": "Aktifken, başka bir oyuncuyu diriltmek her iki oyuncuyu da tamamen iyileştirir ancak ful tehlikede Prizmayı kaldırır."
+                        },
+                        "values": []
+                    }
+                ]
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "55": {
+        "id": 55,
+        "name": {
+            "en": "Guise of the Rift",
+            "de": "Verkleidung des Rifts",
+            "es": "Disfraz de la grieta",
+            "fr": "Aspect de la faille",
+            "it": "Maschera sinistra",
+            "ja": "ガイズオブリフト",
+            "pt": "Máscara da Fissura",
+            "ru": "Личина разлома",
+            "zh": "真实的伪装",
+            "zx": "真實的偽裝"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/riftstalker/GuiseOfTheRift.png",
+        "element": "umbral",
+        "weakness": "radiant",
+        "cell": "insight",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "5": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "5": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 15,
+            "2": 30
+        }
+    },
+    "56": {
+        "id": 56,
+        "name": {
+            "en": "Hands of the Rift",
+            "de": "Stulpen des Rifts",
+            "es": "Guanteletes de la grieta",
+            "fr": "Gantelets de la faille",
+            "it": "Abbraccio sinistro",
+            "ja": "ハンズオブリフト",
+            "pt": "Manoplas da Fissura",
+            "ru": "Рукавицы разлома",
+            "zh": "无私的掠夺",
+            "zx": "無私的掠奪"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/riftstalker/HandsOfTheRift.png",
+        "element": "umbral",
+        "weakness": "radiant",
+        "cell": "alacrity",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "18": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "18": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 15,
+            "2": 30
+        }
+    },
+    "57": {
+        "id": 57,
+        "name": {
+            "en": "Mantle of the Rift",
+            "de": "Mantel des Rifts",
+            "es": "Guanteletes de la grieta",
+            "fr": "Manteau de la faille",
+            "it": "Ombra sinistra",
+            "ja": "マントルオブリフト",
+            "pt": "Manto da Fissura",
+            "ru": "Покров разлома",
+            "zh": "直白的遮掩",
+            "zx": "直白的遮掩"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/riftstalker/MantleOfTheRift.png",
+        "element": "umbral",
+        "weakness": "radiant",
+        "cell": "insight",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "13": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "13": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 15,
+            "2": 30
+        }
+    },
+    "58": {
+        "id": 58,
+        "name": {
+            "en": "Striders of the Rift",
+            "de": "Schreiter des Rifts",
+            "es": "Piernas de la grieta",
+            "fr": "Arpenteurs de la faille",
+            "it": "Stivali sinistri",
+            "ja": "ストラーダーオブリフト",
+            "pt": "Passos-longos da Fissura",
+            "ru": "Скитальцы разлома",
+            "zh": "凝滞的疾驰",
+            "zx": "凝滯的疾馳"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/riftstalker/StridersOfTheRift.png",
+        "element": "umbral",
+        "weakness": "radiant",
+        "cell": "alacrity",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "13": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "13": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 15,
+            "2": 30
+        }
+    },
+    "59": {
+        "id": 59,
+        "name": {
+            "en": "Shrikedown Gloves",
+            "de": "Shrikedaunenhandschuhe",
+            "es": "Guantes de plumón",
+            "fr": "Gant en duvet Shrike",
+            "it": "Guanti piumati",
+            "ja": "シュライクの鉄篭手",
+            "pt": "Luvas de Plumas de Shrike",
+            "ru": "Перчатки из Шрайка",
+            "zh": "伯劳鸟护手",
+            "zx": "伯勞鳥護手"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/shrike/ShrikedownGloves.png",
+        "element": null,
+        "weakness": null,
+        "cell": "alacrity",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "47": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "47": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 10,
+            "2": 30
+        }
+    },
+    "60": {
+        "id": 60,
+        "name": {
+            "en": "Shrikedown Greaves",
+            "de": "Shrikedaunenbeinschienen",
+            "es": "Grebas de plumón",
+            "fr": "Grèves en duvet Shrike",
+            "it": "Schinieri piumati",
+            "ja": "シュライクの鋼足甲",
+            "pt": "Grevas de Plumas de Shrike",
+            "ru": "Поножи из Шрайка",
+            "zh": "伯劳鸟长靴",
+            "zx": "伯勞鳥長靴"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/shrike/ShrikedownGreaves.png",
+        "element": null,
+        "weakness": null,
+        "cell": "alacrity",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "55": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "55": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 10,
+            "2": 30
+        }
+    },
+    "61": {
+        "id": 61,
+        "name": {
+            "en": "Shrikedown Helm",
+            "de": "Shrikedaunenhelm",
+            "es": "Yelmo de plumón",
+            "fr": "Casque en duvet Shrike",
+            "it": "Elmo piumato",
+            "ja": "シュライクの羽兜",
+            "pt": "Elmo de Plumas de Shrike",
+            "ru": "Шлем из Шрайка",
+            "zh": "伯劳鸟头盔",
+            "zx": "伯勞鳥頭盔"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/shrike/ShrikedownHelm.png",
+        "element": null,
+        "weakness": null,
+        "cell": "finesse",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "18": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "18": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 10,
+            "2": 30
+        }
+    },
+    "62": {
+        "id": 62,
+        "name": {
+            "en": "Shrikedown Plate",
+            "de": "Shrikedaunenplatte",
+            "es": "Coraza de plumón",
+            "fr": "Plastron de duvet Shrike",
+            "it": "Piastra piumata",
+            "ja": "シュライクの鎖帷子",
+            "pt": "Placas de Plumas de Shrike",
+            "ru": "Кираса из Шрайка",
+            "zh": "伯劳鸟胸甲",
+            "zx": "伯勞鳥胸甲"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/shrike/ShrikedownPlate.png",
+        "element": null,
+        "weakness": null,
+        "cell": "alacrity",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "18": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "18": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 10,
+            "2": 30
+        }
+    },
+    "63": {
+        "id": 63,
+        "name": {
+            "en": "Dark Embrace",
+            "de": "Dunkle Umarmung",
+            "es": "Abrazo oscuro",
+            "fr": "Sombre étreinte",
+            "it": "Abbraccio nefasto",
+            "ja": "ダークエンブレイス",
+            "pt": "Abraço Sombrio",
+            "ru": "Повеление тьмы",
+            "zh": "黑暗之拥",
+            "zx": "黑暗之擁"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/shrowd/DarkEmbrace.png",
+        "element": "umbral",
+        "weakness": "radiant",
+        "cell": "insight",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "28": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "28": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "64": {
+        "id": 64,
+        "name": {
+            "en": "Dark Marrow",
+            "de": "Schattenmark",
+            "es": "Médula oscura",
+            "fr": "Sombre moelle",
+            "it": "Manto nefasto",
+            "ja": "ダークマロウ",
+            "pt": "Medula Sombria",
+            "ru": "Сущность тьмы",
+            "zh": "黑暗魂髓",
+            "zx": "黑暗魂髓"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/shrowd/DarkMarrow.png",
+        "element": "umbral",
+        "weakness": "radiant",
+        "cell": "brutality",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "36": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "36": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "65": {
+        "id": 65,
+        "name": {
+            "en": "Dark Path",
+            "de": "Dunkler Pfad",
+            "es": "Camino oscuro",
+            "fr": "Sombre voie",
+            "it": "Marcia nefasta",
+            "ja": "ダークパス",
+            "pt": "Caminho Sombrio",
+            "ru": "Путь тьмы",
+            "zh": "黑暗之路",
+            "zx": "黑暗之路"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/shrowd/DarkPath.png",
+        "element": "umbral",
+        "weakness": "radiant",
+        "cell": "insight",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "32": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "32": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "66": {
+        "id": 66,
+        "name": {
+            "en": "Dark Watch",
+            "de": "Schattensicht",
+            "es": "Vigilia oscura",
+            "fr": "Sombre veille",
+            "it": "Cappuccio nefasto",
+            "ja": "ダークウォッチ",
+            "pt": "Vigia Sombrio",
+            "ru": "Образ тьмы",
+            "zh": "黑暗守望",
+            "zx": "黑暗守望"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/shrowd/DarkWatch.png",
+        "element": "umbral",
+        "weakness": "radiant",
+        "cell": "brutality",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "14": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "14": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "67": {
+        "id": 67,
+        "name": {
+            "en": "Tragic Echo",
+            "de": "Tragisches Echo",
+            "es": "Eco Trágico",
+            "fr": "Écho tragique",
+            "it": "Eco dell'aldilà",
+            "ja": "トラジックエコー",
+            "pt": "Eco Trágico",
+            "ru": "Эхо Трагедии"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/shrowd/TragicEcho.png",
+        "element": "umbral",
+        "weakness": "radiant",
+        "cell": "brutality",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "36": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "36": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": [
+                    {
+                        "title": null,
+                        "description": {
+                            "en": "Upon your first death, become a shadow clone that deals {damage}% increased damage for {damageTime} seconds.",
+                            "de": "Werde beim Tod ein Schattenklon, der {damageTime} Sekunden lang {damage}% mehr Schaden austeilt.",
+                            "es": "Tras tu primera muerte, te conviertes en un clon de sombra que realiza {damage}% de daño aumentado por {damageTime} segundos.",
+                            "fr": "En mourant, devenez un clone d‘ombre qui inflige +{damage}% de dégâts pendant {damageTime} secondes. Se réinitialise à la mort d'un Behemoth ou au bout de 5 minutes. Se réinitialise à la mort d'un Behemoth ou au bout de 5 minutes.",
+                            "hu": "Első halálod után árnyékklónná válsz így {damage}% -kal nagyobb sebzést okozol {damageTime} másodpercig.",
+                            "it": "Alla tua prima morte vieni trasformato in un clone d'ombra che infligge il {damage}% in più di danno per {damageTime} secondi.",
+                            "ja": "最初の死亡時に影のクローンになり、 ダメージが{damage}% {damageTime} 秒間増加する。",
+                            "pt": "Após sua primeira morte, torne-se um clone sombrio que causa {damage}% de dano aumentado por {damageTime} segundos.",
+                            "ru": "После первой смерти, стать теневым клоном, который наносит на {damage}% больше урона в течение {damageTime} секунд.",
+                            "tr": "İlk ölümün üzerine, {damageTime} saniye boyunca %{damage} artırılmış hasar veren bir gölge klon ol."
+                        },
+                        "values": [
+                            {
+                                "name": "damage",
+                                "type": "custom",
+                                "value": 100
+                            },
+                            {
+                                "name": "damageTime",
+                                "type": "custom",
+                                "value": 15
+                            }
+                        ]
+                    }
+                ]
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "68": {
+        "id": 68,
+        "name": {
+            "en": "Heart of Stone",
+            "de": "Herz aus Stein",
+            "es": "Corazón de Piedra",
+            "fr": "Cœur de pierre",
+            "it": "Cuore granitico",
+            "ja": "ハートオブストーン",
+            "pt": "Coração de Pedra",
+            "ru": "Бастион камня",
+            "zh": "盘岩之心",
+            "zx": "磐岩之心"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/skarn/HeartOfStone.png",
+        "element": "terra",
+        "weakness": "shock",
+        "cell": "fortitude",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "23": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "23": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 5,
+            "2": 30
+        }
+    },
+    "69": {
+        "id": 69,
+        "name": {
+            "en": "Might of Stone",
+            "de": "Steinerne Macht",
+            "es": "Fuerza de piedra",
+            "fr": "Puissance de pierre",
+            "it": "Possanza granitica",
+            "ja": "マイトオブストーン",
+            "pt": "Força Rochosa",
+            "ru": "Мощь камня",
+            "zh": "盘岩之力",
+            "zx": "磐岩之力"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/skarn/MightOfStone.png",
+        "element": "terra",
+        "weakness": "shock",
+        "cell": "fortitude",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "22": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "22": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 5,
+            "2": 30
+        }
+    },
+    "70": {
+        "id": 70,
+        "name": {
+            "en": "Pillars of Stone",
+            "de": "Steinsäulen",
+            "es": "Pilares de piedra",
+            "fr": "Piliers de Pierre",
+            "it": "Pilastri granitici",
+            "ja": "ピラーオブストーン",
+            "pt": "Pilares de Pedra",
+            "ru": "Каменные опоры",
+            "zh": "盘岩之柱",
+            "zx": "磐岩之柱"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/skarn/PillarsOfStone.png",
+        "element": "terra",
+        "weakness": "shock",
+        "cell": "fortitude",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "23": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "23": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 5,
+            "2": 30
+        }
+    },
+    "71": {
+        "id": 71,
+        "name": {
+            "en": "Sight of Stone",
+            "de": "Steinerne Sicht",
+            "es": "Vista de piedra",
+            "fr": "Regard de pierre",
+            "it": "Sguardo granitico",
+            "ja": "サイトオブストーン",
+            "pt": "Visão de Pedra",
+            "ru": "Каменная корона",
+            "zh": "盘岩之视",
+            "zx": "磐岩之視"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/skarn/SightOfStone.png",
+        "element": "terra",
+        "weakness": "shock",
+        "cell": "fortitude",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "44": 1
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "44": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 5,
+            "2": 30
+        }
+    },
+    "72": {
+        "id": 72,
+        "name": {
+            "en": "Skraevwing Boots",
+            "de": "Skraevflügel-Schuhe",
+            "es": "Botas de ala invernal",
+            "fr": "Solerets ailes de Skraev",
+            "it": "Gambali piumargento",
+            "ja": "フロストウィングブーツ",
+            "pt": "Botas Skraevwing",
+            "ru": "Скрейвокрылые Сапоги",
+            "zh": "奇异之靴",
+            "zx": "奇異之靴"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/skraev/SkraevwingBoots.png",
+        "element": "frost",
+        "weakness": "blaze",
+        "cell": "insight",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "2": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "2": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 15,
+            "2": 30
+        }
+    },
+    "73": {
+        "id": 73,
+        "name": {
+            "en": "Skraevwing Gloves",
+            "de": "Skraevflügel-Handschuhe",
+            "es": "Guantes de ala invernal",
+            "fr": "Gants ailes de Skraev",
+            "it": "Guanti piumargento",
+            "ja": "フロストウィンググラブ",
+            "pt": "Luvas Skraevwing",
+            "ru": "Скрейвокрылые Перчатки",
+            "zh": "奇异手套",
+            "zx": "奇異手套"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/skraev/SkraevwingGloves.png",
+        "element": "frost",
+        "weakness": "blaze",
+        "cell": "alacrity",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "6": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "6": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 15,
+            "2": 30
+        }
+    },
+    "74": {
+        "id": 74,
+        "name": {
+            "en": "Skraevwing Helmet",
+            "de": "Skraevflügel-Helm",
+            "es": "Yelmo de ala invernal",
+            "fr": "Casque ailes de Skraev",
+            "it": "Maschera piumargento",
+            "ja": "フロストウィングヘルム",
+            "pt": "Capacete Skraewing",
+            "ru": "Скрейвокрылый Шлем",
+            "zh": "速歩头盔",
+            "zx": "速歩頭盔"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/skraev/SkraevwingHelmet.png",
+        "element": "frost",
+        "weakness": "blaze",
+        "cell": "alacrity",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "21": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "21": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 15,
+            "2": 30
+        }
+    },
+    "75": {
+        "id": 75,
+        "name": {
+            "en": "Skraevwing Jacket",
+            "de": "Skraevflügel-Jacke",
+            "es": "Chaqueta de ala invernal",
+            "fr": "Manteau Ailes de Skraev",
+            "it": "Piastra piumargento",
+            "ja": "フロストウィングコート",
+            "pt": "Jaqueta Skraevwing",
+            "ru": "Скрейвокрылая кираса",
+            "zh": "斜纹外套",
+            "zx": "斜紋外套"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/skraev/SkraevwingJacket.png",
+        "element": "frost",
+        "weakness": "blaze",
+        "cell": "alacrity",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "2": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "2": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 15,
+            "2": 30
+        }
+    },
+    "76": {
+        "id": 76,
+        "name": {
+            "en": "Lightning Boots",
+            "de": "Blitzstiefel",
+            "es": "Botas de rayo",
+            "fr": "Bottes de tonerre",
+            "it": "Kogake del lampo",
+            "ja": "ライトニングブーツ",
+            "pt": "Botas Relâmpago",
+            "ru": "Грозовые сапоги",
+            "zh": "闪雷胫足",
+            "zx": "閃雷脛足"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/stormclaw/LightningBoots.png",
+        "element": "shock",
+        "weakness": "terra",
+        "cell": "alacrity",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "6": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "6": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "77": {
+        "id": 77,
+        "name": {
+            "en": "Lightning Gloves",
+            "de": "Blitzhandschuhe",
+            "es": "Guantes de rayo",
+            "fr": "Gants de tonnerre",
+            "it": "Kote del lampo",
+            "ja": "ライトニンググローブ",
+            "pt": "Luvas Relâmpago",
+            "ru": "Грозовые щитки",
+            "zh": "闪雷笼手",
+            "zx": "閃雷籠手"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/stormclaw/LightningGloves.png",
+        "element": "shock",
+        "weakness": "terra",
+        "cell": "alacrity",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "57": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "57": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "78": {
+        "id": 78,
+        "name": {
+            "en": "Lightning Helm",
+            "de": "Blitzhelm",
+            "es": "Yelmo de rayo",
+            "fr": "Casque de tonnerre",
+            "it": "Kabuto del lampo",
+            "ja": "ライトニングヘルム",
+            "pt": "Elmo Relâmpago",
+            "ru": "Грозовой шлем",
+            "zh": "闪雷武盔",
+            "zx": "閃雷武盔"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/stormclaw/LightningHelm.png",
+        "element": "shock",
+        "weakness": "terra",
+        "cell": "finesse",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "17": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "17": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "79": {
+        "id": 79,
+        "name": {
+            "en": "Lightning Plate",
+            "de": "Blitzplatte",
+            "es": "Coraza de rayo",
+            "fr": "Plastron de tonnerre",
+            "it": "Yoroi del lampo",
+            "ja": "ライトニングプレート",
+            "pt": "Peitoral Relâmpago",
+            "ru": "Грозовая кираса",
+            "zh": "闪雷扎甲",
+            "zx": "閃雷扎甲"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/stormclaw/LightningPlate.png",
+        "element": "shock",
+        "weakness": "terra",
+        "cell": "alacrity",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "17": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "17": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "80": {
+        "id": 80,
+        "name": {
+            "en": "Aegis of Valour",
+            "de": "Ägis der Tapferkeit",
+            "es": "Égida del valor",
+            "fr": "Égide de Bravoure",
+            "it": "Egida del Valore",
+            "ja": "イージスオブヴァラー",
+            "pt": "Égide da Bravura",
+            "ru": "Эгида Доблести",
+            "zh": "英勇之佑",
+            "zx": "英勇之佑"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/valomyr/AegisOfValour.png",
+        "element": "radiant",
+        "weakness": "umbral",
+        "cell": "brutality",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "32": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "32": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 15,
+            "2": 30
+        }
+    },
+    "81": {
+        "id": 81,
+        "name": {
+            "en": "Crest of Valour",
+            "de": "Helm der Tapferkeit",
+            "es": "Cresta de Valor",
+            "fr": "Crête de Bravoure",
+            "it": "Cimiero del Valore",
+            "ja": "クレストオブヴァラー",
+            "pt": "Elmo da Bravura",
+            "ru": "Шлем доблести",
+            "zh": "英勇之冠",
+            "zx": "英勇之冠"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/valomyr/CrestOfValour.png",
+        "element": "radiant",
+        "weakness": "umbral",
+        "cell": "brutality",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "27": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "27": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 15,
+            "2": 30
+        }
+    },
+    "82": {
+        "id": 82,
+        "name": {
+            "en": "Gauntlets of Valour",
+            "de": "Armschienen der Tapferkeit",
+            "es": "Guanteletes del valor",
+            "fr": "Gantelet de Bravoure",
+            "it": "Guanti d'arme del Valore",
+            "ja": "グラブオブヴァラー",
+            "pt": "Manoplas da Bravura",
+            "ru": "Рукавицы доблести",
+            "zh": "英勇之驭",
+            "zx": "英勇之馭"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/valomyr/GauntletsOfValour.png",
+        "element": "radiant",
+        "weakness": "umbral",
+        "cell": "fortitude",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "27": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "27": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 15,
+            "2": 30
+        }
+    },
+    "83": {
+        "id": 83,
+        "name": {
+            "en": "Greaves of Valour",
+            "de": "Armschienen der Tapferkeit",
+            "es": "Grebas del valor",
+            "fr": "Grèves de Bravoure",
+            "it": "Schinieri del Valore",
+            "ja": "グリーヴオブヴァラー",
+            "pt": "Grevas da Bravura",
+            "ru": "Рукавицы доблести",
+            "zh": "英勇之驾",
+            "zx": "英勇之駕"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/valomyr/GreavesOfValour.png",
+        "element": "radiant",
+        "weakness": "umbral",
+        "cell": "insight",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "4": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "4": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 15,
+            "2": 30
+        }
+    },
+    "84": {
+        "id": 84,
+        "name": {
+            "en": "Malkarion's Grasp",
+            "de": "Malkarions Umarmung",
+            "es": "Agarre de Malkarion",
+            "fr": "Étreinte du Malkarion",
+            "it": "Artigli della viverna",
+            "ja": "マルカリオンの掌握",
+            "pt": "Aperto de Malkarion",
+            "ru": "Неприклонность Малкариона",
+            "zh": "雷风恒",
+            "zx": "雷風恒"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/malkarion/MalkarionsGrasp.png",
+        "element": "shock",
+        "weakness": "terra",
+        "cell": "finesse",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "35": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "35": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 25,
+            "2": 30
+        }
+    },
+    "85": {
+        "id": 85,
+        "name": {
+            "en": "Malkarion's March",
+            "de": "Malkarions Marsch",
+            "es": "Marcha de Malkarion",
+            "fr": "Marche du Malkarion",
+            "it": "Zampe della viverna",
+            "ja": "マルカリオンのマーチ",
+            "pt": "Marcha de Malkarion",
+            "ru": "Молниеносность Малкариона",
+            "zh": "山泽损",
+            "zx": "山澤損"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/malkarion/MalkarionsMarch.png",
+        "element": "shock",
+        "weakness": "terra",
+        "cell": "finesse",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "4": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "4": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 25,
+            "2": 30
+        }
+    },
+    "86": {
+        "id": 86,
+        "name": {
+            "en": "Malkarion's Sight",
+            "de": "Malkarions Sicht",
+            "es": "Vista de Malkarion",
+            "fr": "Vue du Malkarion",
+            "it": "Maschera della viverna",
+            "ja": "マルカリオンの視野",
+            "pt": "Visão de Malkarion",
+            "ru": "Лик Малкариона",
+            "zh": "风雷益",
+            "zx": "風雷益"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/malkarion/MalkarionsSight.png",
+        "element": "shock",
+        "weakness": "terra",
+        "cell": "alacrity",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "55": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "55": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 25,
+            "2": 30
+        }
+    },
+    "87": {
+        "id": 87,
+        "name": {
+            "en": "Malkarion's Soul",
+            "de": "Malkarions Seele",
+            "es": "Alma de Malkarion",
+            "fr": "Âme du Malkarion",
+            "it": "Anima della viverna",
+            "ja": "マルカリオンの魂",
+            "pt": "Alma de Malkarion",
+            "ru": "Душа Малкариона",
+            "zh": "山地剥",
+            "zx": "山地剥"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/malkarion/MalkarionsSoul.png",
+        "element": "shock",
+        "weakness": "terra",
+        "cell": "finesse",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "4": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "4": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 25,
+            "2": 30
+        }
+    },
+    "88": {
+        "id": 88,
+        "name": {
+            "en": "Torgadoro's Apex",
+            "de": "Torgadoros Scheitel",
+            "es": "Cúspide de Torgadoro",
+            "fr": "Suprématie du Torgadoro",
+            "it": "Istinto cinereo",
+            "ja": "トーガドロエイペックス",
+            "pt": "Apogeu do Torgadoro",
+            "ru": "Жерло Торгадоро",
+            "zh": "煜熠之尖峰",
+            "zx": "煜熠之尖峰"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/torgadoro/TorgadorosApex.png",
+        "element": "blaze",
+        "weakness": "frost",
+        "cell": "insight",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "56": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "56": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 25,
+            "2": 30
+        }
+    },
+    "89": {
+        "id": 89,
+        "name": {
+            "en": "Torgadoro's Brawn",
+            "de": "Torgadoros Muskeln",
+            "es": "Músculo de Torgadoro",
+            "fr": "Muscles du Torgadoro",
+            "it": "Balzo cinereo",
+            "ja": "トーガドロブロウン",
+            "pt": "Músculo do Torgadoro",
+            "ru": "Сила Торгадоро",
+            "zh": "儵烁之峦嶂",
+            "zx": "儵爍之巒嶂"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/torgadoro/TorgadorosBrawn.png",
+        "element": "blaze",
+        "weakness": "frost",
+        "cell": "brutality",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "33": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "33": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 25,
+            "2": 30
+        }
+    },
+    "90": {
+        "id": 90,
+        "name": {
+            "en": "Torgadoro's Core",
+            "de": "Torgadoros Kern",
+            "es": "Núcleo de Torgadoro",
+            "fr": "Noyau du Torgadoro",
+            "it": "Nucleo cinereo",
+            "ja": "トーガドロコア",
+            "pt": "Cerne do Torgadoro",
+            "ru": "Ядро Торгадоро",
+            "zh": "炎爚之覆罩",
+            "zx": "炎爚之覆罩"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/torgadoro/TorgadorosCore.png",
+        "element": "blaze",
+        "weakness": "frost",
+        "cell": "brutality",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "26": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "26": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 25,
+            "2": 30
+        }
+    },
+    "91": {
+        "id": 91,
+        "name": {
+            "en": "Torgadoro's Gait",
+            "de": "Torgadoros Schritt",
+            "es": "Pisada de Torgadoro",
+            "fr": "Allure du Torgadoro",
+            "it": "Stretta cinerea",
+            "ja": "トーガドロゲイト",
+            "pt": "Passo do Torgadoro",
+            "ru": "Рокот Торгадоро",
+            "zh": "灼火之基岩",
+            "zx": "灼火之基岩"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/torgadoro/TorgadorosGait.png",
+        "element": "blaze",
+        "weakness": "frost",
+        "cell": "brutality",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "26": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "26": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 25,
+            "2": 30
+        }
+    },
+    "92": {
+        "id": 92,
+        "name": {
+            "en": "Thrax's Embrace",
+            "de": "Thrax' Umarmung",
+            "es": "Abrazo de Thrax",
+            "fr": "Éteinte de Thrax",
+            "it": "Abbraccio occulto",
+            "ja": "トラクスの抱擁",
+            "pt": "Abraço do Thrax",
+            "ru": "Хитрость Тракса",
+            "zh": "邪术之拥",
+            "zx": "邪術之擁"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/thrax/ThraxsEmbrace.png",
+        "element": "umbral",
+        "weakness": "radiant",
+        "cell": "brutality",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "32": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "32": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 25,
+            "2": 30
+        }
+    },
+    "93": {
+        "id": 93,
+        "name": {
+            "en": "Thrax's Guile",
+            "de": "Thrax' Tücke",
+            "es": "Astucia de Thrax",
+            "fr": "Ruse de Thrax",
+            "it": "Furbizia occulta",
+            "ja": "トラクスのガイル",
+            "pt": "Astúcia do Thrax",
+            "ru": "Изворотливость Тракса",
+            "zh": "真主圣意",
+            "zx": "真主聖意"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/thrax/ThraxsGuile.png",
+        "element": "umbral",
+        "weakness": "radiant",
+        "cell": "finesse",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "14": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "14": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 25,
+            "2": 30
+        }
+    },
+    "94": {
+        "id": 94,
+        "name": {
+            "en": "Thrax's Scream",
+            "de": "Thrax' Schrei",
+            "es": "Grito de Thrax",
+            "fr": "Hurlement de Thrax",
+            "it": "Urlo occulto",
+            "ja": "トラクスの悲鳴",
+            "pt": "Urro do Thrax",
+            "ru": "Рык Тракса",
+            "zh": "崩溃尖啸",
+            "zx": "崩潰尖嘯"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/thrax/ThraxsScream.png",
+        "element": "umbral",
+        "weakness": "radiant",
+        "cell": "insight",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "57": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "57": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 25,
+            "2": 30
+        }
+    },
+    "95": {
+        "id": 95,
+        "name": {
+            "en": "Thrax's Shadow",
+            "de": "Thrax' Schatten",
+            "es": "Sombra de Thrax",
+            "fr": "Ombre de Thrax",
+            "it": "Ombra occulta",
+            "ja": "トラクスの影",
+            "pt": "Sombra do Thrax",
+            "ru": "Тень Тракса",
+            "zh": "蠕行暗影",
+            "zx": "蠕行暗影"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/thrax/ThraxsShadow.png",
+        "element": "umbral",
+        "weakness": "radiant",
+        "cell": "finesse",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "14": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "14": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 25,
+            "2": 30
+        }
+    },
+    "96": {
+        "id": 96,
+        "name": {
+            "en": "Agaric Bole",
+            "de": "Agarischer Stamm",
+            "es": "Tronco agárico",
+            "fr": "Tronc agarique",
+            "it": "Tronco agarico",
+            "ja": "アガリックボウル",
+            "pt": "Tronco Agárico",
+            "ru": "Агариковый штамб",
+            "zh": "疖肿枝干",
+            "zx": "癤腫枝幹"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/agarus/AgaricBole.png",
+        "element": "terra",
+        "weakness": "shock",
+        "cell": "insight",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "59": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "59": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 25,
+            "2": 30
+        }
+    },
+    "97": {
+        "id": 97,
+        "name": {
+            "en": "Agaric Branches",
+            "de": "Agarische Äste",
+            "es": "Ramas agáricas",
+            "fr": "Branches agariques",
+            "it": "Rami agarici",
+            "ja": "アガリックブランチ",
+            "pt": "Galhos Agáricos",
+            "ru": "Агариковые ветви",
+            "zh": "乌红藻蕨",
+            "zx": "烏紅藻蕨"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/agarus/AgaricBranches.png",
+        "element": "terra",
+        "weakness": "shock",
+        "cell": "fortitude",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "42": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "42": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 25,
+            "2": 30
+        }
+    },
+    "98": {
+        "id": 98,
+        "name": {
+            "en": "Agaric Canopy",
+            "de": "Agarische Krone",
+            "es": "Copa agárica",
+            "fr": "Canopée agarique",
+            "it": "Chioma agarica",
+            "ja": "アガリックキャノピー",
+            "pt": "Copa Agárica",
+            "ru": "Агариковая шляпка",
+            "zh": "青褶天盖",
+            "zx": "青褶天蓋"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/agarus/AgaricCanopy.png",
+        "element": "terra",
+        "weakness": "shock",
+        "cell": "fortitude",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "59": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "59": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 25,
+            "2": 30
+        }
+    },
+    "99": {
+        "id": 99,
+        "name": {
+            "en": "Agaric Roots",
+            "de": "Agarische Wurzeln",
+            "es": "Raíces agáricas",
+            "fr": "Racines agariques",
+            "it": "Radici agariche",
+            "ja": "アガリックルーツ",
+            "pt": "Raízes Agáricas",
+            "ru": "Агариковые корни",
+            "zh": "菌囊根茎",
+            "zx": "菌囊根莖"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/agarus/AgaricRoots.png",
+        "element": "terra",
+        "weakness": "shock",
+        "cell": "fortitude",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "22": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "22": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 25,
+            "2": 30
+        }
+    },
+    "100": {
+        "id": 100,
+        "name": {
+            "en": "Adversary's Drive",
+            "de": "Schwung des Widersachers",
+            "es": "Instinto del Adversario",
+            "fr": "Volonté de l'Adversaire",
+            "it": "Falcata dell'Avversario",
+            "ja": "アドバーサリードライブ",
+            "pt": "Gana do Adversário",
+            "ru": "Поступь врага",
+            "zh": "霜牙之力",
+            "zx": "霜牙之力"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/urska/AdversarysDrive.png",
+        "element": "frost",
+        "weakness": "blaze",
+        "cell": "insight",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "23": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "23": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 25,
+            "2": 30
+        }
+    },
+    "101": {
+        "id": 101,
+        "name": {
+            "en": "Adversary's Guile",
+            "de": "List des Widersachers",
+            "es": "Astucia del Adversario",
+            "fr": "Malice de l'Adversaire",
+            "it": "Furbizia dell'Avversario",
+            "ja": "アドバーサリーガイル",
+            "pt": "Astúcia do Adversário",
+            "ru": "Коварство врага",
+            "zh": "霜牙之引",
+            "zx": "霜牙之引"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/urska/AdversarysGuile.png",
+        "element": "frost",
+        "weakness": "blaze",
+        "cell": "insight",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "60": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "60": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 25,
+            "2": 30
+        }
+    },
+    "102": {
+        "id": 102,
+        "name": {
+            "en": "Adversary's Pride",
+            "de": "Stolz des Widersachers",
+            "es": "Orgullo del Adversario",
+            "fr": "Fierté de l'Adversaire",
+            "it": "Orgoglio dell'Avversario",
+            "ja": "アドバーサリープライド",
+            "pt": "Orgulho do Adversário",
+            "ru": "Гордость врага",
+            "zh": "霜牙之傲",
+            "zx": "霜牙之傲"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/urska/AdversarysPride.png",
+        "element": "frost",
+        "weakness": "blaze",
+        "cell": "alacrity",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "60": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "60": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 25,
+            "2": 30
+        }
+    },
+    "103": {
+        "id": 103,
+        "name": {
+            "en": "Adversary's Wrath",
+            "de": "Rache des Widersachers",
+            "es": "Ira del Adversario",
+            "fr": "Courroux de l'Adversaire",
+            "it": "Furia dell'Avversario",
+            "ja": "アドバーサリーラース",
+            "pt": "Ira do Adversário",
+            "ru": "Гнев врага",
+            "tr": "Düşmanın Gazabı",
+            "zh": "霜牙之怒",
+            "zx": "霜牙之怒"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/urska/AdversarysWrath.png",
+        "element": "frost",
+        "weakness": "blaze",
+        "cell": "finesse",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "6": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "6": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 25,
+            "2": 30
+        }
+    },
+    "104": {
+        "id": 104,
+        "name": {
+            "en": "Chronogrips",
+            "de": "Chronogreifer",
+            "es": "Cronobrazales",
+            "fr": "Chronomanchettes",
+            "it": "Cronoguanti",
+            "ja": "クロノグリップ",
+            "pt": "Cronopunhos",
+            "ru": "Хронохваты",
+            "zh": "时空握把",
+            "zx": "時空握把"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/chronovore/Chronogrips.png",
+        "element": "radiant",
+        "weakness": "umbral",
+        "cell": "fortitude",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "62": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "62": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 25,
+            "2": 30
+        }
+    },
+    "105": {
+        "id": 105,
+        "name": {
+            "en": "Chronohelm",
+            "es": "Cronoyelmo",
+            "fr": "Chronocasque",
+            "it": "Cronoelmo",
+            "ja": "クロノヘルム",
+            "pt": "Cronoelmo",
+            "ru": "Хроношлем",
+            "zh": "时空头冠",
+            "zx": "時空頭冠"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/chronovore/Chronohelm.png",
+        "element": "radiant",
+        "weakness": "umbral",
+        "cell": "brutality",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "56": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "56": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 25,
+            "2": 30
+        }
+    },
+    "106": {
+        "id": 106,
+        "name": {
+            "en": "Chronoplate",
+            "de": "Chronopanzer",
+            "es": "Cronocoraza",
+            "fr": "Chronoplastron",
+            "it": "Cronocorazza",
+            "ja": "クロノプレート",
+            "pt": "Cronouraça",
+            "ru": "Хронопластина",
+            "zh": "时空板甲",
+            "zx": "時空板甲"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/chronovore/Chronoplate.png",
+        "element": "radiant",
+        "weakness": "umbral",
+        "cell": "finesse",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "55": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "55": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 25,
+            "2": 30
+        }
+    },
+    "107": {
+        "id": 107,
+        "name": {
+            "en": "Chronotreads",
+            "de": "Chronotreter",
+            "es": "Cronoespinilleras",
+            "fr": "Chronobottes",
+            "it": "Cronogambali",
+            "ja": "クロノトレッド",
+            "pt": "Cronobotas",
+            "ru": "Хроностопы",
+            "zh": "时空踏板",
+            "zx": "時空踏板"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/chronovore/Chronotreads.png",
+        "element": "radiant",
+        "weakness": "umbral",
+        "cell": "finesse",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "62": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "62": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 25,
+            "2": 30
+        }
+    },
+    "108": {
+        "id": 108,
+        "name": {
+            "en": "Timeweave Gauntlets",
+            "de": "Zeitgewebe-Stulpen",
+            "es": "Guanteletes de Hilandero del Tiempo",
+            "fr": "Gantelets de Tisseur du temps",
+            "it": "Bracciali del Tessitempo",
+            "ja": "タイムウィーヴガントレット",
+            "pt": "Luvas do Tece-tempo",
+            "ru": "Рукавицы Ткача времени",
+            "zh": "时纹护手",
+            "zx": "時紋護手"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/timeweave/TimeweaveGauntlets.png",
+        "element": "radiant",
+        "weakness": "umbral",
+        "cell": "finesse",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "33": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "33": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "109": {
+        "id": 109,
+        "name": {
+            "en": "Timeweave Helm",
+            "de": "Zeitgewebe-Helm",
+            "es": "Yelmo de Hilandero del Tiempo",
+            "fr": "Casque de Tisseur du temps",
+            "it": "Elmo del Tessitempo",
+            "ja": "タイムウィーヴヘルム",
+            "pt": "Capacete do Tece-tempo",
+            "ru": "Шлем Ткача времени",
+            "zh": "时纹头盔",
+            "zx": "時紋頭盔"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/timeweave/TimeweaveHelm.png",
+        "element": "radiant",
+        "weakness": "umbral",
+        "cell": "finesse",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "35": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "35": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "110": {
+        "id": 110,
+        "name": {
+            "en": "Timeweave Leggings",
+            "de": "Zeitgewebe-Leggings",
+            "es": "Mallas de Hilandero del Tiempo",
+            "fr": "Jambières de Tisseur du temps",
+            "it": "Pantaloni del Tessitempo",
+            "ja": "タイムウィーヴレギンス",
+            "pt": "Calças do Tece-tempo",
+            "ru": "Штаны Ткача времени",
+            "zh": "时纹护腿",
+            "zx": "時紋護腿"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/timeweave/TimeweaveLeggings.png",
+        "element": "radiant",
+        "weakness": "umbral",
+        "cell": "brutality",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "57": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "57": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "111": {
+        "id": 111,
+        "name": {
+            "en": "Timeweave Robes",
+            "de": "Zeitgewebe-Robe",
+            "es": "Toga de Hilandero del Tiempo",
+            "fr": "Robe de Tisseur du temps",
+            "it": "Vesti del Tessitempo",
+            "ja": "タイムウィーヴローブ",
+            "pt": "Trajes do Tece-tempo",
+            "ru": "Одеяние Ткача времени",
+            "zh": "时纹长袍",
+            "zx": "時紋長袍"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/timeweave/TimeweaveRobes.png",
+        "element": "radiant",
+        "weakness": "umbral",
+        "cell": "brutality",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "33": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "33": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "112": {
+        "id": 112,
+        "name": {
+            "en": "Thunderdeep's Capacitor",
+            "de": "Thunderdeeps Kondensator",
+            "es": "Capacitador sobrecargado",
+            "fr": "Condensateur de Sombre-orage",
+            "it": "Condensatore del Tuonante",
+            "ja": "サンダーディープコンデンサー",
+            "pt": "Capacitor do Abismelétrico",
+            "ru": "Конденсатор Громовержца",
+            "zh": "电容头盔",
+            "zx": "電容頭盔"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/thunderdeep/ThunderdeepsCapacitor.png",
+        "element": "shock",
+        "weakness": "terra",
+        "cell": "finesse",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "39": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "39": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "113": {
+        "id": 113,
+        "name": {
+            "en": "Thunderdeep's Dynamo",
+            "de": "Thunderdeeps Dynamo",
+            "es": "Dinamo sobrecargada",
+            "fr": "Dynamo de Sombre-orage",
+            "it": "Dinamo del Tuonante",
+            "ja": "サンダーディープダイナモ",
+            "pt": "Dínamo do Abismelétrico",
+            "ru": "Генератор Громовержца",
+            "zh": "电机胸甲",
+            "zx": "電機胸甲"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/thunderdeep/ThunderdeepsDynamo.png",
+        "element": "shock",
+        "weakness": "terra",
+        "cell": "insight",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "6": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "6": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "114": {
+        "id": 114,
+        "name": {
+            "en": "Thunderdeep's Regulators",
+            "de": "Thunderdeeps Regulatoren",
+            "es": "Reguladores sobrecargados",
+            "fr": "Régulateurs de Sombre-orage",
+            "it": "Regolatori del Tuonante",
+            "ja": "サンダーディープレギュレータ",
+            "pt": "Resistores do Abismelétrico",
+            "ru": "Реостаты Громовержца",
+            "zh": "解调器护臂",
+            "zx": "解調器護臂"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/thunderdeep/ThunderdeepsRegulators.png",
+        "element": "shock",
+        "weakness": "terra",
+        "cell": "brutality",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "56": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "56": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "115": {
+        "id": 115,
+        "name": {
+            "en": "Thunderdeep's Turbines",
+            "de": "Thunderdeeps Turbinen",
+            "es": "Turbinas sobrecargadas",
+            "fr": "Turbines de Sombre-orage",
+            "it": "Turbine del Tuonante",
+            "ja": "サンダーディープタービン",
+            "pt": "Turbinas do Abismelétrico",
+            "ru": "Турбины Громовержца",
+            "zh": "涡轮机胫甲",
+            "zx": "渦輪機脛甲"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/thunderdeep/ThunderdeepsTurbines.png",
+        "element": "shock",
+        "weakness": "terra",
+        "cell": "finesse",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "56": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "56": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "116": {
+        "id": 116,
+        "name": {
+            "en": "Phaelanx's Firearms",
+            "de": "Phaelanx' Feuerwaffen",
+            "es": "Armas de fuego de Phaelanx",
+            "fr": "Armes à feu de Phaelanx",
+            "it": "Armi da fuoco di Phaelanx",
+            "ja": "フィーランクスファイアーアーム",
+            "pt": "Armas de Fogo do Phaelanx",
+            "ru": "Всполохи Феланкса",
+            "zh": "血之魂",
+            "zx": "血之魂"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/phaelanx/PhaelanxsFirearms.png",
+        "element": "blaze",
+        "weakness": "frost",
+        "cell": "insight",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "52": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "52": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "117": {
+        "id": 117,
+        "name": {
+            "en": "Phaelanx's Heatsinks",
+            "de": "Phaelanx' Wärmeableiter",
+            "es": "Disipadores de calor de Phaelanx",
+            "fr": "Dissipateurs de Phaelanx",
+            "it": "Dissipatori di Phaelanx",
+            "ja": "フィーランクスヒートシンク",
+            "pt": "Dissipadores de Phaelanx",
+            "ru": "Теплоотводы Феланкса",
+            "zh": "飞翼靴",
+            "zx": "飛翼靴"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/phaelanx/PhaelanxsHeatsinks.png",
+        "element": "blaze",
+        "weakness": "frost",
+        "cell": "alacrity",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "21": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "21": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "118": {
+        "id": 118,
+        "name": {
+            "en": "Phaelanx's Spearhead",
+            "de": "Phaelanx' Speerspitze",
+            "es": "Cabeza de lanza de Phaelanx",
+            "fr": "Fer de lance de Phaelanx",
+            "it": "Punta di Phaelanx",
+            "ja": "フィーランクススピアヘッド",
+            "pt": "Ponta de Lança de Phaelanx",
+            "ru": "Острие Феланкса",
+            "zh": "百战盔",
+            "zx": "百戰盔"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/phaelanx/PhaelanxsSpearhead.png",
+        "element": "blaze",
+        "weakness": "frost",
+        "cell": "alacrity",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "52": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "52": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "119": {
+        "id": 119,
+        "name": {
+            "en": "Phaelanx's Vanguard",
+            "de": "Phaelanx' Vorhut",
+            "es": "Vanguardia de Phaelanx",
+            "fr": "Avant garde de Phaelanx",
+            "it": "Avanguardia di Phaelanx",
+            "ja": "フィーランクスヴァンガード",
+            "pt": "Vanguarda de Phaelanx",
+            "ru": "Ударная пластина Феланкса",
+            "zh": "钢铁之心",
+            "zx": "鋼鐵之心"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/phaelanx/PhaelanxsVanguard.png",
+        "element": "blaze",
+        "weakness": "frost",
+        "cell": "fortitude",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "59": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "59": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "120": {
+        "id": 120,
+        "name": {
+            "en": "Bladed Boots",
+            "de": "Klingenstiefel",
+            "es": "Botas cuchilla",
+            "fr": "Bottes tranchantes",
+            "it": "Stivali con lame",
+            "ja": "ブレイドブーツ",
+            "pt": "Botas Afiadas",
+            "ru": "Бритвенные сапоги",
+            "zh": "刃靴",
+            "zx": "刃靴"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/sahvyt/BladedBoots.png",
+        "element": "shock",
+        "weakness": "terra",
+        "cell": "finesse",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "48": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "48": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 15,
+            "2": 30
+        }
+    },
+    "121": {
+        "id": 121,
+        "name": {
+            "en": "Bladed Gloves",
+            "de": "Klingenhandschuhe",
+            "es": "Guantes cuchilla",
+            "fr": "Gants tranchants",
+            "it": "Guanti con lame",
+            "ja": "ブレイドグローブ",
+            "pt": "Luvas Afiadas",
+            "ru": "Бритвенные перчатки",
+            "zh": "刃套",
+            "zx": "刃套"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/sahvyt/BladedGloves.png",
+        "element": "shock",
+        "weakness": "terra",
+        "cell": "alacrity",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "61": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "61": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 15,
+            "2": 30
+        }
+    },
+    "122": {
+        "id": 122,
+        "name": {
+            "en": "Bladed Jacket",
+            "de": "Klingenjacke",
+            "es": "Chaqueta cuchilla",
+            "fr": "Vest tranchante",
+            "it": "Giacca con lame",
+            "ja": "ブレイドジャケット",
+            "pt": "Jaqueta Afiada",
+            "ru": "Бритвенная куртка",
+            "zh": "刃服",
+            "zx": "刃服"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/sahvyt/BladedJacket.png",
+        "element": "shock",
+        "weakness": "terra",
+        "cell": "alacrity",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "64": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "64": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 15,
+            "2": 30
+        }
+    },
+    "123": {
+        "id": 123,
+        "name": {
+            "en": "Bladed Mask",
+            "de": "Klingenmaske",
+            "es": "Máscara cuchilla",
+            "fr": "Masque Tranchant",
+            "it": "Maschera con lame",
+            "ja": "ブレイドマスク",
+            "pt": "Máscara Afiada",
+            "ru": "Бритвенная маска",
+            "zh": "刃面罩",
+            "zx": "刃面罩"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/sahvyt/BladedMask.png",
+        "element": "shock",
+        "weakness": "terra",
+        "cell": "insight",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "64": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "64": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 15,
+            "2": 30
+        }
+    },
+    "124": {
+        "id": 124,
+        "name": {
+            "en": "Wülf Claws",
+            "de": "Wülfklauen",
+            "es": "Garras de Wülf",
+            "fr": "Griffes de Wülf",
+            "it": "Artigli di Wülf",
+            "ja": "ヴルフクロー",
+            "pt": "Garras de Wülf",
+            "ru": "Когти Вульфа",
+            "zh": "狼爪",
+            "zx": "狼爪"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/frostwulf/WulfClaws.png",
+        "element": "frost",
+        "weakness": "blaze",
+        "cell": "fortitude",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "24": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "24": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 15,
+            "2": 30
+        }
+    },
+    "125": {
+        "id": 125,
+        "name": {
+            "en": "Wülf Mane",
+            "de": "Wülfmähne",
+            "es": "Melena de Wülf",
+            "fr": "Crinière de Wülf",
+            "it": "Criniera di Wülf",
+            "ja": "ヴルフメーン",
+            "pt": "Crina de Wülf",
+            "ru": "Грива Вульфа",
+            "zh": "狼套",
+            "zx": "狼套"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/frostwulf/WulfMane.png",
+        "element": "frost",
+        "weakness": "blaze",
+        "cell": "brutality",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "65": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "65": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 15,
+            "2": 30
+        }
+    },
+    "126": {
+        "id": 126,
+        "name": {
+            "en": "Wülf Paws",
+            "de": "Wülfpfoten",
+            "es": "Zarpas de Wülf",
+            "fr": "Pattes de Wülf",
+            "it": "Zampe di Wülf",
+            "ja": "ヴルフポー",
+            "pt": "Garras de Wülf",
+            "ru": "Лапы Вульфа",
+            "zh": "狼腿",
+            "zx": "狼腿"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/frostwulf/WulfPaws.png",
+        "element": "frost",
+        "weakness": "blaze",
+        "cell": "brutality",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "60": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "60": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 15,
+            "2": 30
+        }
+    },
+    "127": {
+        "id": 127,
+        "name": {
+            "en": "Wülf Plate",
+            "de": "Wülfpanzer",
+            "es": "Coraza de Wülf",
+            "fr": "Plastron de Wülf",
+            "it": "Petto di Wülf",
+            "ja": "ヴルフプレート",
+            "pt": "Couraça de Wülf",
+            "ru": "Пластина Вульфа",
+            "zh": "狼鳞",
+            "zx": "狼鱗"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/frostwulf/WulfPlate.png",
+        "element": "frost",
+        "weakness": "blaze",
+        "cell": "fortitude",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "65": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "65": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 15,
+            "2": 30
+        }
+    },
+    "128": {
+        "id": 128,
+        "name": {
+            "en": "Spellbound Boots",
+            "de": "Bezauberte Stiefel",
+            "es": "Botas hechizadas",
+            "fr": "Bottes Sorceliée",
+            "it": "Stivali incantati",
+            "ja": "スペルバウンドブーツ",
+            "pt": "Botas Enfeitiçadas",
+            "ru": "Зачарованные сапоги",
+            "zh": "咒缚之靴",
+            "zx": "咒縛之靴"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/alyra/SpellboundBoots.png",
+        "element": "radiant",
+        "weakness": "umbral",
+        "cell": "fortitude",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "43": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "43": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "129": {
+        "id": 129,
+        "name": {
+            "en": "Spellbound Gauntlets",
+            "de": "Bezauberte Stulpen",
+            "es": "Guanteletes hechizados",
+            "fr": "Gantelets sorceliée",
+            "it": "Guanti incantati",
+            "ja": "スペルバウンドガントレット",
+            "pt": "Luvas Enfeitiçadas",
+            "ru": "Зачарованные наручи",
+            "zh": "咒缚护手",
+            "zx": "咒縛護手"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/alyra/SpellboundGauntlets.png",
+        "element": "radiant",
+        "weakness": "umbral",
+        "cell": "insight",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "66": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "66": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "130": {
+        "id": 130,
+        "name": {
+            "en": "Spellbound Hood",
+            "de": "Bezauberte Maske",
+            "es": "Capucha hechizada",
+            "fr": "Capuchon sorceliée",
+            "it": "Cappuccio incantato",
+            "ja": "スペルバウンドフード",
+            "pt": "Capuz Enfeitiçado",
+            "ru": "Зачарованные капюшон",
+            "zh": "咒缚兜帽",
+            "zx": "咒縛兜帽"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/alyra/SpellboundHood.png",
+        "element": "radiant",
+        "weakness": "umbral",
+        "cell": "alacrity",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "66": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "66": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "131": {
+        "id": 131,
+        "name": {
+            "en": "Spellbound Wings",
+            "de": "Bezauberte Flügel",
+            "es": "Alas hechizadas",
+            "fr": "Plastron sorceliée",
+            "it": "Ali incantate",
+            "ja": "スペルバウンドウィング",
+            "pt": "Asas Fascinantes",
+            "ru": "Зачарованные крылья",
+            "zh": "咒缚双翼",
+            "zx": "咒縛雙翼"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/alyra/SpellboundWings.png",
+        "element": "radiant",
+        "weakness": "umbral",
+        "cell": "fortitude",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "24": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "24": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 20,
+            "2": 30
+        }
+    },
+    "132": {
+        "id": 132,
+        "name": {
+            "en": "Stonewood Boots",
+            "de": "Steinholz-Stiefel",
+            "es": "Botas de madera pétrea",
+            "fr": "Bottes de Bois de Pierre",
+            "it": "Stivali di ligneapietra",
+            "ja": "ストーンウッドブーツ",
+            "pt": "Botas Petrificadas",
+            "ru": "Древоскальные поножи",
+            "zh": "石木长靴",
+            "zx": "石木長靴"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/fenroar/StonewoodBoots.png",
+        "element": "terra",
+        "weakness": "shock",
+        "cell": "alacrity",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "41": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "41": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 15,
+            "2": 30
+        }
+    },
+    "133": {
+        "id": 133,
+        "name": {
+            "en": "Stonewood Chest Plate",
+            "de": "Steinholz-Brustpanzer",
+            "es": "Coraza de madera pétrea",
+            "fr": "Plastron de Bois de Pierre",
+            "it": "Corazza di ligneapietra",
+            "ja": "ストーンウッドチェストプレート",
+            "pt": "Peitoral Petrificado",
+            "ru": "Древоскальный нагрудник",
+            "zh": "石木胸甲",
+            "zx": "石木胸甲"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/fenroar/StonewoodChestPlate.png",
+        "element": "terra",
+        "weakness": "shock",
+        "cell": "finesse",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "50": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "50": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 15,
+            "2": 30
+        }
+    },
+    "134": {
+        "id": 134,
+        "name": {
+            "en": "Stonewood Gauntlets",
+            "de": "Steinholz-Stulpen",
+            "es": "Guanteletes de madera pétrea",
+            "fr": "Gantelets de Bois de Pierre",
+            "it": "Bracciali di ligneapietra",
+            "ja": "ストーンウッドガントレット",
+            "pt": "Luvas Petrificadas",
+            "ru": "Древоскальные наручи",
+            "zh": "石木手套",
+            "zx": "石木手套"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/fenroar/StonewoodGauntlets.png",
+        "element": "terra",
+        "weakness": "shock",
+        "cell": "finesse",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "67": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "67": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 15,
+            "2": 30
+        }
+    },
+    "135": {
+        "id": 135,
+        "name": {
+            "en": "Stonewood Great Helm",
+            "de": "Steinholz-Helm",
+            "es": "Yelmo de madera pétrea",
+            "it": "Grande elmo di ligneapietra",
+            "ja": "ストーンウッドグレートヘルム",
+            "pt": "Grande Elmo Petrificado",
+            "ru": "Древоскальные великий шлем",
+            "fr": "",
+            "zh": "石木头盔",
+            "zx": "石木頭盔"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/fenroar/StonewoodGreatHelm.png",
+        "element": "terra",
+        "weakness": "shock",
+        "cell": "insight",
+        "min_level": 1,
+        "max_level": 2,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {
+                    "41": 2
+                }
+            },
+            {
+                "min_level": 2,
+                "perks": {
+                    "41": 3
+                }
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 15,
+            "2": 30
+        }
+    },
+    "136": {
+        "id": 136,
+        "name": {
+            "en": "Krolachi Wraps"
+        },
+        "type": "arms",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/krolachi/KrolachiWraps.png",
+        "element": null,
+        "weakness": null,
+        "cell": null,
+        "min_level": 1,
+        "max_level": 1,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {}
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 0,
+            "2": 0
+        }
+    },
+    "137": {
+        "id": 137,
+        "name": {
+            "en": "Krolachi Tunic"
+        },
+        "type": "torso",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/krolachi/KrolachiTunic.png",
+        "element": null,
+        "weakness": null,
+        "cell": null,
+        "min_level": 1,
+        "max_level": 1,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {}
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 0,
+            "2": 0
+        }
+    },
+    "138": {
+        "id": 138,
+        "name": {
+            "en": "Krolachi Shorts"
+        },
+        "type": "legs",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/krolachi/KrolachiShorts.png",
+        "element": null,
+        "weakness": null,
+        "cell": null,
+        "min_level": 1,
+        "max_level": 1,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {}
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 0,
+            "2": 0
+        }
+    },
+    "139": {
+        "id": 139,
+        "name": {
+            "en": "Krolachi Shave"
+        },
+        "type": "head",
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/krolachi/KrolachiShave.png",
+        "element": null,
+        "weakness": null,
+        "cell": null,
+        "min_level": 1,
+        "max_level": 1,
+        "stats": [
+            {
+                "min_level": 1,
+                "perks": {}
+            }
+        ],
+        "effects": [
+            {
+                "min_level": 1,
+                "effects": []
+            }
+        ],
+        "resistance": {
+            "1": 0,
+            "2": 0
+        }
+    }
+}

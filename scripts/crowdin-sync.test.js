@@ -21,7 +21,6 @@ test("applies Crowdin translations by phalanx ident and keeps untouched strings"
         lanternCores: {
             4: { id: 4, name: str("Core"), active: { title: str("T"), description: str("D") }, passive: null },
         },
-        builds: [{ id: 5, name: str("Build"), description: null }],
         i18n: { __stats: {}, en: { hello: "Hello", bye: "Bye" }, de: { hello: "Hello", bye: "Bye" } },
     };
 
@@ -37,7 +36,6 @@ test("applies Crowdin translations by phalanx ident and keeps untouched strings"
                 "app-models-perk-3-effect": "Effekt",
                 "app-models-lanterncore-4-activetitle": "Titel",
                 "app-models-lanterncore-4-active": "Beschreibung",
-                "app-models-build-5-name": "Bau",
                 hello: "Hallo",
             },
         },
@@ -53,7 +51,6 @@ test("applies Crowdin translations by phalanx ident and keeps untouched strings"
         title: { de: "Titel", en: "T" },
         description: { de: "Beschreibung", en: "D" },
     });
-    expect(data.builds[0].name.de).toBe("Bau");
     expect(data.i18n.de).toEqual({ hello: "Hallo", bye: "Bye" });
     expect(data.i18n.__stats.de.progress).toBe(50);
 });

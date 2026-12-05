@@ -1,0 +1,1772 @@
+{
+    "1": {
+        "id": 1,
+        "name": {
+            "en": "+1 Assassin's Vigour Cell"
+        },
+        "icon": null,
+        "perk": 8,
+        "value": 1,
+        "slot": "fortitude"
+    },
+    "2": {
+        "id": 2,
+        "name": {
+            "en": "+2 Assassin's Vigour Cell"
+        },
+        "icon": null,
+        "perk": 8,
+        "value": 2,
+        "slot": "fortitude"
+    },
+    "3": {
+        "id": 3,
+        "name": {
+            "en": "+3 Assassin's Vigour Cell"
+        },
+        "icon": null,
+        "perk": 8,
+        "value": 3,
+        "slot": "fortitude"
+    },
+    "4": {
+        "id": 4,
+        "name": {
+            "en": "+1 Bloodless Cell"
+        },
+        "icon": null,
+        "perk": 11,
+        "value": 1,
+        "slot": "fortitude"
+    },
+    "5": {
+        "id": 5,
+        "name": {
+            "en": "+2 Bloodless Cell"
+        },
+        "icon": null,
+        "perk": 11,
+        "value": 2,
+        "slot": "fortitude"
+    },
+    "6": {
+        "id": 6,
+        "name": {
+            "en": "+3 Bloodless Cell"
+        },
+        "icon": null,
+        "perk": 11,
+        "value": 3,
+        "slot": "fortitude"
+    },
+    "7": {
+        "id": 7,
+        "name": {
+            "en": "+1 Fireproof Cell"
+        },
+        "icon": null,
+        "perk": 20,
+        "value": 1,
+        "slot": "fortitude"
+    },
+    "8": {
+        "id": 8,
+        "name": {
+            "en": "+2 Fireproof Cell"
+        },
+        "icon": null,
+        "perk": 20,
+        "value": 2,
+        "slot": "fortitude"
+    },
+    "9": {
+        "id": 9,
+        "name": {
+            "en": "+3 Fireproof Cell"
+        },
+        "icon": null,
+        "perk": 20,
+        "value": 3,
+        "slot": "fortitude"
+    },
+    "10": {
+        "id": 10,
+        "name": {
+            "en": "+1 Fortress Cell"
+        },
+        "icon": null,
+        "perk": 22,
+        "value": 1,
+        "slot": "fortitude"
+    },
+    "11": {
+        "id": 11,
+        "name": {
+            "en": "+2 Fortress Cell"
+        },
+        "icon": null,
+        "perk": 22,
+        "value": 2,
+        "slot": "fortitude"
+    },
+    "12": {
+        "id": 12,
+        "name": {
+            "en": "+3 Fortress Cell"
+        },
+        "icon": null,
+        "perk": 22,
+        "value": 3,
+        "slot": "fortitude"
+    },
+    "13": {
+        "id": 13,
+        "name": {
+            "en": "+1 Guardian Cell"
+        },
+        "icon": null,
+        "perk": 23,
+        "value": 1,
+        "slot": "fortitude"
+    },
+    "14": {
+        "id": 14,
+        "name": {
+            "en": "+2 Guardian Cell"
+        },
+        "icon": null,
+        "perk": 23,
+        "value": 2,
+        "slot": "fortitude"
+    },
+    "15": {
+        "id": 15,
+        "name": {
+            "en": "+3 Guardian Cell"
+        },
+        "icon": null,
+        "perk": 23,
+        "value": 3,
+        "slot": "fortitude"
+    },
+    "16": {
+        "id": 16,
+        "name": {
+            "en": "+1 Iceborne Cell"
+        },
+        "icon": null,
+        "perk": 24,
+        "value": 1,
+        "slot": "fortitude"
+    },
+    "17": {
+        "id": 17,
+        "name": {
+            "en": "+2 Iceborne Cell"
+        },
+        "icon": null,
+        "perk": 24,
+        "value": 2,
+        "slot": "fortitude"
+    },
+    "18": {
+        "id": 18,
+        "name": {
+            "en": "+3 Iceborne Cell"
+        },
+        "icon": null,
+        "perk": 24,
+        "value": 3,
+        "slot": "fortitude"
+    },
+    "19": {
+        "id": 19,
+        "name": {
+            "en": "+1 Insulated Cell"
+        },
+        "icon": null,
+        "perk": 25,
+        "value": 1,
+        "slot": "fortitude"
+    },
+    "20": {
+        "id": 20,
+        "name": {
+            "en": "+2 Insulated Cell"
+        },
+        "icon": null,
+        "perk": 25,
+        "value": 2,
+        "slot": "fortitude"
+    },
+    "21": {
+        "id": 21,
+        "name": {
+            "en": "+3 Insulated Cell"
+        },
+        "icon": null,
+        "perk": 25,
+        "value": 3,
+        "slot": "fortitude"
+    },
+    "22": {
+        "id": 22,
+        "name": {
+            "en": "+1 Nine Lives Cell"
+        },
+        "icon": null,
+        "perk": 32,
+        "value": 1,
+        "slot": "fortitude"
+    },
+    "23": {
+        "id": 23,
+        "name": {
+            "en": "+2 Nine Lives Cell"
+        },
+        "icon": null,
+        "perk": 32,
+        "value": 2,
+        "slot": "fortitude"
+    },
+    "24": {
+        "id": 24,
+        "name": {
+            "en": "+3 Nine Lives Cell"
+        },
+        "icon": null,
+        "perk": 32,
+        "value": 3,
+        "slot": "fortitude"
+    },
+    "25": {
+        "id": 25,
+        "name": {
+            "en": "+1 Shellshock Resist Cell"
+        },
+        "icon": null,
+        "perk": 40,
+        "value": 1,
+        "slot": "fortitude"
+    },
+    "26": {
+        "id": 26,
+        "name": {
+            "en": "+2 Shellshock Resist Cell"
+        },
+        "icon": null,
+        "perk": 40,
+        "value": 2,
+        "slot": "fortitude"
+    },
+    "27": {
+        "id": 27,
+        "name": {
+            "en": "+3 Shellshock Resist Cell"
+        },
+        "icon": null,
+        "perk": 40,
+        "value": 3,
+        "slot": "fortitude"
+    },
+    "28": {
+        "id": 28,
+        "name": {
+            "en": "+1 Sturdy Cell"
+        },
+        "icon": null,
+        "perk": 42,
+        "value": 1,
+        "slot": "fortitude"
+    },
+    "29": {
+        "id": 29,
+        "name": {
+            "en": "+2 Sturdy Cell"
+        },
+        "icon": null,
+        "perk": 42,
+        "value": 2,
+        "slot": "fortitude"
+    },
+    "30": {
+        "id": 30,
+        "name": {
+            "en": "+3 Sturdy Cell"
+        },
+        "icon": null,
+        "perk": 42,
+        "value": 3,
+        "slot": "fortitude"
+    },
+    "31": {
+        "id": 31,
+        "name": {
+            "en": "+1 Tough Cell"
+        },
+        "icon": null,
+        "perk": 44,
+        "value": 1,
+        "slot": "fortitude"
+    },
+    "32": {
+        "id": 32,
+        "name": {
+            "en": "+2 Tough Cell"
+        },
+        "icon": null,
+        "perk": 44,
+        "value": 2,
+        "slot": "fortitude"
+    },
+    "33": {
+        "id": 33,
+        "name": {
+            "en": "+3 Tough Cell"
+        },
+        "icon": null,
+        "perk": 44,
+        "value": 3,
+        "slot": "fortitude"
+    },
+    "34": {
+        "id": 34,
+        "name": {
+            "en": "+1 Warmth Cell"
+        },
+        "icon": null,
+        "perk": 46,
+        "value": 1,
+        "slot": "fortitude"
+    },
+    "35": {
+        "id": 35,
+        "name": {
+            "en": "+2 Warmth Cell"
+        },
+        "icon": null,
+        "perk": 46,
+        "value": 2,
+        "slot": "fortitude"
+    },
+    "36": {
+        "id": 36,
+        "name": {
+            "en": "+3 Warmth Cell"
+        },
+        "icon": null,
+        "perk": 46,
+        "value": 3,
+        "slot": "fortitude"
+    },
+    "37": {
+        "id": 37,
+        "name": {
+            "en": "+1 Agility Cell"
+        },
+        "icon": null,
+        "perk": 7,
+        "value": 1,
+        "slot": "alacrity"
+    },
+    "38": {
+        "id": 38,
+        "name": {
+            "en": "+2 Agility Cell"
+        },
+        "icon": null,
+        "perk": 7,
+        "value": 2,
+        "slot": "alacrity"
+    },
+    "39": {
+        "id": 39,
+        "name": {
+            "en": "+3 Agility Cell"
+        },
+        "icon": null,
+        "perk": 7,
+        "value": 3,
+        "slot": "alacrity"
+    },
+    "40": {
+        "id": 40,
+        "name": {
+            "en": "+1 Conditioning Cell"
+        },
+        "icon": null,
+        "perk": 12,
+        "value": 1,
+        "slot": "alacrity"
+    },
+    "41": {
+        "id": 41,
+        "name": {
+            "en": "+2 Conditioning Cell"
+        },
+        "icon": null,
+        "perk": 12,
+        "value": 2,
+        "slot": "alacrity"
+    },
+    "42": {
+        "id": 42,
+        "name": {
+            "en": "+3 Conditioning Cell"
+        },
+        "icon": null,
+        "perk": 12,
+        "value": 3,
+        "slot": "alacrity"
+    },
+    "43": {
+        "id": 43,
+        "name": {
+            "en": "+1 Endurance Cell"
+        },
+        "icon": null,
+        "perk": 16,
+        "value": 1,
+        "slot": "alacrity"
+    },
+    "44": {
+        "id": 44,
+        "name": {
+            "en": "+2 Endurance Cell"
+        },
+        "icon": null,
+        "perk": 16,
+        "value": 2,
+        "slot": "alacrity"
+    },
+    "45": {
+        "id": 45,
+        "name": {
+            "en": "+3 Endurance Cell"
+        },
+        "icon": null,
+        "perk": 16,
+        "value": 3,
+        "slot": "alacrity"
+    },
+    "46": {
+        "id": 46,
+        "name": {
+            "en": "+1 Evasion Cell"
+        },
+        "icon": null,
+        "perk": 18,
+        "value": 1,
+        "slot": "alacrity"
+    },
+    "47": {
+        "id": 47,
+        "name": {
+            "en": "+2 Evasion Cell"
+        },
+        "icon": null,
+        "perk": 18,
+        "value": 2,
+        "slot": "alacrity"
+    },
+    "48": {
+        "id": 48,
+        "name": {
+            "en": "+3 Evasion Cell"
+        },
+        "icon": null,
+        "perk": 18,
+        "value": 3,
+        "slot": "alacrity"
+    },
+    "49": {
+        "id": 49,
+        "name": {
+            "en": "+1 Fleet Footed Cell"
+        },
+        "icon": null,
+        "perk": 21,
+        "value": 1,
+        "slot": "alacrity"
+    },
+    "50": {
+        "id": 50,
+        "name": {
+            "en": "+2 Fleet Footed Cell"
+        },
+        "icon": null,
+        "perk": 21,
+        "value": 2,
+        "slot": "alacrity"
+    },
+    "51": {
+        "id": 51,
+        "name": {
+            "en": "+3 Fleet Footed Cell"
+        },
+        "icon": null,
+        "perk": 21,
+        "value": 3,
+        "slot": "alacrity"
+    },
+    "52": {
+        "id": 52,
+        "name": {
+            "en": "+1 Nimble Cell"
+        },
+        "icon": null,
+        "perk": 31,
+        "value": 1,
+        "slot": "alacrity"
+    },
+    "53": {
+        "id": 53,
+        "name": {
+            "en": "+2 Nimble Cell"
+        },
+        "icon": null,
+        "perk": 31,
+        "value": 2,
+        "slot": "alacrity"
+    },
+    "54": {
+        "id": 54,
+        "name": {
+            "en": "+3 Nimble Cell"
+        },
+        "icon": null,
+        "perk": 31,
+        "value": 3,
+        "slot": "alacrity"
+    },
+    "55": {
+        "id": 55,
+        "name": {
+            "en": "+1 Swift Cell"
+        },
+        "icon": null,
+        "perk": 43,
+        "value": 1,
+        "slot": "alacrity"
+    },
+    "56": {
+        "id": 56,
+        "name": {
+            "en": "+2 Swift Cell"
+        },
+        "icon": null,
+        "perk": 43,
+        "value": 2,
+        "slot": "alacrity"
+    },
+    "57": {
+        "id": 57,
+        "name": {
+            "en": "+3 Swift Cell"
+        },
+        "icon": null,
+        "perk": 43,
+        "value": 3,
+        "slot": "alacrity"
+    },
+    "58": {
+        "id": 58,
+        "name": {
+            "en": "+1 Aetherhunter Cell"
+        },
+        "icon": null,
+        "perk": 4,
+        "value": 1,
+        "slot": "brutality"
+    },
+    "59": {
+        "id": 59,
+        "name": {
+            "en": "+2 Aetherhunter Cell"
+        },
+        "icon": null,
+        "perk": 4,
+        "value": 2,
+        "slot": "brutality"
+    },
+    "60": {
+        "id": 60,
+        "name": {
+            "en": "+3 Aetherhunter Cell"
+        },
+        "icon": null,
+        "perk": 4,
+        "value": 3,
+        "slot": "brutality"
+    },
+    "61": {
+        "id": 61,
+        "name": {
+            "en": "+1 Deconstruction Cell"
+        },
+        "icon": null,
+        "perk": 15,
+        "value": 1,
+        "slot": "brutality"
+    },
+    "62": {
+        "id": 62,
+        "name": {
+            "en": "+2 Deconstruction Cell"
+        },
+        "icon": null,
+        "perk": 15,
+        "value": 2,
+        "slot": "brutality"
+    },
+    "63": {
+        "id": 63,
+        "name": {
+            "en": "+3 Deconstruction Cell"
+        },
+        "icon": null,
+        "perk": 15,
+        "value": 3,
+        "slot": "brutality"
+    },
+    "64": {
+        "id": 64,
+        "name": {
+            "en": "+1 Knockout King Cell"
+        },
+        "icon": null,
+        "perk": 26,
+        "value": 1,
+        "slot": "brutality"
+    },
+    "65": {
+        "id": 65,
+        "name": {
+            "en": "+2 Knockout King Cell"
+        },
+        "icon": null,
+        "perk": 26,
+        "value": 2,
+        "slot": "brutality"
+    },
+    "66": {
+        "id": 66,
+        "name": {
+            "en": "+3 Knockout King Cell"
+        },
+        "icon": null,
+        "perk": 26,
+        "value": 3,
+        "slot": "brutality"
+    },
+    "67": {
+        "id": 67,
+        "name": {
+            "en": "+1 Overpower Cell"
+        },
+        "icon": null,
+        "perk": 33,
+        "value": 1,
+        "slot": "brutality"
+    },
+    "68": {
+        "id": 68,
+        "name": {
+            "en": "+2 Overpower Cell"
+        },
+        "icon": null,
+        "perk": 33,
+        "value": 2,
+        "slot": "brutality"
+    },
+    "69": {
+        "id": 69,
+        "name": {
+            "en": "+3 Overpower Cell"
+        },
+        "icon": null,
+        "perk": 33,
+        "value": 3,
+        "slot": "brutality"
+    },
+    "70": {
+        "id": 70,
+        "name": {
+            "en": "+1 Pacifier Cell"
+        },
+        "icon": null,
+        "perk": 34,
+        "value": 1,
+        "slot": "brutality"
+    },
+    "71": {
+        "id": 71,
+        "name": {
+            "en": "+2 Pacifier Cell"
+        },
+        "icon": null,
+        "perk": 34,
+        "value": 2,
+        "slot": "brutality"
+    },
+    "72": {
+        "id": 72,
+        "name": {
+            "en": "+3 Pacifier Cell"
+        },
+        "icon": null,
+        "perk": 34,
+        "value": 3,
+        "slot": "brutality"
+    },
+    "73": {
+        "id": 73,
+        "name": {
+            "en": "+1 Rage Cell"
+        },
+        "icon": null,
+        "perk": 36,
+        "value": 1,
+        "slot": "brutality"
+    },
+    "74": {
+        "id": 74,
+        "name": {
+            "en": "+2 Rage Cell"
+        },
+        "icon": null,
+        "perk": 36,
+        "value": 2,
+        "slot": "brutality"
+    },
+    "75": {
+        "id": 75,
+        "name": {
+            "en": "+3 Rage Cell"
+        },
+        "icon": null,
+        "perk": 36,
+        "value": 3,
+        "slot": "brutality"
+    },
+    "76": {
+        "id": 76,
+        "name": {
+            "en": "+1 Ragehunter Cell"
+        },
+        "icon": null,
+        "perk": 37,
+        "value": 1,
+        "slot": "brutality"
+    },
+    "77": {
+        "id": 77,
+        "name": {
+            "en": "+2 Ragehunter Cell"
+        },
+        "icon": null,
+        "perk": 37,
+        "value": 2,
+        "slot": "brutality"
+    },
+    "78": {
+        "id": 78,
+        "name": {
+            "en": "+3 Ragehunter Cell"
+        },
+        "icon": null,
+        "perk": 37,
+        "value": 3,
+        "slot": "brutality"
+    },
+    "79": {
+        "id": 79,
+        "name": {
+            "en": "+1 Sharpened Cell"
+        },
+        "icon": null,
+        "perk": 39,
+        "value": 1,
+        "slot": "brutality"
+    },
+    "80": {
+        "id": 80,
+        "name": {
+            "en": "+2 Sharpened Cell"
+        },
+        "icon": null,
+        "perk": 39,
+        "value": 2,
+        "slot": "brutality"
+    },
+    "81": {
+        "id": 81,
+        "name": {
+            "en": "+3 Sharpened Cell"
+        },
+        "icon": null,
+        "perk": 39,
+        "value": 3,
+        "slot": "brutality"
+    },
+    "82": {
+        "id": 82,
+        "name": {
+            "en": "+1 Acidic Cell"
+        },
+        "icon": null,
+        "perk": 1,
+        "value": 1,
+        "slot": "finesse"
+    },
+    "83": {
+        "id": 83,
+        "name": {
+            "en": "+2 Acidic Cell"
+        },
+        "icon": null,
+        "perk": 1,
+        "value": 2,
+        "slot": "finesse"
+    },
+    "84": {
+        "id": 84,
+        "name": {
+            "en": "+3 Acidic Cell"
+        },
+        "icon": null,
+        "perk": 1,
+        "value": 3,
+        "slot": "finesse"
+    },
+    "85": {
+        "id": 85,
+        "name": {
+            "en": "+1 Adrenaline Cell"
+        },
+        "icon": null,
+        "perk": 2,
+        "value": 1,
+        "slot": "finesse"
+    },
+    "86": {
+        "id": 86,
+        "name": {
+            "en": "+2 Adrenaline Cell"
+        },
+        "icon": null,
+        "perk": 2,
+        "value": 2,
+        "slot": "finesse"
+    },
+    "87": {
+        "id": 87,
+        "name": {
+            "en": "+3 Adrenaline Cell"
+        },
+        "icon": null,
+        "perk": 2,
+        "value": 3,
+        "slot": "finesse"
+    },
+    "88": {
+        "id": 88,
+        "name": {
+            "en": "+1 Barbed Cell"
+        },
+        "icon": null,
+        "perk": 9,
+        "value": 1,
+        "slot": "finesse"
+    },
+    "89": {
+        "id": 89,
+        "name": {
+            "en": "+2 Barbed Cell"
+        },
+        "icon": null,
+        "perk": 9,
+        "value": 2,
+        "slot": "finesse"
+    },
+    "90": {
+        "id": 90,
+        "name": {
+            "en": "+3 Barbed Cell"
+        },
+        "icon": null,
+        "perk": 9,
+        "value": 3,
+        "slot": "finesse"
+    },
+    "91": {
+        "id": 91,
+        "name": {
+            "en": "+1 Bladestorm Cell"
+        },
+        "icon": null,
+        "perk": 10,
+        "value": 1,
+        "slot": "finesse"
+    },
+    "92": {
+        "id": 92,
+        "name": {
+            "en": "+2 Bladestorm Cell"
+        },
+        "icon": null,
+        "perk": 10,
+        "value": 2,
+        "slot": "finesse"
+    },
+    "93": {
+        "id": 93,
+        "name": {
+            "en": "+3 Bladestorm Cell"
+        },
+        "icon": null,
+        "perk": 10,
+        "value": 3,
+        "slot": "finesse"
+    },
+    "94": {
+        "id": 94,
+        "name": {
+            "en": "+1 Cunning Cell"
+        },
+        "icon": null,
+        "perk": 14,
+        "value": 1,
+        "slot": "finesse"
+    },
+    "95": {
+        "id": 95,
+        "name": {
+            "en": "+2 Cunning Cell"
+        },
+        "icon": null,
+        "perk": 14,
+        "value": 2,
+        "slot": "finesse"
+    },
+    "96": {
+        "id": 96,
+        "name": {
+            "en": "+3 Cunning Cell"
+        },
+        "icon": null,
+        "perk": 14,
+        "value": 3,
+        "slot": "finesse"
+    },
+    "97": {
+        "id": 97,
+        "name": {
+            "en": "+1 Evasive Fury Cell"
+        },
+        "icon": null,
+        "perk": 19,
+        "value": 1,
+        "slot": "finesse"
+    },
+    "98": {
+        "id": 98,
+        "name": {
+            "en": "+2 Evasive Fury Cell"
+        },
+        "icon": null,
+        "perk": 19,
+        "value": 2,
+        "slot": "finesse"
+    },
+    "99": {
+        "id": 99,
+        "name": {
+            "en": "+3 Evasive Fury Cell"
+        },
+        "icon": null,
+        "perk": 19,
+        "value": 3,
+        "slot": "finesse"
+    },
+    "100": {
+        "id": 100,
+        "name": {
+            "en": "+1 Merciless Cell"
+        },
+        "icon": null,
+        "perk": 29,
+        "value": 1,
+        "slot": "finesse"
+    },
+    "101": {
+        "id": 101,
+        "name": {
+            "en": "+2 Merciless Cell"
+        },
+        "icon": null,
+        "perk": 29,
+        "value": 2,
+        "slot": "finesse"
+    },
+    "102": {
+        "id": 102,
+        "name": {
+            "en": "+3 Merciless Cell"
+        },
+        "icon": null,
+        "perk": 29,
+        "value": 3,
+        "slot": "finesse"
+    },
+    "103": {
+        "id": 103,
+        "name": {
+            "en": "+1 Molten Cell"
+        },
+        "icon": null,
+        "perk": 30,
+        "value": 1,
+        "slot": "finesse"
+    },
+    "104": {
+        "id": 104,
+        "name": {
+            "en": "+2 Molten Cell"
+        },
+        "icon": null,
+        "perk": 30,
+        "value": 2,
+        "slot": "finesse"
+    },
+    "105": {
+        "id": 105,
+        "name": {
+            "en": "+3 Molten Cell"
+        },
+        "icon": null,
+        "perk": 30,
+        "value": 3,
+        "slot": "finesse"
+    },
+    "106": {
+        "id": 106,
+        "name": {
+            "en": "+1 Predator Cell"
+        },
+        "icon": null,
+        "perk": 35,
+        "value": 1,
+        "slot": "finesse"
+    },
+    "107": {
+        "id": 107,
+        "name": {
+            "en": "+2 Predator Cell"
+        },
+        "icon": null,
+        "perk": 35,
+        "value": 2,
+        "slot": "finesse"
+    },
+    "108": {
+        "id": 108,
+        "name": {
+            "en": "+3 Predator Cell"
+        },
+        "icon": null,
+        "perk": 35,
+        "value": 3,
+        "slot": "finesse"
+    },
+    "109": {
+        "id": 109,
+        "name": {
+            "en": "+1 Savagery Cell"
+        },
+        "icon": null,
+        "perk": 38,
+        "value": 1,
+        "slot": "finesse"
+    },
+    "110": {
+        "id": 110,
+        "name": {
+            "en": "+2 Savagery Cell"
+        },
+        "icon": null,
+        "perk": 38,
+        "value": 2,
+        "slot": "finesse"
+    },
+    "111": {
+        "id": 111,
+        "name": {
+            "en": "+3 Savagery Cell"
+        },
+        "icon": null,
+        "perk": 38,
+        "value": 3,
+        "slot": "finesse"
+    },
+    "112": {
+        "id": 112,
+        "name": {
+            "en": "+1 Weighted Strikes Cell"
+        },
+        "icon": null,
+        "perk": 47,
+        "value": 1,
+        "slot": "finesse"
+    },
+    "113": {
+        "id": 113,
+        "name": {
+            "en": "+2 Weighted Strikes Cell"
+        },
+        "icon": null,
+        "perk": 47,
+        "value": 2,
+        "slot": "finesse"
+    },
+    "114": {
+        "id": 114,
+        "name": {
+            "en": "+3 Weighted Strikes Cell"
+        },
+        "icon": null,
+        "perk": 47,
+        "value": 3,
+        "slot": "finesse"
+    },
+    "115": {
+        "id": 115,
+        "name": {
+            "en": "+1 Wild Frenzy Cell"
+        },
+        "icon": null,
+        "perk": 48,
+        "value": 1,
+        "slot": "finesse"
+    },
+    "116": {
+        "id": 116,
+        "name": {
+            "en": "+2 Wild Frenzy Cell"
+        },
+        "icon": null,
+        "perk": 48,
+        "value": 2,
+        "slot": "finesse"
+    },
+    "117": {
+        "id": 117,
+        "name": {
+            "en": "+3 Wild Frenzy Cell"
+        },
+        "icon": null,
+        "perk": 48,
+        "value": 3,
+        "slot": "finesse"
+    },
+    "118": {
+        "id": 118,
+        "name": {
+            "en": "+1 Aetherborne Cell"
+        },
+        "icon": null,
+        "perk": 3,
+        "value": 1,
+        "slot": "insight"
+    },
+    "119": {
+        "id": 119,
+        "name": {
+            "en": "+2 Aetherborne Cell"
+        },
+        "icon": null,
+        "perk": 3,
+        "value": 2,
+        "slot": "insight"
+    },
+    "120": {
+        "id": 120,
+        "name": {
+            "en": "+3 Aetherborne Cell"
+        },
+        "icon": null,
+        "perk": 3,
+        "value": 3,
+        "slot": "insight"
+    },
+    "121": {
+        "id": 121,
+        "name": {
+            "en": "+1 Aetheric Attunement Cell"
+        },
+        "icon": null,
+        "perk": 5,
+        "value": 1,
+        "slot": "insight"
+    },
+    "122": {
+        "id": 122,
+        "name": {
+            "en": "+2 Aetheric Attunement Cell"
+        },
+        "icon": null,
+        "perk": 5,
+        "value": 2,
+        "slot": "insight"
+    },
+    "123": {
+        "id": 123,
+        "name": {
+            "en": "+3 Aetheric Attunement Cell"
+        },
+        "icon": null,
+        "perk": 5,
+        "value": 3,
+        "slot": "insight"
+    },
+    "124": {
+        "id": 124,
+        "name": {
+            "en": "+1 Aetheric Frenzy Cell"
+        },
+        "icon": null,
+        "perk": 6,
+        "value": 1,
+        "slot": "insight"
+    },
+    "125": {
+        "id": 125,
+        "name": {
+            "en": "+2 Aetheric Frenzy Cell"
+        },
+        "icon": null,
+        "perk": 6,
+        "value": 2,
+        "slot": "insight"
+    },
+    "126": {
+        "id": 126,
+        "name": {
+            "en": "+3 Aetheric Frenzy Cell"
+        },
+        "icon": null,
+        "perk": 6,
+        "value": 3,
+        "slot": "insight"
+    },
+    "127": {
+        "id": 127,
+        "name": {
+            "en": "+1 Conduit Cell"
+        },
+        "icon": null,
+        "perk": 13,
+        "value": 1,
+        "slot": "insight"
+    },
+    "128": {
+        "id": 128,
+        "name": {
+            "en": "+2 Conduit Cell"
+        },
+        "icon": null,
+        "perk": 13,
+        "value": 2,
+        "slot": "insight"
+    },
+    "129": {
+        "id": 129,
+        "name": {
+            "en": "+3 Conduit Cell"
+        },
+        "icon": null,
+        "perk": 13,
+        "value": 3,
+        "slot": "insight"
+    },
+    "130": {
+        "id": 130,
+        "name": {
+            "en": "+1 Energized Cell"
+        },
+        "icon": null,
+        "perk": 17,
+        "value": 1,
+        "slot": "insight"
+    },
+    "131": {
+        "id": 131,
+        "name": {
+            "en": "+2 Energized Cell"
+        },
+        "icon": null,
+        "perk": 17,
+        "value": 2,
+        "slot": "insight"
+    },
+    "132": {
+        "id": 132,
+        "name": {
+            "en": "+3 Energized Cell"
+        },
+        "icon": null,
+        "perk": 17,
+        "value": 3,
+        "slot": "insight"
+    },
+    "133": {
+        "id": 133,
+        "name": {
+            "en": "+1 Lucent Cell"
+        },
+        "icon": null,
+        "perk": 27,
+        "value": 1,
+        "slot": "insight"
+    },
+    "134": {
+        "id": 134,
+        "name": {
+            "en": "+2 Lucent Cell"
+        },
+        "icon": null,
+        "perk": 27,
+        "value": 2,
+        "slot": "insight"
+    },
+    "135": {
+        "id": 135,
+        "name": {
+            "en": "+3 Lucent Cell"
+        },
+        "icon": null,
+        "perk": 27,
+        "value": 3,
+        "slot": "insight"
+    },
+    "136": {
+        "id": 136,
+        "name": {
+            "en": "+1 Medic Cell"
+        },
+        "icon": null,
+        "perk": 28,
+        "value": 1,
+        "slot": "insight"
+    },
+    "137": {
+        "id": 137,
+        "name": {
+            "en": "+2 Medic Cell"
+        },
+        "icon": null,
+        "perk": 28,
+        "value": 2,
+        "slot": "insight"
+    },
+    "138": {
+        "id": 138,
+        "name": {
+            "en": "+3 Medic Cell"
+        },
+        "icon": null,
+        "perk": 28,
+        "value": 3,
+        "slot": "insight"
+    },
+    "139": {
+        "id": 139,
+        "name": {
+            "en": "+1 Stunning Vigour Cell"
+        },
+        "icon": null,
+        "perk": 41,
+        "value": 1,
+        "slot": "insight"
+    },
+    "140": {
+        "id": 140,
+        "name": {
+            "en": "+2 Stunning Vigour Cell"
+        },
+        "icon": null,
+        "perk": 41,
+        "value": 2,
+        "slot": "insight"
+    },
+    "141": {
+        "id": 141,
+        "name": {
+            "en": "+3 Stunning Vigour Cell"
+        },
+        "icon": null,
+        "perk": 41,
+        "value": 3,
+        "slot": "insight"
+    },
+    "142": {
+        "id": 142,
+        "name": {
+            "en": "+1 Vampiric Cell"
+        },
+        "icon": null,
+        "perk": 45,
+        "value": 1,
+        "slot": "insight"
+    },
+    "143": {
+        "id": 143,
+        "name": {
+            "en": "+2 Vampiric Cell"
+        },
+        "icon": null,
+        "perk": 45,
+        "value": 2,
+        "slot": "insight"
+    },
+    "144": {
+        "id": 144,
+        "name": {
+            "en": "+3 Vampiric Cell"
+        },
+        "icon": null,
+        "perk": 45,
+        "value": 3,
+        "slot": "insight"
+    },
+    "145": {
+        "id": 145,
+        "name": {
+            "en": "+1 Berserker Cell"
+        },
+        "icon": null,
+        "perk": 49,
+        "value": 1,
+        "slot": "finesse"
+    },
+    "146": {
+        "id": 146,
+        "name": {
+            "en": "+2 Berserker Cell"
+        },
+        "icon": null,
+        "perk": 49,
+        "value": 2,
+        "slot": "finesse"
+    },
+    "147": {
+        "id": 147,
+        "name": {
+            "en": "+3 Berserker Cell"
+        },
+        "icon": null,
+        "perk": 49,
+        "value": 3,
+        "slot": "finesse"
+    },
+    "148": {
+        "id": 148,
+        "name": {
+            "en": "+1 Strategist Cell"
+        },
+        "icon": null,
+        "perk": 51,
+        "value": 1,
+        "slot": "fortitude"
+    },
+    "149": {
+        "id": 149,
+        "name": {
+            "en": "+2 Strategist Cell"
+        },
+        "icon": null,
+        "perk": 51,
+        "value": 2,
+        "slot": "fortitude"
+    },
+    "150": {
+        "id": 150,
+        "name": {
+            "en": "+3 Strategist Cell"
+        },
+        "icon": null,
+        "perk": 51,
+        "value": 3,
+        "slot": "fortitude"
+    },
+    "151": {
+        "id": 151,
+        "name": {
+            "en": "+1 Engineer Cell"
+        },
+        "icon": null,
+        "perk": 50,
+        "value": 1,
+        "slot": "insight"
+    },
+    "152": {
+        "id": 152,
+        "name": {
+            "en": "+2 Engineer Cell"
+        },
+        "icon": null,
+        "perk": 50,
+        "value": 2,
+        "slot": "insight"
+    },
+    "153": {
+        "id": 153,
+        "name": {
+            "en": "+3 Engineer Cell"
+        },
+        "icon": null,
+        "perk": 50,
+        "value": 3,
+        "slot": "insight"
+    },
+    "154": {
+        "id": 154,
+        "name": {
+            "en": "+1 Discipline Cell"
+        },
+        "icon": null,
+        "perk": 52,
+        "value": 1,
+        "slot": "brutality"
+    },
+    "155": {
+        "id": 155,
+        "name": {
+            "en": "+2 Discipline Cell"
+        },
+        "icon": null,
+        "perk": 52,
+        "value": 2,
+        "slot": "brutality"
+    },
+    "156": {
+        "id": 156,
+        "name": {
+            "en": "+3 Discipline Cell"
+        },
+        "icon": null,
+        "perk": 52,
+        "value": 3,
+        "slot": "brutality"
+    },
+    "157": {
+        "id": 157,
+        "name": {
+            "en": "+1 Sprinter Cell"
+        },
+        "icon": null,
+        "perk": 54,
+        "value": 1,
+        "slot": "alacrity"
+    },
+    "158": {
+        "id": 158,
+        "name": {
+            "en": "+2 Sprinter Cell"
+        },
+        "icon": null,
+        "perk": 54,
+        "value": 2,
+        "slot": "alacrity"
+    },
+    "159": {
+        "id": 159,
+        "name": {
+            "en": "+3 Sprinter Cell"
+        },
+        "icon": null,
+        "perk": 54,
+        "value": 3,
+        "slot": "alacrity"
+    },
+    "160": {
+        "id": 160,
+        "name": {
+            "en": "+1 Mender Cell"
+        },
+        "icon": null,
+        "perk": 53,
+        "value": 1,
+        "slot": "insight"
+    },
+    "161": {
+        "id": 161,
+        "name": {
+            "en": "+2 Mender Cell"
+        },
+        "icon": null,
+        "perk": 53,
+        "value": 2,
+        "slot": "insight"
+    },
+    "162": {
+        "id": 162,
+        "name": {
+            "en": "+3 Mender Cell"
+        },
+        "icon": null,
+        "perk": 53,
+        "value": 3,
+        "slot": "insight"
+    },
+    "163": {
+        "id": 163,
+        "name": {
+            "en": "+1 Grace Cell"
+        },
+        "icon": null,
+        "perk": 55,
+        "value": 1,
+        "slot": "alacrity"
+    },
+    "164": {
+        "id": 164,
+        "name": {
+            "en": "+2 Grace Cell"
+        },
+        "icon": null,
+        "perk": 55,
+        "value": 2,
+        "slot": "alacrity"
+    },
+    "165": {
+        "id": 165,
+        "name": {
+            "en": "+3 Grace Cell"
+        },
+        "icon": null,
+        "perk": 55,
+        "value": 3,
+        "slot": "alacrity"
+    },
+    "166": {
+        "id": 166,
+        "name": {
+            "en": "+1 Zeal Cell"
+        },
+        "icon": null,
+        "perk": 56,
+        "value": 1,
+        "slot": "insight"
+    },
+    "167": {
+        "id": 167,
+        "name": {
+            "en": "+2 Zeal Cell"
+        },
+        "icon": null,
+        "perk": 56,
+        "value": 2,
+        "slot": "insight"
+    },
+    "168": {
+        "id": 168,
+        "name": {
+            "en": "+3 Zeal Cell"
+        },
+        "icon": null,
+        "perk": 56,
+        "value": 3,
+        "slot": "insight"
+    },
+    "169": {
+        "id": 169,
+        "name": {
+            "en": "+1 Catalyst Cell"
+        },
+        "icon": null,
+        "perk": 57,
+        "value": 1,
+        "slot": "insight"
+    },
+    "170": {
+        "id": 170,
+        "name": {
+            "en": "+2 Catalyst Cell"
+        },
+        "icon": null,
+        "perk": 57,
+        "value": 2,
+        "slot": "insight"
+    },
+    "171": {
+        "id": 171,
+        "name": {
+            "en": "+3 Catalyst Cell"
+        },
+        "icon": null,
+        "perk": 57,
+        "value": 3,
+        "slot": "insight"
+    },
+    "172": {
+        "id": 172,
+        "name": {
+            "en": "+1 Tenacious Cell"
+        },
+        "icon": null,
+        "perk": 58,
+        "value": 1,
+        "slot": "brutality"
+    },
+    "173": {
+        "id": 173,
+        "name": {
+            "en": "+2 Tenacious Cell"
+        },
+        "icon": null,
+        "perk": 58,
+        "value": 2,
+        "slot": "brutality"
+    },
+    "174": {
+        "id": 174,
+        "name": {
+            "en": "+3 Tenacious Cell"
+        },
+        "icon": null,
+        "perk": 58,
+        "value": 3,
+        "slot": "brutality"
+    },
+    "175": {
+        "id": 175,
+        "name": {
+            "en": "+1 Parasitic Cell"
+        },
+        "icon": null,
+        "perk": 59,
+        "value": 1,
+        "slot": "fortitude"
+    },
+    "176": {
+        "id": 176,
+        "name": {
+            "en": "+2 Parasitic Cell"
+        },
+        "icon": null,
+        "perk": 59,
+        "value": 2,
+        "slot": "fortitude"
+    },
+    "177": {
+        "id": 177,
+        "name": {
+            "en": "+3 Parasitic Cell"
+        },
+        "icon": null,
+        "perk": 59,
+        "value": 3,
+        "slot": "fortitude"
+    }
+}

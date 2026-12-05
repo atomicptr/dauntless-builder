@@ -2,7 +2,8 @@
 import { goto } from "$app/navigation";
 import { empty, serialize } from "$lib/build/Build.js";
 import {
-    filterArmourByPerk,
+    elementClass,
+    filterByPerks,
     filterArmourType,
     filterElementType,
     filterPerkByPerkType,
@@ -16,11 +17,10 @@ import ArmourPicker from "$lib/components/ArmourPicker.svelte";
 import ArmourResistance from "$lib/components/ArmourResistance.svelte";
 import BuildStats from "$lib/components/BuildStats.svelte";
 import BuildTitle from "$lib/components/BuildTitle.svelte";
-import ArmourPerkFilter from "$lib/components/filters/ArmourPerkFilter.svelte";
+import PerkFilter from "$lib/components/filters/PerkFilter.svelte";
 import CellPerkTypeFilter from "$lib/components/filters/CellPerkTypeFilter.svelte";
 import ElementFilter from "$lib/components/filters/ElementFilter.svelte";
 import WeaponTypeFilter from "$lib/components/filters/WeaponTypeFilter.svelte";
-import BuildFinderIcon from "$lib/components/icons/BuildFinderIcon.svelte";
 import ExclamationTriangle from "$lib/components/icons/ExclamationTriangle.svelte";
 import LanternCorePicker from "$lib/components/LanternCorePicker.svelte";
 import LanternCoreStats from "$lib/components/LanternCoreStats.svelte";
@@ -33,7 +33,9 @@ import ValuesText from "$lib/components/ValuesText.svelte";
 import WeaponPicker from "$lib/components/WeaponPicker.svelte";
 import WeaponPower from "$lib/components/WeaponPower.svelte";
 import { itemIconSize } from "$lib/constants";
-import { armourStatsForLevel, getCellPerks, mergePerksArray } from "$lib/data/levels";
+import { completedPerks } from "$lib/data/levels";
+import { buildPerkSet } from "$lib/build/perks";
+import CopyPerksButton from "$lib/components/CopyPerksButton.svelte";
 import {
     type Armour,
     type ArmourType,
@@ -45,7 +47,6 @@ import {
     type Element,
 } from "$lib/data/types";
 import { armourMaxLevel, perkIcon, weaponMaxLevel } from "$lib/data/static-data.js";
-import { finderDefaultData, finderPageDataSerialize } from "$lib/finder/initial";
 import { t } from "$lib/i18n.svelte.js";
 import { translatableString } from "$lib/utils/translatable-string.js";
 import { weaponsById, armoursById, perksById, lanternCoresById } from "$lib/data";
@@ -86,7 +87,7 @@ const onArmourPieceClickerClicked = (type: ArmourType) => {
     dialog = {
         open: "armour",
         initialLevel: data.build[type].id === 0 ? armourMaxLevel : data.build[type].level,
-        filters: { type, element: null, perkType: null },
+        filters: { type, element: null, perks: [] },
     };
 };
 
@@ -159,60 +160,7 @@ const onDialogClosed = () => {
     dialog = { open: null, filters: {} };
 };
 
-const elementClass = (item: FilterItem): string =>
-    "element" in item ? `element-border element-border-${item.element}` : "";
-
-const isCopyButtonVisible = () => {
-    const perks = mergePerksArray([
-        armoursById[data.build.head.id]
-            ? (armourStatsForLevel(armoursById[data.build.head.id], data.build.head.level) ?? {})
-            : {},
-        getCellPerks(data.build.head.cells),
-        armoursById[data.build.torso.id]
-            ? (armourStatsForLevel(armoursById[data.build.torso.id], data.build.torso.level) ?? {})
-            : {},
-        getCellPerks(data.build.torso.cells),
-        armoursById[data.build.arms.id]
-            ? (armourStatsForLevel(armoursById[data.build.arms.id], data.build.arms.level) ?? {})
-            : {},
-        getCellPerks(data.build.arms.cells),
-        armoursById[data.build.legs.id]
-            ? (armourStatsForLevel(armoursById[data.build.legs.id], data.build.legs.level) ?? {})
-            : {},
-        getCellPerks(data.build.legs.cells),
-    ]);
-
-    return Object.entries(perks).filter(([perkId, amount]) => perksById[perkId].threshold <= amount).length > 0;
-};
-
-const gotoFinderPageUsingCurrentPerks = () => {
-    const finderData = finderDefaultData();
-
-    const perks = mergePerksArray([
-        armoursById[data.build.head.id]
-            ? (armourStatsForLevel(armoursById[data.build.head.id], data.build.head.level) ?? {})
-            : {},
-        getCellPerks(data.build.head.cells),
-        armoursById[data.build.torso.id]
-            ? (armourStatsForLevel(armoursById[data.build.torso.id], data.build.torso.level) ?? {})
-            : {},
-        getCellPerks(data.build.torso.cells),
-        armoursById[data.build.arms.id]
-            ? (armourStatsForLevel(armoursById[data.build.arms.id], data.build.arms.level) ?? {})
-            : {},
-        getCellPerks(data.build.arms.cells),
-        armoursById[data.build.legs.id]
-            ? (armourStatsForLevel(armoursById[data.build.legs.id], data.build.legs.level) ?? {})
-            : {},
-        getCellPerks(data.build.legs.cells),
-    ]);
-
-    finderData.perks = Object.entries(perks)
-        .filter(([perkId, amount]) => perksById[perkId].threshold <= amount)
-        .map(([perkId, _]) => Number(perkId));
-
-    goto(`/b/finder/${finderPageDataSerialize(finderData)}`);
-};
+const perkSet = $derived(buildPerkSet(data.build));
 </script>
 
 <BuildTitle buildId={serialize(data.build).unwrapOr("")} hidden />
@@ -224,7 +172,7 @@ const gotoFinderPageUsingCurrentPerks = () => {
     </div>
 {/if}
 
-<div class="flex flex-col sm:flex-row">
+<div class="flex flex-col sm:flex-row gap-6">
     <div class="flex flex-col gap-2 sm:w-2/3">
         <WeaponPicker
             selected={data.build.weapon1}
@@ -265,18 +213,12 @@ const gotoFinderPageUsingCurrentPerks = () => {
             onClick={onLanternCorePickerClicked}
         />
     </div>
-    <div class="w-full sm:w-1/3 flex flex-col gap-2 sm:px-2">
+    <div class="w-full sm:w-1/3 flex flex-col gap-4">
         <BuildStats build={data.build} />
 
-        <PerkList build={data.build} />
+        <PerkList {perkSet} perks={perksById} />
 
-        {#if isCopyButtonVisible()}
-            <hr class="h-px my-4 bg-gray-200 border-0 dark:bg-gray-700">
-            <button class="btn btn-primary btn-outline" onclick={gotoFinderPageUsingCurrentPerks}>
-                <BuildFinderIcon />
-                {$t("page-build-copy-perks")}
-            </button>
-        {/if}
+        <CopyPerksButton perks={completedPerks(perksById, perkSet)} base="" />
     </div>
 </div>
 
@@ -298,7 +240,7 @@ const gotoFinderPageUsingCurrentPerks = () => {
             <div class="flex flex-col w-full">
                 <button class={"flex flex-col sm:flex-row card-btn grow " + elementClass(item)} {onclick}>
                     <LazyImage class={`${itemIconSize} ml-2`} src={(item as Weapon).icon ?? `/icons/${(item as Weapon).type}.png`} alt={translatableString(item.name)} />
-                    <div class="grow">
+                    <div class="grow text-left">
                         {translatableString(item.name)}
                         <Level level={itemData.level ?? weaponMaxLevel} />
                     </div>
@@ -322,7 +264,7 @@ const gotoFinderPageUsingCurrentPerks = () => {
         items={Object.values(armoursById)}
         filters={[
             filterArmourType(dialog.filters.type as ArmourType),
-            dialog.filters.perkType ? filterArmourByPerk(dialog.filters.perkType as number) : null,
+            (dialog.filters.perks as number[] | undefined)?.length ? filterByPerks(dialog.filters.perks as number[]) : null,
             dialog.filters.element ? filterElementType(dialog.filters.element as Element) : null,
         ]}
         filterData={dialog.filters}
@@ -336,7 +278,7 @@ const gotoFinderPageUsingCurrentPerks = () => {
             <div class="flex flex-col w-full">
                 <button class={"flex flex-col sm:flex-row card-btn grow " + elementClass(item)} {onclick}>
                     <LazyImage class={`${itemIconSize} ml-2`} src={(item as Armour).icon ?? `/icons/${(item as Armour).type}.png`} alt={translatableString(item.name)} />
-                    <div class="grow">
+                    <div class="grow text-left">
                         {translatableString(item.name)}
                         <Level level={itemData.level ?? armourMaxLevel} />
                     </div>
@@ -346,7 +288,7 @@ const gotoFinderPageUsingCurrentPerks = () => {
             </div>
         {/snippet}
         {#snippet itemFilters(filterData: FilterData, updateFilter?: (filterData: FilterData) => void)}
-            <ArmourPerkFilter {filterData} {updateFilter} />
+            <PerkFilter {filterData} {updateFilter} />
             <ElementFilter {filterData} {updateFilter} />
         {/snippet}
     </PickerModal>
@@ -360,7 +302,7 @@ const gotoFinderPageUsingCurrentPerks = () => {
             <div class="flex flex-col w-full">
                 <button class={"card-btn grow"} {onclick}>
                     <LazyImage class={`${itemIconSize} ml-2`} src={(item as LanternCore).icon ?? `/icons/lantern.png`} alt={translatableString(item.name)} />
-                    <div class="grow">
+                    <div class="grow text-left">
                         {translatableString(item.name)}
                     </div>
                 </button>
@@ -385,7 +327,7 @@ const gotoFinderPageUsingCurrentPerks = () => {
             <div class="flex flex-col w-full">
                 <button class={"card-btn grow"} {onclick}>
                     <LazyImage class={`${itemIconSize} p-2 ml-2 light:invert`} src={perkIcon(item as Perk)} alt={translatableString(item.name)} />
-                    <div class="grow">
+                    <div class="grow text-left">
                         {translatableString(item.name)}
                     </div>
                 </button>

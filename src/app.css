@@ -9,6 +9,10 @@
     --element-terra: #3f8230;
     --element-umbral: #a866d3;
     --element-radiant: #69cece;
+
+    --rarity-uncommon: #00873a;
+    --rarity-rare: #0072eb;
+    --rarity-epic: #ba00ff;
 }
 
 a.disabled {
@@ -16,7 +20,7 @@ a.disabled {
 }
 
 .card-btn {
-    @apply btn p-2;
+    @apply btn p-2 rounded-xl border-base-300 hover:border-base-content/20;
     height: unset;
 
     &:disabled {
@@ -106,4 +110,48 @@ a.disabled {
 
 .element-text-radiant {
     color: var(--element-radiant);
+}
+
+.cell-rarity-1,
+.cell-rarity-2,
+.cell-rarity-3 {
+    @apply text-white border-0;
+
+    &:hover {
+        filter: brightness(1.15);
+    }
+}
+
+.cell-rarity-1,
+.cell-rarity-1:hover {
+    background-color: var(--rarity-uncommon);
+}
+
+.cell-rarity-2,
+.cell-rarity-2:hover {
+    background-color: var(--rarity-rare);
+}
+
+.cell-rarity-3,
+.cell-rarity-3:hover {
+    background-color: var(--rarity-epic);
+}
+
+button,
+select,
+label,
+.btn,
+.card-btn,
+.menu,
+.badge,
+.navbar,
+.join,
+.stat-desc,
+aside {
+    @apply select-none;
+}
+
+input,
+textarea {
+    @apply select-text;
 }

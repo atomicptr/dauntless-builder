@@ -1,0 +1,509 @@
+{
+    "1": {
+        "id": 1,
+        "name": {
+            "en": "Bastion",
+            "es": "Bastión",
+            "it": "Bastione",
+            "ja": "砦",
+            "pt": "Bastião",
+            "ru": "Бстион",
+            "zh": "壁垒",
+            "zx": "壁壘"
+        },
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/omnicells/Bastion.png",
+        "ability_icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/omnicells/BastionAbility.png",
+        "passive": {
+            "en": "Increase all shields received by {percentShieldIncrease}%. Dealing damage has a chance to grant a stacking, refreshing {shield} health shield that lasts for {shieldTime} seconds (max {maxShields} shields).",
+            "de": "Erhöhe alle auf dich angewandten Schilde um {percentShieldIncrease}%. \nVerursachst du Schaden, besteht eine Chance, dir für {shieldTime} Sekunden selbst {shield} Schilde zu gewähren (maximal {maxShields} Schilde).",
+            "es": "Aumenta todos los escudos recibidos por {percentShieldIncrease}%. Al infligir daño tiene una probabilidad de otorgar {shield} escudos que dura {shieldTime} segundos (Límite {maxShields} escudos).",
+            "fr": "Accroissez tous les boucliers appliqués sur vous de {percentShieldIncrease}%. Lorsque vous infligez des dégâts, vous avez une chance d'obtenir {shield}boucliers pendant {shieldTime}s ({maxShields}boucliers maximum).",
+            "it": "Aumenta tutti gli scudi ricevuti di un {percentShieldIncrease}%. Quando infliggi danni, hai una probabilità di ottenere {shield} scudi per {shieldTime} s (massimo {maxShields} scudi).",
+            "pt": "Aumenta todos os escudos recebidos em {percentShieldIncrease}%. Causar dano tem uma chance de conceder um escudo de {shield} de vida acumulável e renovável que dura por {shieldTime} segundos (máximo de {maxShields} escudos).",
+            "ru": "Увеличивает все наложенные на вас щиты на {percentShieldIncrease}%. Нанесение урона дает шанс на накопление щита в размере {shield} на протяжении {shieldTime} секунд (максимальный щит: {maxShields})."
+        },
+        "passive_values": [
+            {
+                "name": "maxShields",
+                "type": "custom",
+                "value": 500
+            },
+            {
+                "name": "percentShieldIncrease",
+                "type": "custom",
+                "value": 15
+            },
+            {
+                "name": "shield",
+                "type": "custom",
+                "value": 25
+            },
+            {
+                "name": "shieldTime",
+                "type": "custom",
+                "value": 25
+            }
+        ],
+        "active": {
+            "en": "Leap forward and slam the ground consuming all shields in a blast of energy that deals damage to nearby targets equal to {percentShieldDamage}% the amount of shields consumed. {damageCooldown} second cooldown.",
+            "de": "Schildnova: Zehre deine Schilde auf und füge nahen Gegnern {percentShieldDamage}% der aufgezehrten Menge als Schaden zu.\nAbklingzeit:{damageCooldown} Sekunden.",
+            "es": "Salta hacia adelante y golpe el suelo consumiendo todos los escudos en una explosión de energía que inflige daño a los enemigos cercanos equivalente al {percentShieldDamage}% de la cantidad de escudos consumidos. Enfriamiento: {damageCooldown} segundos.",
+            "fr": "<b>Nova de protection :</b> consommez vos boucliers et infligez {percentShieldDamage}% de la quantité consommée aux ennemis proches. \n<b>Rechargement :</b> {damageCooldown}s.",
+            "it": "<b>Scudo dell'Aurora:</b> consuma i tuoi scudi e infliggi un {percentShieldDamage}% della quantità consumata come danni ai nemici vicini. \n <b>Ricarica:</b> {damageCooldown}s.",
+            "pt": "Salte para frente e bata no chão, consumindo todos os escudos em uma explosão de energia que causa dano aos alvos próximos igual a {percentShieldDamage}% da quantidade de escudos consumidos. Tempo de recarga de {damageCooldown} segundos.",
+            "ru": "Прыжок вперед с ударом о землю, преобразует все щиты во взрыв энергии который наносит урон по ближайшим целям в размере {percentShieldDamage}% поглощенных щитов. Перезарядка - {damageCooldown} секунд."
+        },
+        "active_values": [
+            {
+                "name": "damageCooldown",
+                "type": "custom",
+                "value": 20
+            },
+            {
+                "name": "percentShieldDamage",
+                "type": "custom",
+                "value": 200
+            }
+        ]
+    },
+    "2": {
+        "id": 2,
+        "name": {
+            "en": "Discipline",
+            "de": "Disziplin",
+            "es": "Disciplina",
+            "it": "Disciplina",
+            "ja": "鍛錬",
+            "pt": "Disciplina",
+            "ru": "Дисциплина",
+            "zh": "殉道者",
+            "zx": "殉道者"
+        },
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/omnicells/Discipline.png",
+        "ability_icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/omnicells/DisciplineAbility.png",
+        "passive": {
+            "en": "Critical strike chance and damage increased by {percentCritChanceAndCritDamage}%. Healing is reduced by {percentHealingReduction}%. Reaching max stacks of Flaming Fist makes you Disciplined, increasing your critical strike chance by {percentCritChance}% for {critChanceTime} seconds  but increased damage received by {percentDamageReceived}%. When Disciplined ends, stacks are cleared.",
+            "de": "+{percentCritChanceAndCritDamage}% kritische Trefferchance und kritischer Schaden, -{percentHealingReduction}% Heilung\n\"Diszipliniert\"-Zustand: Tritt nach Erreichen von 4 Inneres Feuer ein. +{percentCritChance}% kritische Trefferchance und +{percentDamageReceived}% erlittener Schaden für {critChanceTime} Sekunden. Sämtliches Inneres Feuer geht verloren.",
+            "es": "Probabilidad de golpe crítico y daño aumenta un {percentCritChanceAndCritDamage}%. La curación se reduce un {percentHealingReduction}%. Al alcanzar el máximo de acumulaciones entramos en un estado de disciplina, aumentando la probabilidad de golpe crítico en {percentCritChance}% durante {critChanceTime} segundos pero incrementa el daño recibido un {percentDamageReceived}%. Cuando disciplina finaliza, las acumulaciones se eliminan.",
+            "fr": "+{percentCritChanceAndCritDamage}% de chance de coup critique, +{percentCritChanceAndCritDamage}% de dégâts critiques, -{percentHealingReduction}% de guérison <b>Discipliné :</b> lorsque vous avez gagné 4 charges de Feu intérieur. +{percentCritChance}% de chance de coup critique et +{percentDamageReceived}% aux dégâts subis pendant {critChanceTime} s. Vous perdez toutes vos charges de Feu intérieur.",
+            "it": "+{percentCritChanceAndCritDamage}% di probabilità di critico, +{percentCritChanceAndCritDamage}% di danni critici, -{percentHealingReduction}% di cure\n<b>Stato Maestro di Disciplina:</b> si attiva con 4 cariche di Fuoco interiore. +{percentCritChance}% di probabilità di critico e +{percentDamageReceived}% dei danni ricevuti per {critChanceTime}s. Consuma tutte le cariche di Fuoco interiore.",
+            "pt": "A chance e o dano de golpes críticos aumentam em {percentCritChanceAndCritDamage}%. A cura é reduzida em {percentHealingReduction}%. Alcançar o número máximo de acúmulos de Punho Flamejante torna você Disciplinado, aumentando sua chance de acerto crítico em {percentCritChance}% por {critChanceTime} segundos, mas o dano recebido é aumentado em {percentDamageReceived}%. Quando a Disciplina termina, os acúmulos são zerados.",
+            "ru": "Шанс критического удара и критический урон повышены на {percentCritChanceAndCritDamage}%. Лечение понижено на {percentHealingReduction}%. По достижении максимального заряда Пылающего Кулака вы входите в состояние Сосредоточенности, которое увеличивает шанс критического удара на {percentCritChance}% в течении {critChanceTime} секунд, но увеличивается получаемый урон на {percentDamageReceived}%. После окончания Сосредоточенности заряд Пылающего кулака обнулятеся."
+        },
+        "passive_values": [
+            {
+                "name": "critChanceTime",
+                "type": "custom",
+                "value": 40
+            },
+            {
+                "name": "percentCritChance",
+                "type": "custom",
+                "value": 50
+            },
+            {
+                "name": "percentCritChanceAndCritDamage",
+                "type": "custom",
+                "value": 8
+            },
+            {
+                "name": "percentDamageReceived",
+                "type": "custom",
+                "value": 100
+            },
+            {
+                "name": "percentHealingReduction",
+                "type": "custom",
+                "value": 50
+            }
+        ],
+        "active": {
+            "en": "Perform a quick parrying punch that deals {blazeDamage} blaze damage. Parrying an attack does +{percentParryDamage}% damage and grants a stack of Flaming Fist,  giving +{percentCritDamage}% critical strike damage. This can stack {stacks} times.  {cooldown} second cooldown.",
+            "de": "Flammenfaust: {blazeDamage} Brandschaden.\nEintreffende Angriffe werden pariert.\nInneres Feuer: Beim Parieren werden +{percentParryDamage}% Schaden verursacht und du erhältst 1 Inneres Feuer, was +{percentCritDamage}% kritischer Schaden verleiht. {stacks}-mal stapelbar. \nAbklingzeit: {cooldown} Sekunden.",
+            "es": "Ejecuta un puñetazo rápido que inflige {blazeDamage} de daño ígneo. Al bloquear un ataque infliges +{percentParryDamage}% de daño y obtienes una acumulación de fuego interior,  otorga +{percentCritDamage}% de daño crítico. Se acumula hasta {stacks} veces.  Enfriamiento: {cooldown} segundos.",
+            "fr": "Poing enflammé: {blazeDamage}points de dégâts incandescents. Parerez les attaques.\n\n<b>Feu intérieur :</b> lorsque vous parez, infligez +{percentParryDamage}% de dégâts et obtenez {stacks} charge de Feu intérieur, ce qui vous confère +{percentCritDamage}% de dégâts critiques. \n<b>Rechargement :</b> {cooldown}s",
+            "it": "<b>Pugno ardente:</b> {blazeDamage} danni ardenti. Para gli attacchi in arrivo.\n<b>Fuoco interiore:</b> quando pari, infliggi +{percentParryDamage}% danni e ottieni 1 carica di Fuoco interiore, che fornisce +{percentCritDamage}% di danni critici.\n<b>Ricarica:</b> {cooldown}s",
+            "pt": "Desfere um soco de bloqueio rápido que causa {blazeDamage} de dano ígneo. Bloquear um ataque causa +{percentParryDamage}% de dano e concede um acúmulo de Punho Flamejante, fornecendo +{percentCritDamage}% de dano crítico. Isso pode ser acumulado {stacks} vezes. Tempo de recarga de {cooldown} segundos.",
+            "ru": "Парирующий (прерывающий) удар с пламенным уроном в {blazeDamage} единиц. Парирование атак добавляет {percentParryDamage}% парирующего урона и заряд Пылающего Кулака (максимально {stacks}), дающий {percentCritDamage}% к критическому урону. Накопив {stacks} заряда Пылающего кулака вы входите в стотояние Сосредоточенности. Перезарядка: {cooldown} секунд."
+        },
+        "active_values": [
+            {
+                "name": "blazeDamage",
+                "type": "custom",
+                "value": 200
+            },
+            {
+                "name": "cooldown",
+                "type": "custom",
+                "value": 17
+            },
+            {
+                "name": "percentCritDamage",
+                "type": "custom",
+                "value": 4
+            },
+            {
+                "name": "percentParryDamage",
+                "type": "custom",
+                "value": 300
+            },
+            {
+                "name": "stacks",
+                "type": "custom",
+                "value": 4
+            }
+        ]
+    },
+    "3": {
+        "id": 3,
+        "name": {
+            "en": "Iceborne",
+            "de": "Eisgeboren",
+            "es": "Glacial",
+            "fr": "Sang froid",
+            "it": "Sangue Freddo",
+            "ja": "不屈の魂",
+            "pt": "Glacinata",
+            "ru": "Закаленность",
+            "zh": "冰脉",
+            "zx": "冰脈"
+        },
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/omnicells/Iceborne.png",
+        "ability_icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/omnicells/IceborneAbility.png",
+        "passive": {
+            "en": "Increase max health by {maxHealth}. Gain {percentLifesteal}% lifesteal and {percentDamageReduction}% reduced damage, then again for every {missingHealth} missing health. Taking damage reduces cooldown of the Active Ability by {cooldownReduction} seconds (only once every {cooldown} seconds).",
+            "de": "+{maxHealth} Gesundheit\n+{percentLifesteal}% Lebensraub und +{percentDamageReduction}% Schadensreduktion für alle {missingHealth} fehlender Gesundheit.\nWird Schaden erlitten, verringert sich die Abklingzeit von Eislanze um {cooldownReduction}% (einmal alle {cooldown} Sekunden).",
+            "es": "Aumenta la salud máxima en {maxHealth}. Obten {percentLifesteal}% de robo de vida y {percentDamageReduction}% reducción de daño, se vuelve a reducir por cada {missingHealth} salud faltante. Recibir daño reduce el enfriamiento de la habilidad activa en {cooldownReduction} segundos (una vez cada {cooldown} segundos).",
+            "fr": "+{maxHealth} points de santé +{percentLifesteal}% de Vol de vie et +{percentDamageReduction}% de réduction de dégâts pour chaque tranche de {missingHealth} points de vie perdus. Lorsque vous subissez des dégâts, réduisez le rechargement de Lance de glace de {cooldownReduction} (une fois toutes les {cooldown}s).",
+            "it": "Aumenta la salute massima di {maxHealth}. Guadagni {percentLifesteal}% di ruba vita e {percentDamageReduction}% riduzione danni, per ogni {missingHealth} salute mancante. Subire danni riduce il tempo di recupero dell'Abilità Attiva di {cooldownReduction} secondi (solo una volta ogni {cooldown} secondi).",
+            "pt": "Aumenta a vida máxima em {maxHealth}. Ganha roubo de vida de {percentLifesteal}% e redução de dano de {percentDamageReduction}%, e novamente para cada {missingHealth} de vida perdida. Sofrer dano reduz o tempo de recarga da Habilidade Ativa em {cooldownReduction} segundos (apenas uma vez a cada {cooldown} segundos).",
+            "ru": "+ {maxHealth} к здоровью. +{percentDamageReduction}% к вампиризму, снижает получаемый урон на {percentDamageReduction}% и на {percentDamageReduction}% за каждые {missingHealth} потерянного здоровья. При получении урона перезарядка умения снижается на {cooldownReduction} секунд (не чаще чем раз в {cooldown} секунд)."
+        },
+        "passive_values": [
+            {
+                "name": "cooldown",
+                "type": "custom",
+                "value": 5
+            },
+            {
+                "name": "cooldownReduction",
+                "type": "custom",
+                "value": 5
+            },
+            {
+                "name": "maxHealth",
+                "type": "custom",
+                "value": 100
+            },
+            {
+                "name": "missingHealth",
+                "type": "custom",
+                "value": 150
+            },
+            {
+                "name": "percentDamageReduction",
+                "type": "custom",
+                "value": 5
+            },
+            {
+                "name": "percentLifesteal",
+                "type": "custom",
+                "value": 1
+            }
+        ],
+        "active": {
+            "en": "Throw an ice lance that does {frostDamage} frost damage, double damage if thrown at full health. Also prevents you from being staggered and grants +{percentLifesteal}% lifesteal  for {lifestealTime} seconds. {cooldown} second cooldown.",
+            "de": "Eislanze: {frostDamage} Frostschaden (doppelter Schaden bei voller Gesundheit). Erhalte Schutz vor Betäubung und +{percentLifesteal}% Lebensraub für {lifestealTime} Sekunden.\nAbklingzeit: {cooldown} Sekunden.",
+            "es": "Arroja una lanza de hielo que inflige {frostDamage} de daño gélido, se duplica el daño si se lanza con la salud al máximo. Además, impide que nos aturdan y otorga +{percentLifesteal}% de robo de vida durante {lifestealTime} segundos. Enfriamiento: {cooldown} segundos.",
+            "fr": "<b>Lance de glace: </b>{frostDamage} points de dégâts de givre (dégâts doublés si votre santé est au maximum). Protection contre les étourdissements et +{percentLifesteal}% de Vol de vie pendant {lifestealTime}s. \n <b>Rechargement :</b> {cooldown}s.",
+            "it": "Lancia una lancia di ghiaccio che infligge {frostDamage} danni di tipo gelo, raddoppiati se lanciata in piena salute. Inoltre ti impedisce di barcollare e concede +{percentLifesteal}% di ruba vita per {lifestealTime} secondi. Tempo di recupero: {cooldown} secondi.",
+            "pt": "Dispara uma lança de gelo que causa {frostDamage} de dano gélido, o dobro de dano se for lançada com a vida cheia. Também impede que você seja atordoado e concede +{percentLifesteal}% de roubo de vida por {lifestealTime} segundos. Recarga de {cooldown} segundos.",
+            "ru": "Ледяное копье: наносит {frostDamage} единиц ледяного урона, двойной урон при полном здоровье. Защищает вас от оглушения и дает +{percentLifesteal}% вампиризма на {lifestealTime} секунд. Перезарядка: {cooldown} секунд."
+        },
+        "active_values": [
+            {
+                "name": "cooldown",
+                "type": "custom",
+                "value": 60
+            },
+            {
+                "name": "frostDamage",
+                "type": "custom",
+                "value": 750
+            },
+            {
+                "name": "lifestealTime",
+                "type": "custom",
+                "value": 8
+            },
+            {
+                "name": "percentLifesteal",
+                "type": "custom",
+                "value": 10
+            }
+        ]
+    },
+    "4": {
+        "id": 4,
+        "name": {
+            "en": "Tempest",
+            "de": "Sturm",
+            "es": "Tempestad",
+            "fr": "Tempête",
+            "it": "Tempesta",
+            "ja": "大嵐",
+            "pt": "Tempestade",
+            "ru": "Буря",
+            "zh": "狂飙",
+            "zx": "狂飆"
+        },
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/omnicells/Tempest.png",
+        "ability_icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/omnicells/TempestAbility.png",
+        "passive": {
+            "en": "Attack speed +{percentAttackSpeed}%. Dodging through an attack grants a stack of Velocity. Each stack lasts {stackTime} seconds and increases movement speed by {percentMovespeed}%",
+            "de": "+{percentAttackSpeed}% Angriffsgeschwindigkeit.\nSchnelligkeit: Erhalte einen Stapel Schnelligkeit, wenn du einem Angriff ausweichst. +{percentMovespeed}% Bewegungsgeschwindigkeit für {stackTime} Sekunden (maximal 5 Stapel)",
+            "es": "Velocidad de ataque +{percentAttackSpeed}%. Esquivar ataques otorga una acumulación de Velocidad. Cada acumulación dura {stackTime} segundos e incrementa la velocidad de movimiento en {percentMovespeed}%",
+            "fr": "+{percentAttackSpeed}% de vitesse d‘attaque <b>Vélocité : </b>gagnez une charge de Vélocité lorsque vous esquivez une attaque. +{percentMovespeed}% de vitesse de mouvement pendant {stackTime}s (5 charges maximum)",
+            "it": "+{percentAttackSpeed}% di velocità di attacco\n<b>Velocità:</b> Ottieni una carica di Velocità quando schivi un attacco. +{percentMovespeed}% di velocità di movimento per {stackTime}s (massimo 5 cariche).",
+            "pt": "+{percentAttackSpeed}% de velocidade de ataque. Esquivar-se de ataques concede um acúmulo de Velocidade. Cada acúmulo dura {stackTime} segundos e aumenta a velocidade de movimento em {percentMovespeed}%",
+            "ru": "Скорость атаки +{percentAttackSpeed}%. Уклонение от атаки добавляет заряд Скорости (максимум 5 зарядов). Каждый заряд длится {stackTime} секунд и повышает скорость движения на {percentMovespeed}%"
+        },
+        "passive_values": [
+            {
+                "name": "percentAttackSpeed",
+                "type": "custom",
+                "value": 10
+            },
+            {
+                "name": "percentMovespeed",
+                "type": "custom",
+                "value": 3
+            },
+            {
+                "name": "stackTime",
+                "type": "custom",
+                "value": 45
+            }
+        ],
+        "active": {
+            "en": "Consume a stack of Velocity to dash ahead and deal {shockDamage} shock damage to a nearby target, prioritizing unbroken behemoth parts. For every {percentMovementIncreaseThreshold}% increase in movement speed, deal +{percentDamageToUnbrokenPart}% damage to unbroken parts. Stacks are refreshed on use. {cooldown} second cooldown.",
+            "de": "Verbrauche einen Stapel von Schnelligkeit und stürme voraus um in der Nähe eines Ziels {shockDamage} Schockschaden zu verursachen, welche ungebrochene Behemoth Teile priorisiert. Fügt für jede {percentMovementIncreaseThreshold}% erhöhung der Bewegungsgeschwindigeit +{percentDamageToUnbrokenPart}% Schaden an ungebrochenen Teilen. Bei Verwendung werden die Stapel erneuert. {cooldown} Sekunden Abklingzeit.",
+            "es": "Consume una acumulación de Velocidad, te lanzas hacia adelante e inflige {shockDamage} de daño eléctrico al objetivo cercano, priorizando a las partes no rotas del behemoth. Por cada {percentMovementIncreaseThreshold}% de aumento de la velocidad de movimiento, inflige +{percentDamageToUnbrokenPart}% de daño a las partes no rotas. Las acumulaciones se consumen con su uso. Enfriamiento: {cooldown} segundos.",
+            "fr": "<b>Sprint tempestueux : </b>{shockDamage}points de dégâts foudroyants. +{percentMovementIncreaseThreshold}% de dégâts aux membres non brisés pour chaque tranche de {percentDamageToUnbrokenPart}% d‘augmentation de vitesse de mouvement. Privilégie les membres non brisés. Consomme une charge de Vélocité. \n<b>Rechargement :</b> {cooldown}s.",
+            "it": "<b>Scatto tempestoso:</b> {shockDamage} danni folgoranti. +{percentDamageToUnbrokenPart}% di danno alle parti non lacerate per ogni {percentMovementIncreaseThreshold}% di incremento alla velocità di movimento. Dà la priorità alle parti non lacerate. Consuma una carica di Velocità.\n<b>Ricarica:</b> {cooldown}s.",
+            "pt": "Consuma um acúmulo de Velocidade para avançar rapidamente e causar {shockDamage} de dano elétrico a um alvo próximo, priorizando partes do Behemoth não quebradas. Para cada aumento de {percentMovementIncreaseThreshold}% na velocidade de movimento, cause +{percentDamageToUnbrokenPart}% de dano a partes não quebradas. Os acúmulos são renovadas ao usar. Tempo de recarga de {cooldown} segundos.",
+            "ru": "Поглощает заряд Скорости для выполнения рывка вперед и нанесения {shockDamage} электрического урона ближайшей цели (в приоритете несломаные части тела Чудовища). За каждые {percentMovementIncreaseThreshold}% повышения скорости движения добавляет {percentDamageToUnbrokenPart}% урона по целой части. Заряды траятся при использовании. Перезарядка: {cooldown} секунд."
+        },
+        "active_values": [
+            {
+                "name": "cooldown",
+                "type": "custom",
+                "value": 6
+            },
+            {
+                "name": "percentDamageToUnbrokenPart",
+                "type": "custom",
+                "value": 3
+            },
+            {
+                "name": "percentMovementIncreaseThreshold",
+                "type": "custom",
+                "value": 1
+            },
+            {
+                "name": "shockDamage",
+                "type": "custom",
+                "value": 450
+            }
+        ]
+    },
+    "5": {
+        "id": 5,
+        "name": {
+            "en": "Revenant",
+            "de": "Wiedergänger",
+            "es": "Aparición",
+            "fr": "Spectre",
+            "it": "Redivivo",
+            "ja": "亡霊",
+            "pt": "Aparição",
+            "ru": "Ревенант",
+            "zh": "复仇者",
+            "zx": "復仇者"
+        },
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/omnicells/Revenant.png",
+        "ability_icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/omnicells/RevenantAbility.png",
+        "passive": {
+            "en": "Lifesteal +{percentLifesteal}%. When Revenant state ends, each stack of Void Energy grants {health} health per second for {healthTime} seconds.",
+            "de": "+{percentLifesteal}% Lebensraub. Endet der Wiedergänger-Zustand, stellst du für jeden Stapel Leerenenergie, den du hast, über {healthTime} Sekunden {health} Gesundheit wieder her.",
+            "es": "Robo de vida +{percentLifesteal}%. Cuando el estado de Aparición finaliza, cada acumulación de energía del Vacío otorga {health} vida por segundo durante {healthTime} segundos.",
+            "fr": "+{percentLifesteal}% de Vol de vie <b>État de Spectre : </b>empêche toute guérison pendant 15 s. Lorsque l'état de Spectre prend fin, récupérez {health} points de santé pendant {healthTime}s pour chaque charge d'Ênergie du Vide en votre possession.",
+            "it": "+{percentLifesteal}% di rubavita\n<b>Stato Redivivo:</b> impedisce tutte le cure per 15s. Quando lo stato di Redivivo termina, recuperi {health} salute nell'arco di {healthTime}s per ogni carica di energia del vuoto che possiedi.",
+            "pt": "Roubo de vida +{percentLifesteal}%. Quando o Estado Aparição termina, cada acúmulo de Energia do Vazio concede {health} de vida por segundo durante {healthTime} segundos.",
+            "ru": "Вампиризм +{percentLifesteal}%. По окончанию состояния Ревенанта каждый заряд энергии Бездны исцеляет на {health} единиц здоровья в секунду {healthTime} секунд."
+        },
+        "passive_values": [
+            {
+                "name": "health",
+                "type": "custom",
+                "value": 115
+            },
+            {
+                "name": "healthTime",
+                "type": "custom",
+                "value": 10
+            },
+            {
+                "name": "percentLifesteal",
+                "type": "custom",
+                "value": 2
+            }
+        ],
+        "active": {
+            "en": "Drain up to {healthDrain} health to enter Revenant state and spawn a Void Orb. For every {drainedHealth} health drained, summon an Umbral Tendril that deals {umbralDamage} umbral damage. If an Umbral Tendril hits a target, it spawns an additional Void Orb upon impact. Picking up a Void Orb grants a stack of Void Energy,  which gives +{percentDamage}% damage and extends Revenant state by {revenantDurationExtend}  second. Revenant state lasts for {revenantTime} seconds and prevents all healing.",
+            "de": "Schattenpackt: Gehe in einen Wiedergänger-Zustand über, erschaffe eine Leerkugel und opfere bis zu {healthDrain} Gesundheit. Für alle {drainedHealth} verlorene Gesundheit erschaffst du ein Tentakel, das {umbralDamage} Schattenschaden verursacht und beim Aufprall eine Leerenkugel entstehen lässt. \nLeerenkugel: Berühren, um einen Stapel Leerenenergie zu erhalten, der +{percentDamage}% Schaden verleiht und die Dauer des Wiedergänger-Zustands um {revenantDurationExtend} Sek. verlängert. \nWiedergänger-Zustand: Verhindert {revenantTime} Sek. lang sämtliche Heilung.",
+            "es": "Drenas {healthDrain} de vida para entrar en el estado de aparición y genera un Orbe del Vacío. Por cada {drainedHealth} de vida consumida, crea un zarcillo Umbrío que inflige {umbralDamage} de daño Umbrío. Si un zarcillo Umbrío golpea al objetivo, se genera un orbe del Vacío al impactar. Recoger el orbe del Vacío otorga una acumulación para energía del Vacío,  la cual da +{percentDamage}% de daño y extiende la duración de Aparición por {revenantDurationExtend}  segundos. El estado de Aparición dura {revenantTime} segundos e impide curarte de cualquier forma.",
+            "fr": "<b>Pacte obscur : </b>Passez en état de Spectre, générez un Orbe du Vide et sacrifiez jusqu'à {healthDrain} points de santé. Pour chaque tranche de {drainedHealth} points de santé perdus, créez une vigne qui inflige {umbralDamage} de dégâts obscurs et génère un Orbe du Vide à l‘impact. \n<b>Orbe du Vide : </b>touchez pour gagner une charge d'Énergie du Vide qui confère +{percentDamage}% de dégâts et prolonge la durée de l'état de Spectre de {revenantDurationExtend}s. \n<b>Rechargement : </b> 10s.",
+            "it": "<b>Patto oscuro:</b> entra nello stato Redivivo, crea una Sfera del vuoto e sacrifica fino a {healthDrain} salute. Per ogni {drainedHealth} di salute perso, crei un viticcio che infligge {umbralDamage} danni oscuri e genera una Sfera del vuoto all'impatto.\n<b>Sfera del vuoto:</b> tocca per ottenere una carica di energia del vuoto, che fornisce +{percentDamage}% danni e aumenta la durata dello stato Redivivo di {revenantDurationExtend}s.\n<b>Ricarica:</b> {revenantTime}s.",
+            "pt": "Drene até {healthDrain} de vida para entrar no estado de Aparição e gerar um Orbe do Vazio. Para cada {drainedHealth} de vida drenada, invoque um Tentáculo Umbral que causa {umbralDamage} de dano umbral. Se um Tentáculo Umbral atingir um alvo, ele gera um Orbe do Vazio adicional no impacto. Ao coletar um Orbe do Vazio, você ganha uma pilha de Energia do Vazio, que proporciona +{percentDamage}% de dano e estende o estado de Aparição em {revenantDurationExtend} segundo. O estado de Aparição dura {revenantTime} segundos e impede todo tipo de cura.",
+            "ru": "Вы жертвуете {healthDrain} здоровья для входа в состояние Ревенанта и призываете сферу Бездны. За каждые {drainedHealth} пожертвованные единицы здоровья призывается Сумрачное Щупальце наносящее {umbralDamage} сумрачного урона. За каждое попадание Щупальца по цели призывается дополнительная сфера Бездны. При сборе сфер Бездны вы получаете заряд энергии Бездны, которая дает вам {percentDamage}% урона и продлевает состояние Ревенанта на {revenantDurationExtend} секунд. Состояние Ревенанта длится {revenantTime} секунд и блокирует все входящее лечение."
+        },
+        "active_values": [
+            {
+                "name": "drainedHealth",
+                "type": "custom",
+                "value": 100
+            },
+            {
+                "name": "healthDrain",
+                "type": "custom",
+                "value": 500
+            },
+            {
+                "name": "percentDamage",
+                "type": "custom",
+                "value": 4
+            },
+            {
+                "name": "revenantDurationExtend",
+                "type": "custom",
+                "value": 1
+            },
+            {
+                "name": "revenantTime",
+                "type": "custom",
+                "value": 15
+            },
+            {
+                "name": "umbralDamage",
+                "type": "custom",
+                "value": 700
+            }
+        ]
+    },
+    "6": {
+        "id": 6,
+        "name": {
+            "en": "Artificer",
+            "de": "Handwerker",
+            "es": "Artificiero",
+            "fr": "Artificier",
+            "it": "Artificiere",
+            "ja": "熟練",
+            "pt": "Artífice",
+            "ru": "Творец",
+            "zh": "巧匠",
+            "zx": "巧匠"
+        },
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/omnicells/Artificer.png",
+        "ability_icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/omnicells/ArtificerAbility.png",
+        "passive": {
+            "en": "Amount of healing and shielding granted per second is increased by {healingAndShielding} for every {currentHealth} current health when activated.",
+            "de": "Erhöht die Menge der von der Handwerker-Aura verliehenen Schilde um {healingAndShielding} für alle {currentHealth} Gesundheit, die du bei Aktivierung hast.",
+            "es": "La cantidad de curación y escudos que otorga por segundo aumenta en {healingAndShielding} por cada {currentHealth} de salud que tengas al activarse.",
+            "fr": "Augmentez la quantité de santé et les boucliers conférés par l'aura Artificier de {healingAndShielding} pour chaque tranche de {currentHealth} points de santé que vous possédez au moment de l'activation.",
+            "it": "Aumenta la quantità di salute e scudi forniti da aura dell'Artificiere di {healingAndShielding} per ogni {currentHealth} di salute che possiedi al momento dell'attivazione.",
+            "pt": "A quantidade de cura e escudo concedida por segundo é aumentada em {healingAndShielding} a cada {currentHealth} de vida atual quando ativado.",
+            "ru": "После активации: количество здоровья и щитов увеличивается на {healingAndShielding} в секунду за каждые {currentHealth} текущего здоровья.",
+            "tr": "Etkinleştirildiğinde saniye başına verilen iyileştirme ve koruma miktarı, mevcut her {currentHealth} sağlık için {healingAndShielding} artırılır."
+        },
+        "passive_values": [
+            {
+                "name": "currentHealth",
+                "type": "custom",
+                "value": 150
+            },
+            {
+                "name": "healingAndShielding",
+                "type": "custom",
+                "value": 1
+            }
+        ],
+        "active": {
+            "en": "<b>Command:</b> Your drone acts based on the target.\n <b>1. Slayer:</b> Remove negative status effects and grant Artificer Aura for {statusRemovalTime}s.\n <b>2. Ground:</b> Create a wall that blocks hostile projectiles and grants Artificer Aura to nearby Slayers for {wallTime}s.\n <b>3. Behemoth:</b> Make a part to take +{percentDamage}% damage for {damageTime}s.\n <b>4. Downed Slayer:</b> Revive and grant Artificer Aura for {reviveAuraTime}s (once every {reviveCooldown}s).\n <b>Artificer Aura:</b> Restore {auraHeal} health/second. At full health, grants {auraShield} Shields/second that last for {shieldTime}s (maximum {maxShields} Shields)\n <b>Cooldown:</b> {cooldown}s",
+            "de": "<b>Befehl::</b> Deine Drone führt Aktionen je nach Ziel durch.\n <b>1. Slayer:</b> Entfernt negative Statuseffekte und verleiht für {statusRemovalTime} Sek. die Handwerker-Aura.\n <b>2. Boden:</b> Erschafft eine Mauer, die gegnerische Projektile abwehrt und nahen Slayern {wallTime} Sek. lang die Handwerker-Aura verleiht.\n <b>3. Behemoth:</b> Markiere einen Teil, der {damageTime} Sek. lang +{percentDamage}% Schaden erleidet.\n <b>4. Kampfunfähiger Slayer:</b> Belebt das Ziel wieder und verleiht die Handwerler-Aura für {reviveAuraTime} Sek. (einmal alle {reviveCooldown} Sek.).\n <b>Handwerker-Aura:</b> Stellt pro Sekunde {auraHeal} Gesundheit wieder her. Verleiht bei voller Gesundheit {auraShield} Schilde pro Sekunde, die {shieldTime} Sek. lang anhalten (maximal {maxShields} Schilde)\n <b>Abklingzeit:</b> {cooldown} Sek",
+            "es": "<b>Comando:</b> Tu zángano actua en función del objetivo.\n <b>1. Slayer:</b> Elimina los efectos de estado negativos y otorga un halo de artífice durante {statusRemovalTime}s.\n <b>2. Suelo:</b> Crea un muro que bloquea los proyectiles enemigos y otorga un halo de artífice a los Slayers cercanos durante {wallTime}s.\n <b>3. Behemoth:</b> Marca una parte que recibe +{percentDamage}% de daño durante {damageTime}s.\n <b>4. Slayer derribado:</b> Lo reanima y le otorga un halo de artífice durante {reviveAuraTime}s (una vez cada {reviveCooldown}s).\n <b>Halo de artífice:</b> Restaura {auraHeal} vida/segundo. Con la salud al máximo, otorga {auraShield} escudos/segundo que duran {shieldTime}s (Máximo {maxShields} escudos)\n <b>Enfriamiento:</b> {cooldown}s",
+            "fr": "<b>Commandes : </b>votre drone agit en fonction de la cible. \n<b>1. Slayer : </b>retirez les effets de statut négatifs et conférez l'aura Artificier pendant {statusRemovalTime}s. \n<b>2. Sol : </b>créez un mur qui bloque les projectiles hostiles et confère l'aura Artificier aux Slayers proches pendant {wallTime}s. \n<b>3. Behemoth : </b>marquez un membre qui subira +{percentDamage}% de dégâts pendant {damageTime}s. \n<b>4. Slayer à terre : </b>ressuscitez votre cible et conférez lui l'aura Artificier pendant {reviveAuraTime}s (une fois toutes les {reviveCooldown}s). \n<b>Aura Artificier : </b>Restaurez {auraShield} points de santé/seconde. Une fois la santé au maximum, confère {auraShield} boucliers/seconde qui durent {shieldTime}s ({maxShields} boucliers maximum) \n\n<b>Rechargement : </b>{cooldown}s",
+            "it": "<b>Comando:</b> il tuo drone agisce in base al bersaglio.\n<b>1. Slayer:</b> rimuove gli effetti di stato negativi e fornisce un aura dell'Artificiere per {statusRemovalTime}s.\n <b>2. Terreno:</b> crea un muro che blocca i proiettili ostili e fornisce un aura dell'Artificiere agli Slayer vicini per {wallTime}\n <b>3. Behemoth:</b> marchia una parte che subisce +{percentDamage}% di danni per {damageTime}s.\n <b>4. Slayer a terra:</b> rianima e fornisce aura dell'Artificiere per{reviveAuraTime}s (una volta ogni {reviveCooldown}s).\n <b>Aura dell'Artificiere:</b> ripristina {auraHeal} salute/secondo. A piena salute, fornisce {auraShield} scudi/secondo che durano per {shieldTime}s (massimo {maxShields} scudi)\n <b>Ricarica:</b> {cooldown}s",
+            "pt": "<b>Comando:</b> Seu drone age com base no alvo.\n <b>1. Caçador:</b> Remove efeitos negativos e concede Aura do Artífice por {statusRemovalTime}s.\n <b>2. No Chão:</b> Cria uma parede que bloqueia projéteis hostis e concede Aura do Artífice aos Caçadores próximos por {wallTime}s.\n <b>3. Behemoth:</b> Marque uma parte para receber +{percentDamage}% de dano por {damageTime}s.\n <b>4. Caçador Derrubado:</b> Reviva e conceda Aura do Artífice por {reviveAuraTime}s (uma vez a cada {reviveCooldown}s).\n <b>Aura do Artífice:</b> Restaura {auraHeal} de vida por segundo. Com a vida cheia, concede {auraShield} de Escudos por segundo que duram {shieldTime}s (máximo de {maxShields} Escudos)\n <b>Tempo de Recarga:</b> {cooldown}s",
+            "ru": "<b>Команда:</b> эффект дрона завист от цели.\n <b>1. Следопыт:</b> снимает негативные статусные эффектыи дарует ауру Творца на {statusRemovalTime} секунд.\n <b>2. Область:</b> создает стену, защищающую от вражеских снарядов и дающую ауру Творца ближайшим Следопытам на {wallTime} секунд.\n <b>3. Чудовище:</b> увеличивает урон по одной части тела на +{percentDamage}% на {damageTime} секунд.\n <b>4. Потерявший сознание Следопыт:</b> приводит в чувство и дареут ауру Творца на {reviveAuraTime} секунд (раз в {reviveCooldown} секунд).\n <b>Аура Творца:</b> восстаравливает {auraHeal} здоровья в секунду. При полном здоровье дарует {auraShield} единиц щита в секунду, щиты действуют {shieldTime} секунд (максимально щитов: {maxShields})\n <b>Перезарядка:</b> {cooldown}секунд"
+        },
+        "active_values": [
+            {
+                "name": "auraHeal",
+                "type": "custom",
+                "value": 10
+            },
+            {
+                "name": "auraShield",
+                "type": "custom",
+                "value": 10
+            },
+            {
+                "name": "cooldown",
+                "type": "custom",
+                "value": 20
+            },
+            {
+                "name": "damageTime",
+                "type": "custom",
+                "value": 15
+            },
+            {
+                "name": "maxShields",
+                "type": "custom",
+                "value": 400
+            },
+            {
+                "name": "percentDamage",
+                "type": "custom",
+                "value": 15
+            },
+            {
+                "name": "reviveAuraTime",
+                "type": "custom",
+                "value": 15
+            },
+            {
+                "name": "reviveCooldown",
+                "type": "custom",
+                "value": 90
+            },
+            {
+                "name": "shieldTime",
+                "type": "custom",
+                "value": 25
+            },
+            {
+                "name": "statusRemovalTime",
+                "type": "custom",
+                "value": 15
+            },
+            {
+                "name": "wallTime",
+                "type": "custom",
+                "value": 15
+            }
+        ]
+    }
+}

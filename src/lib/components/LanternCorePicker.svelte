@@ -22,7 +22,7 @@ const disabled = $derived(onClick === undefined);
     <div class="flex flex-col gap-2 min-h-20">
         <button class="card-btn grow" onclick={onClick ? () => onClick() : undefined} {disabled}>
             <LazyImage class={`${itemIconSize} ml-2`} src={icon} alt={translatableString(lanternCore.name)} />
-            <div class="grow">
+            <div class="grow text-left">
                 {translatableString(lanternCore.name)}
             </div>
         </button>
@@ -33,7 +33,7 @@ const disabled = $derived(onClick === undefined);
     <div class="flex flex-row gap-2 min-h-20">
         <button class="card-btn grow" onclick={onClick}>
             <LazyImage class={`${itemIconSize} ml-2 light:invert`} src="/icons/lantern.png" alt={$t("term-lantern-core")} />
-            <div class="grow">
+            <div class="grow text-left">
                 { $t("page-build-select-lantern-core") }
             </div>
         </button>

@@ -127,14 +127,6 @@ export interface LanternCoreAbility {
     values: ValuesType[];
 }
 
-export interface Build {
-    id: number;
-    name: TranslatableString | null;
-    buildId: string;
-    description: TranslatableString | null;
-    youtube: string | null;
-}
-
 export interface FinderData {
     head: FinderBasicArmour3LevelPerkMap;
     torso: FinderBasicArmour2LevelPerkMap;

@@ -1,0 +1,2080 @@
+{
+    "aether_strikers": {
+        "1": {
+            "id": 1,
+            "name": {
+                "en": "Adamant Bolt",
+                "de": "Eisenblitz",
+                "es": "Rayo adamante",
+                "fr": "Explosion implacable",
+                "ja": "アダマントボルト",
+                "pt": "Raio Adamantino",
+                "ru": "Неумолимый поток",
+                "zh": "煌吼崩星炮",
+                "zx": "煌吼崩星炮"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/aetherstrikers/specials/AdamantBolt.png",
+            "slot": "special",
+            "effect": {
+                "en": "Unleash energy in a focused blast, dealing {damageBlast} damage to the first enemy hit. Deals up to +{damage}% damage when Tempest Form and Karma Breaker's effects are active.",
+                "de": "Entfessle Energie in einem konzentrierten Strahl, der am ersten getroffenen Feind {damageBlast} Schaden verursacht. Richtet bis zu +{damage}% Schaden an, wenn die Effekte Sturmform und Karmabrecher aktiv sind.",
+                "es": "Desata energía en una explosión concentrada, infligiendo {damageBlast} de daño al primer enemigo golpeado. Realiza hasta +{damage}% de daño cuando los efectos de Forma Tempestuosa y Rompedor de Karma están activos.",
+                "fr": "Déchaîne de l'énergie dans une explosion concentrée, infligeant {damageBlast} dégâts au premier ennemi touché. lnflige jusqu'à +{damage}% de dégâts quand les effets de Forme tempétueuse et Briseur de Karma sont actifs.",
+                "pt": "Libera energia em uma explosão direcionada, causando {damageBlast} de dano ao primeiro inimigo atingido. Causa até +{damage}% de dano quando os efeitos da Forma Tempestuosa e de Quebra Karma estão ativos.",
+                "ru": "Направьте энергию в сфокусированный поток, наносящий {damageBlast} единиц урона первому противнику на пути. Наносит на {damage}% больше урона, если активны форма Бури и Кармический разлом."
+            },
+            "values": [
+                {
+                    "name": "damage",
+                    "type": "custom",
+                    "value": 100
+                },
+                {
+                    "name": "damageBlast",
+                    "type": "custom",
+                    "value": 900
+                }
+            ],
+            "element": null
+        },
+        "2": {
+            "id": 2,
+            "name": {
+                "en": "Cyclonic Strikeplate",
+                "de": "Zyklonale Schlagplatte",
+                "es": "Placa de golpe ciclónica",
+                "fr": "Plaque cyclonique",
+                "ja": "旋風のストライクプレート",
+                "pt": "Placa ciclônica",
+                "ru": "Ураганная ударная пластина"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/aetherstrikers/mods/CyclonicStrikeplate.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Tempest Form duration increased by {timeIncreased} seconds. When Tempest Form has less than {timeLess} seconds remaining, deal +{damage}% damage.",
+                "de": "Dauer der Strumform wird um {timeIncreased} Sekunden verlängert. Wenn die Sturmform weniger als {timeLess} Sekunden übrig hat, verursache +{damage}% Teilschaden.",
+                "es": "Aumente la duración de Forma Tempestuosa en {timeIncreased} segundos. Cuando Forma Tempestuosa le queden menos de {timeLess} segundos, inflige +{damage}% de daño.",
+                "fr": "La durée de Forme tempétueuse est augmentée de {timeIncreased} secondes. Lorsque Forme tempétueuse a moins de {timeLess} secondes restantes, infligez +{damage}% de dégâts aux membres.",
+                "pt": "Duração da Forma Tempestuosa aumentada em {timeIncreased} segundos. Quando a Forma Tempestuosa tem menos de {timeLess} segundos restantes, cause +{damage}% de dano.",
+                "ru": "Форма бури длится на {timeIncreased} секунд дольше. Когда у формы Бури остается меньше {timeLess} секунд заряда, вы наносите на {damage}% больше урона части тела."
+            },
+            "values": [
+                {
+                    "name": "damage",
+                    "type": "custom",
+                    "value": 15
+                },
+                {
+                    "name": "timeIncreased",
+                    "type": "custom",
+                    "value": 10
+                },
+                {
+                    "name": "timeLess",
+                    "type": "custom",
+                    "value": 10
+                }
+            ],
+            "element": null
+        },
+        "3": {
+            "id": 3,
+            "name": {
+                "en": "Titan's Crash",
+                "de": "Krachen des Titanen",
+                "es": "Choque del titán",
+                "fr": "Crash du Titan",
+                "it": "Schianto Titanico",
+                "ja": "タイタンクラッシュ",
+                "pt": "Queda Titânica",
+                "ru": "Хлопок титана"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/aetherstrikers/specials/TitansCrash.png",
+            "slot": "special",
+            "effect": {
+                "en": "Unleash energy forward in a pressure wave, dealing {damageWave} damage to the closest target and {damageNearbyTarget} damage to nearby target. Deals up to +{damage}% damage when Tempest Form and Karma Breaker's effects are active.",
+                "de": "Entfessle Energie in einer Druckwelle und verursache {damageWave} Schaden am nächsten Ziel und {damageNearbyTarget} Schaden an Zielen in der Nähe. Richtig bis zu +{damage}% Schaden an, wenn die Effekte Sturmform und Karmabrecher aktiv sind.",
+                "es": "Desata energía hacia adelante en forma de onda, infligiendo {damageWave} de daño a los enemigos más cercanos y {damageNearbyTarget} de daño cercanos a este. Realiza hasta +{damage}% de daño cuando los efectos de Forma Tempestuosa y Rompedor de Karma están activos.",
+                "fr": "Déchaîne de l'énergie vers l'avant dans une vague de pression, infligeant {damageWave} dégâts à l'ennemi le plus proche et {damageNearbyTarget} dégâts à 2 autres cibles proches maximum. lnflige jusqu'à +{damage}% de dégâts quand les effets de Forme tempétueuse et Briseur de Karma sont actifs.",
+                "it": "Rilascia frontalmente un'ondata d'energia che infligge {damageWave} danni al bersaglio più vicino e {damageNearbyTarget} danni ad un massimo di altri due nemici a portata. Con attivi gli effetti di \"Forma della tempesta\" e \"Distruttore del Karma\" infligge fino a +{damage} di danni aggiuntivi.",
+                "pt": "Libera energia para frente em uma onda de pressão, causando {damageWave} de dano ao alvo mais próximo e {damageNearbyTarget} de dano a um alvo próximo. Causa até +{damage}% de dano quando os efeitos da Forma Tempestuosa e de Quebra Karma estão ativos.",
+                "ru": "Направьте энергию в ударную волну, наносящую {damageWave} единиц урона ближайшей цели и {damageNearbyTarget} единиц урона 2 ближайшим целям. Дополнительно наносит {damage}% урона, если активны форма Бури и Кармический разлом."
+            },
+            "values": [
+                {
+                    "name": "damage",
+                    "type": "custom",
+                    "value": 100
+                },
+                {
+                    "name": "damageNearbyTarget",
+                    "type": "custom",
+                    "value": 166
+                },
+                {
+                    "name": "damageWave",
+                    "type": "custom",
+                    "value": 500
+                }
+            ],
+            "element": null
+        },
+        "4": {
+            "id": 4,
+            "name": {
+                "en": "Echo Bracedriver",
+                "de": "Schallende Bohrwinde",
+                "es": "Brazaletes de eco",
+                "fr": "Mandrin résonant",
+                "ja": "エコーブレイスドライバー",
+                "pt": "Braçadeira de Eco",
+                "ru": "Резонансная оправа"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/aetherstrikers/mods/EchoBracedriver.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Critical strikes increase the damage dealt by Karma Breaker's damage over time by {damage}% until the debuff ends or is refreshed.",
+                "de": "Kritische Treffer erhöhen den Schaden, den der Karmabrecher über Zeit verursacht, um {damage}%, bis der Effekt endet oder erneuert wird.",
+                "es": "Los golpes críticos aumentan el daño realizado por Rompedor de Karma con el tiempo en un {damage}% hasta que se termine o se refresque.",
+                "fr": "Les coups critiques augmentent les dégâts sur le temps infligés par Briseur de Karma de {damage}% jusqu'à ce que le malus se termine ou soit rafraîchi.",
+                "pt": "Golpes críticos aumentam o dano causado pelo efeito ao longo do tempo de Quebra Karma em {damage}% até que o efeito termine ou seja renovado.",
+                "ru": "Критические удары повышают урон Кармическим разломом на {damage}% до тех пор, пока усиление не закончится или не будет обновлено."
+            },
+            "values": [
+                {
+                    "name": "damage",
+                    "type": "custom",
+                    "value": 10
+                }
+            ],
+            "element": null
+        },
+        "5": {
+            "id": 5,
+            "name": {
+                "en": "Inertial Fistguard",
+                "de": "Träge Faustdeckung",
+                "es": "Guardamanos de Inercia",
+                "fr": "Garde inertielle",
+                "ja": "慣性のフィストガード",
+                "pt": "Guarda-punho Inercial",
+                "ru": "Инертные перчатки"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/aetherstrikers/mods/InertialFistguard.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Surge deals +{damage}% damage. After surging, gain +{speed}% movespeed for {speedTime} seconds. Stacks up to {speedStack} times.",
+                "de": "Vorstoß verursacht +{damage}% Schaden. Nach dem Vorstoß, erhalte +{speed}% Bewegungsgeschwindigkeit für {speedTime} Sekunden. Bis zu {speedStack} Mal stapelbar.",
+                "es": "La afluencia inflige +{damage}% de daño. Tras usarla, gana +{speed}% velocidad de movimiento por {speedTime} segundos. Se acumula hasta {speedStack} veces.",
+                "fr": "Afflux inflige +{damage}% de dégâts. Après un afflux, gagnez +{speed}% de vitesse de déplacement pendant {speedTime} secondes. Se cumule jusqu'à {speedStack} fois.",
+                "pt": "Surto causa +{damage}% de dano. Após usar o surto, ganhe +{speed}% de velocidade de movimento por {speedTime} segundos. Acumula até {speedStack} vezes.",
+                "ru": "Порыв наносит на {damage}% больше урона. После Порыва вы получаете +{speed}% к скорости движения на {speedTime} секунд. Эффект суммируется до {speedStack} раз."
+            },
+            "values": [
+                {
+                    "name": "damage",
+                    "type": "custom",
+                    "value": 25
+                },
+                {
+                    "name": "speed",
+                    "type": "custom",
+                    "value": 5
+                },
+                {
+                    "name": "speedStack",
+                    "type": "custom",
+                    "value": 3
+                },
+                {
+                    "name": "speedTime",
+                    "type": "custom",
+                    "value": 8
+                }
+            ],
+            "element": null
+        }
+    },
+    "axe": {
+        "1": {
+            "id": 1,
+            "name": {
+                "en": "Lightweight Haft",
+                "de": "Leichtes Heft",
+                "es": "Empuñadura Ligera",
+                "fr": "Manche léger",
+                "ja": "軽い柄",
+                "pt": "Cabo Peso Leve",
+                "ru": "Облегченная рукоять"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/axe/mods/LightweightHaft.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Movespeed while charging Horizontal Attacks is now increased instead of decreased and costs no stamina to maintain.",
+                "de": "Die Bewegungsgeschwindigkeit beim Aufladen horizontaler Angriffe wird jetzt erhöht statt verringert, und kostet keine Ausdauer.",
+                "es": "Ahora la velocidad de movimiento al cargar ataques horizontales aumentará en lugar de disminuir y mantenerla no consumirá aguante.",
+                "fr": "Les déplacements tout en chargeant des frappes horizontales sont maintenant accélérés au lieu d'être ralentis et ne coutent plus d'Endurance.",
+                "pt": "A velocidade de movimento durante a execução de Ataques Horizontais agora é aumentada em vez de diminuída, e não consome estamina para manter.",
+                "ru": "Скорость передвижения во время зарядки Горизонтального удара увеличивается вместо того, чтобы уменьшаться, а на ее поддержку больше не расходуется выносливость."
+            },
+            "values": [],
+            "element": null
+        },
+        "2": {
+            "id": 2,
+            "name": {
+                "en": "Overcharged Cylinder",
+                "de": "Überladener Zylinder",
+                "es": "Cilindro Sobrecargado",
+                "fr": "Cylindre surchargé",
+                "ja": "オーバーチャージシリンダー",
+                "pt": "Cilindro Sobrecarregado",
+                "ru": "Перегруженный цилиндр"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/axe/mods/OverchargedCylinder.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Determination can now stack up to {times} times.",
+                "de": "Entschlossenheit kann jetzt bis zu {times} mal gestapelt werden.",
+                "es": "Determinación ahora se puede acumular hasta {times} veces.",
+                "fr": "La détermination peut maintenant s'accumuler jusqu'à {times} fois.",
+                "pt": "Determinação agora pode acumular até {times} vezes.",
+                "ru": "Эффект Решимости может суммироваться до {times} раз."
+            },
+            "values": [
+                {
+                    "name": "times",
+                    "type": "custom",
+                    "value": 4
+                }
+            ],
+            "element": null
+        },
+        "3": {
+            "id": 3,
+            "name": {
+                "en": "Volatile Axecore",
+                "de": "Flüchtiger Axtkern",
+                "es": "Núcleo volátil de hacha",
+                "fr": "Cœur de hache volatil",
+                "ja": "不安定なアックスコア",
+                "pt": "Núcleo de Machado volátil",
+                "ru": "Нестабильный сердечник"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/axe/mods/VolatileAxecore.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Charging attack deals aoe damage to nearby enemies at each charge level.",
+                "de": "Ein aufgeladener Angriff fügt auf jeder Stufe jedem Gegner, im unmittelbaren Umkreis, Flächenschaden hinzu.",
+                "es": "Causa daño de área al cargar ataques, dañando a los enemigos cercanos con cada nivel de carga.",
+                "fr": "Les attaques chargées infligent des dégâts de zone aux ennemis proches pour chaque niveau de charge.",
+                "pt": "Ataques carregados causam dano em área aos inimigos próximos em cada nível de carga.",
+                "ru": "Заряжая атаки вы наносите урон ближайшим врагам."
+            },
+            "values": [],
+            "element": null
+        },
+        "4": {
+            "id": 4,
+            "name": {
+                "en": "Flight of Ruin",
+                "de": "Ruinierungsflug",
+                "es": "Vuelo de la ruina",
+                "fr": "Vol de ruine",
+                "ja": "アックスブーメラン",
+                "pt": "Voo da Ruína",
+                "ru": "Полет разрушения"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/axe/specials/FlightOfRuin.png",
+            "slot": "special",
+            "effect": {
+                "en": "Throw the axe forward, damaging enemies while thrown. Reactivate to call the axe and perform a powerful overhand swing that can generate determination.",
+                "de": "Wirf die Axt, um konstant 60 Schaden zu verursachen und mit jedem Treffer 2 Aethermeter zu erhalten. Reaktiviere, um sie zurückzurufen und einen mächtigen Angriff auszuführen, der bis zu 500 Schaden (weiter erhöht durch Entschlossenheit) verursacht, und 15 Aethermeter zu erhalten.",
+                "es": "Lanza el hacha hacia adelante, infligiendo daño mientras es lanzado. Vuelve a activar para recuperar el hacha y ejecutar un poderoso ataque que genera determinación.",
+                "fr": "Lancez la hache, infligeant en continu 60 de dégâts et gagnez 2 points de jauge par coup. Réactivez pour la rappeler et effectuer une attaque puissante qui inflige jusqu'à 500 de dégâts (augmentés par la détermination) et gagnant 15 points de jauge.",
+                "pt": "Lance o machado para frente, causando dano aos inimigos enquanto é arremessado. Reative para chamar o machado e realizar um poderoso golpe de cima que pode gerar determinação.",
+                "ru": "Бросок секиры, периодически наносящий по 60 единиц урона и заряжающий шкалу способности на 2 единицы. При повторном применении вы вернете секиру и выполните мощный удар, наносящий вплоть до 500 единиц урона (дополнительно увеличивается за счет уровня Решимости) и заряжающий шкалу на 15 единиц."
+            },
+            "values": [],
+            "element": null
+        },
+        "5": {
+            "id": 5,
+            "name": {
+                "en": "Grim Onslaught",
+                "de": "Finsterer Ansturm",
+                "es": "Embate siniestro",
+                "fr": "Assaut Sinistre",
+                "ja": "アックスオンスロート",
+                "pt": "Investida Sombria",
+                "ru": "Беспощадный натиск",
+                "zh": "风暴投掷",
+                "zx": "風暴投擲"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/axe/specials/GrimOnslaught.png",
+            "slot": "special",
+            "effect": {
+                "en": "Throw the axe forward, damaging enemies in its path before landing a distance away. Hitting a Behemoth can generate Resolve and will bounce the axe back towards the user.",
+                "de": "Wirf die Axt nach vorne, um Feinden in ihrem Weg bis zu 800 Schaden (weiter erhöht durch Entschlossenheit) zuzufügen und 15 Aethermeter zu erhalten, wenn sie einen Behemoth trifft. Fange die Axt, um 30 Aethermeter zu erhalten.",
+                "es": "Lanza el hacha hacia adelante, dañando a los enemigos en su camino antes de aterrizar a una cierta distancia. Impactar en un Behemoth puede generar Resolución y hará rebotar el hacha hacia el usuario.",
+                "fr": "Lancez la hache vers l'avant, infligeant jusqu'à 800 de dégâts (augmenté par la détermination) aux ennemis sur son passage et gagnant 15 points de jauge en touchant un Behemoth. Rattrapez la hache pour gagnez 30 points de jauge.",
+                "pt": "Lance o machado para frente, causando dano aos inimigos em seu caminho antes de aterrissar a uma certa distância. Acertar um Behemoth pode gerar Determinação e fará com que o machado retorne na direção do usuário.",
+                "ru": "Бросок секиры, наносящий врагам на своем пути до 800 единиц урона (дополнительно увеличивается за счет решимости) и заряжающий шкалу способности на 15 единиц при попадании в цель. Поймав секиру, вы зарядите шкалу на 30 единиц."
+            },
+            "values": [],
+            "element": null
+        },
+        "6": {
+            "id": 6,
+            "name": {
+                "en": "Railsplitter's Canteen",
+                "de": "Feldflasche des Holzfällers",
+                "es": "Cantimplora de leñador",
+                "fr": "Gamelle du répartiteur",
+                "ja": "レールスプリッターの水筒",
+                "pt": "Cantil do Parte-trilho",
+                "ru": "Фляга дровосека"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/axe/mods/RailsplittersCanteen.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Tonics consumed while your axe is thrown have +{effect}% effectiveness.",
+                "de": "Das Verzehren von Elixieren, während des Wurfes mit deiner Axt, hat eine +{effect}% höhere Effektivität.",
+                "es": "Los tónicos consumidos cuando tu hacha ha sido lanzada tienen +{effect}% de efectividad.",
+                "fr": "Les toniques utilisés pendant que votre hache est lancée ont +{effect}% d'efficacité.",
+                "pt": "Elixires consumidos enquanto seu machado é arremessado têm +{effect}% de eficácia.",
+                "ru": "Выпитые во время полета секиры зелья на {effect}% эффективней."
+            },
+            "values": [
+                {
+                    "name": "effect",
+                    "type": "custom",
+                    "value": 50
+                }
+            ],
+            "element": null
+        },
+        "7": {
+            "id": 7,
+            "name": {
+                "en": "Relentless Onslaught",
+                "de": "Unerbittlicher Ansturm",
+                "es": "Embate incesante",
+                "fr": "Assaul implacable",
+                "ja": "ランブルオンスロート",
+                "pt": "Investida implacável",
+                "ru": "Безжалостный натиск",
+                "it": "Assalto spietato",
+                "zh": "风暴投掷·龙卷",
+                "zx": "風暴投擲·龍捲"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/axe/specials/RelentlessOnslaught.png",
+            "slot": "special",
+            "effect": {
+                "en": "Hurl the axe forward, damaging enemies in its path. Catch the axe to throw it again up to {axeThrow} more times in the next {axeThrowTime} seconds, dealing {axeDamage1}/{axeDamage2}/{axeDamage3} damage (further increased by determination). Does not build meter.",
+                "de": "Wirf die Axt nach vorne, um Feinden in ihrem Weg Schaden zuzufügen. Fange die Axt, um sie in den nächsten {axeThrowTime} Sekunden bis zu {axeThrow} Mal erneut werfen zu können, wobei sie {axeDamage1}/{axeDamage2}/{axeDamage3} Schaden (weiter erhöht durch Entschlossenheit) verursacht. Erhöht nicht das Aethermeter.",
+                "es": "Lanza el hacha hacia adelante, dañando a los enemigos en su camino. Atrapa el hacha para volverla a lanzar hasta {axeThrow} veces más en los siguientes {axeThrowTime} segundos, infligiendo {axeDamage1}/{axeDamage2}/{axeDamage3} de daño (aumenta con cargas de determinación). Los lanzamientos no generan medidor aethérico.",
+                "fr": "Lancez la hache vers l'avant, infligeant des dégâts aux ennemis sur sa trajectoire. Rattrapez la hache pour pouvoir la relancer jusqu'à {axeThrow} fois dans les {axeThrowTime} prochaines secondes, infligeant {axeDamage1}/{axeDamage2}/{axeDamage3} dégâts (augmentés par la détermination). Ne charge pas la jauge.",
+                "hu": "Hajítsd el a fejszét ami megsebzi az ellenséget ami az útjába kerül. Kapd el, hogy újra elhajítsd {axeThrow} még több alkalommal a következő {axeThrowTime} másodpercben. Okozz{axeDamage1}/{axeDamage2}/{axeDamage3} sebzést (elszántság növelés). Nem készít mérőt.",
+                "pt": "Lance o machado para frente, causando dano aos inimigos em seu caminho. Pegue o machado para lançá-lo novamente até mais {axeThrow} vezes nos próximos {axeThrowTime} segundos, causando {axeDamage1}/{axeDamage2}/{axeDamage3} de dano (aumentado ainda mais pela determinação). Não acumula medidor.",
+                "ru": "Бросок секиры, наносящий урон врагам на своем пути. Поймайте секиру, чтобы получить возможность совершить вплоть до {axeThrow} дополнительных бросков в течении следующих {axeThrowTime} секунд, нанося {axeDamage1}/{axeDamage2}/{axeDamage3} единиц урона соответственно (урон дополнительно увеличиватеся за счет решимости). Броски секиры не заряжают шкалу способности."
+            },
+            "values": [
+                {
+                    "name": "axeDamage1",
+                    "type": "custom",
+                    "value": 500
+                },
+                {
+                    "name": "axeDamage2",
+                    "type": "custom",
+                    "value": 600
+                },
+                {
+                    "name": "axeDamage3",
+                    "type": "custom",
+                    "value": 1000
+                },
+                {
+                    "name": "axeThrow",
+                    "type": "custom",
+                    "value": 2
+                },
+                {
+                    "name": "axeThrowTime",
+                    "type": "custom",
+                    "value": 5
+                }
+            ],
+            "element": null
+        },
+        "8": {
+            "id": 8,
+            "name": {
+                "en": "Furious Axecore",
+                "de": "Zorniger Axtkern",
+                "es": "Núcleo de hacha furioso",
+                "fr": "Cœur de hache furieux",
+                "ja": "激怒のアックスコア",
+                "pt": "Núcleo de Machado Furioso",
+                "ru": "Яростный сердечник"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/axe/mods/FuriousAxecore.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Perfectly charged attacks grants +{meter} meter on hit, but no longer grant resolve.",
+                "de": "Perfekt aufgeladene Angriffe gewähren +{meter} Aethermeteraufladung bei einem Treffer, gewähren aber keine Entschlossenheit mehr.",
+                "es": "Los ataques perfectamente cargados otorgan +{meter} medidor aethérico por golpe, pero ya no otorgan determinación.",
+                "fr": "Les attaques chargées parfaitement donnent +{meter} de jauge par coup, mais n'accordent plus «Résolution».",
+                "pt": "Ataques carregados perfeitamente concedem +{meter} de medidor por golpe, mas não concedem determinação.",
+                "ru": "Максимально заряженные атаки дают +{meter} единиц к заряду шкалы способности, но не дают заряд Решимости/Непоколебимости."
+            },
+            "values": [
+                {
+                    "name": "meter",
+                    "type": "custom",
+                    "value": 15
+                }
+            ],
+            "element": null
+        }
+    },
+    "chain_blades": {
+        "1": {
+            "id": 1,
+            "name": {
+                "en": "Hurricane Blades",
+                "de": "Orkanklingen",
+                "es": "Hojas de huracán",
+                "fr": "Lames ouragan",
+                "it": "Lame turbinanti",
+                "ja": "ハリケーンブレード",
+                "pt": "Lâminas Furacão",
+                "ru": "Ураганные клинки"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/chainblades/mods/HurricaneBlades.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Using Blade Spin grants stacking on-next hit damage that is consumed when using other attacks.",
+                "de": "Die Benutzung von Klingenwirbel gewährt einen stapelbaren Angriffsbonus für den nächsten Treffer, der verbraucht wird, wenn andere Angriffe genutzt werden.",
+                "es": "Usar vuelta de hoja otorga una acumulación de daño en el siguiente golpe que se consume utilizando otros ataques.",
+                "fr": "L'utilisation de Vrille-lame octroie une accumulation de bonus de dégâts par coup, qui s'appliquent lors d'autres attaques.",
+                "hu": "A Blade Spin használatával lehetővé teszed az ütések halmozását amely más támadások során keletkezik.",
+                "pt": "Usar o Vórtice de Lâminas concede acúmulo de dano no próximo golpe que é consumido ao usar outros ataques.",
+                "ru": "При использовании Вращения клинков, каждый удар накапливает заряды увеличения урона, которые тратятся при использовании другой атаки."
+            },
+            "values": [],
+            "element": null
+        },
+        "2": {
+            "id": 2,
+            "name": {
+                "en": "Lightweight Chain",
+                "de": "Leichte Kette",
+                "es": "Cadena ligera",
+                "fr": "Chaîne légère",
+                "it": "Catena leggera",
+                "ja": "軽量チェイン",
+                "pt": "Corrente Leve",
+                "ru": "Облегченная цепь"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/chainblades/mods/LightweightChain.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Increase the length of your chains by +{lengthBonus}%. Your Chain Pull deals +{damage}% damage and generates an additional {meter} meter.",
+                "de": "Verlängere deine Ketten um +{lengthBonus}%. Dein Kettenzug verursacht +{damage}% Schaden und füllt zusätzlich das Meter um {meter} auf.",
+                "es": "Aumenta la longitud de tus cadenas un +{lengthBonus}%. El tirón de cadena inflige +{damage}% de daño y genera {meter} de medidor adicional.",
+                "fr": "Augmente la durée de vos chances de +{lengthBonus}%. Vos tractions de chaînes infligent +{damage}% de dégâts et génèrent {meter} mètres supplémentaires.",
+                "hu": "Növeld a láncaid hosszát +{lengthBonus}%. A lánchúzás +{damage}% sebzést okoz és további{meter} mérőt generál.",
+                "pt": "Aumenta o alcance de suas correntes em +{lengthBonus}%. Seu Puxão de Corrente causa +{damage}% de dano e gera um medidor adicional de {meter}.",
+                "ru": "Увеличивает длину цепи на {lengthBonus}%. Притягивание цепью наносит на {damage}% больше урона и дает дополнительные {meter} зарядов шкалы."
+            },
+            "values": [
+                {
+                    "name": "damage",
+                    "type": "custom",
+                    "value": 25
+                },
+                {
+                    "name": "lengthBonus",
+                    "type": "custom",
+                    "value": 25
+                },
+                {
+                    "name": "meter",
+                    "type": "custom",
+                    "value": 20
+                }
+            ],
+            "element": null
+        },
+        "3": {
+            "id": 3,
+            "name": {
+                "en": "Serrated Blades",
+                "de": "Gezackte Klingen",
+                "es": "Cuchillas serradas",
+                "fr": "Lames dentelées",
+                "it": "Lame dentate",
+                "ja": "ノコギリ刃",
+                "pt": "Lâminas Serrilhadas",
+                "ru": "Зазубренные клинки"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/chainblades/mods/SerratedBlades.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Bladed attacks have a chance to cause your next {attacks} lacerating attacks to deal +{damage}% wound damage.",
+                "de": "Klingenangriffe haben eine Chance deine nächsten {attacks} zerfleischenden Angriffe +{damage}% Wundschaden verursachen zu lassen.",
+                "es": "Los ataques afilados tienen una probabilidad de que tus próximos {attacks} ataques lacerantes inflijan +{damage}% de daño hiriente.",
+                "fr": "Les attaques tranchantes ont une chance de conférer à vos {attacks} prochaines attaques lacérantes +{damage}% de dégâts mutilants.",
+                "hu": "A pengetámadásoknak meg van arra az esélyük, hogy a következő {attacks} sebzéses támadások után +{damage}% seb sebzést adnak.",
+                "pt": "Ataques com lâminas têm a chance de fazer com que seus próximos {attacks} ataques lacerantes causem +{damage}% de dano de ferida.",
+                "ru": "Атака клинками может увеличить ранящий урон следующих {attacks} режущих атак на {damage}%."
+            },
+            "values": [
+                {
+                    "name": "attacks",
+                    "type": "custom",
+                    "value": 4
+                },
+                {
+                    "name": "damage",
+                    "type": "custom",
+                    "value": 50
+                }
+            ],
+            "element": null
+        },
+        "4": {
+            "id": 4,
+            "name": {
+                "en": "Cruel Riftstrike",
+                "de": "Grausamer Kluftschlag",
+                "es": "Ataque cruel de fisura",
+                "fr": "Frappe-faille cruelle",
+                "ja": "クルーエル・リフトストライク",
+                "pt": "Ataque da Fissura Cruel",
+                "ru": "Коварный удар бездны",
+                "zh": "虚空残杀",
+                "zx": "虚空殘殺"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/chainblades/specials/CruelRiftstrike.png",
+            "slot": "special",
+            "effect": {
+                "en": "Teleport forward with invulnerability and strike the nearest Behemoth part, dealing {damage} damage and applying a mark that deals {damageMark} damage per second for {damageMarkTime} seconds. When a mark expires, it deals {damageMarkExpires} damage for each other mark active at the time. Mark duration increased to {timeMarkIncreased} seconds if an attack is avoided during the teleport.",
+                "de": "Teleportiere dich mit Unverwundbarkeit vorwärts, treffe das nächste Behemoth-Teil, füge {damage} Schaden, wobei Du eine Markierung setzt, die {damageMarkTime} Sekunden lang {damageMark} Schaden zufügt. Wenn eine Markierung abläuft, fügt sie für jede aktive Markierung {damageMarkExpires} Schaden zu. Die Markierungsdauer wird auf {timeMarkIncreased} Sekunden erhöht, wenn während des Teleports ein Angriff vermieden wird.",
+                "es": "Teletranspórtate hacia delante te hace invulnerable y golpea la parte del Behemoth más cercana, infligiendo {damage} de daño y aplicando una marca que inflige {damageMark} de daño por segundo durante {damageMarkTime} segundos. Cuando una marca desaparece, inflige {damageMarkExpires} de daño por cada otra marca activa en ese momento. La duración de la marca aumenta a {timeMarkIncreased} segundos si se esquiva un ataque durante el teletransporte.",
+                "fr": "Vous téléporte en avant et frappe une partie du béhémoth le plus proche, infligeant {damage} de dégâts et appliquant une marque qui inflige {damageMark} de dégâts par seconde pendant {damageMarkTime} secondes. Lorsqu'une marque expire, elle inflige {damageMarkExpires} de dégâts pour chaque autre marque active. La durée de la marque augmente jusqu'à {timeMarkIncreased} secondes si une attaque est évitée avec la téléportation.",
+                "hu": "Teleportálj előre sebezhetetlenül, és üsd meg a legközelebbi Behemoth testrészét {damage} sebzést okozva, és sebzést okozó jelet alkalmazva {damageMark} okozzon további másodpercenkénti sebzést {damageMarkTime} másodpercig. Amikor egy jelölő lejár, {damageMarkExpires} sebzést okoz az adott időpontban aktív jelölőknek. A jelölés időtartama {timeMarkIncreased} másodpercre nő, ha a teleportálás során elkerülöd a támadást.",
+                "pt": "Teleporte para frente com invulnerabilidade e atinja a parte mais próxima do Behemoth, causando {damage} de dano e aplicando uma marca que causa {damageMark} de dano por segundo por {damageMarkTime} segundos. Quando uma marca expira, ela causa {damageMarkExpires} de dano para cada marca ativa naquele momento. A duração da marca é aumentada para {timeMarkIncreased} segundos se um ataque for evitado durante o teleporte.",
+                "ru": "Телепортирует вперед с неуязвимостью и наносит {damage} единиц урона ближайшей части тела Чудовища, ставит метку, которая наносит {damageMark} единиц урона в секунду на протяжении {damageMarkTime} секунд. Когда срок действия метки истекает, она наносит {damageMarkExpires} единиц урона за каждую активную в это время метку. Длительность действия метки увеличивается на {timeMarkIncreased} секунд, если удалось избежать атаки во время телепорта."
+            },
+            "values": [
+                {
+                    "name": "damage",
+                    "type": "custom",
+                    "value": 75
+                },
+                {
+                    "name": "damageMark",
+                    "type": "custom",
+                    "value": 25
+                },
+                {
+                    "name": "damageMarkExpires",
+                    "type": "custom",
+                    "value": 200
+                },
+                {
+                    "name": "damageMarkTime",
+                    "type": "custom",
+                    "value": 7
+                },
+                {
+                    "name": "timeMarkIncreased",
+                    "type": "custom",
+                    "value": 10
+                }
+            ],
+            "element": null
+        },
+        "5": {
+            "id": 5,
+            "name": {
+                "en": "Reaper's Dance",
+                "de": "Tanz des Schnitters",
+                "es": "Danza del segador",
+                "fr": "Danse de la Faucheuse",
+                "it": "Danza del Mietitore",
+                "ja": "リーパーズ・ダンス",
+                "pt": "Dança do Ceifador",
+                "ru": "Танец жнеца",
+                "zh": "死神之舞",
+                "zx": "死神之舞"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/chainblades/specials/ReapersDance.png",
+            "slot": "special",
+            "effect": {
+                "en": "Push off a nearby target with invulnerability, then use primary or secondary attacks to perform a follow up. Primary: A dash attack to the target that consumes {momentum} momentum. Secondary: A spinning slam that consumes all momentum and deals greatly increased damage per momentum consumed. (Consume {momentumIfNoFollow} momentum if no follow up is performed)",
+                "de": "Stoße dich von einem nahen Ziel mit Unverwundbarkeit ab und setze dann primäre oder sekundäre Attacken ein, um einen Folgeangriff auszuführen. Primär: Ein Sprintangriff auf das Ziel mit Unverwundbarkeit, der {momentum} Momentum verbraucht. Wenn einer Attacke ausgewichen wird, erhalte 30 Stamina-Schild. Sekundär: Ein wirbelnder Schlag, der sämtliches Momentum verbraucht und stark erhöhten Schaden pro verbrauchtes Momentum verursacht. (Verbraucht {momentumIfNoFollow} Momentum, wenn kein Folgeangriff ausgeführt wird.)",
+                "es": "Te aleja del objetivo y te hace invulnerable, luego usar ataque primario o secundario realiza lo siguiente. Primario: Embiste hacia el objetivo consumiendo {momentum} de incercia. Secondary: Un golpe giratorio que consume toda la inercia y inflige más daño por cada inercia consumida. (Consume {momentumIfNoFollow} de inercia si no se continua con ninguno de los ataques)",
+                "fr": "Repoussez une cible proche avec invulnérabilité, , puis utiliser des attaques primaires ou secondaires pour enchaîner. Primaire : une attaque de sprint vers la cible qui consomme {momentum} inertie. Secondaire : Un coup tournant qui consomme toute l'inertie et inflige des dégâts considérable accrus par l'inertie consommé.(consomme {momentumIfNoFollow} inertie si aucun enchaînement n'est effectué.)",
+                "hu": "Taszítsd el a közeli célpontot sebezhetetlenül, majd használj elsődleges vagy másodlagos támadásokat a nyomonkövetéshez. Elsődleges: {momentum} lendületet felemésztő támadás a célpont felé. Másodlagos: Egy pörgő slam amely felemészti az összes lendületet és nagymértékben megnövelt sebzést okoz teljesen elhasznált (Ha nem történik nyomonkövetés, használjon {momentumIfNoFollow} lendületet)",
+                "pt": "Afaste-se um alvo próximo com invulnerabilidade e, em seguida, use ataques primários ou secundários para acompanhar. Primário: Um ataque de investida no alvo que consome {momentum} de impulso. Secundário: Um golpe giratório que consome todo o impulso e causa um aumento significativo de dano por impulso consumido. (Consuma {momentumIfNoFollow} de impulso se nenhum acompanhamento for realizado.)",
+                "ru": "Отталкивает от ближайшей цели с неуязвимостью, дает возможность использовать основную или альтернативную атаку. Основная атака: неуязвимый атакующий рывок расходует {momentum} заряд инерции. Если удалось увернуться от атаки, дает 30 единиц щита выносливости. Альтернативная атака: вращающийся удар, поглащающий все заряды инерции. Наносит урон значительно увеличенный поглащенными зарядами инерции. (Поглощает {momentumIfNoFollow} заряд инерции, если атака не проводится)"
+            },
+            "values": [
+                {
+                    "name": "momentum",
+                    "type": "custom",
+                    "value": 1
+                },
+                {
+                    "name": "momentumIfNoFollow",
+                    "type": "custom",
+                    "value": 1
+                }
+            ],
+            "element": null
+        },
+        "6": {
+            "id": 6,
+            "name": {
+                "en": "Momentum Blades",
+                "de": "Momentum Klingen",
+                "es": "Hojas de impulso",
+                "fr": "Lames à inertie",
+                "ja": "モーメンタムブレード",
+                "pt": "Lâminas Inerciais",
+                "ru": "Инертные лезвия"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/chainblades/mods/MomentumBlades.png",
+            "slot": "mod",
+            "effect": {
+                "en": "After using a special, your next special use within {time} seconds is free.",
+                "de": "Nach dem Benutzen eines Spezialangriffs verbraucht die Verwendung des nächsten innerhalb von {time} Sekunden kein Momentum.",
+                "es": "Después de usar un ataque especial, tu siguiente ataque especial dentro de {time} segundos es gratis.",
+                "fr": "Après avoir utilisé une capacité spéciale, votre prochaine attaque spéciale dans les {time} secondes ne consomme pas d'inertie.",
+                "hu": "Egy speciális képesség használata után a következő használata ingyen van {time} másodpercig.",
+                "pt": "Após usar um especial, seu próximo especial dentro de {time} segundos não terá custo.",
+                "ru": "В течении {time} секунд после использования способности активация следующей - бесплатна."
+            },
+            "values": [
+                {
+                    "name": "time",
+                    "type": "custom",
+                    "value": 4
+                }
+            ],
+            "element": null
+        },
+        "7": {
+            "id": 7,
+            "name": {
+                "en": "Insatiable Dance",
+                "de": "Unstillbarer Tanz",
+                "es": "Danza insaciable",
+                "fr": "Danse insatiable",
+                "ja": "インサティアブルダンス",
+                "pt": "Dança Insaciável",
+                "ru": "Ненасытная пляска",
+                "zh": "贪欲之舞",
+                "zx": "貪慾之舞"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/chainblades/specials/InsatiableDance.png",
+            "slot": "special",
+            "effect": {
+                "en": "Push off a nearby target with invulnerability, then use primary or secondary attacks to perform a followup. Primary: A dash attack to the target that consumes {momentum} momentum. Secondary: A spinning slam that consumes all momentum to heal you and create a {heal} healing orb for each momentum consumed. Targets at or healed to full health gain {damage}% damage for {damageTime} seconds, stacking up to {damageStack} times. (Consume {momentumIfNoFollow} momentum if no follow up is performed.)",
+                "de": "Stoße dich von einem nahen Ziel mit Unverwundbarkeit ab und setze dann primäre oder sekundäre Attacken ein, um einen Folgeangriff auszuführen. Primär: Ein Sprintangriff auf das Ziel. der {momentum} Momentum verbraucht. Sekundär: Ein wirbelnder Schlag, der sämtliches Momentum verbraucht, um dich zu heilen und für jedes verbrauchte Momentum eine Heilungskugel erschafft, die {heal} Gesundheit heilt. Ziele mit voller Gesundheit oder auf volle Gesundheit geheilte Ziele gewinnen für {damageTime} Sek. +{damage}% Schaden, bis zu {damageStack}-mal stapelbar. (Verbraucht {momentumIfNoFollow} Momentum, wenn kein Folgeangriff ausgeführt wird.)",
+                "es": "Te aleja del objetivo y te hace invulnerable, luego usar ataque primario o secundario realiza lo siguiente. Primario: Embiste hacia el objetivo consumiendo {momentum} de incercia. Secundario: Un golpe giratorio que consume toda la inercia para curarte y crea un orbe de salud que cura {heal} por cada inercia consumida. Los objetivos con toda su salud o aquellos que la recuperen obtienen {damage}% de daño durante {damageTime} segundos, se acumula hasta {damageStack} veces. (Consume {momentumIfNoFollow} de inercia si no se continua con ninguno de los ataques.)",
+                "fr": "Repoussez une cible proche avec invulnérabilité, puis utiliser des attaques primaires ou secondaires pour enchaîner. Primaire : une attaque de sprint vers la cible qui consomme {momentum} inertie. Secondaire : un choc tourbillonnant qui consomme toute l'inertie pour vous soigner et crée un orbe soignant {heal} santé par inertie consommée. Les cibles à pleine santé, avant ou après le soin, gagnent +{damage}% de dégâts pendant {damageTime} secondes, qui se cumulent jusqu'à {damageStack} fois (consomme {momentumIfNoFollow} inertie si aucun enchaînement n'est effectué.)",
+                "hu": "Taszítsd el a közeli célpontot sebezhetetlenül, majd használj elsődleges vagy másodlagos támadásokat a nyomonkövetéshez. Elsődleges: {momentum} lendületet felemésztő támadás a célpont felé. Másodlagos: Egy pörgő slam, amely minden lendületet felemészt, hogy meggyógyuljon és minden elhasználtlendülethez egy {heal} gyógyító gömböt hoz létre. A teljes életerőre felgyógyulva {damageTime} másodpercig {damage}% -os sebzést szerezhetsz, akár {damageStack}-szeres halmozással. (Ha nem történik nyomonkövetés, használjon {momentumIfNoFollow} lendületet.)",
+                "pt": "Afaste-se um alvo próximo com invulnerabilidade e, em seguida, use ataques primários ou secundários para acompanhar o alvo. Primário: Um ataque de investida no alvo que consome {momentum} de impulso. Secundário: Um golpe giratório que consome todo o impulso para curá-lo e criar uma esfera de cura de {heal} para cada impulso consumido. Alvos com saúde completa ou curados completamente, ganham +{damage}% de dano por {damageTime} segundos, acumulando até {damageStack} vezes. (Consuma {momentumIfNoFollow} de impulso se nenhum acompanhamento for realizado.)",
+                "ru": "Отталкивает от ближайшей цели с неуязвимостью, дает возможность использовать основную или альтернативную атаку. Основная атака: неуязвимый атакующий рывок к цели расходует {momentum} заряд инерции. Альтернативная атака: вращающийся удар, расходует все заряды инерции, исцеляет вас и создает {heal} сферу здоровья по 150 единиц за каждый израсходованный заряд инерции. Цели, имеющие полное здоровье или полностью восстановившие его, получают {damage}% урона на {damageTime} секунд, эффект складывается до {damageStack} раз. (Расходует {momentumIfNoFollow} заряд инерции, если атака не проводится)"
+            },
+            "values": [
+                {
+                    "name": "damage",
+                    "type": "custom",
+                    "value": 5
+                },
+                {
+                    "name": "damageStack",
+                    "type": "custom",
+                    "value": 4
+                },
+                {
+                    "name": "damageTime",
+                    "type": "custom",
+                    "value": 10
+                },
+                {
+                    "name": "heal",
+                    "type": "custom",
+                    "value": 150
+                },
+                {
+                    "name": "momentum",
+                    "type": "custom",
+                    "value": 1
+                },
+                {
+                    "name": "momentumIfNoFollow",
+                    "type": "custom",
+                    "value": 1
+                }
+            ],
+            "element": null
+        },
+        "8": {
+            "id": 8,
+            "name": {
+                "en": "Demolition Blades",
+                "de": "Zerstörungsklingen",
+                "es": "Cuchillas de demolición",
+                "fr": "Lames de démolition",
+                "ja": "デモリションブレード",
+                "pt": "Lâminas de Demolição",
+                "ru": "Осадные клинки"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/chainblades/mods/DemolitionBlades.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Deal +{damage}% damage to minions, fauna and objects created by Behemoths. On killing a minion, fauna, or object, gain {momentum} momentum.",
+                "de": "Verursache +{damage}% Schaden an Schergen, Fauna und von Behemoths erschaffenen Objekten. Wenn du einen Schergen, Fauna oder ein Objekt zerstörst, erhältst du {momentum} Momentum.",
+                "es": "Inflige +{damage}% de daño a los esbirros, fauna y objetos creados por los Behemoths. Al matar esbirros, fauna u objeto, obtienes {momentum} de inercia.",
+                "fr": "lnfligez +{damage}% de dégâts aux sbires, à la faune et aux objets créés par les Behemoths. Lorsque vous tuez un sbire, une faune ou un objet, vous gagnez {momentum} inertie.",
+                "hu": "Okozz +{damage}% sebzést a csatlósokon, állatvilágon és a tárgyakon amiket a Behemotok készítettek. Egy csatlós, állatvilág vagy tárgy megölésekor {momentum} lendületet nyersz.",
+                "pt": "Causa +{damage}% de dano a lacaios, fauna e objetos criados por Behemoths. Ao eliminar um lacaio, fauna ou objeto, ganhe {momentum} de impulso.",
+                "ru": "Наносят на {damage}% больше урона миньонам, фауне и объектам, которые создают Чудовища. Уничтожение миньона, фауны или объекта дает {momentum} заряд инерции."
+            },
+            "values": [
+                {
+                    "name": "damage",
+                    "type": "custom",
+                    "value": 50
+                },
+                {
+                    "name": "momentum",
+                    "type": "custom",
+                    "value": 1
+                }
+            ],
+            "element": null
+        }
+    },
+    "hammer": {
+        "1": {
+            "id": 1,
+            "name": {
+                "en": "Extended Clip",
+                "de": "Erweitertes Magazin",
+                "es": "Cargador extendido",
+                "fr": "Chargeur étendu",
+                "ja": "拡張マガジン",
+                "pt": "Pente Estendido",
+                "ru": "Увеличенная обойма"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/hammer/mods/ExtendedClip.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Ammo increased to {ammoIncrease}.",
+                "de": "Munition auf {ammoIncrease} erhöht.",
+                "es": "Munición aumentada a {ammoIncrease}.",
+                "fr": "Munitions augmentées à {ammoIncrease}.",
+                "hu": "A lőszer mennyisége {ammoIncrease} nő.",
+                "pt": "Munição aumentada para {ammoIncrease}.",
+                "ru": "Боезапас увеличен до {ammoIncrease}."
+            },
+            "values": [
+                {
+                    "name": "ammoIncrease",
+                    "type": "custom",
+                    "value": 6
+                }
+            ],
+            "element": null
+        },
+        "2": {
+            "id": 2,
+            "name": {
+                "en": "Impulse Crown",
+                "de": "Impulskrone",
+                "es": "Corona de impulso",
+                "fr": "Couronne d'impulsion",
+                "ja": "衝動の冠",
+                "pt": "Coroa de Impulso",
+                "ru": "Импульсный боек"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/hammer/mods/ImpulseCrown.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Aerial Strike grants increased damage dealt for {damageTime} seconds. Bonus is doubled if a Behemoth's head is struck.",
+                "de": "Luftschlag gewährt {damageTime} Sekunden erhöhten Schaden. Der Bonus wird verdoppelt, wenn ein Behemothkopf getroffen wird.",
+                "es": "El golpe aéreo otorga daño incrementado durante {damageTime} segundos. El doble si se golpea la cabeza de un Behemoth.",
+                "fr": "Frappe aérienne accorde une augmentation de dégâts infligés pendant {damageTime} secondes. Bonus doublé si la tête du Behemoth est touchée.",
+                "hu": "Az Aerial Strike megnövelt sebzést biztosít {damageTime} másodpercig. A bónusz duplázódik ha egy Behemoth fejét megütöd.",
+                "pt": "O Golpe Aéreo concede aumento de dano causado por {damageTime} segundos. O bônus é duplicado se a cabeça de um Behemoth for atingida.",
+                "ru": "Удар в прыжке увеличивает наносимый урон на {damageTime} секунд. Эффект удваивается, если поражена голова Чудовища."
+            },
+            "values": [
+                {
+                    "name": "damageTime",
+                    "type": "custom",
+                    "value": 10
+                }
+            ],
+            "element": null
+        },
+        "3": {
+            "id": 3,
+            "name": {
+                "en": "Weighted Crown",
+                "de": "Gewichtete Krone",
+                "es": "Corona pesada",
+                "fr": "Couronne alourdie",
+                "ja": "重厚なる冠",
+                "pt": "Coroa Balanceada",
+                "ru": "Утяжеленный боек"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/hammer/mods/WeightedCrown.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Stagger damage is no longer halved when attacking Behemoth legs.",
+                "de": "Betäubungsschaden ist nicht länger halbiert, wenn du die Beine eines Behemoths angreifst.",
+                "es": "El daño aturdidor ya no se ve reducido a la mitad al atacar a las piernas de los Behemoths.",
+                "fr": "Les dégâts d'étourdissement ne sont plus réduits de moitié quand vous attaquez les jambes des Behemoths",
+                "hu": "A tántorgó sebzés nem a felére csökken ha a Behemoth lábát sebzed.",
+                "pt": "O dano de atordoante não é mais reduzido pela metade ao atacar as pernas do Behemoth.",
+                "ru": "Оглушающий урон больше не уменьшается при нанесении урона по ногам Чудовища."
+            },
+            "values": [],
+            "element": null
+        },
+        "4": {
+            "id": 4,
+            "name": {
+                "en": "Concussive Salvo",
+                "de": "Erschütternde Salve",
+                "es": "Salva conmocionante",
+                "fr": "Salve à concussion",
+                "ja": "コンカッシブサルボ",
+                "pt": "Rajada Concussiva",
+                "ru": "Сотрясающий залп"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/hammer/specials/ConcussiveSalvo.png",
+            "slot": "special",
+            "effect": {
+                "en": "Loads ammo into the hammer before releasing, damage and interrupting behemoths.",
+                "de": "Halte, um Munition in den Hammer zu laden. Lasse los, um eine Explosion zu entfesseln, die basierend auf der geladenen Munition bis zu 360 Schaden verursachen und Behemoths unterbrechen kann. Die Reichweite erhöht sich mit der geladenen Munition.",
+                "es": "Carga munición en el martillo antes de soltarlo, daña e interrumpe a los behemoths.",
+                "fr": "Maintenez pour charger des munitions dans le marteau. Libérez pour déclencher une explosion qui inflige jusqu'à 260 de dégâts en fonction des munitions chargées et peut interrompre les Behemoths. La portée augmente avec des munitions chargées.",
+                "hu": "Elengedés előtt lőszert tölt a kalapácsba, amely megsérti és sebzi a Behemotokat.",
+                "pt": "Carrega munição no martelo antes de liberar a carga, causando dano e interrompendo Behemoths.",
+                "ru": "Удерживайте, чтобы зарядить боеприпасы в молот. Отпустите, чтобы провести залп, наносящий до 360 единиц урона в зависимости от качества боеприпасов. Способен прерывать атаки Чудовищ. Дистанция выстрела увеличивается за счет количества боеприпасов в обойме."
+            },
+            "values": [],
+            "element": null
+        },
+        "5": {
+            "id": 5,
+            "name": {
+                "en": "Mighty Landbreaker",
+                "de": "Mächtiger Landbrecher",
+                "es": "Rompetierras poderoso",
+                "fr": "Scinde-terre majestueux",
+                "ja": "マイティ・ランドブレイカー",
+                "pt": "Quebra-terra Poderoso",
+                "ru": "Могучий землелом",
+                "zh": "灵能激素",
+                "zx": "靈能激素"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/hammer/specials/MightyLandbreaker.png",
+            "slot": "special",
+            "effect": {
+                "en": "Loads ammo into the hammer before releasing, creating an aether vent that buffs players.",
+                "de": "Halte, um Munition in den Hammer zu laden. Lasse los, um einen Aetherschlot zu erschaffen, der Spielern basierend auf der Qualität der Munition bis zu +35% Schaden verleiht, wenn sie auf ihm treten.",
+                "es": "Carga munición en el martillo antes de soltarlo, creando un respiradero de aether que potencia a los jugadores.",
+                "fr": "Maintenez pour charger des munitions dans le marteau. Libérez pour créer un vent d'aether qui booste les joueurs qui passent dessus, leur accordant jusqu'à +35% de dégâts en fonction de la qualité des munitions",
+                "hu": "Elengedés előtt lőszert tölt a kalapácsba amely egy aether nyílást hoz létre ami buffolja a játékosokat.",
+                "pt": "Carrega o martelo antes de liberar a munição, criando uma fenda de aether que fortalece os jogadores.",
+                "ru": "Удерживайте, чтобы зарядить боеприпасы в молот. Отпустите, чтобы создать эфирный источник, который усиливает проходящих по нему Следопытов, увеличивая наносимый ими урон вплоть до 35% в зависимости от качества боеприпасов."
+            },
+            "values": [],
+            "element": null
+        },
+        "6": {
+            "id": 6,
+            "name": {
+                "en": "Antique Clip",
+                "de": "Antikes Magazin",
+                "es": "Cargador antiguo",
+                "fr": "Chargeur antique",
+                "ja": "アンティークマガジン",
+                "pt": "Pente Antigo",
+                "ru": "Старинная обойма"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/hammer/mods/AntiqueClip.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Ammo decreased to {ammoDecrease}, but bonus from aethercharged ammo is increased by {percentDamage}%.",
+                "de": "Munition wird auf {ammoDecrease} reduziert, aber der Bonus von aethergeladener Munition wird um {percentDamage}% erhöht.",
+                "es": "La capacidad máxima de munición es disminuida en {ammoDecrease}, pero la bonificación de las municiones cargadas aethéricamente aumenta en un {percentDamage}%.",
+                "fr": "Munitions réduites à {ammoDecrease}. Le bonus des munitions aetherochargées est augmenté de {percentDamage}%.",
+                "hu": "A lőszer {ammoDecrease} -re csökkent, de az aethercharged lőszer sebzése {percentDamage}% nő.",
+                "pt": "Munição reduzida para {ammoDecrease}, mas o bônus da munição energizada por éter é aumentado em {percentDamage}%.",
+                "ru": "Боезапас уменьшен до {ammoDecrease}, но эффективность эфирозаряженых боеприпасов увеличена на {percentDamage}%."
+            },
+            "values": [
+                {
+                    "name": "ammoDecrease",
+                    "type": "custom",
+                    "value": 2
+                },
+                {
+                    "name": "percentDamage",
+                    "type": "custom",
+                    "value": 300
+                }
+            ],
+            "element": null
+        },
+        "7": {
+            "id": 7,
+            "name": {
+                "en": "Ironheart Landbreaker",
+                "de": "Eisenherzlandbrecher",
+                "es": "Rompetierras acorazado",
+                "fr": "Scinde-terre coeur de fer",
+                "ja": "アイアンハート・ランドブレイカー",
+                "pt": "Quebra-terra do Coração de Ferro",
+                "ru": "Железный землелом"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/hammer/specials/IronheartLandbreaker.png",
+            "slot": "special",
+            "effect": {
+                "en": "Hold to load ammo into the hammer. Release to create an aether vent that buffs players who step over it, granting them +{percentDamageReduction}% damage reduction and up to {healing} healing over {healingTime} seconds when aethercharged.",
+                "de": "Halte, um Munition in den Hammer zu laden. Lasse los, um einen Aetherschlot zu erschaffen, der Spielern +{percentDamageReduction}% Schadensverringerung und bei Aetherladung bis zu {healing} Heilung über {healingTime} Sekunden verleiht.",
+                "es": "Mantén pulsado para cargar la munición en el martillo. Suéltalo para crear un respiradero de aether que otorga una bonificación a los jugadores que lo pisan, dándoles +{percentDamageReduction}% de reducción de daño y hasta {healing} puntos de curación a lo largo de {healingTime} segundos al tener munición cargada aethéricamente.",
+                "fr": "Maintenez pour charger des munitions dans le marteau. Libérez pour créer un puits d'aether qui booste les joueurs qui passent dessus, leur accordant {percentDamageReduction}% de réduction de dégâts et soignant jusqu'à {healing} points de vie en {healingTime} secondes en aetherocharge.",
+                "hu": "Tartsd lenyomva, hogy lőszert tölts a kalapácsba. Elengedés után egy aether nyílást hoz létre ami buffolja azokat a játékosokat akik átmennek rajta amellyel +{percentDamageReduction}% sebzettség csökkenést és akár {healing} gyógyulást biztosít {healingTime} másodpercig amíg aethercharged állapotban vannak.",
+                "pt": "Mantenha pressionado para carregar munição no martelo. Solte para criar uma fenda de éter que fortalece os jogadores que a atravessam, concedendo a eles uma redução de dano de +{percentDamageReduction}% e até {healing} de cura ao longo de {healingTime} segundos quando carregados etericamente.",
+                "ru": "Удерживайте, чтобы зарядить боеприпасы в молот. Отпустите, чтобы создать эфирный источник, который усиливает проходящих по нему Следопытов, снижая получаемый ими урон на {percentDamageReduction}% и восстанавливая им до {healing} единиц здоровья на протяжении {healingTime} секунд, если боеприпасы были дополнительно эфирозаряжены."
+            },
+            "values": [
+                {
+                    "name": "healing",
+                    "type": "custom",
+                    "value": 155
+                },
+                {
+                    "name": "healingTime",
+                    "type": "custom",
+                    "value": 30
+                },
+                {
+                    "name": "percentDamageReduction",
+                    "type": "custom",
+                    "value": 40
+                }
+            ],
+            "element": null
+        },
+        "8": {
+            "id": 8,
+            "name": {
+                "en": "Turbine Trigger",
+                "de": "Turbinenabzug",
+                "es": "Gatillo turbina",
+                "fr": "Gâchette à turbine",
+                "ja": "ターバイントリガー",
+                "pt": "Gatilho Turbina",
+                "ru": "Турбинный курок"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/hammer/mods/TurbineTrigger.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Priming attacks increases attack speed by {percentAttackSpeed}% until the combo ends. Stacks.",
+                "de": "Geladene Angriffe erhöhen die Angriffsgeschwindigkeit um {percentAttackSpeed}% bis die Kombo endet. Stapelbar.",
+                "es": "Cargar ataques incrementa la velocidad de ataque en un {percentAttackSpeed}% hasta que termine el combo. Se acumula.",
+                "fr": "Amorcer des attaques augmente la vitesse d'attaque de {percentAttackSpeed}% jusqu'à ce que le combo se termine. Cumulable.",
+                "hu": "A támadások elindítása növeli a támadási sebességet {percentAttackSpeed}% -kal a kombó végéig. Stackelhető.",
+                "pt": "Ataques carregados aumentam a velocidade de ataque em {percentAttackSpeed}% até o fim do combo. Acumula.",
+                "ru": "Каждый заряженный удар молота увеличивает скорость атаки на {percentAttackSpeed}% до конца комбо. Эффект суммируется."
+            },
+            "values": [
+                {
+                    "name": "percentAttackSpeed",
+                    "type": "custom",
+                    "value": 10
+                }
+            ],
+            "element": null
+        }
+    },
+    "ostian_repeaters": {
+        "7": {
+            "id": 7,
+            "name": {
+                "en": "Marksman Chamber",
+                "de": "Schützenkammer",
+                "es": "Cámara de tirador",
+                "fr": "Chambre de tireur d'élite",
+                "ja": "マークスマンチャンバー",
+                "pt": "Câmara do Atirador",
+                "ru": "Патронник стрелка"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/repeaters/chambers/MarksmanChamber.png",
+            "slot": "chamber",
+            "effect": {
+                "en": "Fires a shot in a line, dealing {damage} damage to the first Behemoth hit. If a part is struck, that part takes {percentDamage}% more damage from Shots for {damageTime} seconds.\n\nEmpowered: Damage bonus increased to {empoweredPercentDamage}%, and {empoweredPercentAllyDamage}% to all allies.",
+                "de": "Feuert einen Schuss in einer Linie, der {damage} Schaden gegen den ersten getroffenen Behemothteil anrichtet. Wenn ein Teil getroffen wird, erleidet es {damageTime} Sekunden lang {percentDamage}% mehr Kern- und Teilschaden durch deine Schüsse.\n\nErmächtigt: Schadensbonus wird auf {empoweredPercentDamage}% sowie {empoweredPercentAllyDamage}% für alle Verbündeten erhöht.",
+                "es": "Dispara en línea recta, infligiendo {damage} de daño al primer Behemoth golpee. Si impacta en una parte, esta recibe {percentDamage}% más de daño de disparos durante {damageTime} segundos.\n\nPotenciado: Tu bonificación de daño aumenta a {empoweredPercentDamage}%, y {empoweredPercentAllyDamage}% a todos los aliados.",
+                "fr": "Effectue un tir en ligne droite qui inflige {damage} points de dégâts (350 si aethérochargé) au premier Behemoth qu'il touche. Si un membre est touché, il reçoit {percentDamage}% de dégâts aux membres et de base en plus des tirs pendant {damageTime} secondes.\n\nAethérochargé : le bonus de dégâts augmente jusqu'à {empoweredPercentDamage}% et un bonus de {empoweredPercentAllyDamage}% est octroyé à tous les alliés.",
+                "hu": "Egyvonalban ad le egy lövést amely {damage} sebzést okoz az első Behemothon akit eltalál. Ha egy átütött testrészt talál el akkor {percentDamage}% több sebzést okoz a lövéstől {damageTime} másodpercig.\n\nFelhatalmazott: Sebzésbónusz {empoweredPercentDamage}% -ra és {empoweredPercentAllyDamage}%- ra nő az összes szövetségesnek.",
+                "pt": "Dispara um tiro em linha, causando {damage} de dano ao primeiro Behemoth atingido. Se uma parte for atingida, aquela parte recebe {percentDamage}% a mais de dano de tiros por {damageTime} segundos.\n\nFortalecido: bônus de dano aumentado para {empoweredPercentDamage}% e {empoweredPercentAllyDamage}% para todos os aliados.",
+                "ru": "Выпускает по прямой снаряд, наносящий {damage} единиц урона первому Чудовищу на пути. Задевая часть тела, вы увеличиваете получаемый ею основной урон и урон части тела от выстрелов на {percentDamage}% в течении {damageTime} секунд.\n\nУсиленный: выпускает по прямой снаряд, наносящий 350 единиц урона первому Чудовищу на пути. Бонус к урону увеличивается до {empoweredPercentDamage}%, союзники также получают {empoweredPercentAllyDamage}% к наносимому урону."
+            },
+            "values": [
+                {
+                    "name": "damage",
+                    "type": "custom",
+                    "value": 350
+                },
+                {
+                    "name": "damageTime",
+                    "type": "custom",
+                    "value": 10
+                },
+                {
+                    "name": "empoweredPercentAllyDamage",
+                    "type": "custom",
+                    "value": 25
+                },
+                {
+                    "name": "empoweredPercentDamage",
+                    "type": "custom",
+                    "value": 60
+                },
+                {
+                    "name": "percentDamage",
+                    "type": "custom",
+                    "value": 25
+                }
+            ],
+            "element": null
+        },
+        "8": {
+            "id": 8,
+            "name": {
+                "en": "Salvo Chamber",
+                "de": "Salvenkammer",
+                "es": "Cámara de salva",
+                "fr": "Chambre à salve",
+                "ja": "サルボチャンバー",
+                "pt": "Câmara de Rajada",
+                "ru": "Залповый патронник"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/repeaters/chambers/SalvoChamber.png",
+            "slot": "chamber",
+            "effect": {
+                "en": "Fires an explosive missile in a line, dealing {damage} damage in an area upon impact.\n\nEmpowered: Fires {missiles} missiles in a spread.",
+                "de": "Feuert eine explosive Rakete in einer Linie, die beim Aufprall {damage} Schaden in einem Bereich anrichtet.\n\nErmächtigt: Feuert {missiles} Raketen in einer Streuung und verursacht erhöhten Schaden.",
+                "es": "Dispara un misil explosivo en línea recta que al impactar, inflige {damage} de daño en un área.\n\nPotenciado: Dispara {missiles} en forma de arco e inflige más daño.",
+                "fr": "Tire un missile explosif en ligne droite qui, à l'impact, inflige {damage} points de dégâts de zone.\n\nAethérochargé: Tire {missiles} missiles en éventail et inflige plus de dégâts.",
+                "hu": "Egy robbanó rakétát lő ki egyenesen és ütközéskor {damage} becsapódáskor sebzést okoz.\n\nFelhatalmazott: {missiles} rakétát lő ki szétterülésben.",
+                "pt": "Dispara um míssil explosivo em linha, causando {damage} de dano em uma área no momento do impacto.\n\nFortalecido: Dispara {missiles} Projéteis em cone.",
+                "ru": "Выпускает по прямой взрывной снаряд, наносящий {damage} единиц урона при попадании.\n\nУсиленный: выстреливает {missiles} снаряда веером и наносит увеличенный урон."
+            },
+            "values": [
+                {
+                    "name": "damage",
+                    "type": "custom",
+                    "value": 450
+                },
+                {
+                    "name": "missiles",
+                    "type": "custom",
+                    "value": 3
+                }
+            ],
+            "element": null
+        },
+        "9": {
+            "id": 9,
+            "name": {
+                "en": "Captain's Grip",
+                "de": "Kapitänsgriff",
+                "es": "Empuñadura de capitán",
+                "fr": "Poignée du capitaine",
+                "ja": "キャプテンのグリップ",
+                "pt": "Empunhadura do Capitão",
+                "ru": "Рукоять капитана"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/repeaters/grips/CaptainsGrip.png",
+            "slot": "grip",
+            "effect": {
+                "en": "Launches a collectible buff a short distance, granting {percentAttackSpeed}% increased attack speed for {attackSpeedTime} seconds when collected.\n\nEmpowered: Grants the same buff to all Slayers.",
+                "de": "Wirft eine aufsammelbare Stärkung, die {attackSpeedTime} Sekunden lang die Angriffsgeschwindigkeit um {percentAttackSpeed}% erhöht, wenn man sie aufnimmt.\n\nErmächtigt: Gewährt allen Slayern dieselbe Stärkung.",
+                "es": "Lanza una mejora a una corta distancia, otorga {percentAttackSpeed}% de velocidad de ataque durante {attackSpeedTime} segundos al recogerse.\n\nPotenciado: Otorga la misma mejora a todos los Slayers.",
+                "fr": "Lance à courte distance un bonus ramassable qui, une fois récupéré, octroie {percentAttackSpeed}% de vitesse d'attaque supplémentaires durant {attackSpeedTime} secondes.\n\nAethérochargé: Donne le même bonus à tous les Slayers.",
+                "hu": "Összegyűjthető buffokat szór ki kis távolságban. Ha összegyüjtöd {percentAttackSpeed}% megnövelt támadási sebességet kapsz {attackSpeedTime} másodpercig.\n\nFelhatalmazott: Ugyanolyan buffot biztosít minden Slayernek.",
+                "pt": "Lança um buff coletável a uma curta distância, concedendo {percentAttackSpeed}% de aumento na velocidade de ataque por {attackSpeedTime} segundos quando coletado.\n\nFortalecido: Concede a mesma vantagem para todos os Slayers.",
+                "ru": "Запускает на небольшое расстояние усилитель, который увеличивает скорость атаки подобравшего на {percentAttackSpeed}% в течении {attackSpeedTime} секунд.\n\nУсиленный: эффект распространяется на всех Следопытов."
+            },
+            "values": [
+                {
+                    "name": "attackSpeedTime",
+                    "type": "custom",
+                    "value": 15
+                },
+                {
+                    "name": "percentAttackSpeed",
+                    "type": "custom",
+                    "value": 15
+                }
+            ],
+            "element": null
+        },
+        "10": {
+            "id": 10,
+            "name": {
+                "en": "Saboteur's Grip",
+                "de": "Sabotuersgriff",
+                "es": "Empuñadura de saboteador",
+                "fr": "Poignée du saboteur",
+                "ja": "工作員のグリップ",
+                "pt": "Empunhadura do Sabotador",
+                "ru": "Рукоять диверсанта"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/repeaters/grips/SaboteursGrip.png",
+            "slot": "grip",
+            "effect": {
+                "en": "Launches an explosive mine that deals {damage} damage. Mine charges after a short period, increasing damage to {increasedDamage}.\n\nEmpowered: Deals {empoweredDamage} damage when charged and can interrupt Behemoths.",
+                "de": "Wirf eine explosive Mine, die {damage} Schaden verursacht. Die Mine wird nach kurzer Zeit scharf und ihr Schaden wird auf {increasedDamage} erhöht.\n\nErmächtigt: Verursacht scharf {empoweredDamage} Schaden und kann Behemoths unterbrechen.",
+                "es": "Lanza una mina explosiva que inflige {damage} de daño. La mina se carga después de un corto período, incrementando su daño a {increasedDamage}.\n\nPotenciado: Inflige {empoweredDamage} de daño cuando está cargada y puede interrumpir Behemoths.",
+                "fr": "Lance une mine explosive qui inflige {damage} points de dégâts. La mine s'amorce après une courte période, augmentant ses dégâts à {increasedDamage}.\n\nAetherochargée: inflige {empoweredDamage} points de dégâts une fois amorcée et peut interrompre les Behemoths.",
+                "hu": "Elindít egy robbanó aknát ami {damage} sebzést okoz. Az akna rövid időn belül feltöltődik amivel {increasedDamage} megnövelt sebzést okoz.\n\nFelhatalmazott: {empoweredDamage} sebzést okoz feltöltött állapotban és megszakíthatja a Behemotokat.",
+                "pt": "Lança uma mina explosiva que causa {damage} de dano. A mina carrega após um curto período, aumentando o dano para {increasedDamage}.\n\nFortalecido: Causa {empoweredDamage} de dano quando carregada e pode interromper Behemoths.",
+                "ru": "Запускает мину, наносящую {damage} единиц урона. Спустя некоторое время мина заряжается, увеличивая наносимый ею урон до {increasedDamage} единиц.\n\nУсиленный: мина наносит {empoweredDamage} единиц урона при полном заряде и может прерывать атаки Чудовищ."
+            },
+            "values": [
+                {
+                    "name": "damage",
+                    "type": "custom",
+                    "value": 400
+                },
+                {
+                    "name": "empoweredDamage",
+                    "type": "custom",
+                    "value": 900
+                },
+                {
+                    "name": "increasedDamage",
+                    "type": "custom",
+                    "value": 700
+                }
+            ],
+            "element": null
+        },
+        "11": {
+            "id": 11,
+            "name": {
+                "en": "Capacitive Magazine",
+                "de": "Kapazitätsmagazin",
+                "es": "Cargador capacitivo",
+                "fr": "Chargeur capacitif",
+                "ja": "エーテル伝達マガジン",
+                "pt": "Munição Capacitiva",
+                "ru": "Вместительный магазин"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/repeaters/mods/CapacitiveMagazine.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Using an ability returns {ammo} standard ammo to the magazine.",
+                "de": "Der Einsatz einer Fähigkeit füllt {ammo} normale Kugeln zurück ins Magazin.",
+                "es": "Al usar una habilidad recuperas {ammo} de munición en el cargador.",
+                "fr": "Utiliser une capacité rend {ammo} munitions standard au chargeur.",
+                "pt": "Usar uma habilidade retorna {ammo} de munição padrão para o pente.",
+                "ru": "Использование способности возвращает {ammo} стандартных боеприпасов в магазин."
+            },
+            "values": [
+                {
+                    "name": "ammo",
+                    "type": "custom",
+                    "value": 8
+                }
+            ],
+            "element": null
+        },
+        "12": {
+            "id": 12,
+            "name": {
+                "en": "Extraction Catalyst",
+                "de": "Extraktionskatalysator",
+                "es": "Catalizador de extracción",
+                "fr": "Catalyseur d'extraction",
+                "ja": "抽出触媒",
+                "pt": "Catalisador de Extração",
+                "ru": "Катализатор поглощения"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/repeaters/mods/ExtractionCatalyst.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Reduce both ability cooldowns by {cooldownReduction} seconds when dodging through Behemoth attacks.",
+                "de": "Reduziere die Abklingzeit beider Fähigkeiten um {cooldownReduction} Sekunden, wenn du durch Behemothangriffe hindurch ausweichst.",
+                "es": "Reduce el enfriamiento de ambas habilidades durante {cooldownReduction} segundos cuando esquivas a través de ataques de Behemoth.",
+                "fr": "Réduit les délais de récupération de toutes les capacités de {cooldownReduction} secondes en esquivant à travers l'attaque d‘un Behemoth.",
+                "pt": "Reduza ambos os tempos de recarga de habilidades em {cooldownReduction} segundos ao esquivar-se dos ataques do Behemoth.",
+                "ru": "Идеальные уклонения уменьшают время перезарядки обеих способностей на {cooldownReduction} секунды."
+            },
+            "values": [
+                {
+                    "name": "cooldownReduction",
+                    "type": "custom",
+                    "value": 2
+                }
+            ],
+            "element": null
+        },
+        "13": {
+            "id": 13,
+            "name": {
+                "en": "Lightweight Frame",
+                "de": "Leichter Rahmen",
+                "es": "Armazón Ligero",
+                "fr": "Cadre léger",
+                "ja": "軽量フレーム",
+                "pt": "Moldura Leve",
+                "ru": "Облегченный каркас"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/repeaters/mods/LightweightFrame.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Gain {percentMovespeed}% increased movespeed when at {currentAmmo} or less ammo.",
+                "de": "Erhalte {percentMovespeed}% mehr Bewegungsgeschwindigkeit, wenn du {currentAmmo} oder weniger Munition hast.",
+                "es": "Ganas {percentMovespeed}% de velocidad de movimiento al tener {currentAmmo} o menos balas.",
+                "fr": "Vitesse de mouvement accrue de {percentMovespeed}% quand vous avez {currentAmmo} munitions restantes ou moins.",
+                "pt": "Ganhe {percentMovespeed}% de aumento na velocidade de movimento quando estiver com {currentAmmo} ou menos de munição.",
+                "ru": "Когда у вас остается {currentAmmo} или меньше патронов, вы передвигаетесь на {percentMovespeed}% быстрее."
+            },
+            "values": [
+                {
+                    "name": "currentAmmo",
+                    "type": "custom",
+                    "value": 6
+                },
+                {
+                    "name": "percentMovespeed",
+                    "type": "custom",
+                    "value": 20
+                }
+            ],
+            "element": null
+        },
+        "14": {
+            "id": 14,
+            "name": {
+                "en": "Lucky Magazine",
+                "de": "Glückliches Magazin",
+                "es": "Cargador afortunado",
+                "fr": "Chargeur chanceux",
+                "ja": "ラッキーマガジン",
+                "pt": "Munição da Sorte",
+                "ru": "Магазин счастливчика"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/repeaters/mods/LuckyMagazine.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Grants {percentCritChance}% critical strike chance for each round missing from the magazine.",
+                "de": "Gewährt {percentCritChance}% kritische Trefferchance für jeden Schuss, der im Magazin fehlt.",
+                "es": "Otorga {percentCritChance}% de probabilidad de golpe crítico por cada munición faltante en el cargador.",
+                "fr": "Donne {percentCritChance}% de chance de coup critique pour chaque munition manquante dans le chargeur.",
+                "pt": "Concede {percentCritChance}% de chance de acerto crítico para cada munição faltando no pente.",
+                "ru": "Дает {percentCritChance}% к шансу критической атаки за каждый отсутствующий патрон в магазине."
+            },
+            "values": [
+                {
+                    "name": "percentCritChance",
+                    "type": "custom",
+                    "value": 2
+                }
+            ],
+            "element": null
+        },
+        "15": {
+            "id": 15,
+            "name": {
+                "en": "Precision Sights",
+                "de": "Präzisionsvisier",
+                "es": "Miras de precisión",
+                "fr": "Mires de précision",
+                "ja": "精密スコープ",
+                "pt": "Miras precisas",
+                "ru": "Бронебойные патроны"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/repeaters/mods/PrecisionSights.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Deal {damage} increased damage when attacking the same part multiple times. Stacks up to {stacks} times.",
+                "de": "Verursache {damage} zusätzlichen Schaden, indem du den selben Körperteil mehrfach angreifst. Bis zu {stacks}-mal stapelbar.",
+                "es": "Inflige {damage} de daño adicional al atacar la misma parte múltiple veces. Se acumula hasta {stacks} veces.",
+                "fr": "Dégâts accrus de {damage} lors d'attaques successives sur la même partie. Se cumule jusqu'à {stacks} fois.",
+                "pt": "Cause {damage} de dano aumentado ao atacar a mesma parte várias vezes. Acumula até {stacks} vezes.",
+                "ru": "Наносите на {damage} единиц больше урона, атакуя одну и ту же часть тела. Эффект суммируется до {stacks} раз."
+            },
+            "values": [
+                {
+                    "name": "damage",
+                    "type": "custom",
+                    "value": 8
+                },
+                {
+                    "name": "stacks",
+                    "type": "custom",
+                    "value": 5
+                }
+            ],
+            "element": null
+        },
+        "22": {
+            "id": 22,
+            "name": {
+                "en": "Scoped Sights",
+                "de": "Zielfernrohr",
+                "es": "Mira telescópica",
+                "fr": "Visées à longue portée",
+                "ja": "補助照準器",
+                "pt": "Mira Ampliada",
+                "ru": "Оптический прицел"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/repeaters/mods/ScopedSights.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Increases damage falloff range by {damageFalloff}%",
+                "de": "Erhöht die Schadensabfallreichweite um {damageFalloff}%",
+                "es": "Incrementa el rango efectivo en {damageFalloff}%",
+                "fr": "Augmente la portée optimale de {damageFalloff}%",
+                "pt": "Aumenta a distância de redução de dano em {damageFalloff}%",
+                "ru": "На {damageFalloff}% увеличивает дистанцию, при которой уменьшается наносимый урон"
+            },
+            "values": [
+                {
+                    "name": "damageFalloff",
+                    "type": "custom",
+                    "value": 25
+                }
+            ],
+            "element": null
+        },
+        "24": {
+            "id": 24,
+            "name": {
+                "en": "Full-Bore Chamber",
+                "de": "Hochgeschwindigkeitskammer",
+                "es": "Cámara de calibre grueso",
+                "fr": "Chambre gros calibre",
+                "ja": "大口径チャンバー",
+                "pt": "Câmara de perfuração maximizada",
+                "ru": "Крупнокалиберный патронник"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/repeaters/chambers/FullBoreChamber.png",
+            "slot": "chamber",
+            "effect": {
+                "en": "Fires a piercing bolt in a line, dealing damage that falls as it travels.\n\nEmpowered: Deals greatly increased damage and pushes the slayer backwards.",
+                "de": "Feuert einen durchbohrenden Bolzen, der mit zunehmender Distanz weniger Schaden verursacht.\n\nErmächtigt: Der Schaden wird deutlich erhöht und der Slayer wird zurückgestoßen.",
+                "es": "Dispara un proyectil perforante en línea recta, infligiendo daño que disminuye con la distancia.\n\nPotenciado: Inflige mucho más daño y empuja al Slayer hacia atrás.",
+                "fr": "Tire un carreau perforant en ligne, infligeant des dégâts décroissants avec la distance.\n\nAethérochargé : Inflige beaucoup plus de dégâts et repousse le Slayer en arrière.",
+                "hu": "Egy átütő csavart lő ki ami leesés közben folyamatos sebzést okoz.\n\nFelhatalmazva: Nagymértékben sebzést okoz és hátralöki a Slayert.",
+                "pt": "Dispara um projétil perfurante em linha reta, causando dano que reduz conforme a distância.\n\nFortalecido: Causa um aumento significativo de dano e empurra o caçador para trás.",
+                "ru": "Выпускает по прямой пронзающий снаряд, урон которого убывает с расстоянием.\n\nУсиленный: наносит гораздо больше урона и отталкивает Следопыта назад."
+            },
+            "values": [],
+            "element": null
+        },
+        "25": {
+            "id": 25,
+            "name": {
+                "en": "Tactician's Magazine",
+                "de": "Taktikermagazin",
+                "es": "Cargador táctico",
+                "fr": "Chargeur du stratège",
+                "ja": "戦術家のマガジン",
+                "pt": "Cartucho do Estrategista",
+                "ru": "Магазин тактика"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/repeaters/mods/TacticiansMagazine.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Empowered Reloading at exactly {currentAmmo} ammo decreases the cooldown of both abilities by {cooldownReduction} seconds.",
+                "de": "Ermächtigtes Nachladen bei exakt {currentAmmo} Munition verringert die Abklingzeit beider Fähigkeiten um {cooldownReduction} Sekunden.",
+                "es": "Hacer una recarga potenciada con {currentAmmo} de munición reduce el enfriamiento de ambas habilidades {cooldownReduction} segundos.",
+                "fr": "Un chargeur vide rechargé avec un rechargement aetherochargé réduit le rechargement des deux capacités de {cooldownReduction} secondes.",
+                "pt": "Fazer uma Recarga Fortalecida com exatamente {currentAmmo} de munição diminui o tempo de recarga de ambas as habilidades em {cooldownReduction} segundos.",
+                "ru": "Перезарядка с усилением при пустой обойме уменьшает время восстановления обеих способностей на {cooldownReduction} секунды."
+            },
+            "values": [
+                {
+                    "name": "cooldownReduction",
+                    "type": "custom",
+                    "value": 4
+                },
+                {
+                    "name": "currentAmmo",
+                    "type": "custom",
+                    "value": 0
+                }
+            ],
+            "element": null
+        },
+        "26": {
+            "id": 26,
+            "name": {
+                "en": "Demolition Sights",
+                "de": "Zerstörungsvisier",
+                "es": "Mira demoledora",
+                "fr": "Mires de démolition",
+                "ja": "デモリションサイト",
+                "pt": "Mira de Demolição",
+                "ru": "Фугасные снаряды"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/repeaters/mods/DemolitionSights.png",
+            "slot": "mod",
+            "effect": {
+                "en": "While empowered, deal +{percentObjectDamage}% damage to objects created by Behemoths.",
+                "de": "Verursache +{percentObjectDamage}% Schaden an Schergen, Fauna und von Behemoths erschaffenen Objekten.",
+                "es": "Mientras esté potenciado, inflige +{percentObjectDamage}% de daño a objetos creados por Behemoths.",
+                "fr": "+{percentObjectDamage}% de dégâts aux sbires, à la faune et aux objets créés par les Behemoths. Quand aetherochargé, le bonus passe à +100%.",
+                "pt": "Enquanto fortalecido, cause +{percentObjectDamage} de dano a objetos criados por Behemoths.",
+                "ru": "Наносит +{percentObjectDamage}% урона миньонам, фауне и предметам, созданным Чудовищем. При усилении бонус увеличивается до +100%."
+            },
+            "values": [
+                {
+                    "name": "percentObjectDamage",
+                    "type": "custom",
+                    "value": 100
+                }
+            ],
+            "element": null
+        }
+    },
+    "sword": {
+        "4": {
+            "id": 4,
+            "name": {
+                "en": "Ardent Cyclone",
+                "de": "Glühernder Zyklon",
+                "es": "Ciclón ardiente",
+                "fr": "Cyclone ardent",
+                "it": "Vortice tagliente",
+                "ja": "アーデントサイクロン",
+                "pt": "Ciclone Ardente",
+                "ru": "Безумный вихрь",
+                "zh": "烈风回旋",
+                "zx": "烈風迴旋",
+                "tr": "Alevli Kasırga"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/sword/specials/ArdentCyclone.png",
+            "slot": "special",
+            "effect": {
+                "en": "Activate at full meter to spin, dealing {damage} damage constantly to nearby enemies. Grants {valour} Valour every {valourTime} seconds. Reactivate to slash in a direction, dealing {reactivateDamage} + ({hitBonusDamage} x number of spin hits) to the first enemy hit.",
+                "de": "Bei vollem Aethermeter aktivieren, um mit dem Drehen zu beginnen, ununterbrechbar zu und umliegenden Gegnern konstant {damage} Schaden zuzufügen. Gewährt {valour} Tapferkeit alle {valourTime} Sekunden. Reaktiviere, um in eine Richtung zu schlagen und dem ersten getroffenem Gegner {reactivateDamage} + ({hitBonusDamage}× Anzahl der Drehtreffer) zuzufügen.",
+                "es": "Activala con el medidor aethérico lleno para comenzar a girar e infligir {damage} de daño constante a los enemigos cercanos. Otorga {valour} de valor cada {valourTime} segundos. Reactivala para lacerar en una dirección, infligiendo {reactivateDamage} + (el número de golpes giratorios multiplicado por {hitBonusDamage}) a el primer enemigo golpeado.",
+                "fr": "Activez à pleine jauge pour tourner, devenir insensible aux étourdissements et infliger constamment {damage} points de dégâts aux ennemis proches. Confère {valour} Vaillance toute les {valourTime} secondes. Réactivez pour asséner un coup dans une direction, infligeant {reactivateDamage} + ({hitBonusDamage} x nombre de coups de rotation) au premier ennemi touché.",
+                "it": "Attiva a contatore pieno per roteare. Mentre sei in questo stato sei immune ai sussulti e infliggi {damage} danni per colpo ai nemici vicini per tutta la durata del l'abilità; inoltre guadagni {valour} punti Valore ogni {valourTime} secondi. Riattiva per eseguire un fendente che infligge {reactivateDamage} danni (+{hitBonusDamage} per ogni colpo infetto in rotazione) al primo nemico che colpisci.",
+                "pt": "Ative com medidor cheio para girar, causando {damage} de dano constantemente a inimigos próximos. Concede {valour} Valour a cada {valourTime} segundos. Reative para cortar em uma direção, causando {reactivateDamage} + ({hitBonusDamage} x número de acertos giratórios) ao primeiro inimigo atingido.",
+                "ru": "Активируйте при полной шкале способности, чтобы начать вращаться, получая при этом неуязвимость к оглушению и нанося периодически по {damage} единиц урона ближайшим врагам. Генерирует {valour} заряд Отваги каждые {valourTime} секунды. При повторном применении вы совершаете в указанном направлении удар, наносящий первому попавшемуся врагу {reactivateDamage} + ({hitBonusDamage} х колличество попаданий в процессе вращения) единиц урона."
+            },
+            "values": [
+                {
+                    "name": "damage",
+                    "type": "custom",
+                    "value": 70
+                },
+                {
+                    "name": "hitBonusDamage",
+                    "type": "custom",
+                    "value": 10
+                },
+                {
+                    "name": "reactivateDamage",
+                    "type": "custom",
+                    "value": 500
+                },
+                {
+                    "name": "valour",
+                    "type": "custom",
+                    "value": 1
+                },
+                {
+                    "name": "valourTime",
+                    "type": "custom",
+                    "value": 4
+                }
+            ],
+            "element": null
+        },
+        "5": {
+            "id": 5,
+            "name": {
+                "en": "Valiant Overdrive",
+                "de": "Kühne Überladung",
+                "es": "Sobrecarga valerosa",
+                "fr": "Surcharge vaillante",
+                "ja": "ヴァリアントオーバードライブ",
+                "pt": "Sobrecarga Valente",
+                "ru": "Раж воителя"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/sword/specials/ValiantOverdrive.png",
+            "slot": "special",
+            "effect": {
+                "en": "Activate at full meter to enter Overdrive, gaining +{percentAttackSpeed}% attack speed and causing attacks to deal +{aoeDamageMin}-{aoeDamageMax} aoe damage. Grants {valour} Valour immediately and then {valourRegen} Valour every {valourTime} seconds. Reactivate to dash in a direction (Costs {valourCost} Valour).",
+                "de": "Bei vollem Aethermeter aktivieren, um Überladung zu starten, was {percentAttackSpeed}% gewährt und Angriffen +{aoeDamageMin}-{aoeDamageMax} Flächenschaden hinzufügt. Gewährt sofort {valour} Tapferkeit und dann {valourRegen} Tapferkeit alle {valourTime}. Reaktivieren, um in eine Richtung zu flitzen (kostet {valourCost} Tapferkeit).",
+                "es": "Activala con el medidor aethérico lleno para entrar en Sobrecarga, aumentando +{percentAttackSpeed}% velocidad de ataque y causando que los ataques inflijan +{aoeDamageMin}-{aoeDamageMax} de daño de área. Otorga {valour} de Valor inmediatamente y luego {valourRegen} de Valor cada {valourTime} segundos. Reactívala para deslizarte en una dirección (Cuesta {valourCost} de Valor).",
+                "fr": "Activez avec une jauge pleine pour entrer en mode Surcharge, gagnant +{percentAttackSpeed}% de vitesse d'attaque et ajoutant +{aoeDamageMin}-{aoeDamageMax} de dégâts de zone aux attaques. Confère {valour} Vaillance immédiatement puis {valourRegen} Vaillance toutes les {valourTime} secondes. Réactivez pour vous ruer dans une direction (coûte {valourCost} Vaillance).",
+                "pt": "Ative com medidor cheio para entrar em Sobrecarga, ganhando +{percentAttackSpeed}% de velocidade de ataque e fazendo com que os ataques causem +{aoeDamageMin}-{aoeDamageMax} de dano em área. Concede {valour} de Bravura imediatamente e depois {valourRegen} de Bravura a cada {valourTime} segundos. Reative para dar um salto em uma direção (Custo de {valourCost} Valour).",
+                "ru": "Активируйте при полной шкале способности, чтобы войти в состояние Ража. Скорость атаки увеличивается на {percentAttackSpeed}%, а ваши удары наносят {aoeDamageMin}-{aoeDamageMax} единиц урона по области. Генерирует {valour} заряд Отваги, а затем еще по {valourRegen} каждые {valourTime} секунды. При повторном применении вы совершаете рывок (расходует {valourCost} заряд Отваги)."
+            },
+            "values": [
+                {
+                    "name": "aoeDamageMax",
+                    "type": "custom",
+                    "value": 80
+                },
+                {
+                    "name": "aoeDamageMin",
+                    "type": "custom",
+                    "value": 60
+                },
+                {
+                    "name": "percentAttackSpeed",
+                    "type": "custom",
+                    "value": 20
+                },
+                {
+                    "name": "valour",
+                    "type": "custom",
+                    "value": 1
+                },
+                {
+                    "name": "valourCost",
+                    "type": "custom",
+                    "value": 1
+                },
+                {
+                    "name": "valourRegen",
+                    "type": "custom",
+                    "value": 1
+                },
+                {
+                    "name": "valourTime",
+                    "type": "custom",
+                    "value": 4
+                }
+            ],
+            "element": null
+        },
+        "7": {
+            "id": 7,
+            "name": {
+                "en": "Avenging Overdrive",
+                "de": "Rächende Überladung",
+                "es": "Sobrecarga vengadora",
+                "fr": "Surcharge vengeresse",
+                "ja": "復讐のオーバードライブ",
+                "pt": "Sobrecarga Vingativa",
+                "ru": "Раж мстителя",
+                "zh": "剑心解放·御",
+                "zx": "劍心解放·御"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/sword/specials/AvengingOverdrive.png",
+            "slot": "special",
+            "effect": {
+                "en": "Activate at full meter to enter Overdrive, gaining +{percentAttackSpeed}% attack speed and causing attacks to deal +{aoeDamageMin}-{aoeDamageMax} aoe damage. Reactivate to parry and riposte a Behemoth attack, dealing {damage} damage and granting {valour} Valour when successful ({valourCooldown} second cooldown)",
+                "de": "Bei vollem Aethermeter aktivieren, um Überladung zu beginnen, was die Angriffsgeschwindigkeit um {percentAttackSpeed}% erhöht und Angriffen {aoeDamagemin}-{aoeDamageMax} Flächenschaden hinzufügt. Erneut aktivieren, um einen Behemothangriff zu parieren und einen Konter auszuführen, der {damage} Schaden anrichten kann und {valour} Tapferkeit gewährt, wenn er trifft ({valourCooldown} Sekunden Abklingzeit).",
+                "es": "Activala con el medidor aethérico lleno para entrar en Sobrecarga, incrementando +{percentAttackSpeed}% de velocidad de ataque y causando que los ataques inflijan +{aoeDamageMin}-{aoeDamageMax} de daño en área. Reactivala para bloquear y contraatacar un ataque de un Behemoth, infligiendo {damage} de daño y otorgando {valour} de valor al contraatacar con éxito ({valourCooldown} segundos de enfriamiento)",
+                "fr": "Activez avec une jauge pleine pour entrer en mode Surcharge, gagnant +{percentAttackSpeed}% de vitesse d'attaque et ajoutant +{aoeDamageMin}-{aoeDamageMax} de dégâts de zone aux attaques. Réactivez pour parer une attaque de Behemoth et riposter en infligeant {damage} de dégâts en cas de succès, donnant {valour} Vaillance en cas de succès ({valourCooldown} secondes de recharge)",
+                "pt": "Ative com o medidor cheio para entrar em Sobrecarga, ganhando +{percentAttackSpeed}% de velocidade de ataque e causando ataques que infligem +{aoeDamageMin}-{aoeDamageMax} de dano em área. Reative para cancelar e devolva um ataque de Behemoth, causando {damage} de dano e concedendo {valour} de Bravura quando bem-sucedido (cooldown de {valourCooldown} segundos)",
+                "ru": "Активируется при полной шкале способности, чтобы войти в состояние Ража. Скорость атаки увеличивается на {percentAttackSpeed}%, а ваши удары наносят {aoeDamageMin}-{aoeDamageMax} единиц урона по области. При повторном применении вы парируете атаку Чудовища и совершаете контрудар, наносящий {damage} единиц урона и генерирующий {valour} заряд Отваги при успешном парировании (восстановление {valourCooldown} секунд)"
+            },
+            "values": [
+                {
+                    "name": "aoeDamageMax",
+                    "type": "custom",
+                    "value": 80
+                },
+                {
+                    "name": "aoeDamageMin",
+                    "type": "custom",
+                    "value": 60
+                },
+                {
+                    "name": "damage",
+                    "type": "custom",
+                    "value": 800
+                },
+                {
+                    "name": "percentAttackSpeed",
+                    "type": "custom",
+                    "value": 20
+                },
+                {
+                    "name": "valour",
+                    "type": "custom",
+                    "value": 1
+                },
+                {
+                    "name": "valourCooldown",
+                    "type": "custom",
+                    "value": 2
+                }
+            ],
+            "element": null
+        },
+        "9": {
+            "id": 9,
+            "name": {
+                "en": "Dynamic Bladecore",
+                "de": "Dynamischer Klingenkern",
+                "es": "Núcleo de hoja dinámico",
+                "fr": "Coeur de lame dynamique",
+                "ja": "力強い刃核",
+                "pt": "Núcleo Dinâmico",
+                "ru": "Динамический сердечник"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/sword/mods/DynamicBladecore.png",
+            "slot": "mod",
+            "effect": {
+                "en": "After using any Valour combo, your next Valour combo within {damageTime} seconds deals +{percentDamage}% damage.",
+                "de": "Nach der Verwendung einer Tapferkeits-Kombo fügt deine nächste Tapferkeits-Kombo innerhalb von {damageTime} Sekunden +{percentDamage}% Schaden zu.",
+                "es": "Tras usar cualquier como de valor, el siguiente dentro de {damageTime} segundos infligirá +{percentDamage}% de daño.",
+                "fr": "Après avoir utilisé n'importe quel combo de Vaillance, votre prochain combo de Vaillance dans les {damageTime} secondes inflige +{percentDamage}% de dégâts.",
+                "pt": "Após usar qualquer combo de Bravura, seu próximo combo de Bravura dentro de {damageTime} segundos causa +{percentDamage}% de dano.",
+                "ru": "После выполнения любого комбо Отваги, следующее комбо Отваги выполненное в течении {damageTime} секунд нанесет на {percentDamage}% больше урона."
+            },
+            "values": [
+                {
+                    "name": "damageTime",
+                    "type": "custom",
+                    "value": 5
+                },
+                {
+                    "name": "percentDamage",
+                    "type": "custom",
+                    "value": 30
+                }
+            ],
+            "element": null
+        },
+        "10": {
+            "id": 10,
+            "name": {
+                "en": "Keen Edge",
+                "de": "Scharfe Klinge",
+                "es": "Filo afilado",
+                "fr": "Fil du rasoir",
+                "ja": "鋭い刃",
+                "pt": "Lâmina Afiada",
+                "ru": "Заточенный клинок"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/sword/mods/KeenEdge.png",
+            "slot": "mod",
+            "effect": {
+                "en": "After dealing damage with the Bladesurge projectile, increase your movement speed by {percentMovespeed}% for {movespeedTime} seconds. Additionally, after the Bladesurge projectile travels a short distance, the damage is increased by {percentDamage}%.",
+                "de": "Nachdem du mit dem Projektil der Klingenwoge Schaden verursacht hast, wird deine Bewegungsgeschwindigkeit {movespeedTime} Sekunden lang um {percentMovespeed}% erhöht. Zusätzlich wird, nachdem das Projektil der Klingenwoge eine kurze Distanz zurückgelegt hat, der Schaden um {percentDamage}% erhöht.",
+                "es": "Tras infligir daño con el proyectil de sobrecarga de hoja, aumenta tu velocidad de movimiento en {percentMovespeed}% durante {movespeedTime} segundos. Además, cuando el proyectil recorre una corta distancia, aumenta su daño en {percentDamage}%.",
+                "fr": "Après avoir infligé des dégâts avec le projection de « Déferlement de lame », vous gagnez {percentMovespeed}% de vitesse de mouvement pendant {movespeedTime} secondes. De plus, après que le projectile de « Déferlement de lame » a parcouru une courte distance, les dégâts sont augmentés de {percentDamage}%.",
+                "pt": "Após causar dano com Sobrecarga laminar, aumenta sua velocidade de movimento em {percentMovespeed}% por {movespeedTime} segundos. Além disso, depois que a Sobrecarga laminar percorre uma curta distância, o dano é aumentado em {percentDamage}%.",
+                "ru": "Нанесение урона снарядом Высвобождения эфира увеличивает вашу скорость передвижения на {percentMovespeed}% на {movespeedTime} секунд. Когда снаряд Высвобождения эфира преодолевает небольшое расстояние, его урон увеличивается на {percentDamage}%."
+            },
+            "values": [
+                {
+                    "name": "movespeedTime",
+                    "type": "custom",
+                    "value": 10
+                },
+                {
+                    "name": "percentDamage",
+                    "type": "custom",
+                    "value": 100
+                },
+                {
+                    "name": "percentMovespeed",
+                    "type": "custom",
+                    "value": 25
+                }
+            ],
+            "element": null
+        },
+        "11": {
+            "id": 11,
+            "name": {
+                "en": "Mending Bladecore",
+                "de": "Verheilender Klingenkern",
+                "es": "Núcleo de hoja curativo",
+                "fr": "Coeur de lame réparateur",
+                "ja": "修復する刃核",
+                "pt": "Núcleo Curativo",
+                "ru": "Исцеляющий сердечник"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/sword/mods/MendingBladecore.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Each Valour gained or spent restores {health} health",
+                "de": "Jede erhaltene oder ausgegebene Tapferkeit stellt {health} Gesundheit wieder her.",
+                "es": "Cada valor ganado o gastado restaura {health} de vida",
+                "fr": "Chaque Vaillance gagnée ou dépensée restaure {health} points de vie",
+                "pt": "Cada Bravura ganha ou gasta restaura {health} de vida",
+                "ru": "Каждый полученный или потраченный заряд Отваги восстанавливает {health} единиц здоровья"
+            },
+            "values": [
+                {
+                    "name": "health",
+                    "type": "custom",
+                    "value": 30
+                }
+            ],
+            "element": null
+        },
+        "12": {
+            "id": 12,
+            "name": {
+                "en": "Charged Swordfocus",
+                "de": "Geladener Schwertfokus",
+                "es": "Concentrador de espada cargado",
+                "fr": "Focus d'épée concentré",
+                "ja": "集力の剣",
+                "pt": "Foco Laminar Carregado",
+                "ru": "Заряженный фокус"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/sword/mods/ChargedSwordfocus.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Instead of dealing damage over time, Resounding Echo deals damage once after it expires and deals +{percentDamage}% total damage.",
+                "de": "Anstatt Schaden über einen gewissen Zeitraum anzurichten, fügt das Erklingende Echo den Schaden erst zu, wenn es ausgelaufen ist und verursacht dafür +{percentDamage}% Gesamtschaden.",
+                "es": "En lugar de infligir daño con el tiempo, Eco resonante inflige daño cuando caduca y causa +{percentDamage}% de daño total.",
+                "fr": "Au lieu d'infliger des dégâts dans le temps, « Echo retentissant » inflige des dégâts une fois qu'il a expiré et inflige +{percentDamage}% de dégâts totaux.",
+                "pt": "Em vez de causar dano ao longo do tempo, o Eco Ressoante causa dano uma vez após expirar e inflige +{percentDamage}% de dano total.",
+                "ru": "Резонирующее эхо срабатывает лишь один раз по истечению действия эффекта, но наносит на {percentDamage}% больше урона."
+            },
+            "values": [
+                {
+                    "name": "percentDamage",
+                    "type": "custom",
+                    "value": 35
+                }
+            ],
+            "element": null
+        },
+        "13": {
+            "id": 13,
+            "name": {
+                "en": "Recursive Hilt",
+                "de": "Rekursiver Griff",
+                "es": "Empuñadura recursiva",
+                "fr": "Poignée récursive",
+                "ja": "再起の柄",
+                "pt": "Empunhadura Recursiva",
+                "ru": "Рекурсивная рукоять"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/sword/mods/RecursiveHilt.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Dealing damage with Bladerush restores {stamina} stamina and generates {valour} Valour over {valourTime} seconds. Does not stack.",
+                "de": "Mit dem Klingenansturm Schaden zuzufügen, stellt {stamina} Ausdauer wieder her und generiert im Verlauf von {valourTime} Sekunden {valour} Tapferkeit. Nicht stapelbar.",
+                "es": "Infligir daño con Aceleración de hoja restaura {stamina} de aguante y genera {valour} valor durante {valourTime} segundos. No se acumula.",
+                "fr": "lnfliger des dégâts avec « Ruée de lame » restaure {stamina} points d‘endurance et génère {valour} Vaillances en {valourTime} secondes. Ne se cumule pas.",
+                "pt": "Causar dano com Corrida Ofensiva restaura {stamina} de estamina e gera {valour} de Bravura durante {valourTime} segundos. Não acumula.",
+                "ru": "Нанесение урона стальным рывком восстанавливает {stamina} единиц выносливости и генерирует {valour} заряда Отваги в течении {valourTime} секунд. Эффект не складывается."
+            },
+            "values": [
+                {
+                    "name": "stamina",
+                    "type": "custom",
+                    "value": 20
+                },
+                {
+                    "name": "valour",
+                    "type": "custom",
+                    "value": 3
+                },
+                {
+                    "name": "valourTime",
+                    "type": "custom",
+                    "value": 9
+                }
+            ],
+            "element": null
+        }
+    },
+    "war_pike": {
+        "1": {
+            "id": 1,
+            "name": {
+                "en": "Balanced Spearhead",
+                "de": "Ausgewogene Speerspitze",
+                "es": "Punta equilibrada",
+                "fr": "Pointe équilibré",
+                "ja": "安定した穂先",
+                "pt": "Ponta Balanceada",
+                "ru": "Сбалансированный наконечник"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/warpike/mods/BalancedSpearhead.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Increases damage dealt by {damageIncreasePierceAndHarvest}% each time Piercing and Harvesting attacks are alternated. After the fifth alternating attack, increase damage dealt by {damageIncreaseAfterFifthAttack}% for {duration} seconds. Resets upon combo end.",
+                "de": "Erhöht den angerichteten Schaden jedes Mal um {damageIncreasePierceAndHarvest}%, wenn stechende und sammelnde Angriffe abgewechselt werden. Erhöht den angerichteten Schaden jedes fünfte Mal, wenn stechende und sammelnde Angriffe abgewechselt werden, für {duration} um {damageIncreaseAfterFifthAttack}. Setzt sich am Ende einer Kombo zurück.",
+                "es": "Incrementa el daño infligido {damageIncreasePierceAndHarvest}% cada vez que se altene los ataques perforantes y segadores. Tras el quinto ataque alternativo, incrementa el daño realizado en {damageIncreaseAfterFifthAttack}% durante {duration} segundos. Se reinicia al finalizar el combo.",
+                "fr": "Augmente les dégâts infligés de {damageIncreasePierceAndHarvest}% chaque fois que des attaques perçantes et absorbantes sont alternées. Aprés la cinquième attaque alternée, les dégats infligés augmentent de {damageIncreaseAfterFifthAttack}% pendant {duration} secondes. Réinitialisé à la fin du combo.",
+                "pt": "Aumenta o dano causado em {damageIncreasePierceAndHarvest}% cada vez que os ataques de Perfuração e Colheita são alternados. Após o quinto ataque alternado, aumenta o dano causado em {damageIncreaseAfterFifthAttack}% por {duration} segundos. Reinicia ao finalizar o combo.",
+                "ru": "Урон увеличивается на {damageIncreasePierceAndHarvest}% за каждый переход между колющей и круговой атакой. После пяти чередующихся атак урон увеличивается на {damageIncreaseAfterFifthAttack}% на {duration} секунд. Сбрасывается при завершении комбо."
+            },
+            "values": [
+                {
+                    "name": "damageIncreaseAfterFifthAttack",
+                    "type": "custom",
+                    "value": 25
+                },
+                {
+                    "name": "damageIncreasePierceAndHarvest",
+                    "type": "custom",
+                    "value": 5
+                },
+                {
+                    "name": "duration",
+                    "type": "custom",
+                    "value": 8
+                }
+            ],
+            "element": null
+        },
+        "2": {
+            "id": 2,
+            "name": {
+                "en": "Lightweight Shaft",
+                "de": "Leichter Schaft",
+                "es": "Asta ligera",
+                "fr": "Manche léger",
+                "ja": "軽量シャフト",
+                "pt": "Cabo Leve",
+                "ru": "Облегченно древко"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/warpike/mods/LightweightShaft.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Pike charge attack no longer costs stamina and always critically strikes.",
+                "de": "Der Ansturmangriff des Speers kostet keine Ausdauer mehr und verursacht immer kritische Treffer.",
+                "es": "El ataque de carga de la Pica ya no cuesta aguante y siempre inflige daño crítico.",
+                "fr": "L'attaque de charge à la lance ne coûte plus d'Endurance et est toujours critique.",
+                "pt": "O ataque carregado do Pique de Guerra não gasta mais estamina e sempre causa acertos críticos.",
+                "ru": "Натиск больше не расходует выносливость и всегда наносит критический урон."
+            },
+            "values": [],
+            "element": null
+        },
+        "3": {
+            "id": 3,
+            "name": {
+                "en": "Munitions Amplifier",
+                "de": "Munitionsamplifikator",
+                "es": "Amplificador de municiones",
+                "fr": "Amplificateur de munitions",
+                "ja": "弾薬増幅器",
+                "pt": "Amplificador de Munições",
+                "ru": "Усилитель снарядов"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/warpike/mods/MunitionsAmplifier.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Stored ammo quality increases slowly over time, up to max. Stored ammo quality is also increased by an additional {ammoQuality}%.",
+                "de": "Die Qualität von gespeicherter Munition verbessert sich über Zeit, bis zum Maximum. Zusätzlich wird die Qualität gespeicherter Munition um weitere {ammoQuality}% erhöht.",
+                "es": "La calidad de la munición almacenada aumenta lentamente con el paso del tiempo, hasta alcanzar su nivel máximo. La calidad de la munición almacenada también se incrementa un {ammoQuality}% adicional.",
+                "fr": "La qualité des munitions stockées augmente lentement au fil du temps, jusqu'au maximum. La qualité des munitions stockées est\naméliorée de {ammoQuality}% supplémentaires.",
+                "pt": "A qualidade da munição armazenada aumenta lentamente ao longo do tempo, até o máximo. A qualidade da munição armazenada também é aumentada em mais {ammoQuality}%.",
+                "ru": "Качество сохраненных снарядов постепенно улучшается до максимального. Качество сохраненных снарядов дополнительно улучшается на {ammoQuality}%."
+            },
+            "values": [
+                {
+                    "name": "ammoQuality",
+                    "type": "custom",
+                    "value": 25
+                }
+            ],
+            "element": null
+        },
+        "4": {
+            "id": 4,
+            "name": {
+                "en": "Concussive Payload",
+                "de": "Erschütternde Ladung",
+                "es": "Carga conmocionante",
+                "fr": "Charge à concussion",
+                "ja": "エーテルマグナム",
+                "pt": "Carga Concussiva",
+                "ru": "Сотрясающий заряд"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/warpike/specials/ConcussivePayload.png",
+            "slot": "special",
+            "effect": {
+                "en": "Press to convert meter into ammo. Hold to spend ammo to fire a missile that deals up to {damage} damage based on ammo quality and can interrupt Behemoths.",
+                "de": "Drücken, um Aethermeter in Munition umzuwandeln. Halte, um Munition zu verbrauchen und ein Geschoss abzufeuern, das basierend auf der Qualität der Munition bis zu {damage} Schaden verursacht und Behemoth unterbrechen kann.",
+                "es": "Pulsa para convertir el medidor aethérico en munición. Mantén pulsado para gastar munición y dispara un misil que inflige hasta {damage} de daño según la calidad de la munición y puede interrumpir a los Behemoths.",
+                "fr": "Appuyez pour convertir la jauge en munitions. Maintenez pour dépenser des munitions et tirer un missile qui peut interrompre les Behemoths, infligeant jusqu'à {damage} points de dégâts suivant la qualité des munitions.",
+                "pt": "Pressione para converter medidor em munição. Mantenha pressionado para gastar munição e disparar um míssil que causa até {damage} de dano com base na qualidade da munição e pode interromper Behemoths.",
+                "ru": "Нажмите, чтобы конвертировать заряд шкалы способности в снаряд. Удерживайте, чтобы выпустить снаряд, способный прервать атаки Чудовищ и наносящий до {damage} единиц урона в зависимости от качества снаряда."
+            },
+            "values": [
+                {
+                    "name": "damage",
+                    "type": "custom",
+                    "value": 1200
+                }
+            ],
+            "element": null
+        },
+        "5": {
+            "id": 5,
+            "name": {
+                "en": "Savage Wellspring",
+                "de": "Grausamer Ursprung",
+                "es": "Manantial salvaje",
+                "fr": "Source Sauvage",
+                "ja": "サベージウェルスプリング",
+                "pt": "Nascente Selvagem",
+                "ru": "Источник свирепости"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/warpike/specials/SavageWellspring.png",
+            "slot": "special",
+            "effect": {
+                "en": "Press to convert meter into ammo. Hold to spend ammo to create an aura that buffs nearby allies with up to +{percentCritChance}% critical strike chance based on ammo quality for {critChanceTime} seconds.",
+                "de": "Drücke, um Aethermeter in Munition umzuwandeln. Halte, um Munition zu verbrauchen und eine Aura zu erschaffen, die Verbündeten in der Nähe basierend auf der Qualität der Munition {critChanceTime} Sekunden lang bis zu +{percentCritChance}% Chance auf kritische Treffer verleiht.",
+                "es": "Pulsa para convertir el medidor aethérico en munición. Mantén pulsado para gastar munición y crear un aura que otorga a los aliados cercanos una mejora de hasta +{percentCritChance}% de probabilidad crítica según la calidad de la munición durante {critChanceTime} segundos.",
+                "fr": "Appuyez pour convertir la jauge en munitions. Maintenez pour dépenser des munitions et créer une aura qui augmente de +{percentCritChance}% les chances de coup critique des alliés proches pendant {critChanceTime} secondes selon la qualité des munitions.",
+                "pt": "Pressione para converter medidor em munição. Mantenha pressionado para gastar munição e criar uma aura que fortalece aliados próximos com até +{percentCritChance}% de chance de ataque crítico com base na qualidade da munição por {critChanceTime} segundos.",
+                "ru": "Нажмите, чтобы конвертировать заряд шкалы способности в снаряд. Удерживайте, чтобы потратить снаряд и создать ауру, на {critChanceTime} секунд дающую ближайшим союзникам до {percentCritChance}% к шансу нанести критический урон в зависимости от качества снаряда."
+            },
+            "values": [
+                {
+                    "name": "critChanceTime",
+                    "type": "custom",
+                    "value": 10
+                },
+                {
+                    "name": "percentCritChance",
+                    "type": "custom",
+                    "value": 30
+                }
+            ],
+            "element": null
+        },
+        "6": {
+            "id": 6,
+            "name": {
+                "en": "Barbed Spearhead",
+                "de": "Stachelige Speerspitze",
+                "es": "Punta cruel",
+                "fr": "Pointe Barbelé",
+                "ja": "かかりのついた穂先",
+                "pt": "Ponta Farpada",
+                "ru": "Зазубренный наконечник"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/warpike/mods/BarbedSpearhead.png",
+            "slot": "mod",
+            "effect": {
+                "en": "After a dodge piercing attack, gain +{percentWoundDamage}% wound damage for {woundDamageTime} seconds.",
+                "de": "Erhalte {percentWoundDamage}% Wundschaden für {woundDamageTime} Sekunden, nach dem Ausweichen eines durchdringenden Angriffs.",
+                "es": "Luego de un ataque evasivo perforante, ganas +{percentWoundDamage}% de daño hiriente durante {woundDamageTime} segundos.",
+                "fr": "Après une attaque d'esquive perçante, augmente les dégâts mutilants de {percentWoundDamage}% pendant {woundDamageTime} secondes.",
+                "pt": "Após esquivar-se de um ataque perfurante, ganhe +{percentWoundDamage}% de dano de ferida por {woundDamageTime} segundos.",
+                "ru": "Совершенный после уклонения пронзающий удар увеличивает на {percentWoundDamage}% наносимый ранящий урон в течении {woundDamageTime} секунд."
+            },
+            "values": [
+                {
+                    "name": "percentWoundDamage",
+                    "type": "custom",
+                    "value": 50
+                },
+                {
+                    "name": "woundDamageTime",
+                    "type": "custom",
+                    "value": 8
+                }
+            ],
+            "element": null
+        },
+        "7": {
+            "id": 7,
+            "name": {
+                "en": "Reckless Leap",
+                "de": "Tollkühner Sprung",
+                "es": "Salto imprudente",
+                "fr": "Charge Téméraire",
+                "ja": "レックレス・リープ",
+                "pt": "Salto Imprudente",
+                "ru": "Безрассудный прыжок",
+                "zh": "神兵天降",
+                "zx": "神兵天降"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/warpike/specials/RecklessLeap.png",
+            "slot": "special",
+            "effect": {
+                "en": "Press to convert meter into ammo. Hold to spend ammo and perform a flying lunge attack that deals up to {damage} damage based on distance and ammo quality.",
+                "de": "Drücken, um Aethermeter in Munition umzuwandeln. Halte, um Munition zu verbrauchen, und führe einen Sprungangriff aus, der basierend auf der Distanz und der Qualität der Munition bis zu {damage} Schaden verursacht.",
+                "es": "Convierte el medidor aethérico en munición que, al gastarse, te permite realizar un ataque volador de embestida que inflige hasta {damage} puntos de daño según la distancia recorrida y la calidad de la munición.",
+                "fr": "Appuyez pour convertir la jauge en munitions. Maintenez pour dépenser des munitions et effectuer une charge aérienne qui inflige jusqu'à {damage} points de dégâts suivant la distance parcourue et la qualité des munitions.",
+                "pt": "Pressione para converter a barra de energia em munição. Mantenha pressionado para gastar munição e realizar um ataque de mergulho aéreo que causa até {damage} de dano, com base na distância e na qualidade da munição.",
+                "ru": "Нажмите, чтобы конвертировать заряд шкалы способности в снаряд. Удерживайте, чтобы потратить снаряд и совершить выпад в полете, наносящий до {damage} единиц урона в зависимости от дистанции и качества снаряда.",
+                "zh": "将武器能量转化为弹药，长按进行一次长距离的跳跃攻击，根据弹药质量和跳跃距离最多造成{damage}点伤害。",
+                "zx": "將武器能量轉化為彈藥，長按進行一次長距離的跳躍攻擊，根據彈藥質量和跳躍距離最多造成{damage}點傷害。"
+            },
+            "values": [
+                {
+                    "name": "damage",
+                    "type": "custom",
+                    "value": 1500
+                }
+            ],
+            "element": null
+        },
+        "8": {
+            "id": 8,
+            "name": {
+                "en": "Executioner's Spearhead",
+                "de": "Speerspitze des Henkers",
+                "es": "Cabeza de lanza de verdugo",
+                "fr": "Fer de lance du bourreau",
+                "ja": "処刑人の穂先",
+                "pt": "Lança do Carrasco",
+                "ru": "Наконечник палача"
+            },
+            "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/warpike/mods/ExecutionersSpearhead.png",
+            "slot": "mod",
+            "effect": {
+                "en": "Each time you wound or assist wounding a Behemoth, gain {percentDamage}% damage for {damageTime} seconds. Stacks up to {stacks}.",
+                "de": "Wann immer du einen Behemothteil verwundest oder bei der Verwundung hilfst, erhältst du für {damageTime} Sekunden +{percentDamage}% Schaden. Bis zu {stacks}-mal stapelbar.",
+                "es": "Cada vez que inflijas heridas o ayudes a herir a un Behemoth, ganas {percentDamage}% de daño durante {damageTime} segundos. Se acumula hasta {stacks}.",
+                "fr": "Chaque fois que vous blessez ou aidez à blesser une partie de Behemoth, gagnez {percentDamage}% de dégâts pendant {damageTime} seconds. Cumulable {stacks} fois.",
+                "pt": "Cada vez que você ferir ou ajudar a ferir um Behemoth, ganhe +{percentDamage}% de dano por {damageTime} segundos. Acumula até {stacks} vezes.",
+                "ru": "За каждое ранение или помощь в ранении части тела Чудовища вы получаете +{percentDamage}% к урону на {damageTime} секунд. Эффект суммируется до {stacks} раз."
+            },
+            "values": [
+                {
+                    "name": "damageTime",
+                    "type": "custom",
+                    "value": 45
+                },
+                {
+                    "name": "percentDamage",
+                    "type": "custom",
+                    "value": 8
+                },
+                {
+                    "name": "stacks",
+                    "type": "custom",
+                    "value": 5
+                }
+            ],
+            "element": null
+        }
+    }
+}

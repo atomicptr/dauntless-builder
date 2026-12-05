@@ -1,12 +1,10 @@
-// Pulls translations from Crowdin into src/lib/static/*.json, like phalanx's app:crowdin-sync did.
-// Usage: CROWDIN_TOKEN=... CROWDIN_PROJECT=... node scripts/crowdin-sync.js
-import { readFileSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const staticDir = fileURLToPath(new URL("../src/lib/static/", import.meta.url));
 const api = "https://api.crowdin.com/api/v2";
 
-// our language key -> crowdin language id
 const crowdinLanguages = {
     de: "de",
     es: "es-ES",
@@ -21,11 +19,9 @@ const crowdinLanguages = {
     hu: "hu",
 };
 
-// Same as phalanx's TranslationService::makeIdent (Str::slug of "App\Models\<Model>-<id>-<field>").
 const ident = (model, id, field) => `app-models-${model}-${id}-${field}`.toLowerCase();
 
-// Yields [ident, translatable string object] for every string phalanx sent to Crowdin.
-function* translatableStrings({ weapons, armours, perks, lanternCores, builds }) {
+function* translatableStrings({ weapons, armours, perks, lanternCores }) {
     for (const w of Object.values(weapons)) {
         yield [ident("weapon", w.id, "name"), w.name];
         for (const ability of ["special", "active", "passive"]) {
@@ -53,13 +49,8 @@ function* translatableStrings({ weapons, armours, perks, lanternCores, builds })
             yield [ident("lanterncore", l.id, ability), l[ability]?.description];
         }
     }
-    for (const b of builds) {
-        yield [ident("build", b.id, "name"), b.name];
-        yield [ident("build", b.id, "description"), b.description];
-    }
 }
 
-// Mutates data: translations is { [lang]: { [ident]: string } }, stats is i18n.json's __stats.
 export const applyTranslations = (data, translations, stats) => {
     for (const [lang, strings] of Object.entries(translations)) {
         for (const [key, str] of translatableStrings(data)) {
@@ -77,6 +68,77 @@ export const applyTranslations = (data, translations, stats) => {
     data.i18n.__stats = stats;
 };
 
+const legacySystems = ["reforged", "unforged"];
+
+const legacyTypes = ["weapons", "armours", "perks", "cells", "parts", "lanterns", "omnicells"];
+
+const readLegacyData = (system) =>
+    Object.fromEntries(
+        legacyTypes.map((type) => [type, JSON.parse(readFileSync(`${staticDir}${system}/${type}.json`, "utf8"))]),
+    );
+
+const isTranslatable = (v) =>
+    v !== null &&
+    typeof v === "object" &&
+    typeof v.en === "string" &&
+    Object.values(v).every((s) => typeof s === "string");
+
+export function* legacyStrings(value, path) {
+    if (isTranslatable(value)) {
+        yield [path, value];
+    } else if (value !== null && typeof value === "object") {
+        for (const [key, child] of Object.entries(value)) {
+            yield* legacyStrings(child, `${path}.${key}`);
+        }
+    }
+}
+
+const legacyIdent = (path) => {
+    const [system, type, ...rest] = path.split(".");
+    return [system, type.replace(/s$/, ""), ...rest].join("-").toLowerCase();
+};
+
+export const legacyIdents = (data, system) => {
+    const identOf = new Map();
+    return [...legacyStrings(data, system)].map(([path, str]) => {
+        if (!identOf.has(str.en)) {
+            identOf.set(str.en, legacyIdent(path));
+        }
+
+        return [identOf.get(str.en), str];
+    });
+};
+
+export const legacySource = (data, system) =>
+    Object.fromEntries(legacyIdents(data, system).map(([ident, str]) => [ident, str.en]));
+
+export const legacyTranslations = (data, system) => {
+    const idents = legacyIdents(data, system);
+    return Object.fromEntries(
+        Object.entries(crowdinLanguages).map(([lang, crowdinLang]) => {
+            const strings = {};
+            for (const [ident, str] of idents) {
+                if (lang in str && !(ident in strings)) {
+                    strings[ident] = str[lang];
+                }
+            }
+
+            return [crowdinLang, strings];
+        }),
+    );
+};
+
+export const applyLegacyTranslations = (data, system, translations) => {
+    const idents = legacyIdents(data, system);
+    for (const [lang, strings] of Object.entries(translations)) {
+        for (const [ident, str] of idents) {
+            if (ident in strings && strings[ident] !== str.en) {
+                str[lang] = strings[ident];
+            }
+        }
+    }
+};
+
 const crowdin = async (path, init = {}) => {
     const res = await fetch(`${api}${path}`, {
         ...init,
@@ -88,18 +150,7 @@ const crowdin = async (path, init = {}) => {
     return (await res.json()).data;
 };
 
-const main = async () => {
-    const project = process.env.CROWDIN_PROJECT;
-    if (!process.env.CROWDIN_TOKEN || !project) {
-        throw new Error("CROWDIN_TOKEN and CROWDIN_PROJECT must be set");
-    }
-
-    const crowdinFiles = await crowdin(`/projects/${project}/files?limit=500`);
-    const fileId = crowdinFiles.find((f) => f.data.name === "data.json")?.data.id;
-    if (!fileId) {
-        throw new Error("data.json not found in Crowdin project");
-    }
-
+const downloadTranslations = async (project, fileId) => {
     const translations = {};
     for (const [lang, crowdinLang] of Object.entries(crowdinLanguages)) {
         const { url } = await crowdin(`/projects/${project}/translations/builds/files/${fileId}`, {
@@ -107,13 +158,32 @@ const main = async () => {
             // skip untranslated so Crowdin's stale English never overwrites ours
             body: JSON.stringify({ targetLanguageId: crowdinLang, skipUntranslatedStrings: true }),
         });
+
         const res = await fetch(url);
         if (!res.ok) {
             throw new Error(`Downloading ${crowdinLang}: ${res.status}`);
         }
+
         translations[lang] = await res.json();
     }
 
+    return translations;
+};
+
+const main = async () => {
+    const project = process.env.CROWDIN_PROJECT;
+    if (!process.env.CROWDIN_TOKEN || !project) {
+        throw new Error("CROWDIN_TOKEN and CROWDIN_PROJECT must be set");
+    }
+
+    const crowdinFiles = await crowdin(`/projects/${project}/files?limit=500`);
+    const fileIdOf = (name) => crowdinFiles.find((f) => f.data.name === `${name}.json`)?.data.id;
+    const fileId = fileIdOf("awakened");
+    if (!fileId) {
+        throw new Error("awakened.json not found in Crowdin project");
+    }
+
+    const translations = await downloadTranslations(project, fileId);
     const progress = await crowdin(`/projects/${project}/languages/progress?limit=500`);
     const stats = {};
     for (const [lang, crowdinLang] of Object.entries(crowdinLanguages)) {
@@ -125,23 +195,67 @@ const main = async () => {
     }
 
     const staticFiles = {
-        weapons: "weapons.json",
-        armours: "armours.json",
-        perks: "perks.json",
-        lanternCores: "lantern-cores.json",
-        builds: "builds.json",
+        weapons: "awakened/weapons.json",
+        armours: "awakened/armours.json",
+        perks: "awakened/perks.json",
+        lanternCores: "awakened/lantern-cores.json",
         i18n: "i18n.json",
     };
+
     const data = Object.fromEntries(
         Object.entries(staticFiles).map(([k, f]) => [k, JSON.parse(readFileSync(staticDir + f, "utf8"))]),
     );
+
     applyTranslations(data, translations, stats);
+
     for (const [k, f] of Object.entries(staticFiles)) {
         writeFileSync(staticDir + f, `${JSON.stringify(data[k], null, 4)}\n`);
     }
+
     console.log(`Imported ${Object.keys(translations).length} languages`);
+
+    for (const system of legacySystems) {
+        const legacyFileId = fileIdOf(system);
+        if (!legacyFileId) {
+            console.log(`${system}.json not found in Crowdin project, skipping`);
+            continue;
+        }
+
+        const data = readLegacyData(system);
+
+        applyLegacyTranslations(data, system, await downloadTranslations(project, legacyFileId));
+
+        for (const [type, items] of Object.entries(data)) {
+            writeFileSync(`${staticDir}${system}/${type}.json`, `${JSON.stringify(items, null, 4)}\n`);
+        }
+
+        console.log(`Imported ${system} translations`);
+    }
+};
+
+const exportLegacySources = (dir) => {
+    const write = (path, json) => {
+        mkdirSync(dirname(path), { recursive: true });
+        writeFileSync(path, `${JSON.stringify(json, null, 4)}\n`);
+    };
+
+    for (const system of legacySystems) {
+        const data = readLegacyData(system);
+        write(`${dir}/${system}.json`, legacySource(data, system));
+        for (const [crowdinLang, strings] of Object.entries(legacyTranslations(data, system))) {
+            if (Object.keys(strings).length > 0) {
+                write(`${dir}/${crowdinLang}/${system}.json`, strings);
+            }
+        }
+
+        console.log(`Wrote ${dir}/${system}.json and its translations`);
+    }
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-    await main();
+    if (process.argv[2] === "export") {
+        exportLegacySources(process.argv[3] ?? ".");
+    } else {
+        await main();
+    }
 }

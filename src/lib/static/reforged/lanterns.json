@@ -1,0 +1,331 @@
+{
+    "1": {
+        "id": 1,
+        "name": {
+            "en": "Drask's Eye",
+            "de": "Drask's Auge",
+            "es": "Ojo de Drask",
+            "fr": "Oeil de Drask",
+            "it": "Sguardo del Drask",
+            "ja": "ドラスク・アイ",
+            "pt": "Olho de Drask",
+            "ru": "Око Драска"
+        },
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/lanterns/DrasksEye.png",
+        "cell": "insight",
+        "instant": null,
+        "hold": {
+            "en": "Fires a lightning bolt in a direction that deals {shockDamage} Shock damage multiple times as it passes through enemies.",
+            "de": "Feuert einen Blitz, der mehrmals {shockDamage} Schock-Schaden zufügt, wenn er durch Feinde geht.",
+            "es": "Lanzas un rayo en una dirección que inflige {shockDamage} de daño eléctrico varias veces al atravesar a los enemigos.",
+            "fr": "Tire un éclair infligeant {shockDamage} points de dégâts de foudre, peut frapper plusieurs fois lorsqu'il traverse des ennemis.",
+            "hu": "Egy villámot lő ki amely {shockDamage} sebzést okoz többször is ahogy áthalad az ellenfeleken.",
+            "it": "Scaglia un fulmine che infligge {shockDamage} danni folgoranti più volte lungo il suo cammino mentre attraversa i nemici.",
+            "ja": "敵を通過する際に400の雷属性ダメージを複数回与える稲妻を一方向へ放つ。",
+            "pt": "Dispara um raio de relâmpago em uma direção que causa {shockDamage} de dano de Choque várias vezes ao passar pelos inimigos.",
+            "ru": "Выпускает заряд молнии, который, проходя через противника, неоднократно наносит по {shockDamage} единиц электрического урона.",
+            "tr": "Düşmanların arasından geçerken birden çok kez {shockDamage} Şok hasarı veren bir şimşek fırlatır."
+        },
+        "values": [
+            {
+                "name": "shockDamage",
+                "type": "custom",
+                "value": 400
+            }
+        ]
+    },
+    "2": {
+        "id": 2,
+        "name": {
+            "en": "Embermane's Rapture",
+            "de": "Embermanes Rausch",
+            "es": "Bravura de Embermane",
+            "fr": "Embuscade de l'Embermane",
+            "it": "Vampa di Embermane",
+            "ja": "エンバーメーン・ラプチャー",
+            "pt": "Arrebatamento do Embermane",
+            "ru": "Упоение Эмбермейна"
+        },
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/lanterns/EmbermanesRapture.png",
+        "cell": "insight",
+        "instant": null,
+        "hold": {
+            "en": "Create a fire ball in front of you that explodes after {fireBallTime} seconds, dealing {blazeDamage} Blaze damage to all nearby enemies.",
+            "de": "Erstelle eine Feuerkugel vor dir, die nach {fireBallTime} Sekunden explodiert und allen Feinden in der Nähe {blazeDamage} Brand Schaden zufügt.",
+            "es": "Crea una bola de fuego delante de ti que explota después de {fireBallTime} segundos, inflige {blazeDamage} de daño ígneo a los enemigos cercanos.",
+            "fr": "Génère une boule de feu devant vous qui explose au bout de {fireBallTime} secondes, infligeant {blazeDamage} points de dégâts incandescents aux ennemis proches.",
+            "hu": "Egy tűzgolyót hoz létre amely {fireBallTime} másodperc múlva robban, {blazeDamage} tűzsebzést okoz az összes közeli ellenfelen.",
+            "it": "Crea davanti a te una palla di fuoco che esplode dopo {fireBallTime} secondi, arrecando {blazeDamage} danni ardenti a tutti i nemici vicini.",
+            "ja": "前方に火の玉を作り出す。4秒後に爆発し、近くの敵に3250の炎属性ダメージを与える。",
+            "pt": "Cria uma bola de fogo em sua frente que explode após {fireBallTime} segundos, causando {blazeDamage} de dano Ígneo a todos os inimigos próximos.",
+            "ru": "Создает перед вами огненный шар, который взрывается через {fireBallTime} секунды, нанося врагам поблизости {blazeDamage} единиц пламенного урона.",
+            "tr": "Önünüzde, {fireBallTime} saniye sonra patlayarak yakındaki tüm düşmanlara {blazeDamage} Blaze hasarı veren bir ateş topu oluşturun."
+        },
+        "values": [
+            {
+                "name": "blazeDamage",
+                "type": "custom",
+                "value": 3250
+            },
+            {
+                "name": "fireBallTime",
+                "type": "custom",
+                "value": 4
+            }
+        ]
+    },
+    "3": {
+        "id": 3,
+        "name": {
+            "en": "Koshai's Bloom",
+            "de": "Koshai's Blüte",
+            "es": "Florecimiento de Koshai",
+            "fr": "Floraison du Koshai",
+            "it": "Bocciolo di rovi",
+            "ja": "コシャイ・ブルーム",
+            "pt": "Florada do Koshai",
+            "ru": "Бутон Кошая"
+        },
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/lanterns/KoshaisBloom.png",
+        "cell": "insight",
+        "instant": null,
+        "hold": {
+            "en": "Dash in a direction, deal {terraDamage} Terra damage to nearby enemies upon arrival, and gain {percentLifesteal}% lifesteal for {lifestealTime} seconds.",
+            "de": "Teleportiere dich in Blickrichtung, füge Feinden in der Nähe bei Ankunft {terraDamage} Terraschaden zu und erhalte {lifestealTime} Sekunden lang {percentLifesteal}% Lebensentzug.",
+            "es": "Te lanzas en una dirección, infliges {terraDamage} de daño Terra a los enemigos cercanos al punto de llegada, y obtienes {percentLifesteal}% de robo de vida durante {lifestealTime} segundos.",
+            "fr": "Vous projette dans une direction, infligeant {terraDamage} points de dégâts telluriques aux ennemis proches du point d'arrivée et conférant {percentLifesteal}% de vol de vie pendant {lifestealTime} secondes.",
+            "hu": "Térjen ki valamelyik irányba és érkezéskor okozzon {terraDamage} földsebzést a közeli elenfeleken és szerezzen {percentLifesteal}% életlopást {lifestealTime} másodpercig.",
+            "it": "Scatta in una direzione infliggendo {terraDamage} danni terrestri ai nemici vicini nel punto d'arrivo e ottieni {percentLifesteal} rubavita per {lifestealTime}.",
+            "pt": "Corra em uma direção, cause {terraDamage} de dano de Telúrico aos inimigos próximos ao chegar e ganhe {percentLifesteal}% de roubo de vida por {lifestealTime} segundos.",
+            "ru": "Вы совершаете рывок в выбранном направлении, при приземлении нанося {terraDamage} природного урона ближайшим врагам, и получаете вампиризм в размере {percentLifesteal}% на {lifestealTime} секунд.",
+            "tr": "Bir yöne atılır, vardığınızda yakındaki düşmanlara {terraDamage} Terra hasarı verir ve {lifestealTime} saniye boyunca %{percentLifesteal} can çalma kazanırsın."
+        },
+        "values": [
+            {
+                "name": "lifestealTime",
+                "type": "custom",
+                "value": 10
+            },
+            {
+                "name": "percentLifesteal",
+                "type": "custom",
+                "value": 15
+            },
+            {
+                "name": "terraDamage",
+                "type": "custom",
+                "value": 2250
+            }
+        ]
+    },
+    "4": {
+        "id": 4,
+        "name": {
+            "en": "Pangar's Shine",
+            "de": "Pangar's Glanz",
+            "es": "Brillo de Pangar",
+            "fr": "Éclat de Pangar",
+            "it": "Aurora del Pangar",
+            "ja": "パンガー・シャイン",
+            "pt": "Brilho de Pangar",
+            "ru": "Сияние Пангара"
+        },
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/lanterns/PangarsShine.png",
+        "cell": "insight",
+        "instant": null,
+        "hold": {
+            "en": "Create a frost pillar in front of you that deals {frostDamage} Frost damage to nearby enemies over {damageTime} seconds.",
+            "de": "Erstelle eine Frostsäule vor dir, die Feinden in der Nähe über {damageTime} Sekunden {frostDamage} Frostschaden zufügt.",
+            "es": "Crea un pilar gélido delante de ti que inflige {frostDamage} de daño gélido a todos los enemigos cercanos durante {damageTime} segundos.",
+            "fr": "Crée un pilier de givre devant vous qui inflige {frostDamage} points de dégâts de givre en {damageTime} secondes aux ennemis proches.",
+            "hu": "Egy fagyoszlopot hozol létre magad előtt, amely {frostDamage} fagysebzést okoz a közeli ellenségeknek {damageTime} másodpercenként.",
+            "it": "Crea una colonna di ghiaccio di fronte a te che infligge fino a {frostDamage} danni congelanti ai nemici vicini per {damageTime} secondi.",
+            "pt": "Cria um pilar gélido na sua frente que causa {frostDamage} de dano Gélido aos inimigos próximos por {damageTime} segundos.",
+            "ru": "Создает перед вами ледяной столп, наносящий всем врагам поблизости вплоть до {frostDamage} единиц морозного урона в течении {damageTime} секунд.",
+            "tr": "Önünüzde, yakındaki düşmanlara {damageTime} saniye boyunca {frostDamage} Ayaz hasarı veren bir buz sütunu oluşturun."
+        },
+        "values": [
+            {
+                "name": "damageTime",
+                "type": "custom",
+                "value": 10
+            },
+            {
+                "name": "frostDamage",
+                "type": "custom",
+                "value": 2500
+            }
+        ]
+    },
+    "5": {
+        "id": 5,
+        "name": {
+            "en": "Recruit's Lantern",
+            "de": "Laterne des Rekruten",
+            "es": "Linterna de reclutamiento",
+            "fr": "Lanterne de recrue",
+            "it": "Lanterna da recluta",
+            "ja": "リクルートランタン",
+            "pt": "Lanterna do Recruta",
+            "ru": "Фонарь новобранца"
+        },
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/lanterns/RecruitsLantern.png",
+        "cell": null,
+        "instant": null,
+        "hold": {
+            "en": "Grants a {shield} hit point shield that lasts {shieldTime} seconds.",
+            "de": "Gewährt einen {shield} Trefferpunkte-Schild für {shieldTime} Sekunden.",
+            "es": "Otorga {shield} puntos de escudo que dura {shieldTime} segundos.",
+            "fr": "Accorde un bouclier de {shield} points de vie qui dure {shieldTime} secondes.",
+            "hu": "{shield} találati pont pajzsot kapsz {shieldTime} másodpercig.",
+            "it": "Conferisce uno scudo da {shield} punti dalla durata di {shieldTime} secondi.",
+            "pt": "Concede um escudo {shield} de pontos de vida que dura {shieldTime} segundos.",
+            "ru": "Дает на {shieldTime} секунд щит, выдерживающий {shield} единиц урона.",
+            "tr": "{shieldTime} saniye süren bir {shield} can puanı kalkanı sağlar."
+        },
+        "values": [
+            {
+                "name": "shield",
+                "type": "custom",
+                "value": 300
+            },
+            {
+                "name": "shieldTime",
+                "type": "custom",
+                "value": 15
+            }
+        ]
+    },
+    "6": {
+        "id": 6,
+        "name": {
+            "en": "Shrike's Zeal",
+            "de": "Shrikes Eifer",
+            "es": "Fervor de Shrike",
+            "fr": "Fougue du Shrike",
+            "it": "Fervore di Shrike",
+            "ja": "シュライク・ジール",
+            "pt": "Fervor de Shrike",
+            "ru": "Рвение Шрайка"
+        },
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/lanterns/ShrikesZeal.png",
+        "cell": "insight",
+        "instant": null,
+        "hold": {
+            "en": "Creates an aura that grants nearby Slayers {percentIncreasedMovementAndAttackSpeed}% increased move speed and attack speed for {attackSpeedTime} seconds.",
+            "de": "Erzeugt eine Aura, die nahen Slayern {percentIncreasedMovementAndAttackSpeed}% erhöhte Bewegungsgeschwindigkeit und Angriffsgeschwindigkeit für {attackSpeedTime} Sekunden gewährt.",
+            "es": "Crea un aura que otorga a los Slayers cercanos {percentIncreasedMovementAndAttackSpeed}% más velocidad de ataque y movimiento durante {attackSpeedTime} segundos.",
+            "fr": "Génère une aura qui augmente de {percentIncreasedMovementAndAttackSpeed}% la vitesse d'attaque et de déplacement des Slayers proches pendant {attackSpeedTime} secondes.",
+            "hu": "Egy aurát hoz létre amely a közeli Slayereknek {percentIncreasedMovementAndAttackSpeed}% megnövelt mozgási sebességet és támadási sebességet biztosít {attackSpeedTime} másodpercig.",
+            "it": "Crea un'aura che garantisce allo Slayer e agli alleati vicini il {percentIncreasedMovementAndAttackSpeed}% in più di velocità di movimento e velocità di attacco per {attackSpeedTime} secondi.",
+            "pt": "Cria uma aura que concede aos Slayers próximos {percentIncreasedMovementAndAttackSpeed}% de aumento na velocidade de movimento e velocidade de ataque por {attackSpeedTime} segundos.",
+            "ru": "Создает ауру, повышающую скорость атаки и передвижения ближайших Следопытов на {percentIncreasedMovementAndAttackSpeed} % в течении {attackSpeedTime} секунд.",
+            "tr": "Yakındaki Avcılara {attackSpeedTime} saniye boyunca %{percentIncreasedMovementAndAttackSpeed} hareket hızı ve saldırı hızı kazandıran bir aura oluşturur."
+        },
+        "values": [
+            {
+                "name": "attackSpeedTime",
+                "type": "custom",
+                "value": 10
+            },
+            {
+                "name": "percentIncreasedMovementAndAttackSpeed",
+                "type": "custom",
+                "value": 15
+            }
+        ]
+    },
+    "7": {
+        "id": 7,
+        "name": {
+            "en": "Skarn's Defiance",
+            "de": "Skarns Trotz",
+            "es": "Rebeldía de Skarn",
+            "fr": "Défiance du Skarn",
+            "it": "Sfida dello Skarn",
+            "ja": "スカーン・デファイアンス",
+            "pt": "Rebeldia Rochosa",
+            "ru": "Неповиновение Скарна"
+        },
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/lanterns/SkarnsDefiance.png",
+        "cell": "insight",
+        "instant": null,
+        "hold": {
+            "en": "Surrounds the slayer in swirling stone that deals {terraDamage} Terra damage to nearby enemies for {damageTime} seconds. Also generates {shield} hit point shields per second that expire after {shieldTime} seconds. (Max {maxShield} shields)",
+            "de": "Hüllt den Slayer in wirbelnde Steine ein, die Feinden in der Nähe für {damageTime} Sekunden {terraDamage} Terraschaden zufügt. Erzeugt auch {shield} Trefferpunkt-Schilde pro Sekunde, die nach {shieldTime} Sekunden ablaufen. (Max. {maxShield} Schilde)",
+            "es": "Rodea al slayer con un remolino de piedra que inflige {terraDamage} de daño Terra a los enemigos cercanos durante {damageTime} segundos. Además genera {shield} puntos de escudos por segundo que desaparecen a los {shieldTime} segundos. (Límite {maxShield} de escudos)",
+            "fr": "Vous entoure de rochers tourbillonnants infligeant un total de {terraDamage} points de dégâts telluriques en {damageTime} secondes aux ennemis proches. Génère également des boucliers de {shield} points de vie par seconde qui expirent au bout de {shieldTime} secondes. (maximum {maxShield} boucliers)",
+            "it": "Circonda lo Slayer con un turbine di pietre che infligge {terraDamage} danni terrestri per {damageTime} secondi ai nemici nelle vicinanze. Inoltre, genera scudi da {shield} punti al secondo che si esauriscono dopo {shieldTime} secondi. (Massimo {maxShield} scudi)",
+            "pt": "Cerca o slayer em um redemoinho de pedras que causa {terraDamage} de dano Telúrico ao longo de {damageTime} segundos a inimigos próximos. Também gera {shield} escudos de vida por segundo, com duração de {shieldTime} segundos. (Máximo de {maxShield} escudos)",
+            "ru": "Вокруг Следопыта начинает летать камень, который в течении{damageTime} секунд наносит {terraDamage} единиц природного урона находящимся поблизости врагам. Также каждую секунду создает щит прочностью {shield} единиц, который исчезает спустя {shieldTime} секунд (максимальная общая прочность щитов {maxShield})",
+            "tr": "Avcıyı, {damageTime} saniye boyunca yakındaki düşmanlara {terraDamage} Terra hasarı veren dönen bir taşla çevreler. Ayrıca {shieldTime} saniye sonra süresi dolan, saniyede {shield} can puanı kalkanı oluşturur (Maks. {maxShield} kalkan)"
+        },
+        "values": [
+            {
+                "name": "damageTime",
+                "type": "custom",
+                "value": 10
+            },
+            {
+                "name": "maxShield",
+                "type": "custom",
+                "value": 600
+            },
+            {
+                "name": "shield",
+                "type": "custom",
+                "value": 30
+            },
+            {
+                "name": "shieldTime",
+                "type": "custom",
+                "value": 25
+            },
+            {
+                "name": "terraDamage",
+                "type": "custom",
+                "value": 2500
+            }
+        ]
+    },
+    "8": {
+        "id": 8,
+        "name": {
+            "en": "Broadsides Lantern",
+            "de": "Breitseitenlaterne",
+            "es": "Farol de andanada",
+            "fr": "Lanterne de bordée",
+            "it": "Lanterna poliedrica",
+            "ja": "ブロードサイドランタン",
+            "pt": "Lanterna Bombardeio",
+            "ru": "Залповый фонарь"
+        },
+        "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/lanterns/BroadsidesLantern.png",
+        "cell": "insight",
+        "instant": null,
+        "hold": {
+            "en": "Drop a bomb from above that explodes after {bombTime} second.  Deals {damage} damage and can interrupt Behemoths.",
+            "de": "Wirf eine Bombe, die nach {bombTime} Sekunden explodiert. Fügt {damage} Schaden zu und kann Behemoths unterbrechen.",
+            "es": "Suelta una bomba desde arriba que explota después de {bombTime} segundos.  Inflige {damage} de daño y puede interrumpir a los Behemoths.",
+            "fr": "Largue une bombe venant des airs qui explose après {bombTime} seconde. lnflige {damage} points de dégâts et peut interrompre les Behemoths.",
+            "hu": "Dobj le egy bombát ami {bombTime} másodperc múlva robban. {damage} sebzést okoz és megakaszthatja a Behemotokat.",
+            "it": "Lancia una bomba dall'alto che esplode dopo {bombTime} secondo. Infligge {damage} danni e può bloccare i Behemoth.",
+            "ja": "1秒後に爆発する爆弾を頭上から落とす。2750ダメージを与え、ベヒモスを妨害することが可能。",
+            "pt": "Joga uma bomba de cima que explode após {bombTime} segundo. Causa {damage} de dano e pode interromper Behemoths.",
+            "ru": "Сбрасывает бомбу, которая взрывается через {bombTime} секунд. Взрыв наносит {damage} единиц урона и способен прервать атаку чудовища.",
+            "tr": "Yukarıdan {bombTime} saniye sonra patlayan bir bomba atın. {damage} hasar verir ve Behemoth'ları sektelemeye uğratabilir."
+        },
+        "values": [
+            {
+                "name": "bombTime",
+                "type": "custom",
+                "value": 1
+            },
+            {
+                "name": "damage",
+                "type": "custom",
+                "value": 2750
+            }
+        ]
+    }
+}
