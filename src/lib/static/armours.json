@@ -4210,7 +4210,7 @@
             "ru": "Древоскальные великий шлем",
             "tr": "Stonewood Great Helm",
             "hu": "Stonewood Great Helm",
-            "zh": "怒吼之音",
+            "zh": "石木头盔",
             "zx": "石木頭盔",
             "en": "Stonewood Great Helm"
         },
@@ -4270,7 +4270,7 @@
             "ru": "Древоскальный нагрудник",
             "tr": "Stonewood Chest Plate",
             "hu": "Stonewood Chest Plate",
-            "zh": "磐石之証",
+            "zh": "石木胸甲",
             "zx": "石木胸甲",
             "en": "Stonewood Chest Plate"
         },
@@ -4320,7 +4320,7 @@
             "ru": "Древоскальные наручи",
             "tr": "Stonewood Gauntlets",
             "hu": "Stonewood Gauntlets",
-            "zh": "沼泽游荡",
+            "zh": "石木手套",
             "zx": "石木手套",
             "en": "Stonewood Gauntlets"
         },
@@ -4380,7 +4380,7 @@
             "ru": "Древоскальные поножи",
             "tr": "Stonewood Boots",
             "hu": "Stonewood Boots",
-            "zh": "叶中穿行",
+            "zh": "石木长靴",
             "zx": "石木長靴",
             "en": "Stonewood Boots"
         },
@@ -5094,7 +5094,7 @@
             "ru": "Каменная корона",
             "tr": "Sight of Stone",
             "hu": "Sight of Stone",
-            "zh": "磐岩之视",
+            "zh": "盘岩之视",
             "zx": "磐岩之視",
             "en": "Sight of Stone"
         },
@@ -5154,7 +5154,7 @@
             "ru": "Бастион камня",
             "tr": "Heart of Stone",
             "hu": "Heart of Stone",
-            "zh": "磐岩之心",
+            "zh": "盘岩之心",
             "zx": "磐岩之心",
             "en": "Heart of Stone"
         },
@@ -5204,7 +5204,7 @@
             "ru": "Мощь камня",
             "tr": "Might of Stone",
             "hu": "Might of Stone",
-            "zh": "磐岩之力",
+            "zh": "盘岩之力",
             "zx": "磐岩之力",
             "en": "Might of Stone"
         },
@@ -5264,7 +5264,7 @@
             "ru": "Каменные опоры",
             "tr": "Pillars of Stone",
             "hu": "Pillars of Stone",
-            "zh": "磐岩之柱",
+            "zh": "盘岩之柱",
             "zx": "磐岩之柱",
             "en": "Pillars of Stone"
         },
@@ -5315,7 +5315,7 @@
             "ru": "Зачарованные капюшон",
             "tr": "Spellbound Hood",
             "hu": "Spellbound Hood",
-            "zh": "魔咒兜帽",
+            "zh": "咒缚兜帽",
             "zx": "咒縛兜帽",
             "en": "Spellbound Hood"
         },
@@ -5375,7 +5375,7 @@
             "ru": "Зачарованные крылья",
             "tr": "Spellbound Wings",
             "hu": "Spellbound Wings",
-            "zh": "魔法之翼",
+            "zh": "咒缚双翼",
             "zx": "咒縛雙翼",
             "en": "Spellbound Wings"
         },
@@ -7083,7 +7083,7 @@
             "ru": "Brineguard Visage",
             "tr": "Brineguard Visage",
             "hu": "Brineguard Visage",
-            "zh": "盐海守护者面容",
+            "zh": "防护镜",
             "zx": "防護鏡",
             "en": "Brineguard Visage"
         },
@@ -7143,7 +7143,7 @@
             "ru": "Brineguard Aegis",
             "tr": "Brineguard Aegis",
             "hu": "Brineguard Aegis",
-            "zh": "盐海守护者神盾",
+            "zh": "晶甲",
             "zx": "晶甲",
             "en": "Brineguard Aegis"
         },
@@ -7193,7 +7193,7 @@
             "ru": "Brineguard Embrace",
             "tr": "Brineguard Embrace",
             "hu": "Brineguard Embrace",
-            "zh": "盐海守护者拥抱",
+            "zh": "刺手",
             "zx": "刺手",
             "en": "Brineguard Embrace"
         },
@@ -7253,7 +7253,7 @@
             "ru": "Brineguard Greaves",
             "tr": "Brineguard Greaves",
             "hu": "Brineguard Greaves",
-            "zh": "盐海守护者护胫",
+            "zh": "刺足",
             "zx": "刺足",
             "en": "Brineguard Greaves"
         },

@@ -29,7 +29,7 @@
                 "ru": "Shield Nova",
                 "tr": "Shield Nova",
                 "hu": "Shield Nova",
-                "zh": "护盾新星",
+                "zh": "盾牌新星",
                 "zx": "盾牌新星",
                 "en": "Shield Nova"
             },
@@ -43,7 +43,7 @@
                 "ru": "Consume your Shields and deal {shieldDamage}% of the amount consumed to nearby enemies.",
                 "tr": "Consume your Shields and deal {shieldDamage}% of the amount consumed to nearby enemies.",
                 "hu": "Consume your Shields and deal {shieldDamage}% of the amount consumed to nearby enemies.",
-                "zh": "消耗你所有护盾，并对附近的敌人造成相当于消耗数量 {shieldDamage}% 的伤害",
+                "zh": "向前跳跃并猛击地面，在撞击时以能量冲击波的形式消耗所有护盾，对附近所有目标造成等同于消耗的护盾値×{shieldDamage}%伤害。",
                 "zx": "向前跳躍並猛擊地面，在撞擊時以能量衝擊波的形式消耗所有護盾，對附近所有目標造成等同於消耗的護盾値×{shieldDamage}%傷害。",
                 "en": "Consume your Shields and deal {shieldDamage}% of the amount consumed to nearby enemies."
             },
@@ -67,7 +67,7 @@
                 "ru": "Increase all Shields applied to you by {shieldIncrease}%. Upon dealing damage, chance to grant yourself {shield} Shields for {shieldTime}s (maximum {shieldMax} Shields).",
                 "tr": "Increase all Shields applied to you by {shieldIncrease}%. Upon dealing damage, chance to grant yourself {shield} Shields for {shieldTime}s (maximum {shieldMax} Shields).",
                 "hu": "Increase all Shields applied to you by {shieldIncrease}%. Upon dealing damage, chance to grant yourself {shield} Shields for {shieldTime}s (maximum {shieldMax} Shields).",
-                "zh": "Increase all Shields applied to you by {shieldIncrease}%. Upon dealing damage, chance to grant yourself {shield} Shields for {shieldTime}s (maximum {shieldMax} Shields).",
+                "zh": "获得的所有护盾値增加{shieldIncrease}%。造成伤害有机率提供的迭加、刷新的{shield}点生命値护盾，持续{shieldTime}秒(最大{shieldMax}点护盾値)。",
                 "zx": "獲得的所有護盾値增加{shieldIncrease}%。造成傷害有機率提供的疊加、刷新的{shield}點生命値護盾，持續{shieldTime}秒(最大{shieldMax}點護盾値)。",
                 "en": "Increase all Shields applied to you by {shieldIncrease}%. Upon dealing damage, chance to grant yourself {shield} Shields for {shieldTime}s (maximum {shieldMax} Shields)."
             },
@@ -139,7 +139,7 @@
                 "ru": "{frostDamage} (double damage at full health). Gain Stagger Protection and +{lifesteal}% Lifesteal for {lifestealTime}s.",
                 "tr": "{frostDamage} (double damage at full health). Gain Stagger Protection and +{lifesteal}% Lifesteal for {lifestealTime}s.",
                 "hu": "{frostDamage} (double damage at full health). Gain Stagger Protection and +{lifesteal}% Lifesteal for {lifestealTime}s.",
-                "zh": "{frostDamage} (double damage at full health). Gain Stagger Protection and +{lifesteal}% Lifesteal for {lifestealTime}s.",
+                "zh": "{frostDamage}点霜冻伤害(如果在满血状态下投掷，则会造成双倍伤害)。获得免疫失衡 +{lifesteal}%生命偷取，持续时间{lifestealTime}秒。",
                 "zx": "{frostDamage}點霜凍傷害(如果在滿血状態下投擲，則會造成雙倍傷害)。獲得免疫失衡 +{lifesteal}%生命偸取，持續時間{lifestealTime}秒。",
                 "en": "{frostDamage} (double damage at full health). Gain Stagger Protection and +{lifesteal}% Lifesteal for {lifestealTime}s."
             },
@@ -173,7 +173,7 @@
                 "ru": "Gain {vitality} held stack of VITALITY and  DEFENSE. +{lifesteal}% Lifesteal and +{defense} held stacks of DEFENSE for every {healthMissing} missing health. When taking damage, reduce Ice Lance cooldown by {cooldownReduction}s (once every {cooldownReductionCooldown}s).",
                 "tr": "Gain {vitality} held stack of VITALITY and  DEFENSE. +{lifesteal}% Lifesteal and +{defense} held stacks of DEFENSE for every {healthMissing} missing health. When taking damage, reduce Ice Lance cooldown by {cooldownReduction}s (once every {cooldownReductionCooldown}s).",
                 "hu": "Gain {vitality} held stack of VITALITY and  DEFENSE. +{lifesteal}% Lifesteal and +{defense} held stacks of DEFENSE for every {healthMissing} missing health. When taking damage, reduce Ice Lance cooldown by {cooldownReduction}s (once every {cooldownReductionCooldown}s).",
-                "zh": "Gain {vitality} held stack of VITALITY and  DEFENSE. +{lifesteal}% Lifesteal and +{defense} held stacks of DEFENSE for every {healthMissing} missing health. When taking damage, reduce Ice Lance cooldown by {cooldownReduction}s (once every {cooldownReductionCooldown}s).",
+                "zh": "获得{vitality}层生命和防御。毎损失{healthMissing}点血量，获得{lifesteal}%生命偷取和{defense}层防御。受到伤害会使其冰枪术冷却时间缩短{cooldownReduction}秒(毎{cooldownReductionCooldown}秒触发一次)。",
                 "zx": "獲得{vitality}層生命和防御。毎損失{healthMissing}點血量，獲得{lifesteal}%生命偸取和{defense}層防御。受到傷害會使其冰槍術冷卻時間縮短{cooldownReduction}秒(毎{cooldownReductionCooldown}秒觸發一次)。",
                 "en": "Gain {vitality} held stack of VITALITY and  DEFENSE. +{lifesteal}% Lifesteal and +{defense} held stacks of DEFENSE for every {healthMissing} missing health. When taking damage, reduce Ice Lance cooldown by {cooldownReduction}s (once every {cooldownReductionCooldown}s)."
             },
@@ -257,7 +257,7 @@
                 "ru": "{shockDamage} shock damage. +{unbrokenPartDamage}% damage to unbroken parts for every stack of SPEED. Prioritizes unbroken parts. Consumes {consumeStack} stack of positive SPEED. Requires at least {minimumStack} positive stack of SPEED to perform.",
                 "tr": "{shockDamage} shock damage. +{unbrokenPartDamage}% damage to unbroken parts for every stack of SPEED. Prioritizes unbroken parts. Consumes {consumeStack} stack of positive SPEED. Requires at least {minimumStack} positive stack of SPEED to perform.",
                 "hu": "{shockDamage} shock damage. +{unbrokenPartDamage}% damage to unbroken parts for every stack of SPEED. Prioritizes unbroken parts. Consumes {consumeStack} stack of positive SPEED. Requires at least {minimumStack} positive stack of SPEED to perform.",
-                "zh": "{shockDamage} shock damage. +{unbrokenPartDamage}% damage to unbroken parts for every stack of SPEED. Prioritizes unbroken parts. Consumes {consumeStack} stack of positive SPEED. Requires at least {minimumStack} positive stack of SPEED to perform.",
+                "zh": "{shockDamage}点雷电伤害。毎迭加一层速度，则对未破坏的部位造成+{unbrokenPartDamage}%伤害。优先考虑未破坏的巨兽部位。触发效果需消耗{consumeStack}层速度。至少需要{minimumStack}层速度才能施放。",
                 "zx": "{shockDamage}點雷電傷害。毎疊加一層速度，則對未破壞的部位造成+{unbrokenPartDamage}%傷害。優先考慮未破壞的巨獸部位。觸發效果需消耗{consumeStack}層速度。至少需要{minimumStack}層速度才能施放。",
                 "en": "{shockDamage} shock damage. +{unbrokenPartDamage}% damage to unbroken parts for every stack of SPEED. Prioritizes unbroken parts. Consumes {consumeStack} stack of positive SPEED. Requires at least {minimumStack} positive stack of SPEED to perform."
             },
@@ -296,7 +296,7 @@
                 "ru": "Gain a stack of SPEED when you dodge through an attack.",
                 "tr": "Gain a stack of SPEED when you dodge through an attack.",
                 "hu": "Gain a stack of SPEED when you dodge through an attack.",
-                "zh": "闪避攻击后获得一层速度",
+                "zh": "闪避攻击后获得一层速度。",
                 "zx": "閃避攻擊后獲得一層速度。",
                 "en": "Gain a stack of SPEED when you dodge through an attack."
             },
@@ -333,7 +333,7 @@
                 "ru": "Umbral Pact",
                 "tr": "Umbral Pact",
                 "hu": "Umbral Pact",
-                "zh": "召唤死寂",
+                "zh": "暗影契约",
                 "zx": "暗影契約",
                 "en": "Umbral Pact"
             },
@@ -347,7 +347,7 @@
                 "ru": "Enter Revenant State, create a Void Orb, and sacrifice up to {healthSacrifice} Health. For every {healthThreshold} Health lost, create a Tendril that deals {umbralDamage} umbral damage and spawns a Void Orb on impact.\n\n**Void Orb**: Touch to gain {might} held stack of MIGHT, increase maximum stacks of MIGHT by {maxMight}, and increase Revenant State duration by {revenantDuration}s.",
                 "tr": "Enter Revenant State, create a Void Orb, and sacrifice up to {healthSacrifice} Health. For every {healthThreshold} Health lost, create a Tendril that deals {umbralDamage} umbral damage and spawns a Void Orb on impact.\n\n**Void Orb**: Touch to gain {might} held stack of MIGHT, increase maximum stacks of MIGHT by {maxMight}, and increase Revenant State duration by {revenantDuration}s.",
                 "hu": "Enter Revenant State, create a Void Orb, and sacrifice up to {healthSacrifice} Health. For every {healthThreshold} Health lost, create a Tendril that deals {umbralDamage} umbral damage and spawns a Void Orb on impact.\n\n**Void Orb**: Touch to gain {might} held stack of MIGHT, increase maximum stacks of MIGHT by {maxMight}, and increase Revenant State duration by {revenantDuration}s.",
-                "zh": "进入“亡魂状态”，创造一个“虚空球体”，并献祭最多{healthSacrifice}点生命值。每失去{healthThreshold}点生命值，便召唤一个“虚空之触”，该触手能造成{umbralDamage}点暗影伤害，并在造成伤害时生成一个“虚空球体”。\n\n**虚空球体**：吸收可获得{might}层｢力量｣，将｢力量｣的最大层数增加{maxMight}，并将亡魂状态持续时间增加{revenantDuration}秒。",
+                "zh": "进入亡魂状态，并产生一个虚空宝珠，损失当前最多{healthSacrifice}点血量。毎损失{healthThreshold}点血量，召唤一个暗影触须，造成{umbralDamage}点暗影伤害。如果尖刺击中目标，它会在撞击时产生一个虚空宝珠。**虚空宝珠**：触碰可获得{might}层力量，力量上限提高{maxMight}层，并将亡魂状态持续时间延长{revenantDuration}秒。",
                 "zx": "進入亡魂状態，並産生一個虚空寶珠，損失當前最多{healthSacrifice}點血量。毎損失{healthThreshold}點血量，召喚一個暗影觸鬚，造成{umbralDamage}點暗影傷害。如果尖刺擊中目標，它會在撞擊時産生一個虚空寶珠。\n\n**虚空寶珠**：觸碰可獲得{might}層力量，力量上限提高{maxMight}層，並將亡魂状態持續時間延長{revenantDuration}秒。",
                 "en": "Enter Revenant State, create a Void Orb, and sacrifice up to {healthSacrifice} Health. For every {healthThreshold} Health lost, create a Tendril that deals {umbralDamage} umbral damage and spawns a Void Orb on impact.\n\n**Void Orb**: Touch to gain {might} held stack of MIGHT, increase maximum stacks of MIGHT by {maxMight}, and increase Revenant State duration by {revenantDuration}s."
             },
@@ -397,7 +397,7 @@
                 "ru": "Prevents all healing for {duration}s. When Revenant State ends, recover {health} Health over {healthDuration}s for each Void Orb you collected, and revert the held and increased maximum stacks of MIGHT gained.",
                 "tr": "Prevents all healing for {duration}s. When Revenant State ends, recover {health} Health over {healthDuration}s for each Void Orb you collected, and revert the held and increased maximum stacks of MIGHT gained.",
                 "hu": "Prevents all healing for {duration}s. When Revenant State ends, recover {health} Health over {healthDuration}s for each Void Orb you collected, and revert the held and increased maximum stacks of MIGHT gained.",
-                "zh": "Prevents all healing for {duration}s. When Revenant State ends, recover {health} Health over {healthDuration}s for each Void Orb you collected, and revert the held and increased maximum stacks of MIGHT gained.",
+                "zh": "禁用所有治疗效果，持续{duration}秒。当亡魂形态结束时，毎层虚空能量恢复{health}点血量，持续{healthDuration}秒，且获得的力量层数将被清除。",
                 "zx": "禁用所有治療效果，持續{duration}秒。當亡魂形態結束時，毎層虚空能量恢復{health}點血量，持續{healthDuration}秒，且獲得的力量層数將被清除。",
                 "en": "Prevents all healing for {duration}s. When Revenant State ends, recover {health} Health over {healthDuration}s for each Void Orb you collected, and revert the held and increased maximum stacks of MIGHT gained."
             },
@@ -464,7 +464,7 @@
                 "ru": "1. **Slayer**: Remove negative status effects and grant Artificer for {duration}s\n2. **Ground**: Create a wall that blocks hostile projectiles and grants Artificer Aura to nearby Slayers for {duration}\n3. **Behemoth**: Mark a part to take +{extraDamage}% damage for {duration}s.\n4. **Downed Slayer**: Revive and grant Artificer Aura for{duration}s (once every {auraOnceEvery}s).\n\n**Artificer Aura**: Restore {healthSecond} health/second. At full health, grants {shieldSecond} Shields/second that last for {shieldDuration}s (maximum {maxShields} Shields)",
                 "tr": "1. **Slayer**: Remove negative status effects and grant Artificer for {duration}s\n2. **Ground**: Create a wall that blocks hostile projectiles and grants Artificer Aura to nearby Slayers for {duration}\n3. **Behemoth**: Mark a part to take +{extraDamage}% damage for {duration}s.\n4. **Downed Slayer**: Revive and grant Artificer Aura for{duration}s (once every {auraOnceEvery}s).\n\n**Artificer Aura**: Restore {healthSecond} health/second. At full health, grants {shieldSecond} Shields/second that last for {shieldDuration}s (maximum {maxShields} Shields)",
                 "hu": "1. **Slayer**: Remove negative status effects and grant Artificer for {duration}s\n2. **Ground**: Create a wall that blocks hostile projectiles and grants Artificer Aura to nearby Slayers for {duration}\n3. **Behemoth**: Mark a part to take +{extraDamage}% damage for {duration}s.\n4. **Downed Slayer**: Revive and grant Artificer Aura for{duration}s (once every {auraOnceEvery}s).\n\n**Artificer Aura**: Restore {healthSecond} health/second. At full health, grants {shieldSecond} Shields/second that last for {shieldDuration}s (maximum {maxShields} Shields)",
-                "zh": "1. **猎人**：移除负面状态效果，并在{duration}秒内赋予巧匠效果\n2. **地面**：建造一面墙，阻挡敌方投射物，并为附近的猎人提供持续时间为{duration}的巧匠光环\n3. **巨兽**：标记一个部位，使其在{duration}秒内受到额外{extraDamage}%的伤害。\n4. **倒地猎人**：复活并赋予工匠光环，持续{duration}秒(每{auraOnceEvery}秒触发一次)\n\n**巧匠光环**：每秒恢复{healthSecond}点生命值。当生命值已满时，每秒赋予{shieldSecond}点护盾，持续{shieldDuration}秒(最大护盾值为{maxShields}点)",
+                "zh": "1. **主动**：清除目标猎人的所有异常状态效果，并给予他们巧匠光环，持续{duration}秒。\n2. **地面**：使用辉光墙体包围一个区域{duration}秒。墙体可以阻挡敌对的射弹和光束，并将巧匠光环施加到其中所有猎人。\n3. **巨兽**：标记巨兽部位，使其在{duration}秒内受到所有伤害来源+{extraDamage}%。4. **复活**：对倒地的猎人使用，复活并给予目标猎人巧匠光环效果，持续{duration}秒。(毎{auraOnceEvery}秒一次)\n\n**巧匠光环**：光环中的猎人毎秒恢复{healthSecond}点血量。如果他们的血量已满，则毎秒可获得一个可迭加的{shieldSecond}点生命値护盾，持续{shieldDuration}秒(最大{maxShields}护盾値)",
                 "zx": "1. **主動**：清除目標獵人的所有異常状態效果，並給予他們巧匠光環，持續{duration}秒。\n2. **地面**：使用輝光牆體包圍一個區域{duration}秒。牆體可以阻擋敵對的射彈和光束，並將巧匠光環施加到其中所有獵人。\n3. **巨獸**：標記巨獸部位，使其在{duration}秒內受到所有傷害來源+{extraDamage}%。\n4. **復活**：對倒地的獵人使用，復活並給予目標獵人巧匠光環效果，持續{duration}秒。(毎{auraOnceEvery}秒一次)\n\n**巧匠光環**：光環中的獵人毎秒恢復{healthSecond}點血量。如果他們的血量已滿，則毎秒可獲得一個可疊加的{shieldSecond}點生命値護盾，持續{shieldDuration}秒(最大{maxShields}護盾値)",
                 "en": "1. **Slayer**: Remove negative status effects and grant Artificer for {duration}s\n2. **Ground**: Create a wall that blocks hostile projectiles and grants Artificer Aura to nearby Slayers for {duration}\n3. **Behemoth**: Mark a part to take +{extraDamage}% damage for {duration}s.\n4. **Downed Slayer**: Revive and grant Artificer Aura for{duration}s (once every {auraOnceEvery}s).\n\n**Artificer Aura**: Restore {healthSecond} health/second. At full health, grants {shieldSecond} Shields/second that last for {shieldDuration}s (maximum {maxShields} Shields)"
             },
@@ -518,7 +518,7 @@
                 "ru": "Increase the amount of Health and Shields granted by Artificer Aura by {increaseBy} for every {health} health you have when activated.",
                 "tr": "Increase the amount of Health and Shields granted by Artificer Aura by {increaseBy} for every {health} health you have when activated.",
                 "hu": "Increase the amount of Health and Shields granted by Artificer Aura by {increaseBy} for every {health} health you have when activated.",
-                "zh": "Increase the amount of Health and Shields granted by Artificer Aura by {increaseBy} for every {health} health you have when activated.",
+                "zh": "激活时，当前毎有{health}点血量，巧匠光环提供毎秒获得的治疗和护盾量就会增加{increaseBy}点。",
                 "zx": "激活時，當前毎有{health}點血量，巧匠光環提供毎秒獲得的治療和護盾量就會增加{increaseBy}點。",
                 "en": "Increase the amount of Health and Shields granted by Artificer Aura by {increaseBy} for every {health} health you have when activated."
             },
@@ -580,7 +580,7 @@
                 "ru": "{blaze} blaze damage. Parry incoming attacks.\n\n**Inner Fire**: When parrying, deal +{damageIncrease}% damage and gain {innerFire} Inner Fire.",
                 "tr": "{blaze} blaze damage. Parry incoming attacks.\n\n**Inner Fire**: When parrying, deal +{damageIncrease}% damage and gain {innerFire} Inner Fire.",
                 "hu": "{blaze} blaze damage. Parry incoming attacks.\n\n**Inner Fire**: When parrying, deal +{damageIncrease}% damage and gain {innerFire} Inner Fire.",
-                "zh": "{blaze} blaze damage. Parry incoming attacks.\n\n**Inner Fire**: When parrying, deal +{damageIncrease}% damage and gain {innerFire} Inner Fire.",
+                "zh": "{blaze}点火焰伤害。吸收/格挡来袭的攻击。**心灵之火**：格挡时，烈焰之拳造成的伤害提高{damageIncrease}%并获得{innerFire}层内火。",
                 "zx": "{blaze}點火焰傷害。吸收/格挡來襲的攻擊。\n\n**心靈之火**：格挡時，烈焰之拳造成的傷害提高{damageIncrease}%並獲得{innerFire}層內火。",
                 "en": "{blaze} blaze damage. Parry incoming attacks.\n\n**Inner Fire**: When parrying, deal +{damageIncrease}% damage and gain {innerFire} Inner Fire."
             },
@@ -614,7 +614,7 @@
                 "ru": "Gain {critical} held stack of CRITICAL, {reducedHealing}% Healing\n\n**Disciplined State**: Enter upon gaining {innerFireThreshold} Inner Fire. Gain {extraCritical} held stacks of CRITICAL and +{damageRecieved} for {damageReceivedDuration}s. Lose all Inner Fire.",
                 "tr": "Gain {critical} held stack of CRITICAL, {reducedHealing}% Healing\n\n**Disciplined State**: Enter upon gaining {innerFireThreshold} Inner Fire. Gain {extraCritical} held stacks of CRITICAL and +{damageRecieved} for {damageReceivedDuration}s. Lose all Inner Fire.",
                 "hu": "Gain {critical} held stack of CRITICAL, {reducedHealing}% Healing\n\n**Disciplined State**: Enter upon gaining {innerFireThreshold} Inner Fire. Gain {extraCritical} held stacks of CRITICAL and +{damageRecieved} for {damageReceivedDuration}s. Lose all Inner Fire.",
-                "zh": "Gain {critical} held stack of CRITICAL, {reducedHealing}% Healing\n\n**Disciplined State**: Enter upon gaining {innerFireThreshold} Inner Fire. Gain {extraCritical} held stacks of CRITICAL and +{damageRecieved} for {damageReceivedDuration}s. Lose all Inner Fire.",
+                "zh": "获得{critical}层暴击，治疗效果{reducedHealing}%**心灵之火状态**：获得{innerFireThreshold}层内火后，激活。获得{extraCritical}层暴击，同时你受到的伤害提高{damageRecieved}%，持续{damageReceivedDuration}秒。结束时，获得的内火层数将被清除。",
                 "zx": "獲得{critical}層暴擊，治療效果{reducedHealing}%\n\n**心靈之火狀態**：獲得{innerFireThreshold}層內火后，激活。獲得{extraCritical}層暴擊，同時你受到的傷害提高{damageRecieved}%，持續{damageReceivedDuration}秒。結束時，獲得的內火層數將被清除。",
                 "en": "Gain {critical} held stack of CRITICAL, {reducedHealing}% Healing\n\n**Disciplined State**: Enter upon gaining {innerFireThreshold} Inner Fire. Gain {extraCritical} held stacks of CRITICAL and +{damageRecieved} for {damageReceivedDuration}s. Lose all Inner Fire."
             },
