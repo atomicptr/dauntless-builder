@@ -16,7 +16,8 @@
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/aetherstrikers/specials/AdamantBolt.png",
             "slot": "special",
             "effect": {
-                "en": "Unleash energy in a focused blast, dealing 900 damage to the first enemy hit. Deals up to +100% damage when Tempest Form and Karma Breaker's effects are active."
+                "en": "Unleash energy in a focused blast, dealing 900 damage to the first enemy hit. Deals up to +100% damage when Tempest Form and Karma Breaker's effects are active.",
+                "zh": "跃起向前方发射激光炮，对首个命中的敌人造成 900 伤害。当迅风疾影步和金刚通背拳效果激活时，伤害最多提高100%。"
             },
             "values": [],
             "element": null
@@ -24,12 +25,14 @@
         "2": {
             "id": 2,
             "name": {
-                "en": "Cyclonic Strikeplate"
+                "en": "Cyclonic Strikeplate",
+                "zh": "风必摧之"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/aetherstrikers/mods/CyclonicStrikeplate.png",
             "slot": "mod",
             "effect": {
-                "en": "Tempest Form duration increased by 10 seconds. When Tempest Form has less than 10 seconds remaining, deal +15% damage."
+                "en": "Tempest Form duration increased by 10 seconds. When Tempest Form has less than 10 seconds remaining, deal +15% damage.",
+                "zh": "迅风疾影步的持续时间延长 10 秒。当迅风疾影步的剩余时间少于 10 秒时，造成的伤害+15%。"
             },
             "values": [],
             "element": null
@@ -37,12 +40,14 @@
         "3": {
             "id": 3,
             "name": {
-                "en": "Titan's Crash"
+                "en": "Titan's Crash",
+                "zh": "碎虚殛杀拳"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/aetherstrikers/specials/TitansCrash.png",
             "slot": "special",
             "effect": {
-                "en": "Unleash energy forward in a pressure wave, dealing 500 damage to the closest target and 166 damage to nearby target. Deals up to +100% damage when Tempest Form and Karma Breaker's effects are active."
+                "en": "Unleash energy forward in a pressure wave, dealing 500 damage to the closest target and 166 damage to nearby target. Deals up to +100% damage when Tempest Form and Karma Breaker's effects are active.",
+                "zh": "向前释放一道压力波，对最近的目标造成 500 点伤害，对附近目标造成 166 点伤害。当迅风疾影步与金刚通背拳的效果同时生效时，伤害最多提升 +100%。"
             },
             "values": [],
             "element": null
@@ -50,12 +55,14 @@
         "4": {
             "id": 4,
             "name": {
-                "en": "Echo Bracedriver"
+                "en": "Echo Bracedriver",
+                "zh": "化骨绵掌"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/aetherstrikers/mods/EchoBracedriver.png",
             "slot": "mod",
             "effect": {
-                "en": "Critical strikes increase the damage dealt by Karma Breaker's damage over time by 5% until the debuff ends or is refreshed."
+                "en": "Critical strikes increase the damage dealt by Karma Breaker's damage over time by 5% until the debuff ends or is refreshed.",
+                "zh": "暴击会使金刚通背拳的持续伤害提高5%，直到该减益效果结束或刷新"
             },
             "values": [],
             "element": null
@@ -63,12 +70,14 @@
         "5": {
             "id": 5,
             "name": {
-                "en": "Inertial Fistguard"
+                "en": "Inertial Fistguard",
+                "zh": "流必湍之"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/aetherstrikers/mods/InertialFistguard.png",
             "slot": "mod",
             "effect": {
-                "en": "Surge deals +25% damage. After surging, gain +5% movespeed for 8 seconds. Stacks up to 3 times."
+                "en": "Surge deals +25% damage. After surging, gain +5% movespeed for 8 seconds. Stacks up to 3 times.",
+                "zh": "浪啸潮涌的伤害提高25%。使用浪啸潮涌后获得 +5% 移动速度，持续 8 秒。最多叠加 3 层。"
             },
             "values": [],
             "element": null
@@ -78,12 +87,14 @@
         "1": {
             "id": 1,
             "name": {
-                "en": "Lightweight Haft"
+                "en": "Lightweight Haft",
+                "zh": "急先锋"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/axe/mods/LightweightHaft.png",
             "slot": "mod",
             "effect": {
-                "en": "Movespeed while charging Horizontal Attacks is now increased instead of decreased and costs no stamina to maintain."
+                "en": "Movespeed while charging Horizontal Attacks is now increased instead of decreased and costs no stamina to maintain.",
+                "zh": "蓄力横斩攻击时的移动速度现在会提高，而非降低，并且维持状态不再消耗体力。"
             },
             "values": [],
             "element": null
@@ -91,12 +102,14 @@
         "2": {
             "id": 2,
             "name": {
-                "en": "Overcharged Cylinder"
+                "en": "Overcharged Cylinder",
+                "zh": "万人敌"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/axe/mods/OverchargedCylinder.png",
             "slot": "mod",
             "effect": {
-                "en": "Determination can now stack up to 4 times."
+                "en": "Determination can now stack up to 4 times.",
+                "zh": "陷阵之志现在最多可叠加 4 层。"
             },
             "values": [],
             "element": null
@@ -104,12 +117,14 @@
         "3": {
             "id": 3,
             "name": {
-                "en": "Volatile Axecore"
+                "en": "Volatile Axecore",
+                "zh": "力贯千钧"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/axe/mods/VolatileAxecore.png",
             "slot": "mod",
             "effect": {
-                "en": "Charging attack deals aoe damage to nearby enemies at each charge level."
+                "en": "Charging attack deals aoe damage to nearby enemies at each charge level.",
+                "zh": "蓄力攻击会基于蓄力等级造成范围伤害。"
             },
             "values": [],
             "element": null
@@ -117,12 +132,14 @@
         "4": {
             "id": 4,
             "name": {
-                "en": "Flight of Ruin"
+                "en": "Flight of Ruin",
+                "zh": "毁灭飞旋"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/axe/specials/FlightOfRuin.png",
             "slot": "special",
             "effect": {
-                "en": "Throw the axe forward, damaging enemies while thrown. Reactivate to call the axe and perform a powerful overhand swing that can generate determination."
+                "en": "Throw the axe forward, damaging enemies while thrown. Reactivate to call the axe and perform a powerful overhand swing that can generate determination.",
+                "zh": "向前投掷猎斧，飞行途中对敌人造成伤害。再次激活可召回猎斧并使出一记强力过顶劈砍，可获得陷阵之志。"
             },
             "values": [],
             "element": null
@@ -143,7 +160,8 @@
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/axe/specials/GrimOnslaught.png",
             "slot": "special",
             "effect": {
-                "en": "Throw the axe forward, damaging enemies in its path before landing a distance away. Hitting a Behemoth can generate Resolve and will bounce the axe back towards the user."
+                "en": "Throw the axe forward, damaging enemies in its path before landing a distance away. Hitting a Behemoth can generate Resolve and will bounce the axe back towards the user.",
+                "zh": "向前投掷猎斧，飞行途中对路径上的敌人造成伤害，随后落在远处。击中巨兽可获得霸体，并使猎斧弹回至使用者。"
             },
             "values": [],
             "element": null
@@ -151,12 +169,14 @@
         "6": {
             "id": 6,
             "name": {
-                "en": "Railsplitter's Canteen"
+                "en": "Railsplitter's Canteen",
+                "zh": "食为天"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/axe/mods/RailsplittersCanteen.png",
             "slot": "mod",
             "effect": {
-                "en": "Tonics consumed while your axe is thrown have +50% effectiveness."
+                "en": "Tonics consumed while your axe is thrown have +50% effectiveness.",
+                "zh": "当你的斧头处于投掷状态时，使用的药剂效果+50%。"
             },
             "values": [],
             "element": null
@@ -178,7 +198,8 @@
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/axe/specials/RelentlessOnslaught.png",
             "slot": "special",
             "effect": {
-                "en": "Hurl the axe forward, damaging enemies in its path. Catch the axe to throw it again up to 2 more times in the next 5 seconds, dealing 500/600/1000 damage (further increased by determination). Does not build meter."
+                "en": "Hurl the axe forward, damaging enemies in its path. Catch the axe to throw it again up to 2 more times in the next 5 seconds, dealing 500/600/1000 damage (further increased by determination). Does not build meter.",
+                "zh": "向前投掷猎斧，对路径上的敌人造成伤害。在接下来的 5 秒内接住斧头，可最多再投掷 2 次，每次造成 500/600/1000 伤害（伤害还会根据陷阵之志等级进一步提升）。不会积累能量槽。"
             },
             "values": [],
             "element": null
@@ -186,12 +207,14 @@
         "8": {
             "id": 8,
             "name": {
-                "en": "Furious Axecore"
+                "en": "Furious Axecore",
+                "zh": "狂暴斧心"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/axe/mods/FuriousAxecore.png",
             "slot": "mod",
             "effect": {
-                "en": "Perfectly charged attacks grants +15 meter on hit, but no longer grant resolve."
+                "en": "Perfectly charged attacks grants +15 meter on hit, but no longer grant resolve.",
+                "zh": "完美蓄力攻击命中时额外获得 15 能量，但不再获得霸体。"
             },
             "values": [],
             "element": null
@@ -201,12 +224,14 @@
         "1": {
             "id": 1,
             "name": {
-                "en": "Hurricane Blades"
+                "en": "Hurricane Blades",
+                "zh": "疾风怒涛"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/chainblades/mods/HurricaneBlades.png",
             "slot": "mod",
             "effect": {
-                "en": "Using Blade Spin grants stacking on-next hit damage that is consumed when using other attacks."
+                "en": "Using Blade Spin grants stacking on-next hit damage that is consumed when using other attacks.",
+                "zh": "使用回旋乱舞会叠加下一次命中的伤害加成，并在使用其他攻击时消耗。"
             },
             "values": [],
             "element": null
@@ -214,12 +239,14 @@
         "2": {
             "id": 2,
             "name": {
-                "en": "Lightweight Chain"
+                "en": "Lightweight Chain",
+                "zh": "勇往直前"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/chainblades/mods/LightweightChain.png",
             "slot": "mod",
             "effect": {
-                "en": "Dashing towards a Behemoth reduces stamina cost of the dash by 50%."
+                "en": "Dashing towards a Behemoth reduces stamina cost of the dash by 50%.",
+                "zh": "向巨兽奔跑时，体力消耗降低50%。"
             },
             "values": [],
             "element": null
@@ -227,12 +254,14 @@
         "3": {
             "id": 3,
             "name": {
-                "en": "Serrated Blades"
+                "en": "Serrated Blades",
+                "zh": "伺机而动"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/chainblades/mods/SerratedBlades.png",
             "slot": "mod",
             "effect": {
-                "en": "Bladed attacks have a chance to cause your next swinging blades to be a critical strike."
+                "en": "Bladed attacks have a chance to cause your next swinging blades to be a critical strike.",
+                "zh": "使用斩击攻击时，有几率使下一次疾风刃必定暴击。"
             },
             "values": [],
             "element": null
@@ -253,7 +282,8 @@
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/chainblades/specials/CruelRiftstrike.png",
             "slot": "special",
             "effect": {
-                "en": "Use to teleport forward, damaging enemies if present. Can teleport through Behemoths."
+                "en": "Use to teleport forward, damaging enemies if present. Can teleport through Behemoths.",
+                "zh": "使用后向前传送，若前方有敌人则对其造成伤害。可穿越巨兽进行传送。"
             },
             "values": [],
             "element": null
@@ -275,7 +305,8 @@
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/chainblades/specials/ReapersDance.png",
             "slot": "special",
             "effect": {
-                "en": "From afar: Pull to targets and grant a stack of Reaper's Dance. While close: Push off targets, then use primary or secondary attacks to perform a followup. Primary followup grants a stack of Reaper's Dance. Secondary followup expends stacks to deal +40% damage per stack."
+                "en": "From afar: Pull to targets and grant a stack of Reaper's Dance. While close: Push off targets, then use primary or secondary attacks to perform a followup. Primary followup grants a stack of Reaper's Dance. Secondary followup expends stacks to deal +40% damage per stack.",
+                "zh": "远距离时：拉向目标，并获得一层死神之舞。近距离时：从目标处弹开，然后使用主要攻击或次要攻击进行后续攻击。主要攻击后续攻击会获得一层死神之舞。次要攻击后续攻击会消耗层数，每层死神之舞使其伤害+40%。"
             },
             "values": [],
             "element": null
@@ -283,12 +314,14 @@
         "6": {
             "id": 6,
             "name": {
-                "en": "Momentum Blades"
+                "en": "Momentum Blades",
+                "zh": "云踪魅影"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/chainblades/mods/MomentumBlades.png",
             "slot": "mod",
             "effect": {
-                "en": "After using a special, your next special use within 4 seconds is free."
+                "en": "After using a special, your next special use within 4 seconds is free.",
+                "zh": "使用特殊技后，4秒内下一次使用特殊技无需消耗。"
             },
             "values": [],
             "element": null
@@ -309,7 +342,8 @@
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/chainblades/specials/InsatiableDance.png",
             "slot": "special",
             "effect": {
-                "en": "From afar: Pull to targets and grant a stack of Insatiable Dance. While close: Push off targets, then use primary or secondary attacks to perform a followup. Primary followup grants a stack of Insatiable Dance. Secondary followup expends stacks and creates a 50 health healing orb per stack."
+                "en": "From afar: Pull to targets and grant a stack of Insatiable Dance. While close: Push off targets, then use primary or secondary attacks to perform a followup. Primary followup grants a stack of Insatiable Dance. Secondary followup expends stacks and creates a 50 health healing orb per stack.",
+                "zh": "距离较远时：牵引至目标并获得一层贪欲之舞。距离较近时：推开目标，随后使用主攻击或副攻击进行追击。主攻击追击获得一层贪欲之舞。副攻击追击消耗层数，每层生成 50 点治疗球。"
             },
             "values": [],
             "element": null
@@ -317,12 +351,14 @@
         "8": {
             "id": 8,
             "name": {
-                "en": "Demolition Blades"
+                "en": "Demolition Blades",
+                "zh": "开山破水"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/chainblades/mods/DemolitionBlades.png",
             "slot": "mod",
             "effect": {
-                "en": "After using a special, deal +100% damage to objects created by Behemoths for 6 seconds."
+                "en": "After using a special, deal +100% damage to objects created by Behemoths for 6 seconds.",
+                "zh": "使用特殊技后，对巨兽创造的物体造成的伤害+100%，持续 6 秒"
             },
             "values": [],
             "element": null
@@ -332,12 +368,14 @@
         "1": {
             "id": 1,
             "name": {
-                "en": "Extended Clip"
+                "en": "Extended Clip",
+                "zh": "扩充弹夹"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/hammer/mods/ExtendedClip.png",
             "slot": "mod",
             "effect": {
-                "en": "Ammo increased to 6."
+                "en": "Ammo increased to 6.",
+                "zh": "弹药增加至 6 发。"
             },
             "values": [],
             "element": null
@@ -345,12 +383,14 @@
         "2": {
             "id": 2,
             "name": {
-                "en": "Impulse Crown"
+                "en": "Impulse Crown",
+                "zh": "脉冲锤"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/hammer/mods/ImpulseCrown.png",
             "slot": "mod",
             "effect": {
-                "en": "Aerial Strike grants increased damage dealt for 10 seconds. Bonus is doubled if a Behemoth's head is struck."
+                "en": "Aerial Strike grants increased damage dealt for 10 seconds. Bonus is doubled if a Behemoth's head is struck.",
+                "zh": "火箭跳锤可使造成的伤害提高，持续 10 秒。若击中巨兽头部，该加成效果翻倍。"
             },
             "values": [],
             "element": null
@@ -358,12 +398,14 @@
         "3": {
             "id": 3,
             "name": {
-                "en": "Weighted Crown"
+                "en": "Weighted Crown",
+                "zh": "重力锤"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/hammer/mods/WeightedCrown.png",
             "slot": "mod",
             "effect": {
-                "en": "Stagger damage is no longer halved when attacking Behemoth legs."
+                "en": "Stagger damage is no longer halved when attacking Behemoth legs.",
+                "zh": "攻击巨兽腿部时，气绝伤害不再减半。"
             },
             "values": [],
             "element": null
@@ -371,12 +413,14 @@
         "4": {
             "id": 4,
             "name": {
-                "en": "Concussive Salvo"
+                "en": "Concussive Salvo",
+                "zh": "震荡齐射"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/hammer/specials/ConcussiveSalvo.png",
             "slot": "special",
             "effect": {
-                "en": "Loads ammo into the hammer before releasing, damage and interrupting behemoths."
+                "en": "Loads ammo into the hammer before releasing, damage and interrupting behemoths.",
+                "zh": "先为炮锤装填弹药，再释放伤害并打断巨兽。"
             },
             "values": [],
             "element": null
@@ -397,7 +441,8 @@
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/hammer/specials/MightyLandbreaker.png",
             "slot": "special",
             "effect": {
-                "en": "Loads ammo into the hammer before releasing, creating an aether vent that buffs players."
+                "en": "Loads ammo into the hammer before releasing, creating an aether vent that buffs players.",
+                "zh": "释放前先将弹药装入炮锤，创造一道为玩家提供增益的灵能裂隙。"
             },
             "values": [],
             "element": null
@@ -405,12 +450,14 @@
         "6": {
             "id": 6,
             "name": {
-                "en": "Antique Clip"
+                "en": "Antique Clip",
+                "zh": "老式弹夹"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/hammer/mods/AntiqueClip.png",
             "slot": "mod",
             "effect": {
-                "en": "Ammo decreased to 2, but bonus from aethercharged ammo is increased by 300%."
+                "en": "Ammo decreased to 2, but bonus from aethercharged ammo is increased by 300%.",
+                "zh": "弹药减少至 2 发，但充能弹药的加成提高300%。"
             },
             "values": [],
             "element": null
@@ -418,12 +465,14 @@
         "7": {
             "id": 7,
             "name": {
-                "en": "Ironheart Landbreaker"
+                "en": "Ironheart Landbreaker",
+                "zh": "灵能激素·钢心"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/hammer/specials/IronheartLandbreaker.png",
             "slot": "special",
             "effect": {
-                "en": "Hold to load ammo into the hammer. Release to create an aether vent that buffs players who step over it, granting them +40% damage reduction and up to 155 healing over 30 seconds when aethercharged."
+                "en": "Hold to load ammo into the hammer. Release to create an aether vent that buffs players who step over it, granting them +40% damage reduction and up to 155 healing over 30 seconds when aethercharged.",
+                "zh": "按住以装填炮锤弹药。松开以施放一个强化灵能裂隙，为经过的玩家提供增益；强化装填时，获得 +40% 伤害减免，并在 30 秒内最多恢复 155 生命值。"
             },
             "values": [],
             "element": null
@@ -431,12 +480,14 @@
         "8": {
             "id": 8,
             "name": {
-                "en": "Turbine Trigger"
+                "en": "Turbine Trigger",
+                "zh": "涡轮扳机"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/hammer/mods/TurbineTrigger.png",
             "slot": "mod",
             "effect": {
-                "en": "Priming attacks increases attack speed by 10% until the combo ends. Stacks."
+                "en": "Priming attacks increases attack speed by 10% until the combo ends. Stacks.",
+                "zh": "蓄力攻击会使攻击速度提高 10%，持续至连招结束。可叠加。"
             },
             "values": [],
             "element": null
@@ -446,12 +497,14 @@
         "1": {
             "id": 1,
             "name": {
-                "en": "Inferno Barrel"
+                "en": "Inferno Barrel",
+                "zh": "狱火枪管"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/barrels/InfernoBarrel.png",
             "slot": "barrel",
             "effect": {
-                "en": "Shots and abilities deal blaze damage."
+                "en": "Shots and abilities deal blaze damage.",
+                "zh": "射击和技能会造成火焰伤害。"
             },
             "values": [],
             "element": "blaze"
@@ -459,12 +512,14 @@
         "2": {
             "id": 2,
             "name": {
-                "en": "Dawnstar Barrel"
+                "en": "Dawnstar Barrel",
+                "zh": "晨星枪管"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/barrels/DawnstarBarrel.png",
             "slot": "barrel",
             "effect": {
-                "en": "Shots and abilities deal radiant damage."
+                "en": "Shots and abilities deal radiant damage.",
+                "zh": "射击和技能会造成辉光伤害。"
             },
             "values": [],
             "element": "radiant"
@@ -472,12 +527,14 @@
         "3": {
             "id": 3,
             "name": {
-                "en": "Blizzard Barrel"
+                "en": "Blizzard Barrel",
+                "zh": "暴雪枪管"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/barrels/BlizzardBarrel.png",
             "slot": "barrel",
             "effect": {
-                "en": "Shots and abilities deal frost damage."
+                "en": "Shots and abilities deal frost damage.",
+                "zh": "射击和技能会造成霜冻伤害。"
             },
             "values": [],
             "element": "frost"
@@ -485,12 +542,14 @@
         "4": {
             "id": 4,
             "name": {
-                "en": "Storm Barrel"
+                "en": "Storm Barrel",
+                "zh": "雷霆枪管"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/barrels/StormBarrel.png",
             "slot": "barrel",
             "effect": {
-                "en": "Shots and abilities deal shock damage."
+                "en": "Shots and abilities deal shock damage.",
+                "zh": "射击和技能会造成雷电伤害。"
             },
             "values": [],
             "element": "shock"
@@ -498,12 +557,14 @@
         "5": {
             "id": 5,
             "name": {
-                "en": "Standard Barrel"
+                "en": "Standard Barrel",
+                "zh": "基础枪管"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/barrels/StandardBarrel.png",
             "slot": "barrel",
             "effect": {
-                "en": "Shots and abilities deal physical damage."
+                "en": "Shots and abilities deal physical damage.",
+                "zh": "射击和技能会造成物理伤害。"
             },
             "values": [],
             "element": null
@@ -511,12 +572,14 @@
         "6": {
             "id": 6,
             "name": {
-                "en": "Twilight Barrel"
+                "en": "Twilight Barrel",
+                "zh": "暮光枪管"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/barrels/TwilightBarrel.png",
             "slot": "barrel",
             "effect": {
-                "en": "Shots and abilities deal umbral damage."
+                "en": "Shots and abilities deal umbral damage.",
+                "zh": "射击和技能会造成暗影伤害。"
             },
             "values": [],
             "element": "umbral"
@@ -524,12 +587,14 @@
         "7": {
             "id": 7,
             "name": {
-                "en": "Marksman Chamber"
+                "en": "Marksman Chamber",
+                "zh": "神射手枪膛"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/chambers/MarksmanChamber.png",
             "slot": "chamber",
             "effect": {
-                "en": "Fires a shot in a line, dealing 250 damage to the first Behemoth hit. If a part is struck, that part takes 40% more damage from Shots for 10 seconds.\n\nEmpowered: Damage bonus increased to 80%, and 25% to all allies."
+                "en": "Fires a shot in a line, dealing 250 damage to the first Behemoth hit. If a part is struck, that part takes 40% more damage from Shots for 10 seconds.\n\nEmpowered: Damage bonus increased to 80%, and 25% to all allies.",
+                "zh": "发射一发直线射击，对命中的第一个巨兽造成 250 伤害。如果命中部位，该部位在 10 秒内受到的射击伤害提高 40%。强化后：伤害加成提高至 80%，并使所有队友获得 25% 伤害加成。"
             },
             "values": [],
             "element": null
@@ -537,12 +602,14 @@
         "8": {
             "id": 8,
             "name": {
-                "en": "Salvo Chamber"
+                "en": "Salvo Chamber",
+                "zh": "齐射枪膛"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/chambers/SalvoChamber.png",
             "slot": "chamber",
             "effect": {
-                "en": "Fires an explosive missile in a line, dealing 400 damage in an area upon impact.\n\nEmpowered: Fires 3 missiles in a spread."
+                "en": "Fires an explosive missile in a line, dealing 400 damage in an area upon impact.\n\nEmpowered: Fires 3 missiles in a spread.",
+                "zh": "发射一枚直线飞行的爆炸导弹，命中时对范围内造成 400 伤害。强化后：发射 3 枚呈散射状的导弹。"
             },
             "values": [],
             "element": null
@@ -550,12 +617,14 @@
         "9": {
             "id": 9,
             "name": {
-                "en": "Captain's Grip"
+                "en": "Captain's Grip",
+                "zh": "船长握把"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/grips/CaptainsGrip.png",
             "slot": "grip",
             "effect": {
-                "en": "Launches a collectible buff a short distance, granting 15% increased attack speed for 15 seconds when collected.\n\nEmpowered: Grants the same buff to all Slayers."
+                "en": "Launches a collectible buff a short distance, granting 15% increased attack speed for 15 seconds when collected.\n\nEmpowered: Grants the same buff to all Slayers.",
+                "zh": "向短距离处发射一个可拾取的增益效果。拾取后获得 15% 攻击速度，持续 15 秒。强化后：为所有屠戮者提供相同的增益效果。"
             },
             "values": [],
             "element": null
@@ -563,12 +632,14 @@
         "10": {
             "id": 10,
             "name": {
-                "en": "Saboteur's Grip"
+                "en": "Saboteur's Grip",
+                "zh": "破坏者握把"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/grips/SaboteursGrip.png",
             "slot": "grip",
             "effect": {
-                "en": "Launches an explosive mine that deals 400 damage. Mine charges after a short period, increasing damage to 700.\n\nEmpowered: Deals 900 damage when charged and can interrupt Behemoths."
+                "en": "Launches an explosive mine that deals 400 damage. Mine charges after a short period, increasing damage to 700.\n\nEmpowered: Deals 900 damage when charged and can interrupt Behemoths.",
+                "zh": "发射一枚爆炸地雷，造成 400 伤害。地雷会在短时间内充能，使伤害提高至700。强化后：充能完成时造成 900 伤害，并可以打断巨兽。"
             },
             "values": [],
             "element": null
@@ -576,12 +647,14 @@
         "11": {
             "id": 11,
             "name": {
-                "en": "Capacitive Magazine"
+                "en": "Capacitive Magazine",
+                "zh": "电容弹夹"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/mods/CapacitiveMagazine.png",
             "slot": "mod",
             "effect": {
-                "en": "Using an ability returns 4 ammo to the magazine."
+                "en": "Using an ability returns 4 ammo to the magazine.",
+                "zh": "使用能力后返还 4 发弹药至弹匣。"
             },
             "values": [],
             "element": null
@@ -589,12 +662,14 @@
         "12": {
             "id": 12,
             "name": {
-                "en": "Extraction Catalyst"
+                "en": "Extraction Catalyst",
+                "zh": "枪斗术"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/mods/ExtractionCatalyst.png",
             "slot": "mod",
             "effect": {
-                "en": "Reduce both ability cooldowns by 2 seconds when dodging through Behemoth attacks."
+                "en": "Reduce both ability cooldowns by 2 seconds when dodging through Behemoth attacks.",
+                "zh": "闪避巨兽攻击后，使两个技能的冷却时间缩短 2 秒。"
             },
             "values": [],
             "element": null
@@ -602,12 +677,14 @@
         "13": {
             "id": 13,
             "name": {
-                "en": "Lightweight Frame"
+                "en": "Lightweight Frame",
+                "zh": "脚底抹油"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/mods/LightweightFrame.png",
             "slot": "mod",
             "effect": {
-                "en": "Gain 20% increased movespeed when at 6 or less ammo."
+                "en": "Gain 20% increased movespeed when at 6 or less ammo.",
+                "zh": "弹夹内剩余6 发或更少时，移动速度提高20%。"
             },
             "values": [],
             "element": null
@@ -615,12 +692,14 @@
         "14": {
             "id": 14,
             "name": {
-                "en": "Lucky Magazine"
+                "en": "Lucky Magazine",
+                "zh": "轮盘赌"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/mods/LuckyMagazine.png",
             "slot": "mod",
             "effect": {
-                "en": "Grants 2% critical strike chance for each round missing from the magazine."
+                "en": "Grants 2% critical strike chance for each round missing from the magazine.",
+                "zh": "弹匣中每缺少一发弹药，获得2%暴击几率。"
             },
             "values": [],
             "element": null
@@ -628,12 +707,14 @@
         "15": {
             "id": 15,
             "name": {
-                "en": "Precision Sights"
+                "en": "Precision Sights",
+                "zh": "罗宾汉"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/mods/PrecisionSights.png",
             "slot": "mod",
             "effect": {
-                "en": "Deal 5 increased damage when attacking the same part multiple times. Stacks up to 8 times."
+                "en": "Deal 5 increased damage when attacking the same part multiple times. Stacks up to 8 times.",
+                "zh": "连续攻击同一部位时，造成的伤害提高 8 点，最多可叠加 5 层。"
             },
             "values": [],
             "element": null
@@ -641,12 +722,14 @@
         "16": {
             "id": 16,
             "name": {
-                "en": "Brilliant Prism"
+                "en": "Brilliant Prism",
+                "zh": "闪耀棱镜"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/prisms/BrilliantPrism.png",
             "slot": "prism",
             "effect": {
-                "en": "Once charged, your next attack will deal 550 bonus radiant damage. Charge rate increases with current health."
+                "en": "Once charged, your next attack will deal 550 bonus radiant damage. Charge rate increases with current health.",
+                "zh": "充能完成后，你的下一次攻击会造成额外 550 辉光伤害。当前生命值越高，充能速度越快。"
             },
             "values": [],
             "element": null
@@ -654,12 +737,14 @@
         "17": {
             "id": 17,
             "name": {
-                "en": "Eclipse Prism"
+                "en": "Eclipse Prism",
+                "zh": "日蚀棱镜"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/prisms/EclipsePrism.png",
             "slot": "prism",
             "effect": {
-                "en": "Dealing damage has a chance (based on damage dealt) to generate a shadow orb that increases damage dealt by 2.25% for 5 seconds. If 5 or more orbs are present, the bonus doubles."
+                "en": "Dealing damage has a chance (based on damage dealt) to generate a shadow orb that increases damage dealt by 2.25% for 5 seconds. If 5 or more orbs are present, the bonus doubles.",
+                "zh": "造成伤害时，有一定几率（根据伤害量）生成一个暗影法球，每个法球使造成的伤害提高2.25%，持续 5 秒。拥有 5 个或更多暗影法球时，该伤害加成翻倍。"
             },
             "values": [],
             "element": null
@@ -667,12 +752,14 @@
         "18": {
             "id": 18,
             "name": {
-                "en": "Glacial Prism"
+                "en": "Glacial Prism",
+                "zh": "冰河棱镜"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/prisms/GlacialPrism.png",
             "slot": "prism",
             "effect": {
-                "en": "Evading drops 6 Ice Mines on a 30 second cooldown."
+                "en": "Evading drops 6 Ice Mines on a 30 second cooldown.",
+                "zh": "闪避时放置 6 个寒霜地雷，冷却时间 30 秒。"
             },
             "values": [],
             "element": null
@@ -680,12 +767,14 @@
         "19": {
             "id": 19,
             "name": {
-                "en": "Searing Prism"
+                "en": "Searing Prism",
+                "zh": "焦灼棱镜"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/prisms/SearingPrism.png",
             "slot": "prism",
             "effect": {
-                "en": "The tenth hit in quick succession deals 225 bonus damage and major blaze damage"
+                "en": "The tenth hit in quick succession deals 225 bonus damage and major blaze damage",
+                "zh": "每 10 次攻击造成 225 伤害，并附加大量火焰伤害"
             },
             "values": [],
             "element": null
@@ -693,12 +782,14 @@
         "20": {
             "id": 20,
             "name": {
-                "en": "Snowdrift Prism"
+                "en": "Snowdrift Prism",
+                "zh": "雪堆棱镜"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/prisms/SnowdriftPrism.png",
             "slot": "prism",
             "effect": {
-                "en": "The last 4 shots in your magazine generate a Frost Sprite that cause your next attack to deal 60 bonus damage and minor frost damage. Max 4 Sprites."
+                "en": "The last 4 shots in your magazine generate a Frost Sprite that cause your next attack to deal 60 bonus damage and minor frost damage. Max 4 Sprites.",
+                "zh": "弹匣中的最后 4 发弹药会生成 1 个寒霜精灵，使你的下一次攻击造成额外 60 伤害并附带少量霜冻伤害。最多4个精灵。"
             },
             "values": [],
             "element": null
@@ -706,12 +797,14 @@
         "21": {
             "id": 21,
             "name": {
-                "en": "Stoneheart Prism"
+                "en": "Stoneheart Prism",
+                "zh": "石心棱镜"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/prisms/StoneheartPrism.png",
             "slot": "prism",
             "effect": {
-                "en": "Dealing damage has a chance (based on damage dealt) to grant a stacking, refreshing 40 health shield that lasts for 12s."
+                "en": "Dealing damage has a chance (based on damage dealt) to grant a stacking, refreshing 40 health shield that lasts for 12s.",
+                "zh": "造成伤害时，有几率（根据伤害量）获得一个可叠加的 40 生命护盾，持续 12 秒。再次获得时会刷新持续时间。"
             },
             "values": [],
             "element": null
@@ -719,12 +812,14 @@
         "22": {
             "id": 22,
             "name": {
-                "en": "Scoped Sights"
+                "en": "Scoped Sights",
+                "zh": "狙击手"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/mods/ScopedSights.png",
             "slot": "mod",
             "effect": {
-                "en": "Increases damage falloff range by 25%"
+                "en": "Increases damage falloff range by 25%",
+                "zh": "有效射程提高25%。"
             },
             "values": [],
             "element": null
@@ -732,12 +827,14 @@
         "23": {
             "id": 23,
             "name": {
-                "en": "Sylvan Barrel"
+                "en": "Sylvan Barrel",
+                "zh": "茂林枪管"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/barrels/SylvanBarrel.png",
             "slot": "barrel",
             "effect": {
-                "en": "Shots and abilities deal terra damage."
+                "en": "Shots and abilities deal terra damage.",
+                "zh": "射击和技能会造成自然伤害。"
             },
             "values": [],
             "element": "terra"
@@ -745,12 +842,14 @@
         "24": {
             "id": 24,
             "name": {
-                "en": "Full-Bore Chamber"
+                "en": "Full-Bore Chamber",
+                "zh": "大口径枪膛"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/chambers/FullBoreChamber.png",
             "slot": "chamber",
             "effect": {
-                "en": "Fires a piercing bolt in a line, dealing damage that falls as it travels.\n\nEmpowered: Deals greatly increased damage and pushes the slayer backwards."
+                "en": "Fires a piercing bolt in a line, dealing damage that falls as it travels.\n\nEmpowered: Deals greatly increased damage and pushes the slayer backwards.",
+                "zh": "朝一个方向发射一枚穿透弹，伤害随飞行距离衰减。强化：造成大幅提升的伤害，并将屠戮者向后推开。"
             },
             "values": [],
             "element": null
@@ -758,12 +857,14 @@
         "25": {
             "id": 25,
             "name": {
-                "en": "Tactician's Magazine"
+                "en": "Tactician's Magazine",
+                "zh": "精打细算"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/mods/TacticiansMagazine.png",
             "slot": "mod",
             "effect": {
-                "en": "Empowered Reloading at exactly 0 ammo decreases the cooldown of both abilities by 4 seconds."
+                "en": "Empowered Reloading at exactly 0 ammo decreases the cooldown of both abilities by 4 seconds.",
+                "zh": "在弹药恰好为 0 时进行强化装填，会使两个技能的冷却时间缩短 4 秒。"
             },
             "values": [],
             "element": null
@@ -771,12 +872,14 @@
         "26": {
             "id": 26,
             "name": {
-                "en": "Demolition Sights"
+                "en": "Demolition Sights",
+                "zh": "结构洞悉"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/mods/DemolitionSights.png",
             "slot": "mod",
             "effect": {
-                "en": "While empowered, deal +50% damage to objects created by Behemoths."
+                "en": "While empowered, deal +50% damage to objects created by Behemoths.",
+                "zh": "强化期间，对巨兽生成的物体造成的伤害+50%"
             },
             "values": [],
             "element": null
@@ -784,12 +887,14 @@
         "27": {
             "id": 27,
             "name": {
-                "en": "Dynamic Carbine"
+                "en": "Dynamic Carbine",
+                "zh": "神霄枪管"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/barrels/DynamicCarbine.png",
             "slot": "barrel",
             "effect": {
-                "en": "Legendary Ability: Teleport to a Behemoth, dealing Shock damage. Usable once, but resets on Behemoth kill.\n\nShots and abilities deal shock damage."
+                "en": "Legendary Ability: Teleport to a Behemoth, dealing Shock damage. Usable once, but resets on Behemoth kill.\n\nShots and abilities deal shock damage.",
+                "zh": "传奇能力：传送至巨兽处，造成雷电伤害。仅可使用一次，击杀巨兽后重置。射击与能力造成雷电伤害。"
             },
             "values": [],
             "element": "shock"
@@ -797,12 +902,14 @@
         "28": {
             "id": 28,
             "name": {
-                "en": "Volcanic Barrel"
+                "en": "Volcanic Barrel",
+                "zh": "罗睺枪管"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/barrels/VolcanicBarrel.png",
             "slot": "barrel",
             "effect": {
-                "en": "Legendary Ability: Enter a rage, gaining new attacks for 15 seconds. Deals +25% damage when the target is below 50% health. Usable once, but resets on Behemoth kill.\n\nShots and abilities deal blaze damage."
+                "en": "Legendary Ability: Enter a rage, gaining new attacks for 15 seconds. Deals +25% damage when the target is below 50% health. Usable once, but resets on Behemoth kill.\n\nShots and abilities deal blaze damage.",
+                "zh": "传奇能力：进入狂怒状态，获得新的攻击方式，持续 15 秒。目标生命值低于 50% 时造成 +25% 伤害。仅可使用一次，击杀巨兽后重置。射击与能力造成火焰伤害。"
             },
             "values": [],
             "element": "blaze"
@@ -810,12 +917,14 @@
         "29": {
             "id": 29,
             "name": {
-                "en": "Firestorm Prism"
+                "en": "Firestorm Prism",
+                "zh": "炎爆棱镜"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/prisms/FirestormPrism.png",
             "slot": "prism",
             "effect": {
-                "en": "After spending 150 stamina, next attack emits a cone of flame that deals +200 blaze damage to each unique target within the cone."
+                "en": "After spending 150 stamina, next attack emits a cone of flame that deals +200 blaze damage to each unique target within the cone.",
+                "zh": "消耗 150 点体力后，下一次攻击释放一道火焰锥，对锥形范围内每个不同目标造成 +200 点火焰伤害。"
             },
             "values": [],
             "element": null
@@ -823,12 +932,14 @@
         "30": {
             "id": 30,
             "name": {
-                "en": "Eldritch Barrel"
+                "en": "Eldritch Barrel",
+                "zh": "敬畏枪管"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/barrels/EldritchBarrel.png",
             "slot": "barrel",
             "effect": {
-                "en": "Legendary Ability: Deal umbral damage to nearby enemies and teleport high into the sky. Then choose a spot to slam down on to, dealing additional umbral damage. Usable once, but resets on Behemoth kill.\n\nShots and abilities deal umbral damage."
+                "en": "Legendary Ability: Deal umbral damage to nearby enemies and teleport high into the sky. Then choose a spot to slam down on to, dealing additional umbral damage. Usable once, but resets on Behemoth kill.\n\nShots and abilities deal umbral damage.",
+                "zh": "传奇能力：对附近敌人造成暗影伤害并传送至高空。随后选择一处位置俯冲砸落，造成额外的暗影伤害。仅可使用一次，击杀巨兽后重置。射击与能力造成暗影伤害。"
             },
             "values": [],
             "element": "umbral"
@@ -836,12 +947,14 @@
         "31": {
             "id": 31,
             "name": {
-                "en": "Animus Barrel"
+                "en": "Animus Barrel",
+                "zh": "死疽枪管"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/barrels/AnimusBarrel.png",
             "slot": "barrel",
             "effect": {
-                "en": "Legendary Ability: Revive all Slayers in a large radius, granting them healing over time and immunity to stagger. Usable while downed.\n\nShots and abilities deal terra damage."
+                "en": "Legendary Ability: Revive all Slayers in a large radius, granting them healing over time and immunity to stagger. Usable while downed.\n\nShots and abilities deal terra damage.",
+                "zh": "传奇能力：复活大范围内的所有屠戮者，使其持续回复生命值并免疫气绝。倒地时可使用。射击与能力造成自然伤害。"
             },
             "values": [],
             "element": "terra"
@@ -849,12 +962,14 @@
         "32": {
             "id": 32,
             "name": {
-                "en": "Ferocious Prism"
+                "en": "Ferocious Prism",
+                "zh": "狂怒棱镜"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/prisms/FerociousPrism.png",
             "slot": "prism",
             "effect": {
-                "en": "Periodically enter a rage, dealing +5% damage and gaining immunity to stagger. Taking damage causes you to enrage more quickly."
+                "en": "Periodically enter a rage, dealing +5% damage and gaining immunity to stagger. Taking damage causes you to enrage more quickly.",
+                "zh": "周期性进入狂怒状态，造成的伤害+5%，并免疫硬直。受到伤害会加速狂怒触发。"
             },
             "values": [],
             "element": null
@@ -862,12 +977,14 @@
         "33": {
             "id": 33,
             "name": {
-                "en": "Frostbite Prism"
+                "en": "Frostbite Prism",
+                "zh": "霜冻棱镜"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/prisms/FrostbitePrism.png",
             "slot": "prism",
             "effect": {
-                "en": "Once charged, your next attack places a frost brand that deals 1,000 frost damage after 30 seconds. Slayers can destroy the brand, prematurely detonating it for 50% increased damage. Charges every 90 seconds."
+                "en": "Once charged, your next attack places a frost brand that deals 1,000 frost damage after 30 seconds. Slayers can destroy the brand, prematurely detonating it for 50% increased damage. Charges every 90 seconds.",
+                "zh": "充能完成后，你的下一次攻击会施加一个寒霜印记，并在 30 秒后造成 1,000 霜冻伤害。屠戮者可以摧毁该印记，使其提前引爆，并额外造成 50% 伤害。每 90 秒充能一次。"
             },
             "values": [],
             "element": null
@@ -875,12 +992,14 @@
         "34": {
             "id": 34,
             "name": {
-                "en": "Primal Prism"
+                "en": "Primal Prism",
+                "zh": "初源棱镜"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/repeaters/prisms/PrimalPrism.png",
             "slot": "prism",
             "effect": {
-                "en": "Once charged, your next attack unleases whirling blades that deal 25 terra damage. Additional attacks speed up the blades, which explode at the end of the duration and deal damage based on blade speed."
+                "en": "Once charged, your next attack unleases whirling blades that deal 25 terra damage. Additional attacks speed up the blades, which explode at the end of the duration and deal damage based on blade speed.",
+                "zh": "蓄力完成后，你的下一次攻击释放旋转飞刃，造成 25 点自然伤害。额外攻击会加速飞刃，持续时间结束时飞刃爆炸，根据飞刃速度造成伤害。"
             },
             "values": [],
             "element": null
@@ -905,7 +1024,8 @@
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/sword/specials/ArdentCyclone.png",
             "slot": "special",
             "effect": {
-                "en": "Activate at full meter to spin, dealing 70 damage constantly to nearby enemies. Grants 1 Valour every 4 seconds. Reactivate to slash in a direction, dealing 500 + (10 x number of spin hits) to the first enemy hit."
+                "en": "Activate at full meter to spin, dealing 70 damage constantly to nearby enemies. Grants 1 Valour every 4 seconds. Reactivate to slash in a direction, dealing 500 + (10 x number of spin hits) to the first enemy hit.",
+                "zh": "能量全满时激活以旋转，持续对附近敌人造成 70 点伤害。每 4 秒获得 1 点勇气。再次激活可朝一个方向挥斩，对第一个命中的敌人造成 500 +（10 × 旋转命中次数）点伤害。"
             },
             "values": [],
             "element": null
@@ -913,12 +1033,14 @@
         "5": {
             "id": 5,
             "name": {
-                "en": "Valiant Overdrive"
+                "en": "Valiant Overdrive",
+                "zh": "剑心解放·袭"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/sword/specials/ValiantOverdrive.png",
             "slot": "special",
             "effect": {
-                "en": "Activate at full meter to enter Overdrive, gaining +20% attack speed and causing attacks to deal +60-80 aoe damage. Grants 1 Valour immediately and then 1 Valour every 4 seconds. Reactivate to dash in a direction (Costs 1 Valour)."
+                "en": "Activate at full meter to enter Overdrive, gaining +20% attack speed and causing attacks to deal +60-80 aoe damage. Grants 1 Valour immediately and then 1 Valour every 4 seconds. Reactivate to dash in a direction (Costs 1 Valour).",
+                "zh": "满能量时激活进入解放状态，获得 +20% 攻击速度，攻击额外造成 60-80 范围伤害。立即获得 1 点勇气值，之后每 4 秒获得 1 格勇气。再次激活可向指定方向冲刺（消耗 1 格勇气）。"
             },
             "values": [],
             "element": null
@@ -939,7 +1061,8 @@
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/sword/specials/AvengingOverdrive.png",
             "slot": "special",
             "effect": {
-                "en": "Activate at full meter to enter Overdrive, gaining +20% attacks speed and causing attacks to deal +60-80 aoe damage. Reactivate to parry and riposte a Behemoth attack, dealing 800 damage and granting 1 Valour when successful (2 second cooldown)"
+                "en": "Activate at full meter to enter Overdrive, gaining +20% attacks speed and causing attacks to deal +60-80 aoe damage. Reactivate to parry and riposte a Behemoth attack, dealing 800 damage and granting 1 Valour when successful (2 second cooldown)",
+                "zh": "能量全满时激活以进入剑心解放状态，获得 +20% 攻击速度，且攻击造成 +60-80 点范围伤害。再次激活可招架并反击巨兽的攻击，造成 800 点伤害，成功时获得 1 点勇气（冷却时间 2 秒）"
             },
             "values": [],
             "element": null
@@ -947,12 +1070,14 @@
         "9": {
             "id": 9,
             "name": {
-                "en": "Dynamic Bladecore"
+                "en": "Dynamic Bladecore",
+                "zh": "迭浪斩铁"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/sword/mods/DynamicBladecore.png",
             "slot": "mod",
             "effect": {
-                "en": "After using any Valour combo, your next Valour combo within 5 seconds deals +30% damage."
+                "en": "After using any Valour combo, your next Valour combo within 5 seconds deals +30% damage.",
+                "zh": "在施放任意消耗勇气的勇气剑技后，5秒内的下一次勇气剑技造成的伤害提高30%。"
             },
             "values": [],
             "element": null
@@ -960,12 +1085,14 @@
         "10": {
             "id": 10,
             "name": {
-                "en": "Keen Edge"
+                "en": "Keen Edge",
+                "zh": "削金断玉"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/sword/mods/KeenEdge.png",
             "slot": "mod",
             "effect": {
-                "en": "After the Bladesurge projectile travels a short distance, the damage is increased by 100%."
+                "en": "After the Bladesurge projectile travels a short distance, the damage is increased by 100%.",
+                "zh": "剑涌斩出的剑气在飞行一小段距离后，造成的伤害提高100%。"
             },
             "values": [],
             "element": null
@@ -973,12 +1100,14 @@
         "11": {
             "id": 11,
             "name": {
-                "en": "Mending Bladecore"
+                "en": "Mending Bladecore",
+                "zh": "心剑愈体"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/sword/mods/MendingBladecore.png",
             "slot": "mod",
             "effect": {
-                "en": "Each Valour gained or spent restores 30 health"
+                "en": "Each Valour gained or spent restores 30 health",
+                "zh": "每获得或消耗一格勇气，恢复 30 生命值。"
             },
             "values": [],
             "element": null
@@ -986,12 +1115,14 @@
         "12": {
             "id": 12,
             "name": {
-                "en": "Charged Swordfocus"
+                "en": "Charged Swordfocus",
+                "zh": "金铁交鸣"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/sword/mods/ChargedSwordfocus.png",
             "slot": "mod",
             "effect": {
-                "en": "Instead of dealing damage over time, Resounding Echo deals damage once after it expires and deals +50% total damage."
+                "en": "Instead of dealing damage over time, Resounding Echo deals damage once after it expires and deals +50% total damage.",
+                "zh": "刀剑啸不再造成持续性伤害，而是在效果结束时一次性造成伤害，且总伤害+50%。"
             },
             "values": [],
             "element": null
@@ -999,12 +1130,14 @@
         "13": {
             "id": 13,
             "name": {
-                "en": "Recursive Hilt"
+                "en": "Recursive Hilt",
+                "zh": "走剑行刀"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/sword/mods/RecursiveHilt.png",
             "slot": "mod",
             "effect": {
-                "en": "Dealing damage with Bladerush restores 20 stamina and generates 3 Valour over 9 seconds. Does not stack."
+                "en": "Dealing damage with Bladerush restores 20 stamina and generates 3 Valour over 9 seconds. Does not stack.",
+                "zh": "刃冲造成伤害时，恢复 20 体力并在 9 秒内生成 3 格勇气。效果不可叠加。"
             },
             "values": [],
             "element": null
@@ -1014,12 +1147,14 @@
         "1": {
             "id": 1,
             "name": {
-                "en": "Balanced Spearhead"
+                "en": "Balanced Spearhead",
+                "zh": "风急云怒"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/warpike/mods/BalancedSpearhead.png",
             "slot": "mod",
             "effect": {
-                "en": "Increases damage dealt by 3% each time Piercing and Harvesting attacks are alternated. Resets upon combo end."
+                "en": "Increases damage dealt by 3% each time Piercing and Harvesting attacks are alternated. Resets upon combo end.",
+                "zh": "每次交替使用突刺和横扫攻击时，造成的伤害提高3%。连招结束后重置。"
             },
             "values": [],
             "element": null
@@ -1027,12 +1162,14 @@
         "2": {
             "id": 2,
             "name": {
-                "en": "Lightweight Shaft"
+                "en": "Lightweight Shaft",
+                "zh": "冲阵铁骑"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/warpike/mods/LightweightShaft.png",
             "slot": "mod",
             "effect": {
-                "en": "Pike charge attack no longer costs stamina and always critically strikes."
+                "en": "Pike charge attack no longer costs stamina and always critically strikes.",
+                "zh": "战矛冲锋攻击不再消耗体力，并且必定造成暴击。"
             },
             "values": [],
             "element": null
@@ -1040,12 +1177,14 @@
         "3": {
             "id": 3,
             "name": {
-                "en": "Munitions Amplifier"
+                "en": "Munitions Amplifier",
+                "zh": "灵能汇聚"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/warpike/mods/MunitionsAmplifier.png",
             "slot": "mod",
             "effect": {
-                "en": "Stored ammo quality increases slowly over time, up to max."
+                "en": "Stored ammo quality increases slowly over time, up to max.",
+                "zh": "储存弹药品质会随时间逐渐提升，直至最大。"
             },
             "values": [],
             "element": null
@@ -1053,12 +1192,14 @@
         "4": {
             "id": 4,
             "name": {
-                "en": "Concussive Payload"
+                "en": "Concussive Payload",
+                "zh": "灵吼炮"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/warpike/specials/ConcussivePayload.png",
             "slot": "special",
             "effect": {
-                "en": "Use to convert meter into ammo. Hold to spend ammo to fire a missile that damages and can interrupt Behemoths."
+                "en": "Use to convert meter into ammo. Hold to spend ammo to fire a missile that damages and can interrupt Behemoths.",
+                "zh": "使用可将能量转化为弹药。长按可消耗弹药发射一枚导弹，造成伤害并可打断巨兽。"
             },
             "values": [],
             "element": null
@@ -1066,12 +1207,14 @@
         "5": {
             "id": 5,
             "name": {
-                "en": "Savage Wellspring"
+                "en": "Savage Wellspring",
+                "zh": "仁王立"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/warpike/specials/SavageWellspring.png",
             "slot": "special",
             "effect": {
-                "en": "Use to convert meter into ammo. Hold to spend ammo to create an aura that buffs nearby allies with critical strike chance. Duration increases with ammo quality."
+                "en": "Use to convert meter into ammo. Hold to spend ammo to create an aura that buffs nearby allies with critical strike chance. Duration increases with ammo quality.",
+                "zh": "使用可将能量转化为弹药。长按可消耗弹药创造一道光环，为附近队友提供暴击率加成。持续时间随弹药品质提升。"
             },
             "values": [],
             "element": null
@@ -1079,12 +1222,14 @@
         "6": {
             "id": 6,
             "name": {
-                "en": "Barbed Spearhead"
+                "en": "Barbed Spearhead",
+                "zh": "血流成河"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/warpike/mods/BarbedSpearhead.png",
             "slot": "mod",
             "effect": {
-                "en": "After a dodge piercing attack, gain +50% wound damage for 8 seconds."
+                "en": "After a dodge piercing attack, gain +50% wound damage for 8 seconds.",
+                "zh": "使用闪避突刺攻击（闪避后左键）后，获得 +50% 创裂伤害，持续 8 秒。"
             },
             "values": [],
             "element": null
@@ -1105,7 +1250,8 @@
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/warpike/specials/RecklessLeap.png",
             "slot": "special",
             "effect": {
-                "en": "Press to convert meter into ammo. Hold to spend ammo and perform a flying lunge attack that deals up to 1200 damage based on distance and ammo quality."
+                "en": "Press to convert meter into ammo. Hold to spend ammo and perform a flying lunge attack that deals up to 1200 damage based on distance and ammo quality.",
+                "zh": "按下将能量转化为弹药。长按消耗弹药发动飞跃突刺，根据距离与弹药品质最高造成 1200 伤害。"
             },
             "values": [],
             "element": null
@@ -1113,12 +1259,14 @@
         "8": {
             "id": 8,
             "name": {
-                "en": "Executioner's Spearhead"
+                "en": "Executioner's Spearhead",
+                "zh": "嗜血成性"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/parts/warpike/mods/ExecutionersSpearhead.png",
             "slot": "mod",
             "effect": {
-                "en": "Each time the Behemoth is wounded, gain +6% damage"
+                "en": "Each time the Behemoth is wounded, gain +6% damage",
+                "zh": "每当巨兽部位创裂时，获得 +6% 伤害"
             },
             "values": [],
             "element": null
