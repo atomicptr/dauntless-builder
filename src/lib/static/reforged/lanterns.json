@@ -26,7 +26,7 @@
             "pt": "Dispara um raio de relâmpago em uma direção que causa {shockDamage} de dano de Choque várias vezes ao passar pelos inimigos.",
             "ru": "Выпускает заряд молнии, который, проходя через противника, неоднократно наносит по {shockDamage} единиц электрического урона.",
             "tr": "Düşmanların arasından geçerken birden çok kez {shockDamage} Şok hasarı veren bir şimşek fırlatır.",
-            "zh": "朝一个方向发射一道闪电，穿过敌人时多次造成 {shockDamage} 点雷电伤害。"
+            "zh": "朝一个方向射出闪电，穿过敌人时多次造成 {shockDamage} 点雷电伤害。"
         },
         "values": [
             {
@@ -89,7 +89,7 @@
             "ja": "コシャイ・ブルーム",
             "pt": "Florada do Koshai",
             "ru": "Бутон Кошая",
-            "zh": "棘魔之绽放"
+            "zh": "棘魔之花"
         },
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/lanterns/KoshaisBloom.png",
         "cell": "insight",
@@ -104,7 +104,7 @@
             "pt": "Corra em uma direção, cause {terraDamage} de dano de Telúrico aos inimigos próximos ao chegar e ganhe {percentLifesteal}% de roubo de vida por {lifestealTime} segundos.",
             "ru": "Вы совершаете рывок в выбранном направлении, при приземлении нанося {terraDamage} природного урона ближайшим врагам, и получаете вампиризм в размере {percentLifesteal}% на {lifestealTime} секунд.",
             "tr": "Bir yöne atılır, vardığınızda yakındaki düşmanlara {terraDamage} Terra hasarı verir ve {lifestealTime} saniye boyunca %{percentLifesteal} can çalma kazanırsın.",
-            "zh": "向一个方向冲刺，抵达时对附近敌人造成 {terraDamage} 点自然伤害，并获得 {percentLifesteal}% 生命偷取，持续 {lifestealTime} 秒。"
+            "zh": "朝指定方向冲刺，抵达时对附近敌人造成 {terraDamage} 点自然伤害，并获得 {percentLifesteal}% 生命偷取，持续 {lifestealTime} 秒。"
         },
         "values": [
             {
@@ -135,7 +135,7 @@
             "ja": "パンガー・シャイン",
             "pt": "Brilho de Pangar",
             "ru": "Сияние Пангара",
-            "zh": "攀冰之辉"
+            "zh": "攀冰闪耀"
         },
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/lanterns/PangarsShine.png",
         "cell": "insight",
@@ -150,7 +150,7 @@
             "pt": "Cria um pilar gélido na sua frente que causa {frostDamage} de dano Gélido aos inimigos próximos por {damageTime} segundos.",
             "ru": "Создает перед вами ледяной столп, наносящий всем врагам поблизости вплоть до {frostDamage} единиц морозного урона в течении {damageTime} секунд.",
             "tr": "Önünüzde, yakındaki düşmanlara {damageTime} saniye boyunca {frostDamage} Ayaz hasarı veren bir buz sütunu oluşturun.",
-            "zh": "在身前创造一根冰霜之柱，{damageTime} 秒内对附近敌人造成 {frostDamage} 点冰霜伤害。"
+            "zh": "在你前方召唤一根冰柱，持续 {frostDamage} 秒，对附近敌人造成 {damageTime} 霜冻伤害。"
         },
         "values": [
             {
@@ -232,7 +232,7 @@
             "pt": "Cria uma aura que concede aos Slayers próximos {percentIncreasedMovementAndAttackSpeed}% de aumento na velocidade de movimento e velocidade de ataque por {attackSpeedTime} segundos.",
             "ru": "Создает ауру, повышающую скорость атаки и передвижения ближайших Следопытов на {percentIncreasedMovementAndAttackSpeed} % в течении {attackSpeedTime} секунд.",
             "tr": "Yakındaki Avcılara {attackSpeedTime} saniye boyunca %{percentIncreasedMovementAndAttackSpeed} hareket hızı ve saldırı hızı kazandıran bir aura oluşturur.",
-            "zh": "创造一道光环，使附近屠戮者获得 {percentIncreasedMovementAndAttackSpeed}% 移动速度与攻击速度提升，持续 {attackSpeedTime} 秒。"
+            "zh": "创造一个光环，使附近的屠戮者在 {percentIncreasedMovementAndAttackSpeed} 秒内提高 {attackSpeedTime}% 移动速度和攻击速度。"
         },
         "values": [
             {
@@ -258,7 +258,7 @@
             "ja": "スカーン・デファイアンス",
             "pt": "Rebeldia Rochosa",
             "ru": "Неповиновение Скарна",
-            "zh": "磐岩之傲"
+            "zh": "矽卡岩反抗"
         },
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/lanterns/SkarnsDefiance.png",
         "cell": "insight",
@@ -313,7 +313,7 @@
             "ja": "ブロードサイドランタン",
             "pt": "Lanterna Bombardeio",
             "ru": "Залповый фонарь",
-            "zh": "舷侧齐射灯笼"
+            "zh": "接舷炮战"
         },
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/lanterns/BroadsidesLantern.png",
         "cell": "insight",
@@ -329,7 +329,7 @@
             "pt": "Joga uma bomba de cima que explode após {bombTime} segundo. Causa {damage} de dano e pode interromper Behemoths.",
             "ru": "Сбрасывает бомбу, которая взрывается через {bombTime} секунд. Взрыв наносит {damage} единиц урона и способен прервать атаку чудовища.",
             "tr": "Yukarıdan {bombTime} saniye sonra patlayan bir bomba atın. {damage} hasar verir ve Behemoth'ları sektelemeye uğratabilir.",
-            "zh": "从上方投下一枚炸弹，{bombTime} 秒后爆炸。造成 {damage} 点伤害并可打断巨兽。"
+            "zh": "放置一枚炸弹在{bombTime}秒后爆炸。造成{damage}点伤害并且具备打断效果。"
         },
         "values": [
             {

@@ -102,7 +102,7 @@
             "ja": "ボレアルマイト",
             "pt": "Força Boreal",
             "ru": "Могущество севера",
-            "zh": "傲骨的强权",
+            "zh": "彻骨的强权",
             "zx": "徹骨的強權"
         },
         "type": "arms",
@@ -640,7 +640,7 @@
             "ja": "フレイムプレート",
             "pt": "Peitoral Ardente",
             "ru": "Пламенный нагрудник",
-            "zh": "炽烈胸甲",
+            "zh": "炽热胸甲",
             "zx": "熾熱胸甲"
         },
         "type": "torso",
@@ -861,7 +861,7 @@
             "ja": "リクルートグローブ",
             "pt": "Luvas do Recruta",
             "ru": "Перчатки новобранца",
-            "zh": "新兵护手"
+            "zh": "新兵手套"
         },
         "type": "arms",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/generic/RecruitsGloves.png",
@@ -898,7 +898,7 @@
             "ja": "リクルートグリーヴ",
             "pt": "Grevas do Recruta",
             "ru": "Штаны новобранца",
-            "zh": "新兵护腿"
+            "zh": "新兵胫甲"
         },
         "type": "legs",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/generic/RecruitsGreaves.png",
@@ -3179,7 +3179,7 @@
             "ja": "ハートオブストーン",
             "pt": "Coração de Pedra",
             "ru": "Бастион камня",
-            "zh": "磐岩之心",
+            "zh": "盘岩之心",
             "zx": "磐岩之心"
         },
         "type": "torso",
@@ -3225,7 +3225,7 @@
             "ja": "マイトオブストーン",
             "pt": "Força Rochosa",
             "ru": "Мощь камня",
-            "zh": "磐岩之力",
+            "zh": "盘岩之力",
             "zx": "磐岩之力"
         },
         "type": "arms",
@@ -3271,7 +3271,7 @@
             "ja": "ピラーオブストーン",
             "pt": "Pilares de Pedra",
             "ru": "Каменные опоры",
-            "zh": "磐岩之柱",
+            "zh": "盘岩之柱",
             "zx": "磐岩之柱"
         },
         "type": "legs",
@@ -3317,7 +3317,7 @@
             "ja": "サイトオブストーン",
             "pt": "Visão de Pedra",
             "ru": "Каменная корона",
-            "zh": "磐岩之视",
+            "zh": "盘岩之视",
             "zx": "磐岩之視"
         },
         "type": "head",
@@ -3915,7 +3915,7 @@
             "ja": "マルカリオンの掌握",
             "pt": "Aperto de Malkarion",
             "ru": "Неприклонность Малкариона",
-            "zh": "风雷恒",
+            "zh": "雷风恒",
             "zx": "雷風恒"
         },
         "type": "arms",
@@ -5617,7 +5617,7 @@
             "ja": "ブレイドグローブ",
             "pt": "Luvas Afiadas",
             "ru": "Бритвенные перчатки",
-            "zh": "刃手套",
+            "zh": "刃套",
             "zx": "刃套"
         },
         "type": "arms",
@@ -6300,7 +6300,7 @@
         "id": 136,
         "name": {
             "en": "Krolachi Wraps",
-            "zh": "克拉奇护腕"
+            "zh": "克罗拉奇裹布"
         },
         "type": "arms",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/krolachi/KrolachiWraps.png",
@@ -6330,7 +6330,7 @@
         "id": 137,
         "name": {
             "en": "Krolachi Tunic",
-            "zh": "克拉奇战衣"
+            "zh": "克罗拉奇短袍"
         },
         "type": "torso",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/krolachi/KrolachiTunic.png",
@@ -6360,7 +6360,7 @@
         "id": 138,
         "name": {
             "en": "Krolachi Shorts",
-            "zh": "克拉奇短裤"
+            "zh": "克罗拉奇短裤"
         },
         "type": "legs",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/krolachi/KrolachiShorts.png",
@@ -6390,7 +6390,7 @@
         "id": 139,
         "name": {
             "en": "Krolachi Shave",
-            "zh": "克拉奇面纱"
+            "zh": "克罗拉奇剃发"
         },
         "type": "head",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/armours/krolachi/KrolachiShave.png",
