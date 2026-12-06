@@ -2,120 +2,144 @@
     "1": {
         "id": 1,
         "name": {
-            "en": "Drask's Eye"
+            "en": "Drask's Eye",
+            "zh": "青电蜥之眼"
         },
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/lanterns/DrasksEye.png",
         "cell": "insight",
         "instant": {
-            "en": "Deal 30% increased damage for 6 seconds."
+            "en": "Deal 30% increased damage for 6 seconds.",
+            "zh": "6秒内伤害提高30%。"
         },
         "hold": {
-            "en": "Fires a lightning bolt in a direction that deals 150 Shock damage multiple times as it passes through enemies."
+            "en": "Fires a lightning bolt in a direction that deals 150 Shock damage multiple times as it passes through enemies.",
+            "zh": "释放一道沿直线飞行的闪电，对沿途穿过的敌人造成 150 雷电伤害，并可多次命中。"
         },
         "values": []
     },
     "2": {
         "id": 2,
         "name": {
-            "en": "Embermane's Rapture"
+            "en": "Embermane's Rapture",
+            "zh": "烬鬃狂喜"
         },
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/lanterns/EmbermanesRapture.png",
         "cell": "insight",
         "instant": {
-            "en": "Attack 25% faster for 8 seconds."
+            "en": "Attack 25% faster for 8 seconds.",
+            "zh": "攻击速度提高 25%，持续 8 秒。"
         },
         "hold": {
-            "en": "Create a fire ball in front of you that explodes after 5 seconds, dealing 850 Blaze damage to all nearby Behemoths."
+            "en": "Create a fire ball in front of you that explodes after 5 seconds, dealing 850 Blaze damage to all nearby Behemoths.",
+            "zh": "在身前创造一颗火球，5 秒后爆炸，对附近所有巨兽造成 850 点火焰伤害。"
         },
         "values": []
     },
     "3": {
         "id": 3,
         "name": {
-            "en": "Koshai's Bloom"
+            "en": "Koshai's Bloom",
+            "zh": "棘魔之花"
         },
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/lanterns/KoshaisBloom.png",
         "cell": "insight",
         "instant": {
-            "en": "10% of damage dealt will heal you for 8 seconds."
+            "en": "10% of damage dealt will heal you for 8 seconds.",
+            "zh": "造成的伤害 10% 转化为治疗效果，持续 8 秒。"
         },
         "hold": {
-            "en": "Dash in a direction, deal 750 Terra damage to nearby enemies upon arrival."
+            "en": "Dash in a direction, deal 750 Terra damage to nearby enemies upon arrival.",
+            "zh": "向一个方向冲刺，并在抵达时对附近敌人造成 750 自然伤害。"
         },
         "values": []
     },
     "4": {
         "id": 4,
         "name": {
-            "en": "Pangar's Shine"
+            "en": "Pangar's Shine",
+            "zh": "攀冰闪耀"
         },
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/lanterns/PangarsShine.png",
         "cell": "insight",
         "instant": {
-            "en": "Restore 25% of your maximum stamina."
+            "en": "Restore 25% of your maximum stamina.",
+            "zh": "回复你最大体力的25%。"
         },
         "hold": {
-            "en": "Create a frost pillar in front of you that deals 960 Frost damage to nearby enemies over 12 seconds."
+            "en": "Create a frost pillar in front of you that deals 960 Frost damage to nearby enemies over 12 seconds.",
+            "zh": "在你前方召唤一根冰柱，持续 12 秒，对附近敌人造成 960 霜冻伤害。"
         },
         "values": []
     },
     "5": {
         "id": 5,
         "name": {
-            "en": "Recruit's Lantern"
+            "en": "Recruit's Lantern",
+            "zh": "新兵灯笼"
         },
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/lanterns/GenericLantern.png",
         "cell": null,
         "instant": {
-            "en": "Grants a 50 hit point shield (doesn't stack)"
+            "en": "Grants a 50 hit point shield (doesn't stack)",
+            "zh": "获得一个 50 生命值护盾（不可叠加）"
         },
         "hold": {
-            "en": "Disperses aether that allows the Slayer to track the Behemoth."
+            "en": "Disperses aether that allows the Slayer to track the Behemoth.",
+            "zh": "散播灵能，使屠戮者能够追踪巨兽的位置。"
         },
         "values": []
     },
     "6": {
         "id": 6,
         "name": {
-            "en": "Shrike's Zeal"
+            "en": "Shrike's Zeal",
+            "zh": "伯劳鸟热忱"
         },
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/lanterns/ShrikesZeal.png",
         "cell": "insight",
         "instant": {
-            "en": "Move 40% faster for 6 seconds."
+            "en": "Move 40% faster for 6 seconds.",
+            "zh": "6秒内移动速度提高40%。"
         },
         "hold": {
-            "en": "Creates an aura that grants nearby slayers 15% increased move speed and attack speed for 15 seconds."
+            "en": "Creates an aura that grants nearby slayers 15% increased move speed and attack speed for 15 seconds.",
+            "zh": "创造一个光环，使附近的屠戮者在 15 秒内提高 15% 移动速度和攻击速度。"
         },
         "values": []
     },
     "7": {
         "id": 7,
         "name": {
-            "en": "Skarn's Defiance"
+            "en": "Skarn's Defiance",
+            "zh": "矽卡岩反抗"
         },
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/lanterns/SkarnsDefiance.png",
         "cell": "insight",
         "instant": {
-            "en": "Grants a 250 hit point shield for 6 seconds."
+            "en": "Grants a 250 hit point shield for 6 seconds.",
+            "zh": "获得 250 护盾，持续6秒。"
         },
         "hold": {
-            "en": "Surrounds the slayer in swirling stone that deals 900 Terra damage to nearby enemies over 10 seconds."
+            "en": "Surrounds the slayer in swirling stone that deals 900 Terra damage to nearby enemies over 10 seconds.",
+            "zh": "以盘旋的岩石环绕屠戮者，持续 10 秒，对附近敌人造成 900 自然伤害。"
         },
         "values": []
     },
     "8": {
         "id": 8,
         "name": {
-            "en": "Broadsides Lantern"
+            "en": "Broadsides Lantern",
+            "zh": "接舷炮战"
         },
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/lanterns/BroadsidesLantern.png",
         "cell": "insight",
         "instant": {
-            "en": "Tap to fire a cannonball from above that deals 350 damage or, against airborne Behemoths, deals 450 damage and critically strikes."
+            "en": "Tap to fire a cannonball from above that deals 350 damage or, against airborne Behemoths, deals 450 damage and critically strikes.",
+            "zh": "短按以从上方发射一枚炮弹，造成 350 点伤害；对空中巨兽则造成 450 点伤害并必定暴击。"
         },
         "hold": {
-            "en": "Hold to drop a bomb from above that explodes after 1 second. Deals 650 damage and can interrupt Behemoths."
+            "en": "Hold to drop a bomb from above that explodes after 1 second. Deals 650 damage and can interrupt Behemoths.",
+            "zh": "长按以从上方投下一枚炸弹，1 秒后爆炸。造成 650 点伤害并可打断巨兽。"
         },
         "values": []
     }

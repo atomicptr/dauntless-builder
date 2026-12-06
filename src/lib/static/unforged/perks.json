@@ -14,44 +14,51 @@
         },
         "type": "finesse",
         "effect": {
-            "en": "Increases Wound damage at the cost of Part damage."
+            "en": "Increases Wound damage at the cost of Part damage.",
+            "zh": "提高创裂伤害，但会降低破坏伤害。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "Converts 30% of Part Damage to Wound Damage"
+                    "en": "Converts 30% of Part Damage to Wound Damage",
+                    "zh": "将 30% 破坏伤害转化为创裂伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Converts 40% of Part Damage to Wound Damage"
+                    "en": "Converts 40% of Part Damage to Wound Damage",
+                    "zh": "将 40% 破坏伤害转化为创裂伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Converts 50% of Part Damage to Wound Damage"
+                    "en": "Converts 50% of Part Damage to Wound Damage",
+                    "zh": "将 50% 破坏伤害转化为创裂伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Converts 50% of Part Damage to Wound Damage\n\n+10% Part damage"
+                    "en": "Converts 50% of Part Damage to Wound Damage\n\n+10% Part damage",
+                    "zh": "将 50% 的破坏伤害转换为创裂伤害\n\n+10% 破坏伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Converts 50% of Part Damage to Wound Damage\n\n+15% Part damage"
+                    "en": "Converts 50% of Part Damage to Wound Damage\n\n+15% Part damage",
+                    "zh": "将 50% 的破坏伤害转换为创裂伤害\n\n+15% 破坏伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Converts 50% of Part Damage to Wound Damage\n\n+20% Part damage"
+                    "en": "Converts 50% of Part Damage to Wound Damage\n\n+20% Part damage",
+                    "zh": "将 50% 的破坏伤害转换为创裂伤害\n\n+20% 破坏伤害"
                 },
                 "values": []
             }
@@ -73,44 +80,51 @@
         },
         "type": "finesse",
         "effect": {
-            "en": "Increases damage dealt based on stamina spent."
+            "en": "Increases damage dealt based on stamina spent.",
+            "zh": "根据消耗的体力提高造成的伤害。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "Grants +0.3% increased damage for every 10 stamina missing."
+                    "en": "Grants +0.3% increased damage for every 10 stamina missing.",
+                    "zh": "每缺少 10 点体力，获得 +0.3% 伤害提升。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Grants +0.6% increased damage for every 10 stamina missing."
+                    "en": "Grants +0.6% increased damage for every 10 stamina missing.",
+                    "zh": "每缺少 10 点体力，获得 +0.6% 伤害提升。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Grants +0.9% increased damage for every 10 stamina missing."
+                    "en": "Grants +0.9% increased damage for every 10 stamina missing.",
+                    "zh": "每缺少 10 点体力，获得 +0.9% 伤害提升。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Grants +1.2% increased damage for every 10 stamina missing."
+                    "en": "Grants +1.2% increased damage for every 10 stamina missing.",
+                    "zh": "每缺少 10 点体力，获得 +1.2% 伤害提升。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Grants +1.5% increased damage for every 10 stamina missing."
+                    "en": "Grants +1.5% increased damage for every 10 stamina missing.",
+                    "zh": "每缺少 10 点体力，获得 +1.5% 伤害提升。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Grants +1.8% increased damage for every 10 stamina missing."
+                    "en": "Grants +1.8% increased damage for every 10 stamina missing.",
+                    "zh": "每缺少 10 点体力，获得 +1.8% 伤害提升。"
                 },
                 "values": []
             }
@@ -131,44 +145,51 @@
         },
         "type": "insight",
         "effect": {
-            "en": "Increases the benefits of using aether vents."
+            "en": "Increases the benefits of using aether vents.",
+            "zh": "提高使用灵能裂隙时获得的效果。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "25% chance not to consume an Aether Vent charge on use\n\n25 additional Aether Vent healing"
+                    "en": "25% chance not to consume an Aether Vent charge on use\n\n25 additional Aether Vent healing",
+                    "zh": "使用灵能裂隙时，有 25% 几率不消耗充能；其治疗效果额外提高25。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "25% chance not to consume an Aether Vent charge on use\n\n50 additional Aether Vent healing"
+                    "en": "25% chance not to consume an Aether Vent charge on use\n\n50 additional Aether Vent healing",
+                    "zh": "使用灵能裂隙时，有 25% 几率不消耗充能；其治疗效果额外提高50。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "25% chance not to consume an Aether Vent charge on use\n\n75 additional Aether Vent healing"
+                    "en": "25% chance not to consume an Aether Vent charge on use\n\n75 additional Aether Vent healing",
+                    "zh": "使用灵能裂隙时，有 25% 几率不消耗充能；其治疗效果额外提高75。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "25% chance not to consume an Aether Vent charge on use\n\n100 additional Aether Vent healing"
+                    "en": "25% chance not to consume an Aether Vent charge on use\n\n100 additional Aether Vent healing",
+                    "zh": "使用灵能裂隙时，有 25% 几率不消耗充能；其治疗效果额外提高100。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "25% chance not to consume an Aether Vent charge on use\n\n150 additional Aether Vent healing"
+                    "en": "25% chance not to consume an Aether Vent charge on use\n\n150 additional Aether Vent healing",
+                    "zh": "使用灵能裂隙时，有 25% 几率不消耗充能；其治疗效果额外提高150。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "25% chance not to consume an Aether Vent charge on use\n\n200 additional Aether Vent healing"
+                    "en": "25% chance not to consume an Aether Vent charge on use\n\n200 additional Aether Vent healing",
+                    "zh": "使用灵能裂隙时，有 25% 几率不消耗充能；其治疗效果额外提高200。"
                 },
                 "values": []
             }
@@ -189,44 +210,51 @@
         },
         "type": "brutality",
         "effect": {
-            "en": "Increases damage against aether charged Behemoths."
+            "en": "Increases damage against aether charged Behemoths.",
+            "zh": "提高对灵能爆发巨兽造成的伤害。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "+5% Damage vs Aether-charged Behemoths"
+                    "en": "+5% Damage vs Aether-charged Behemoths",
+                    "zh": "+5% 对灵能爆发巨兽造成的伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+10% Damage vs Aether-charged Behemoths"
+                    "en": "+10% Damage vs Aether-charged Behemoths",
+                    "zh": "+10% 对灵能爆发巨兽造成的伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+20% Damage vs Aether-charged Behemoths"
+                    "en": "+20% Damage vs Aether-charged Behemoths",
+                    "zh": "+20% 对灵能爆发巨兽造成的伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+30% Damage vs Aether-charged Behemoths"
+                    "en": "+30% Damage vs Aether-charged Behemoths",
+                    "zh": "+30% 对灵能爆发巨兽造成的伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+40% Damage vs Aether-charged Behemoths"
+                    "en": "+40% Damage vs Aether-charged Behemoths",
+                    "zh": "+40% 对灵能爆发巨兽造成的伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+50% Damage vs Aether-charged Behemoths"
+                    "en": "+50% Damage vs Aether-charged Behemoths",
+                    "zh": "+50% 对灵能爆发巨兽造成的伤害"
                 },
                 "values": []
             }
@@ -235,48 +263,56 @@
     "5": {
         "id": 5,
         "name": {
-            "en": "Aetheric Attunement"
+            "en": "Aetheric Attunement",
+            "zh": "灵能调和"
         },
         "type": "insight",
         "effect": {
-            "en": "Percent increase to Lantern Charge gained from attacks."
+            "en": "Percent increase to Lantern Charge gained from attacks.",
+            "zh": "提高攻击获得的灯笼充能倍率加成。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "+10% Lantern Charge"
+                    "en": "+10% Lantern Charge",
+                    "zh": "+10% 灯笼充能"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+15% Lantern Charge"
+                    "en": "+15% Lantern Charge",
+                    "zh": "+15% 灯笼充能"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+20% Lantern Charge"
+                    "en": "+20% Lantern Charge",
+                    "zh": "+20% 灯笼充能"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+30% Lantern Charge"
+                    "en": "+30% Lantern Charge",
+                    "zh": "+30% 灯笼充能"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+40% Lantern Charge"
+                    "en": "+40% Lantern Charge",
+                    "zh": "+40% 灯笼充能"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+50% Lantern Charge"
+                    "en": "+50% Lantern Charge",
+                    "zh": "+50% 灯笼充能"
                 },
                 "values": []
             }
@@ -285,48 +321,56 @@
     "6": {
         "id": 6,
         "name": {
-            "en": "Aetheric Frenzy"
+            "en": "Aetheric Frenzy",
+            "zh": "灵能狂乱"
         },
         "type": "insight",
         "effect": {
-            "en": "Gains a flat amount of Lantern Charge on each weapon hit."
+            "en": "Gains a flat amount of Lantern Charge on each weapon hit.",
+            "zh": "武器每次命中获得固定灯笼充能"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "+3 Lantern Charge on Hit"
+                    "en": "+3 Lantern Charge on Hit",
+                    "zh": " +3 命中时获得灯笼充能"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+4 Lantern Charge on Hit"
+                    "en": "+4 Lantern Charge on Hit",
+                    "zh": " +4 命中时获得灯笼充能"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+5 Lantern Charge on Hit"
+                    "en": "+5 Lantern Charge on Hit",
+                    "zh": " +5 命中时获得灯笼充能"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+7.5 Lantern Charge on Hit"
+                    "en": "+7.5 Lantern Charge on Hit",
+                    "zh": " +7.5 命中时获得灯笼充能"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+10 Lantern Charge on Hit"
+                    "en": "+10 Lantern Charge on Hit",
+                    "zh": "+10 命中时灯笼充能"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+12.5 Lantern Charge on Hit"
+                    "en": "+12.5 Lantern Charge on Hit",
+                    "zh": " +12.5 命中时获得灯笼充能"
                 },
                 "values": []
             }
@@ -347,44 +391,51 @@
         },
         "type": "alacrity",
         "effect": {
-            "en": "Reduces the stamina cost of dodging."
+            "en": "Reduces the stamina cost of dodging.",
+            "zh": "降低闪避所消耗的体力。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "-10% Dodge Roll Stamina Cost"
+                    "en": "-10% Dodge Roll Stamina Cost",
+                    "zh": "闪避滚体力消耗 -10%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "-20% Dodge Roll Stamina Cost"
+                    "en": "-20% Dodge Roll Stamina Cost",
+                    "zh": "闪避滚体力消耗 -20%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "-30% Dodge Roll Stamina Cost"
+                    "en": "-30% Dodge Roll Stamina Cost",
+                    "zh": "闪避滚体力消耗 -30%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "-40% Dodge Roll Stamina Cost"
+                    "en": "-40% Dodge Roll Stamina Cost",
+                    "zh": "闪避滚体力消耗 -40%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "-55% Dodge Roll Stamina Cost"
+                    "en": "-55% Dodge Roll Stamina Cost",
+                    "zh": "闪避滚体力消耗 -55%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "-70% Dodge Roll Stamina Cost"
+                    "en": "-70% Dodge Roll Stamina Cost",
+                    "zh": "闪避滚体力消耗 -70%"
                 },
                 "values": []
             }
@@ -406,44 +457,51 @@
         },
         "type": "fortitude",
         "effect": {
-            "en": "Grants Health after breaking a Behemoth part."
+            "en": "Grants Health after breaking a Behemoth part.",
+            "zh": "破坏巨兽部位后恢复生命值。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "Heal 50 when you break a part"
+                    "en": "Heal 50 when you break a part",
+                    "zh": "破坏部位时恢复 50 点生命"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Heal 100 when you break a part"
+                    "en": "Heal 100 when you break a part",
+                    "zh": "破坏部位时恢复 100 点生命"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Heal 150 when you break a part"
+                    "en": "Heal 150 when you break a part",
+                    "zh": "破坏部位时恢复 150 点生命"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Heal 200 when you break a part"
+                    "en": "Heal 200 when you break a part",
+                    "zh": "破坏部位时恢复 200 点生命"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Heal 250 when you break a part"
+                    "en": "Heal 250 when you break a part",
+                    "zh": "破坏部位时恢复 250 点生命"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Heal 300 when you break a part"
+                    "en": "Heal 300 when you break a part",
+                    "zh": "破坏部位时恢复 300 点生命"
                 },
                 "values": []
             }
@@ -464,44 +522,51 @@
         },
         "type": "finesse",
         "effect": {
-            "en": "Adds a flat amount of Wound damage on hit."
+            "en": "Adds a flat amount of Wound damage on hit.",
+            "zh": "命中时额外造成固定数值的创裂伤害。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "+5 Wound Damage on Hit"
+                    "en": "+5 Wound Damage on Hit",
+                    "zh": "+5 命中时创裂伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+10 Wound Damage on Hit"
+                    "en": "+10 Wound Damage on Hit",
+                    "zh": "+10 命中时创裂伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+15 Wound Damage on Hit"
+                    "en": "+15 Wound Damage on Hit",
+                    "zh": "+15 命中时造成的创裂伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+20 Wound Damage on Hit\n\nAfter dodging through an attack the next attack's Expose Damage is increased by 200"
+                    "en": "+20 Wound Damage on Hit\n\nAfter dodging through an attack the next attack's Expose Damage is increased by 200",
+                    "zh": "命中时 +20 点创裂伤害\n\n闪避穿过攻击后，下一次攻击的破甲伤害提升 200"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+30 Wound Damage on Hit\n\nAfter dodging through an attack the next attack's Expose Damage is increased by 200"
+                    "en": "+30 Wound Damage on Hit\n\nAfter dodging through an attack the next attack's Expose Damage is increased by 200",
+                    "zh": "命中时 +30 点创裂伤害\n\n闪避穿过攻击后，下一次攻击的破甲伤害提升 200"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+40 Wound Damage on Hit\n\nAfter dodging through an attack the next attack's Expose Damage is increased by 400"
+                    "en": "+40 Wound Damage on Hit\n\nAfter dodging through an attack the next attack's Expose Damage is increased by 400",
+                    "zh": "命中时 +40 点创裂伤害\n\n闪避穿过攻击后，下一次攻击的破甲伤害提升 400"
                 },
                 "values": []
             }
@@ -522,44 +587,51 @@
         },
         "type": "finesse",
         "effect": {
-            "en": "Adds a flat amount of Part damage on hit."
+            "en": "Adds a flat amount of Part damage on hit.",
+            "zh": "命中时额外造成固定数值的破坏伤害。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "+5 Part Damage on Hit"
+                    "en": "+5 Part Damage on Hit",
+                    "zh": "+5 命中时破坏伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+10 Part Damage on Hit"
+                    "en": "+10 Part Damage on Hit",
+                    "zh": "+10 命中时破坏伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+15 Part Damage on Hit"
+                    "en": "+15 Part Damage on Hit",
+                    "zh": "+15 命中时造成的破坏伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+20 Part Damage on Hit\n\n+200 Part Damage after dodging through an attack"
+                    "en": "+20 Part Damage on Hit\n\n+200 Part Damage after dodging through an attack",
+                    "zh": "命中时 +20 点破坏伤害\n\n闪避穿过攻击后 +200 点破坏伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+30 Part Damage on Hit\n\n+200 Part Damage after dodging through an attack"
+                    "en": "+30 Part Damage on Hit\n\n+200 Part Damage after dodging through an attack",
+                    "zh": "命中时 +30 点破坏伤害\n\n闪避穿过攻击后 +200 点破坏伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+40 Part Damage on Hit\n\n+400 Part Damage after dodging through an attack"
+                    "en": "+40 Part Damage on Hit\n\n+400 Part Damage after dodging through an attack",
+                    "zh": "命中时 +40 点破坏伤害\n\n闪避穿过攻击后 +400 点破坏伤害"
                 },
                 "values": []
             }
@@ -568,48 +640,56 @@
     "11": {
         "id": 11,
         "name": {
-            "en": "Bloodless"
+            "en": "Bloodless",
+            "zh": "铜皮铁骨"
         },
         "type": "fortitude",
         "effect": {
-            "en": "Protects against Wounded and Crippling Wounds statuses."
+            "en": "Protects against Wounded and Crippling Wounds statuses.",
+            "zh": "免疫创裂与重伤状态。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "Reduces duration of Wounded status by 50%"
+                    "en": "Reduces duration of Wounded status by 50%",
+                    "zh": "受伤状态的持续时间减少50%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Reduces duration of Wounded status by 80%"
+                    "en": "Reduces duration of Wounded status by 80%",
+                    "zh": "受伤状态的持续时间减少80%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Immune to Wounded status"
+                    "en": "Immune to Wounded status",
+                    "zh": "免疫受伤状态"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Immune to Wounded status\n\nReduces effectiveness of Crippling Wounded status by 50%"
+                    "en": "Immune to Wounded status\n\nReduces effectiveness of Crippling Wounded status by 50%",
+                    "zh": "免疫创裂状态\n\n重伤状态效果降低 50%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Immune to Wounded status\n\nReduces effectiveness of Crippling Wounded status by 80%"
+                    "en": "Immune to Wounded status\n\nReduces effectiveness of Crippling Wounded status by 80%",
+                    "zh": "免疫创裂状态\n\n重伤状态效果降低 80%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Immune to Wounded status\n\nImmune to Crippling Wound status"
+                    "en": "Immune to Wounded status\n\nImmune to Crippling Wound status",
+                    "zh": "免疫创裂状态\n\n免疫重伤状态"
                 },
                 "values": []
             }
@@ -618,48 +698,56 @@
     "12": {
         "id": 12,
         "name": {
-            "en": "Conditioning"
+            "en": "Conditioning",
+            "zh": "战斗动能"
         },
         "type": "alacrity",
         "effect": {
-            "en": "Increases Stamina Regen."
+            "en": "Increases Stamina Regen.",
+            "zh": "提高体力回复速度。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "+5 Stamina Regeneration"
+                    "en": "+5 Stamina Regeneration",
+                    "zh": "+5 体力回复速度"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+10 Stamina Regeneration"
+                    "en": "+10 Stamina Regeneration",
+                    "zh": "+10 体力回复速度"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+15 Stamina Regeneration"
+                    "en": "+15 Stamina Regeneration",
+                    "zh": "+15 体力回复速度"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+20 Stamina Regeneration"
+                    "en": "+20 Stamina Regeneration",
+                    "zh": "+20 体力回复速度"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+25 Stamina Regeneration"
+                    "en": "+25 Stamina Regeneration",
+                    "zh": "+25 体力回复速度"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+30 Stamina Regeneration"
+                    "en": "+30 Stamina Regeneration",
+                    "zh": "+30 体力回复速度"
                 },
                 "values": []
             }
@@ -680,44 +768,51 @@
         },
         "type": "insight",
         "effect": {
-            "en": "Using a Lantern's hold ability increases all Slayers' attack speed temporarily."
+            "en": "Using a Lantern's hold ability increases all Slayers' attack speed temporarily.",
+            "zh": "使用灯笼长按能力会短暂提升所有屠戮者的攻击速度。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "Using your lantern hold ability grants 4% attack speed to all Slayers for 10 seconds."
+                    "en": "Using your lantern hold ability grants 4% attack speed to all Slayers for 10 seconds.",
+                    "zh": "使用灯笼长按能力后，为所有屠戮者提供 4% 攻击速度，持续 10 秒。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Using your lantern hold ability grants 6% attack speed to all Slayers for 10 seconds."
+                    "en": "Using your lantern hold ability grants 6% attack speed to all Slayers for 10 seconds.",
+                    "zh": "使用灯笼长按能力后，为所有屠戮者提供 6% 攻击速度，持续 10 秒。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Using your lantern hold ability grants 8% attack speed to all Slayers for 10 seconds."
+                    "en": "Using your lantern hold ability grants 8% attack speed to all Slayers for 10 seconds.",
+                    "zh": "使用灯笼长按能力后，为所有屠戮者提供 8% 攻击速度，持续 10 秒。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Using your lantern hold ability grants 10% attack speed to all Slayers for 10 seconds."
+                    "en": "Using your lantern hold ability grants 10% attack speed to all Slayers for 10 seconds.",
+                    "zh": "使用灯笼长按能力后，为所有屠戮者提供 10% 攻击速度，持续 10 秒。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Using your lantern hold ability grants 12.5% attack speed to all Slayers for 10 seconds."
+                    "en": "Using your lantern hold ability grants 12.5% attack speed to all Slayers for 10 seconds.",
+                    "zh": "使用灯笼长按能力后，为所有屠戮者提供 12.5% 攻击速度，持续 10 秒。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Using your lantern hold ability grants 15% attack speed to all Slayers for 10 seconds."
+                    "en": "Using your lantern hold ability grants 15% attack speed to all Slayers for 10 seconds.",
+                    "zh": "使用灯笼长按能力后，为所有屠戮者提供 15% 攻击速度，持续 10 秒。"
                 },
                 "values": []
             }
@@ -739,44 +834,51 @@
         },
         "type": "finesse",
         "effect": {
-            "en": "Grants a chance to deal double damage."
+            "en": "Grants a chance to deal double damage.",
+            "zh": "有概率造成双倍伤害。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "2% critical strike chance"
+                    "en": "2% critical strike chance",
+                    "zh": "+2% 暴击几率"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "3% critical strike chance"
+                    "en": "3% critical strike chance",
+                    "zh": "+3% 暴击几率"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "4% critical strike chance"
+                    "en": "4% critical strike chance",
+                    "zh": "+4% 暴击几率"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "5% critical strike chance, +10% critical strike damage."
+                    "en": "5% critical strike chance, +10% critical strike damage.",
+                    "zh": "5% 暴击率，+10% 暴击伤害。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "7.5% critical strike chance, +20% critical strike damage."
+                    "en": "7.5% critical strike chance, +20% critical strike damage.",
+                    "zh": "7.5% 暴击率，+20% 暴击伤害。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "10% critical strike chance, +30% critical strike damage."
+                    "en": "10% critical strike chance, +30% critical strike damage.",
+                    "zh": "10% 暴击率，+30% 暴击伤害。"
                 },
                 "values": []
             }
@@ -797,44 +899,51 @@
         },
         "type": "brutality",
         "effect": {
-            "en": "Bonus damage against objects created by Behemoths."
+            "en": "Bonus damage against objects created by Behemoths.",
+            "zh": "对巨兽创造的物体造成额外的伤害。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "Deal 110% damage to objects created by Behemoths"
+                    "en": "Deal 110% damage to objects created by Behemoths",
+                    "zh": "对巨兽造物造成 110% 伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Deal 120% damage to objects created by Behemoths"
+                    "en": "Deal 120% damage to objects created by Behemoths",
+                    "zh": "对巨兽造物造成 120% 伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Deal 130% damage to objects created by Behemoths"
+                    "en": "Deal 130% damage to objects created by Behemoths",
+                    "zh": "对巨兽造物造成 130% 伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Deal 150% damage to objects created by Behemoths"
+                    "en": "Deal 150% damage to objects created by Behemoths",
+                    "zh": "对巨兽造物造成 150% 伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Deal 170% damage to objects created by Behemoths"
+                    "en": "Deal 170% damage to objects created by Behemoths",
+                    "zh": "对巨兽造物造成 170% 伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Deal 200% damage to objects created by Behemoths"
+                    "en": "Deal 200% damage to objects created by Behemoths",
+                    "zh": "对巨兽造物造成 200% 伤害"
                 },
                 "values": []
             }
@@ -855,44 +964,51 @@
         },
         "type": "alacrity",
         "effect": {
-            "en": "Increases Max Stamina."
+            "en": "Increases Max Stamina.",
+            "zh": "提高最大体力。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "Increases Max Stamina by 10"
+                    "en": "Increases Max Stamina by 10",
+                    "zh": "体力上限提升 10"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Increases Max Stamina by 20"
+                    "en": "Increases Max Stamina by 20",
+                    "zh": "体力上限提升 20"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Increases Max Stamina by 40"
+                    "en": "Increases Max Stamina by 40",
+                    "zh": "体力上限提升 40"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Increases Max Stamina by 60"
+                    "en": "Increases Max Stamina by 60",
+                    "zh": "体力上限提升 60"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Increases Max Stamina by 80"
+                    "en": "Increases Max Stamina by 80",
+                    "zh": "体力上限提升 80"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Increases Max Stamina by 100"
+                    "en": "Increases Max Stamina by 100",
+                    "zh": "体力上限提升 100"
                 },
                 "values": []
             }
@@ -913,44 +1029,51 @@
         },
         "type": "insight",
         "effect": {
-            "en": "Increase weapon meter gain rate."
+            "en": "Increase weapon meter gain rate.",
+            "zh": "提升武器充能速度。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "+10% Weapon Charge rate"
+                    "en": "+10% Weapon Charge rate",
+                    "zh": "+10% 武器充能速度"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+15% Weapon Charge rate"
+                    "en": "+15% Weapon Charge rate",
+                    "zh": "+15% 武器充能速度"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+20% Weapon Charge rate"
+                    "en": "+20% Weapon Charge rate",
+                    "zh": "+20% 武器充能速度"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+25% Weapon Charge rate"
+                    "en": "+25% Weapon Charge rate",
+                    "zh": "+25% 武器充能速度"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+30% Weapon Charge rate"
+                    "en": "+30% Weapon Charge rate",
+                    "zh": "+30% 武器充能速度"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+40% Weapon Charge rate"
+                    "en": "+40% Weapon Charge rate",
+                    "zh": "+40% 武器充能速度"
                 },
                 "values": []
             }
@@ -971,44 +1094,51 @@
         },
         "type": "alacrity",
         "effect": {
-            "en": "Increases the time you are invincible when dodging."
+            "en": "Increases the time you are invincible when dodging.",
+            "zh": "延长闪避时的无敌时间。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "Increases Dodge invulnerability windows by 7%"
+                    "en": "Increases Dodge invulnerability windows by 7%",
+                    "zh": "使闪避时的无敌时间延长7%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Increases Dodge invulnerability windows by 14%"
+                    "en": "Increases Dodge invulnerability windows by 14%",
+                    "zh": "使闪避时的无敌时间延长14%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Increases Dodge invulnerability windows by 21%"
+                    "en": "Increases Dodge invulnerability windows by 21%",
+                    "zh": "使闪避时的无敌时间延长21%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Increases Dodge invulnerability windows by 28%"
+                    "en": "Increases Dodge invulnerability windows by 28%",
+                    "zh": "使闪避时的无敌时间延长28%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Increases Dodge invulnerability windows by 35%"
+                    "en": "Increases Dodge invulnerability windows by 35%",
+                    "zh": "使闪避时的无敌时间延长35%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Increases Dodge invulnerability windows by 42%"
+                    "en": "Increases Dodge invulnerability windows by 42%",
+                    "zh": "使闪避时的无敌时间延长42%"
                 },
                 "values": []
             }
@@ -1029,44 +1159,51 @@
         },
         "type": "finesse",
         "effect": {
-            "en": "Temporarily increases attack speed when dodging through a Behemoth's attack."
+            "en": "Temporarily increases attack speed when dodging through a Behemoth's attack.",
+            "zh": "闪避穿过巨兽攻击后，短暂提升攻击速度。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "+7.5% Attack Speed for 16 seconds after dodging through an attack"
+                    "en": "+7.5% Attack Speed for 16 seconds after dodging through an attack",
+                    "zh": "闪避穿过攻击后获得 +7.5% 攻击速度，持续 16 秒"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+10% Attack Speed for 16 seconds after dodging through an attack"
+                    "en": "+10% Attack Speed for 16 seconds after dodging through an attack",
+                    "zh": "闪避穿过攻击后获得 +10% 攻击速度，持续 16 秒"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+12.5% Attack Speed for 16 seconds after dodging through an attack"
+                    "en": "+12.5% Attack Speed for 16 seconds after dodging through an attack",
+                    "zh": "闪避穿过攻击后获得 +12.5% 攻击速度，持续 16 秒"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+15% Attack Speed for 16 seconds after dodging through an attack"
+                    "en": "+15% Attack Speed for 16 seconds after dodging through an attack",
+                    "zh": "闪避穿过攻击后获得 +15% 攻击速度，持续 16 秒"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+17.5% Attack Speed for 16 seconds after dodging through an attack"
+                    "en": "+17.5% Attack Speed for 16 seconds after dodging through an attack",
+                    "zh": "闪避穿过攻击后获得 +17.5% 攻击速度，持续 16 秒"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+20% Attack Speed for 16 seconds after dodging through an attack"
+                    "en": "+20% Attack Speed for 16 seconds after dodging through an attack",
+                    "zh": "闪避穿过攻击后获得 +20% 攻击速度，持续 16 秒"
                 },
                 "values": []
             }
@@ -1087,44 +1224,51 @@
         },
         "type": "fortitude",
         "effect": {
-            "en": "Protects against being set on fire."
+            "en": "Protects against being set on fire.",
+            "zh": "防止陷入燃烧状态。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "Reduces duration of On Fire status by 10%"
+                    "en": "Reduces duration of On Fire status by 10%",
+                    "zh": "燃烧状态的持续时间缩短10%。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Reduces duration of On Fire status by 20%"
+                    "en": "Reduces duration of On Fire status by 20%",
+                    "zh": "燃烧状态的持续时间缩短20%。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Reduces duration of On Fire status by 40%"
+                    "en": "Reduces duration of On Fire status by 40%",
+                    "zh": "燃烧状态的持续时间缩短40%。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Reduces duration of On Fire status by 60%"
+                    "en": "Reduces duration of On Fire status by 60%",
+                    "zh": "燃烧状态的持续时间缩短60%。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Reduces duration of On Fire status by 80%"
+                    "en": "Reduces duration of On Fire status by 80%",
+                    "zh": "燃烧状态的持续时间缩短80%。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Immune to being set on fire."
+                    "en": "Immune to being set on fire.",
+                    "zh": "免疫燃烧状态"
                 },
                 "values": []
             }
@@ -1133,48 +1277,56 @@
     "21": {
         "id": 21,
         "name": {
-            "en": "Fleet Footed"
+            "en": "Fleet Footed",
+            "zh": "动如疾风"
         },
         "type": "alacrity",
         "effect": {
-            "en": "Temporarily increases Movement Speed after a dodge."
+            "en": "Temporarily increases Movement Speed after a dodge.",
+            "zh": "玩家闪避后提高自身的移动速度。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "Following a Dodge, Movement Speed is increased by 10% for 3 seconds"
+                    "en": "Following a Dodge, Movement Speed is increased by 10% for 3 seconds",
+                    "zh": "闪避后，移动速度提升 10%，持续 3 秒"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Following a Dodge, Movement Speed is increased by 15% for 3 seconds"
+                    "en": "Following a Dodge, Movement Speed is increased by 15% for 3 seconds",
+                    "zh": "闪避后，移动速度提升 15%，持续 3 秒"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Following a Dodge, Movement Speed is increased by 20% for 3 seconds"
+                    "en": "Following a Dodge, Movement Speed is increased by 20% for 3 seconds",
+                    "zh": "闪避后，移动速度提升 20%，持续 3 秒"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Following a Dodge, Movement Speed is increased by 25% for 3 seconds"
+                    "en": "Following a Dodge, Movement Speed is increased by 25% for 3 seconds",
+                    "zh": "闪避后，移动速度提升 25%，持续 3 秒"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Following a Dodge, Movement Speed is increased by 30% for 3 seconds"
+                    "en": "Following a Dodge, Movement Speed is increased by 30% for 3 seconds",
+                    "zh": "闪避后，移动速度提升 30%，持续 3 秒"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Following a Dodge, Movement Speed is increased by 35% for 3 seconds"
+                    "en": "Following a Dodge, Movement Speed is increased by 35% for 3 seconds",
+                    "zh": "闪避后，移动速度提升 35%，持续 3 秒"
                 },
                 "values": []
             }
@@ -1190,49 +1342,56 @@
             "ja": "要塞",
             "pt": "Blindada",
             "ru": "Неприступность",
-            "zh": "坚石壁垒",
+            "zh": "坚实壁垒",
             "zx": "堅石壁壘"
         },
         "type": "fortitude",
         "effect": {
-            "en": "Grants a small shield after avoiding damage for a short time."
+            "en": "Grants a small shield after avoiding damage for a short time.",
+            "zh": "短时间内未受到伤害后，获得一个小型护盾。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "Grants a 10 health shield after not getting hit for 10s"
+                    "en": "Grants a 10 health shield after not getting hit for 10s",
+                    "zh": "10 秒内未受击后，获得 10 生命护盾"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Grants a 20 health shield after not getting hit for 10s"
+                    "en": "Grants a 20 health shield after not getting hit for 10s",
+                    "zh": "10 秒内未受击后，获得 20 生命护盾"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Grants a 40 health shield after not getting hit for 10s"
+                    "en": "Grants a 40 health shield after not getting hit for 10s",
+                    "zh": "10 秒内未受击后，获得 40 生命护盾"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Grants a 60 health shield after not getting hit for 10s"
+                    "en": "Grants a 60 health shield after not getting hit for 10s",
+                    "zh": "10 秒内未受击后，获得 60 生命护盾"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Grants a 80 health shield after not getting hit for 10s"
+                    "en": "Grants a 80 health shield after not getting hit for 10s",
+                    "zh": "10 秒内未受击后，获得 80 生命护盾"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Grants a 100 health shield after not getting hit for 10s"
+                    "en": "Grants a 100 health shield after not getting hit for 10s",
+                    "zh": "10 秒内未受击后，获得 100 生命护盾"
                 },
                 "values": []
             }
@@ -1254,44 +1413,51 @@
         },
         "type": "fortitude",
         "effect": {
-            "en": "Grant a portion of any shield applied to your nearest ally."
+            "en": "Grant a portion of any shield applied to your nearest ally.",
+            "zh": "你获得的护盾会有一部分分给最近的队友。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "+10% of shield applied to you is also applied to your nearest ally for 15s."
+                    "en": "+10% of shield applied to you is also applied to your nearest ally for 15s.",
+                    "zh": "你获得的护盾有 10% 会同时施加给最近的队友，持续 15 秒。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+20% of shield applied to you is also applied to your nearest ally for 15s."
+                    "en": "+20% of shield applied to you is also applied to your nearest ally for 15s.",
+                    "zh": "你获得的护盾有 20% 会同时施加给最近的队友，持续 15 秒。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+30% of shield applied to you is also applied to your nearest ally for 15s."
+                    "en": "+30% of shield applied to you is also applied to your nearest ally for 15s.",
+                    "zh": "你获得的护盾有 30% 会同时施加给最近的队友，持续 15 秒。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+40% of shield applied to you is also applied to your nearest ally for 15s."
+                    "en": "+40% of shield applied to you is also applied to your nearest ally for 15s.",
+                    "zh": "你获得的护盾有 40% 会同时施加给最近的队友，持续 15 秒。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+50% of shield applied to you is also applied to your nearest ally for 15s."
+                    "en": "+50% of shield applied to you is also applied to your nearest ally for 15s.",
+                    "zh": "你获得的护盾有 50% 会同时施加给最近的队友，持续 15 秒。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+60% of shield applied to you is also applied to your nearest ally for 15s."
+                    "en": "+60% of shield applied to you is also applied to your nearest ally for 15s.",
+                    "zh": "你获得的护盾有 60% 会同时施加给最近的队友，持续 15 秒。"
                 },
                 "values": []
             }
@@ -1313,44 +1479,51 @@
         },
         "type": "fortitude",
         "effect": {
-            "en": "Increases Defence when at low health, and at later ranks, grants life steal"
+            "en": "Increases Defence when at low health, and at later ranks, grants life steal",
+            "zh": "生命值较低时提升防御，更高等级还会提供生命偷取"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "When under 50% health, grants +5% decreased damage taken"
+                    "en": "When under 50% health, grants +5% decreased damage taken",
+                    "zh": "生命值低于 50% 时，获得 +5% 减伤"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "When under 50% health, grants +10% decreased damage taken"
+                    "en": "When under 50% health, grants +10% decreased damage taken",
+                    "zh": "生命值低于 50% 时，获得 +10% 减伤"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "When under 50% health, grants +15% decreased damage taken"
+                    "en": "When under 50% health, grants +15% decreased damage taken",
+                    "zh": "生命值低于 50% 时，获得 +15% 减伤"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "When under 50% health, grants +20% decreased damage taken\n\nWhile Iceborne is active, grants 4% lifesteal that cannot heal beyond 50% health"
+                    "en": "When under 50% health, grants +20% decreased damage taken\n\nWhile Iceborne is active, grants 4% lifesteal that cannot heal beyond 50% health",
+                    "zh": "生命值低于 50% 时，获得 +20% 减伤\n\n冰脉生效期间，获得 4% 生命偷取，但生命值不得超过 50%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "When under 50% health, grants +25% decreased damage taken\n\nWhile Iceborne is active, grants 6% lifesteal that cannot heal beyond 50% health"
+                    "en": "When under 50% health, grants +25% decreased damage taken\n\nWhile Iceborne is active, grants 6% lifesteal that cannot heal beyond 50% health",
+                    "zh": "生命值低于 50% 时，获得 +25% 减伤\n\n冰脉生效期间，获得 6% 生命偷取，但生命值不得超过 50%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "When under 50% health, grants +30% decreased damage taken\n\nWhile Iceborne is active, grants 8% lifesteal that cannot heal beyond 50% health"
+                    "en": "When under 50% health, grants +30% decreased damage taken\n\nWhile Iceborne is active, grants 8% lifesteal that cannot heal beyond 50% health",
+                    "zh": "生命值低于 50% 时，获得 +30% 减伤\n\n冰脉生效期间，获得 8% 生命偷取，但生命值不得超过 50%"
                 },
                 "values": []
             }
@@ -1366,49 +1539,56 @@
             "ja": "絶縁",
             "pt": "Para-Raios",
             "ru": "Изолированность",
-            "zh": "絶縁",
+            "zh": "绝缘",
             "zx": "絶縁"
         },
         "type": "fortitude",
         "effect": {
-            "en": "Protects against Shocked status effect and allows you to attack electric shields."
+            "en": "Protects against Shocked status effect and allows you to attack electric shields.",
+            "zh": "免疫麻痹状态，并可攻击带电护盾。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "Reduces duration of Shocked status by 25%"
+                    "en": "Reduces duration of Shocked status by 25%",
+                    "zh": "感电状态的持续时间缩短25%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Reduces duration of Shocked status by 50%"
+                    "en": "Reduces duration of Shocked status by 50%",
+                    "zh": "感电状态的持续时间缩短50%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Reduces duration of Shocked status by 75%"
+                    "en": "Reduces duration of Shocked status by 75%",
+                    "zh": "感电状态的持续时间缩短75%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Reduces duration of Shocked status by 75%\n\nReduces knockback and damage of hitting electrified shields"
+                    "en": "Reduces duration of Shocked status by 75%\n\nReduces knockback and damage of hitting electrified shields",
+                    "zh": "麻痹状态持续时间缩短 75%\n\n降低攻击带电护盾时的击退与伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Reduces duration of Shocked status by 75%\n\nPrevents knockback and damage of hitting electrified shields"
+                    "en": "Reduces duration of Shocked status by 75%\n\nPrevents knockback and damage of hitting electrified shields",
+                    "zh": "麻痹状态持续时间缩短 75%\n\n免疫攻击带电护盾时的击退与伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Immune to Shocked status\n\nPrevents knockback and damage of hitting electrified shields"
+                    "en": "Immune to Shocked status\n\nPrevents knockback and damage of hitting electrified shields",
+                    "zh": "免疫麻痹状态\n\n免疫攻击带电护盾时的击退与伤害"
                 },
                 "values": []
             }
@@ -1429,44 +1609,51 @@
         },
         "type": "brutality",
         "effect": {
-            "en": "Percent increase to Stagger damage."
+            "en": "Percent increase to Stagger damage.",
+            "zh": "提高百分比气绝伤害。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "5% Stagger Damage"
+                    "en": "5% Stagger Damage",
+                    "zh": "+5% 气绝伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "10% Stagger Damage"
+                    "en": "10% Stagger Damage",
+                    "zh": "+10% 气绝伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "15% Stagger Damage"
+                    "en": "15% Stagger Damage",
+                    "zh": "+15% 气绝伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "20% Stagger Damage\n\nAfter dodging through an attack the next weapon attack's Stagger is increased by 50%"
+                    "en": "20% Stagger Damage\n\nAfter dodging through an attack the next weapon attack's Stagger is increased by 50%",
+                    "zh": "20% 气绝伤害\n\n闪避穿过攻击后，下一次武器攻击的气绝伤害提升 50%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "25% Stagger Damage\n\nAfter dodging through an attack the next weapon attack's Stagger is increased by 50%"
+                    "en": "25% Stagger Damage\n\nAfter dodging through an attack the next weapon attack's Stagger is increased by 50%",
+                    "zh": "25% 气绝伤害\n\n闪避穿过攻击后，下一次武器攻击的气绝伤害提升 50%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "30% Stagger Damage\n\nAfter dodging through an attack the next weapon attack's Stagger is increased by 100%"
+                    "en": "30% Stagger Damage\n\nAfter dodging through an attack the next weapon attack's Stagger is increased by 100%",
+                    "zh": "30% 气绝伤害\n\n闪避穿过攻击后，下一次武器攻击的气绝伤害提升 100%"
                 },
                 "values": []
             }
@@ -1487,44 +1674,51 @@
         },
         "type": "insight",
         "effect": {
-            "en": "Flask heals over time and generates lantern charge."
+            "en": "Flask heals over time and generates lantern charge.",
+            "zh": "药剂会持续恢复生命，并为灯笼充能"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "Your Flask heals over 20 seconds\n\nbut for 20% increased healing. While this heal is active\n\ngenerate 8 Lantern Charge each second."
+                    "en": "Your Flask heals over 20 seconds\n\nbut for 20% increased healing. While this heal is active\n\ngenerate 8 Lantern Charge each second.",
+                    "zh": "你的药瓶在 20 秒内持续回复，回复量提升 20%。在此治疗生效期间，每秒生成 8 点灯笼充能。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Your Flask heals over 20 seconds\n\nbut for 20% increased healing. While this heal is active\n\ngenerate 16 Lantern Charge each second."
+                    "en": "Your Flask heals over 20 seconds\n\nbut for 20% increased healing. While this heal is active\n\ngenerate 16 Lantern Charge each second.",
+                    "zh": "你的药瓶在 20 秒内持续回复，回复量提升 20%。在此治疗生效期间，每秒生成 16 点灯笼充能。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Your Flask heals over 20 seconds\n\nbut for 20% increased healing. While this heal is active\n\ngenerate 25 Lantern Charge each second."
+                    "en": "Your Flask heals over 20 seconds\n\nbut for 20% increased healing. While this heal is active\n\ngenerate 25 Lantern Charge each second.",
+                    "zh": "你的药瓶在 20 秒内持续回复，回复量提升 20%。在此治疗生效期间，每秒生成 25 点灯笼充能。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Your Flask heals over 20 seconds\n\nbut for 20% increased healing. While this heal is active\n\ngenerate 37.5 Lantern Charge each second."
+                    "en": "Your Flask heals over 20 seconds\n\nbut for 20% increased healing. While this heal is active\n\ngenerate 37.5 Lantern Charge each second.",
+                    "zh": "你的药瓶在 20 秒内持续回复，回复量提升 20%。在此治疗生效期间，每秒生成 37.5 点灯笼充能。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Your Flask heals over 20 seconds\n\nbut for 20% increased healing. While this heal is active\n\ngenerate 50 Lantern Charge each second."
+                    "en": "Your Flask heals over 20 seconds\n\nbut for 20% increased healing. While this heal is active\n\ngenerate 50 Lantern Charge each second.",
+                    "zh": "你的药瓶在 20 秒内持续回复，回复量提升 20%。在此治疗生效期间，每秒生成 50 点灯笼充能。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Your Flask heals over 20 seconds\n\nbut for 20% increased healing. While this heal is active\n\ngenerate 75 Lantern Charge each second."
+                    "en": "Your Flask heals over 20 seconds\n\nbut for 20% increased healing. While this heal is active\n\ngenerate 75 Lantern Charge each second.",
+                    "zh": "你的药瓶在 20 秒内持续回复，回复量提升 20%。在此治疗生效期间，每秒生成 75 点灯笼充能。"
                 },
                 "values": []
             }
@@ -1545,44 +1739,51 @@
         },
         "type": "insight",
         "effect": {
-            "en": "Improves your ability to revive allies."
+            "en": "Improves your ability to revive allies.",
+            "zh": "提升复活队友的能力。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "When reviving an ally they are healed an additional 5%"
+                    "en": "When reviving an ally they are healed an additional 5%",
+                    "zh": "复活队友时，使其额外恢复 5% 生命值"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "When reviving an ally they are healed an additional 10%"
+                    "en": "When reviving an ally they are healed an additional 10%",
+                    "zh": "复活队友时，使其额外恢复 10% 生命值"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "When reviving an ally they are healed an additional 20%"
+                    "en": "When reviving an ally they are healed an additional 20%",
+                    "zh": "复活队友时，使其额外恢复 20% 生命值"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "When reviving an ally they are healed an additional 20%\n\nIncreases Revive Speed by 66%"
+                    "en": "When reviving an ally they are healed an additional 20%\n\nIncreases Revive Speed by 66%",
+                    "zh": "复活队友时，额外回复其 20% 生命值\n\n复活速度提升 66%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "When reviving an ally they are healed an additional 30%\n\nIncreases Revive Speed by 66%"
+                    "en": "When reviving an ally they are healed an additional 30%\n\nIncreases Revive Speed by 66%",
+                    "zh": "复活队友时，额外回复其 30% 生命值\n\n复活速度提升 66%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "When reviving an ally they are healed an additional 40%\n\nIncreases Revive Speed by 66%\n\nGrants a 300 health shield for 20 seconds after reviving an ally"
+                    "en": "When reviving an ally they are healed an additional 40%\n\nIncreases Revive Speed by 66%\n\nGrants a 300 health shield for 20 seconds after reviving an ally",
+                    "zh": "复活队友时，额外回复其 40% 生命值\n\n复活速度提升 66%\n\n复活队友后，获得 300 点生命护盾，持续 20 秒"
                 },
                 "values": []
             }
@@ -1603,44 +1804,51 @@
         },
         "type": "finesse",
         "effect": {
-            "en": "Increases Wound damage against staggered Behemoths."
+            "en": "Increases Wound damage against staggered Behemoths.",
+            "zh": "提高对气绝巨兽造成的创裂伤害。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "+25 Wound Damage vs Staggered Behemoths"
+                    "en": "+25 Wound Damage vs Staggered Behemoths",
+                    "zh": "+25 对气绝巨兽造成的创裂伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+40 Wound Damage vs Staggered Behemoths"
+                    "en": "+40 Wound Damage vs Staggered Behemoths",
+                    "zh": "+40 对气绝巨兽造成的创裂伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+55 Wound Damage vs Staggered Behemoths"
+                    "en": "+55 Wound Damage vs Staggered Behemoths",
+                    "zh": "+55 对气绝巨兽造成的创裂伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+70 Wound Damage vs Staggered Behemoths"
+                    "en": "+70 Wound Damage vs Staggered Behemoths",
+                    "zh": "+70 对气绝巨兽造成的创裂伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+85 Wound Damage vs Staggered Behemoths"
+                    "en": "+85 Wound Damage vs Staggered Behemoths",
+                    "zh": "+85 对气绝巨兽造成的创裂伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+100 Wound Damage vs Staggered Behemoths"
+                    "en": "+100 Wound Damage vs Staggered Behemoths",
+                    "zh": "+100 对气绝巨兽造成的创裂伤害"
                 },
                 "values": []
             }
@@ -1662,44 +1870,51 @@
         },
         "type": "finesse",
         "effect": {
-            "en": "Generates Molten Hearts when dealing damage."
+            "en": "Generates Molten Hearts when dealing damage.",
+            "zh": "造成伤害时生成熔火之心。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "Dealing damage generates a Molten Heart on a 26 second cooldown, granting immunity to burning and increased attack and movement speed."
+                    "en": "Dealing damage generates a Molten Heart on a 26 second cooldown, granting immunity to burning and increased attack and movement speed.",
+                    "zh": "造成伤害会生成一个熔火之心（冷却时间：26 秒），拾取后可免疫燃烧效果，并提高攻击速度与移动速度"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Dealing damage generates a Molten Heart on a 23 second cooldown, granting immunity to burning and increased attack and movement speed."
+                    "en": "Dealing damage generates a Molten Heart on a 23 second cooldown, granting immunity to burning and increased attack and movement speed.",
+                    "zh": "造成伤害会生成一个熔火之心（冷却时间：23 秒），拾取后可免疫燃烧效果，并提高攻击速度与移动速度"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Dealing damage generates two Molten Hearts on a 23 second cooldown, granting immunity to burning and increased attack and movement speed."
+                    "en": "Dealing damage generates two Molten Hearts on a 23 second cooldown, granting immunity to burning and increased attack and movement speed.",
+                    "zh": "造成伤害时生成二个熔火之心，冷却时间为 23 秒。熔火之心可使你免疫燃烧效果，同时提高攻击速度和移动速度。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Dealing damage generates two Molten Hearts on a 20 second cooldown, granting immunity to burning and increased attack and movement speed."
+                    "en": "Dealing damage generates two Molten Hearts on a 20 second cooldown, granting immunity to burning and increased attack and movement speed.",
+                    "zh": "造成伤害时生成二个熔火之心，冷却时间为 20 秒。熔火之心可使你免疫燃烧效果，同时提高攻击速度和移动速度。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Dealing damage generates three Molten Hearts on a 20 second cooldown, granting immunity to burning and increased attack and movement speed."
+                    "en": "Dealing damage generates three Molten Hearts on a 20 second cooldown, granting immunity to burning and increased attack and movement speed.",
+                    "zh": "造成伤害会生成三个熔火之心（冷却时间：20 秒），拾取后可免疫燃烧效果，并提高攻击速度与移动速度"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Dealing damage generates three Molten Hearts on a 16 second cooldown, granting immunity to burning and increased attack and movement speed."
+                    "en": "Dealing damage generates three Molten Hearts on a 16 second cooldown, granting immunity to burning and increased attack and movement speed.",
+                    "zh": "造成伤害会生成三个熔火之心（冷却时间：16 秒），拾取后可免疫燃烧效果，并提高攻击速度与移动速度"
                 },
                 "values": []
             }
@@ -1720,44 +1935,51 @@
         },
         "type": "alacrity",
         "effect": {
-            "en": "Restores Stamina when dodging through Behemoth attacks."
+            "en": "Restores Stamina when dodging through Behemoth attacks.",
+            "zh": "闪避巨兽攻击后，回复体力。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "Gain 10 Stamina after dodging through an attack"
+                    "en": "Gain 10 Stamina after dodging through an attack",
+                    "zh": "闪避穿过攻击后获得 10 点体力"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Gain 15 Stamina after dodging through an attack"
+                    "en": "Gain 15 Stamina after dodging through an attack",
+                    "zh": "闪避穿过攻击后获得 15 点体力"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Gain 20 Stamina after dodging through an attack"
+                    "en": "Gain 20 Stamina after dodging through an attack",
+                    "zh": "闪避穿过攻击后获得 20 点体力"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Gain 25 Stamina after dodging through an attack"
+                    "en": "Gain 25 Stamina after dodging through an attack",
+                    "zh": "闪避穿过攻击后获得 25 点体力"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Gain 30 Stamina after dodging through an attack"
+                    "en": "Gain 30 Stamina after dodging through an attack",
+                    "zh": "闪避穿过攻击后获得 30 点体力"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Gain 35 Stamina after dodging through an attack"
+                    "en": "Gain 35 Stamina after dodging through an attack",
+                    "zh": "闪避穿过攻击后获得 35 点体力"
                 },
                 "values": []
             }
@@ -1778,44 +2000,51 @@
         },
         "type": "fortitude",
         "effect": {
-            "en": "Grants a chance to reduce damage, and later the ability to cheat death."
+            "en": "Grants a chance to reduce damage, and later the ability to cheat death.",
+            "zh": "有概率减少伤害，更高等级还可免疫致死。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "+5% chance to halve incoming damage"
+                    "en": "+5% chance to halve incoming damage",
+                    "zh": "+5% 几率使受到的伤害减半"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+8% chance to halve incoming damage"
+                    "en": "+8% chance to halve incoming damage",
+                    "zh": "+8% 几率使受到的伤害减半"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+12% chance to halve incoming damage"
+                    "en": "+12% chance to halve incoming damage",
+                    "zh": "+12% 几率使受到的伤害减半"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+12% chance to halve incoming damage\n\nThe first time you would be knocked out stay up and heal for 400"
+                    "en": "+12% chance to halve incoming damage\n\nThe first time you would be knocked out stay up and heal for 400",
+                    "zh": "+12% 概率将所受伤害减半\n\n首次将被击倒时保持站立并回复 400 点生命值"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+16% chance to halve incoming damage\n\nThe first time you would be knocked out stay up and heal for 400"
+                    "en": "+16% chance to halve incoming damage\n\nThe first time you would be knocked out stay up and heal for 400",
+                    "zh": "+16% 概率将所受伤害减半\n\n首次将被击倒时保持站立并回复 400 点生命值"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+20% chance to halve incoming damage\n\nThe first time you would be knocked out stay up and heal for 400 and become empowered for 10 seconds"
+                    "en": "+20% chance to halve incoming damage\n\nThe first time you would be knocked out stay up and heal for 400 and become empowered for 10 seconds",
+                    "zh": "+20% 概率将所受伤害减半\n\n首次将被击倒时保持站立并回复 400 点生命值，并进入强化状态，持续 10 秒"
                 },
                 "values": []
             }
@@ -1837,44 +2066,51 @@
         },
         "type": "brutality",
         "effect": {
-            "en": "Increases damage against staggered Behemoths."
+            "en": "Increases damage against staggered Behemoths.",
+            "zh": "提高对气绝状态巨兽造成的伤害。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "+10% Damage vs Staggered Behemoths"
+                    "en": "+10% Damage vs Staggered Behemoths",
+                    "zh": "+10% 对气绝状态巨兽造成的伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+20% Damage vs Staggered Behemoths"
+                    "en": "+20% Damage vs Staggered Behemoths",
+                    "zh": "+20% 对气绝状态巨兽造成的伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+30% Damage vs Staggered Behemoths"
+                    "en": "+30% Damage vs Staggered Behemoths",
+                    "zh": "+30% 对气绝状态巨兽造成的伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+40% Damage vs Staggered Behemoths"
+                    "en": "+40% Damage vs Staggered Behemoths",
+                    "zh": "+40% 对气绝状态巨兽造成的伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+50% Damage vs Staggered Behemoths"
+                    "en": "+50% Damage vs Staggered Behemoths",
+                    "zh": "+50% 对气绝状态巨兽造成的伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+60% Damage vs Staggered Behemoths"
+                    "en": "+60% Damage vs Staggered Behemoths",
+                    "zh": "+60% 对气绝状态巨兽造成的伤害"
                 },
                 "values": []
             }
@@ -1895,44 +2131,51 @@
         },
         "type": "brutality",
         "effect": {
-            "en": "Increases stagger damage against enraged Behemoths."
+            "en": "Increases stagger damage against enraged Behemoths.",
+            "zh": "提高对狂暴状态的巨兽造成的气绝伤害。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "+10% Stagger vs Enraged Behemoths"
+                    "en": "+10% Stagger vs Enraged Behemoths",
+                    "zh": "+10% 对狂暴状态的巨兽造成的气绝伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+20% Stagger vs Enraged Behemoths"
+                    "en": "+20% Stagger vs Enraged Behemoths",
+                    "zh": "+20% 对狂暴状态的巨兽造成的气绝伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+30% Stagger vs Enraged Behemoths"
+                    "en": "+30% Stagger vs Enraged Behemoths",
+                    "zh": "+30% 对狂暴状态的巨兽造成的气绝伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+40% Stagger vs Enraged Behemoths"
+                    "en": "+40% Stagger vs Enraged Behemoths",
+                    "zh": "+40% 对狂暴状态的巨兽造成的气绝伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+50% Stagger vs Enraged Behemoths"
+                    "en": "+50% Stagger vs Enraged Behemoths",
+                    "zh": "+50% 对狂暴状态的巨兽造成的气绝伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+60% Stagger vs Enraged Behemoths"
+                    "en": "+60% Stagger vs Enraged Behemoths",
+                    "zh": "+60% 对狂暴状态的巨兽造成的气绝伤害"
                 },
                 "values": []
             }
@@ -1954,44 +2197,51 @@
         },
         "type": "finesse",
         "effect": {
-            "en": "Increases damage after avoiding damage for a short time."
+            "en": "Increases damage after avoiding damage for a short time.",
+            "zh": "短时间内未受到伤害后，提高造成的伤害。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "Deal 4% increased damage after not getting hit for 15 seconds. Bonus removed when hit."
+                    "en": "Deal 4% increased damage after not getting hit for 15 seconds. Bonus removed when hit.",
+                    "zh": "在 15 秒内未受击后，造成 4% 伤害提升。受击后失去该加成。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Deal 8% increased damage after not getting hit for 15 seconds. Bonus removed when hit."
+                    "en": "Deal 8% increased damage after not getting hit for 15 seconds. Bonus removed when hit.",
+                    "zh": "在 15 秒内未受击后，造成 8% 伤害提升。受击后失去该加成。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Deal 14% increased damage after not getting hit for 15 seconds. Bonus removed when hit."
+                    "en": "Deal 14% increased damage after not getting hit for 15 seconds. Bonus removed when hit.",
+                    "zh": "在 15 秒内未受击后，造成 14% 伤害提升。受击后失去该加成。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Deal 20% increased damage after not getting hit for 15 seconds. Bonus removed when hit."
+                    "en": "Deal 20% increased damage after not getting hit for 15 seconds. Bonus removed when hit.",
+                    "zh": "在 15 秒内未受击后，造成 20% 伤害提升。受击后失去该加成。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Deal 27% increased damage after not getting hit for 15 seconds. Bonus removed when hit."
+                    "en": "Deal 27% increased damage after not getting hit for 15 seconds. Bonus removed when hit.",
+                    "zh": "在 15 秒内未受击后，造成 27% 伤害提升。受击后失去该加成。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Deal 35% increased damage after not getting hit for 15 seconds. Bonus removed when hit."
+                    "en": "Deal 35% increased damage after not getting hit for 15 seconds. Bonus removed when hit.",
+                    "zh": "在 15 秒内未受击后，造成 35% 伤害提升。受击后失去该加成。"
                 },
                 "values": []
             }
@@ -2000,48 +2250,56 @@
     "36": {
         "id": 36,
         "name": {
-            "en": "Rage"
+            "en": "Rage",
+            "zh": "背水一战"
         },
         "type": "brutality",
         "effect": {
-            "en": "Increases your damage when your health is low."
+            "en": "Increases your damage when your health is low.",
+            "zh": "低生命值时提高造成的伤害。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "When under 50% health, deal +5% damage"
+                    "en": "When under 50% health, deal +5% damage",
+                    "zh": "生命值低于 50% 时，造成的伤害+5%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "When under 50% health, deal +8% damage"
+                    "en": "When under 50% health, deal +8% damage",
+                    "zh": "生命值低于 50% 时，造成的伤害+8%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "When under 50% health, deal +12% damage"
+                    "en": "When under 50% health, deal +12% damage",
+                    "zh": "生命值低于 50% 时，造成的伤害+12%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "When under 50% health, deal +16% damage"
+                    "en": "When under 50% health, deal +16% damage",
+                    "zh": "生命值低于 50% 时，造成的伤害+16%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "When under 50% health, deal +20% damage"
+                    "en": "When under 50% health, deal +20% damage",
+                    "zh": "生命值低于 50% 时，造成的伤害+20%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "When under 50% health, deal +25% damage"
+                    "en": "When under 50% health, deal +25% damage",
+                    "zh": "生命值低于 50% 时，造成的伤害+25%"
                 },
                 "values": []
             }
@@ -2062,44 +2320,51 @@
         },
         "type": "brutality",
         "effect": {
-            "en": "Increases damage against enraged Behemoths."
+            "en": "Increases damage against enraged Behemoths.",
+            "zh": "提高对狂暴状态的巨兽造成的伤害。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "+5% Damage vs Enraged Behemoths"
+                    "en": "+5% Damage vs Enraged Behemoths",
+                    "zh": "+5% 对狂暴状态的巨兽造成的伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+10% Damage vs Enraged Behemoths"
+                    "en": "+10% Damage vs Enraged Behemoths",
+                    "zh": "+10% 对狂暴状态的巨兽造成的伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+15% Damage vs Enraged Behemoths"
+                    "en": "+15% Damage vs Enraged Behemoths",
+                    "zh": "+15% 对狂暴状态的巨兽造成的伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+20% Damage vs Enraged Behemoths"
+                    "en": "+20% Damage vs Enraged Behemoths",
+                    "zh": "+20% 对狂暴状态的巨兽造成的伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+30% Damage vs Enraged Behemoths"
+                    "en": "+30% Damage vs Enraged Behemoths",
+                    "zh": "+30% 对狂暴状态的巨兽造成的伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+40% Damage vs Enraged Behemoths"
+                    "en": "+40% Damage vs Enraged Behemoths",
+                    "zh": "+40% 对狂暴状态的巨兽造成的伤害"
                 },
                 "values": []
             }
@@ -2120,44 +2385,51 @@
         },
         "type": "finesse",
         "effect": {
-            "en": "Increases damage against Wounded parts."
+            "en": "Increases damage against Wounded parts.",
+            "zh": "提高对创裂部位造成的伤害。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "+20% Damage vs Wounded Parts"
+                    "en": "+20% Damage vs Wounded Parts",
+                    "zh": "+20% 对创裂部位造成的伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+30% Damage vs Wounded Parts"
+                    "en": "+30% Damage vs Wounded Parts",
+                    "zh": "+30% 对创裂部位造成的伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+40% Damage vs Wounded Parts"
+                    "en": "+40% Damage vs Wounded Parts",
+                    "zh": "+40% 对创裂部位造成的伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+60% Damage vs Wounded Parts"
+                    "en": "+60% Damage vs Wounded Parts",
+                    "zh": "+60% 对创裂部位造成的伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+80% Damage vs Wounded Parts"
+                    "en": "+80% Damage vs Wounded Parts",
+                    "zh": "+80% 对创裂部位造成的伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+100% Damage vs Wounded Parts"
+                    "en": "+100% Damage vs Wounded Parts",
+                    "zh": "+100% 对创裂部位造成的伤害"
                 },
                 "values": []
             }
@@ -2178,44 +2450,51 @@
         },
         "type": "brutality",
         "effect": {
-            "en": "Percent increase to Part damage."
+            "en": "Percent increase to Part damage.",
+            "zh": "提高百分比破坏伤害。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "+5% Part Damage"
+                    "en": "+5% Part Damage",
+                    "zh": "+5% 破坏伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+10% Part Damage"
+                    "en": "+10% Part Damage",
+                    "zh": "+10% 破坏伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+15% Part Damage"
+                    "en": "+15% Part Damage",
+                    "zh": "+15% 破坏伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+20% Part Damage\n\nAfter dodging through an attack the next weapon attack's Part Break Damage is increased by 50%"
+                    "en": "+20% Part Damage\n\nAfter dodging through an attack the next weapon attack's Part Break Damage is increased by 50%",
+                    "zh": "+20% 破坏伤害\n\n闪避穿过攻击后，下一次武器攻击的部位破坏伤害提升 50%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+25% Part Damage\n\nAfter dodging through an attack the next weapon attack's Part Break Damage is increased by 50%"
+                    "en": "+25% Part Damage\n\nAfter dodging through an attack the next weapon attack's Part Break Damage is increased by 50%",
+                    "zh": "+25% 破坏伤害\n\n闪避穿过攻击后，下一次武器攻击的部位破坏伤害提升 50%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+30% Part Damage\n\nAfter dodging through an attack the next weapon attack's Part Break Damage is increased by 100%"
+                    "en": "+30% Part Damage\n\nAfter dodging through an attack the next weapon attack's Part Break Damage is increased by 100%",
+                    "zh": "+30% 破坏伤害\n\n闪避穿过攻击后，下一次武器攻击的部位破坏伤害提升 100%"
                 },
                 "values": []
             }
@@ -2224,48 +2503,56 @@
     "40": {
         "id": 40,
         "name": {
-            "en": "Shellshock Resist"
+            "en": "Shellshock Resist",
+            "zh": "恐慌抗性"
         },
         "type": "fortitude",
         "effect": {
-            "en": "Protects against the explosion damage and status effect of Shellshock."
+            "en": "Protects against the explosion damage and status effect of Shellshock.",
+            "zh": "免疫弹震爆炸伤害和恐慌状态。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "Reduces Shell Shocked explosion damage and status effect duration by 10%"
+                    "en": "Reduces Shell Shocked explosion damage and status effect duration by 10%",
+                    "zh": "恐慌爆炸伤害与状态效果持续时间缩短 10%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Reduces Shell Shocked explosion damage and status effect duration by 20%"
+                    "en": "Reduces Shell Shocked explosion damage and status effect duration by 20%",
+                    "zh": "恐慌爆炸伤害与状态效果持续时间缩短 20%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Reduces Shell Shocked explosion damage and status effect duration by 40%"
+                    "en": "Reduces Shell Shocked explosion damage and status effect duration by 40%",
+                    "zh": "恐慌爆炸伤害与状态效果持续时间缩短 40%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Reduces Shell Shocked explosion damage and status effect duration by 60%"
+                    "en": "Reduces Shell Shocked explosion damage and status effect duration by 60%",
+                    "zh": "恐慌爆炸伤害与状态效果持续时间缩短 60%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Reduces Shell Shocked explosion damage and status effect duration by 80%"
+                    "en": "Reduces Shell Shocked explosion damage and status effect duration by 80%",
+                    "zh": "恐慌爆炸伤害与状态效果持续时间缩短 80%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Immune to Shell Shocked explosion damage and status effect"
+                    "en": "Immune to Shell Shocked explosion damage and status effect",
+                    "zh": "免疫恐慌爆炸伤害与状态效果"
                 },
                 "values": []
             }
@@ -2286,44 +2573,51 @@
         },
         "type": "insight",
         "effect": {
-            "en": "Restores some health whenever a Behemoth is staggered."
+            "en": "Restores some health whenever a Behemoth is staggered.",
+            "zh": "每当巨兽气绝时，恢复一定生命值。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "Heal for 50 whenever a Behemoth is Staggered"
+                    "en": "Heal for 50 whenever a Behemoth is Staggered",
+                    "zh": "巨兽气绝时回复 50 点生命值"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Heal for 75 whenever a Behemoth is Staggered"
+                    "en": "Heal for 75 whenever a Behemoth is Staggered",
+                    "zh": "巨兽气绝时回复 75 点生命值"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Heal for 100 whenever a Behemoth is Staggered"
+                    "en": "Heal for 100 whenever a Behemoth is Staggered",
+                    "zh": "巨兽气绝时回复 100 点生命值"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Heal for 125 whenever a Behemoth is Staggered"
+                    "en": "Heal for 125 whenever a Behemoth is Staggered",
+                    "zh": "巨兽气绝时回复 125 点生命值"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Heal for 150 whenever a Behemoth is Staggered"
+                    "en": "Heal for 150 whenever a Behemoth is Staggered",
+                    "zh": "巨兽气绝时回复 150 点生命值"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Heal for 200 whenever a Behemoth is Staggered"
+                    "en": "Heal for 200 whenever a Behemoth is Staggered",
+                    "zh": "巨兽气绝时回复 200 点生命值"
                 },
                 "values": []
             }
@@ -2344,44 +2638,51 @@
         },
         "type": "fortitude",
         "effect": {
-            "en": "Prevents being staggered on a cooldown."
+            "en": "Prevents being staggered on a cooldown.",
+            "zh": "一段时间内免疫巨兽攻击时造成的失衡效果。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "Prevents you from being staggered (120 second cooldown)"
+                    "en": "Prevents you from being staggered (120 second cooldown)",
+                    "zh": "防止你被气绝。（冷却 120 秒）"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Prevents you from being staggered (100 second cooldown)"
+                    "en": "Prevents you from being staggered (100 second cooldown)",
+                    "zh": "防止你被气绝。（冷却 100 秒）"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Prevents you from being staggered (80 second cooldown)"
+                    "en": "Prevents you from being staggered (80 second cooldown)",
+                    "zh": "防止你被气绝。（冷却 80 秒）"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Prevents you from being staggered (60 second cooldown)"
+                    "en": "Prevents you from being staggered (60 second cooldown)",
+                    "zh": "防止你被气绝。（冷却 60 秒）"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Prevents you from being staggered (40 second cooldown)"
+                    "en": "Prevents you from being staggered (40 second cooldown)",
+                    "zh": "防止你被气绝。（冷却 40 秒）"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Prevents you from being staggered (15 second cooldown)"
+                    "en": "Prevents you from being staggered (15 second cooldown)",
+                    "zh": "防止你被气绝。（冷却 15 秒）"
                 },
                 "values": []
             }
@@ -2402,44 +2703,51 @@
         },
         "type": "alacrity",
         "effect": {
-            "en": "Increases Movement Speed when your weapon is sheathed."
+            "en": "Increases Movement Speed when your weapon is sheathed.",
+            "zh": "收起武器时以提高移动速度。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "While sheathed, increases Movement Speed by 5%"
+                    "en": "While sheathed, increases Movement Speed by 5%",
+                    "zh": "收起武器时，移动速度提升 5%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "While sheathed, increases Movement Speed by 10%"
+                    "en": "While sheathed, increases Movement Speed by 10%",
+                    "zh": "收起武器时，移动速度提升 10%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "While sheathed, increases Movement Speed by 15%"
+                    "en": "While sheathed, increases Movement Speed by 15%",
+                    "zh": "收起武器时，移动速度提升 15%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "While sheathed, increases Movement Speed by 20%"
+                    "en": "While sheathed, increases Movement Speed by 20%",
+                    "zh": "收起武器时，移动速度提升 20%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "While sheathed, increases Movement Speed by 25%"
+                    "en": "While sheathed, increases Movement Speed by 25%",
+                    "zh": "收起武器时，移动速度提升 25%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "While sheathed, increases Movement Speed by 30%, also affects other nearby Slayers."
+                    "en": "While sheathed, increases Movement Speed by 30%, also affects other nearby Slayers.",
+                    "zh": "收起武器时，移动速度提升 30%，同时影响附近其他屠戮者。"
                 },
                 "values": []
             }
@@ -2460,44 +2768,51 @@
         },
         "type": "fortitude",
         "effect": {
-            "en": "Increases Max Health."
+            "en": "Increases Max Health.",
+            "zh": "提高最大生命值。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "Increases Max Health by 50\n\nIncreased healing from all sources by 5%"
+                    "en": "Increases Max Health by 50\n\nIncreased healing from all sources by 5%",
+                    "zh": "生命上限提升 50\n\n全部来源治疗效果提升 5%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Increases Max Health by 100\n\nIncreased healing from all sources by 10%"
+                    "en": "Increases Max Health by 100\n\nIncreased healing from all sources by 10%",
+                    "zh": "生命上限提升 100\n\n全部来源治疗效果提升 10%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Increases Max Health by 150\n\nIncreased healing from all sources by 15%"
+                    "en": "Increases Max Health by 150\n\nIncreased healing from all sources by 15%",
+                    "zh": "生命上限提升 150\n\n全部来源治疗效果提升 15%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Increases Max Health by 250\n\nIncreased healing from all sources by 25%"
+                    "en": "Increases Max Health by 250\n\nIncreased healing from all sources by 25%",
+                    "zh": "生命上限提升 250\n\n全部来源治疗效果提升 25%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Increases Max Health by 300\n\nIncreased healing from all sources by 35%"
+                    "en": "Increases Max Health by 300\n\nIncreased healing from all sources by 35%",
+                    "zh": "生命上限提升 300\n\n全部来源治疗效果提升 35%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Increases Max Health by 500\n\nIncreased healing from all sources by 50%"
+                    "en": "Increases Max Health by 500\n\nIncreased healing from all sources by 50%",
+                    "zh": "生命上限提升 500\n\n全部来源治疗效果提升 50%"
                 },
                 "values": []
             }
@@ -2513,49 +2828,56 @@
             "ja": "吸血",
             "pt": "Vampírico",
             "ru": "Вампиризм",
-            "zh": "嗜血渇望",
+            "zh": "嗜血渴望",
             "zx": "嗜血渇望"
         },
         "type": "insight",
         "effect": {
-            "en": "Restores some health whenever a Behemoth part is Wounded."
+            "en": "Restores some health whenever a Behemoth part is Wounded.",
+            "zh": "每当巨兽部位创裂时，恢复一定生命值。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "Heal for 50 whenever a Behemoth is Wounded"
+                    "en": "Heal for 50 whenever a Behemoth is Wounded",
+                    "zh": "巨兽部位创裂时回复 50 点生命值"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Heal for 75 whenever a Behemoth is Wounded"
+                    "en": "Heal for 75 whenever a Behemoth is Wounded",
+                    "zh": "巨兽部位创裂时回复 75 点生命值"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Heal for 100 whenever a Behemoth is Wounded"
+                    "en": "Heal for 100 whenever a Behemoth is Wounded",
+                    "zh": "巨兽部位创裂时回复 100 点生命值"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Heal for 125 whenever a Behemoth is Wounded"
+                    "en": "Heal for 125 whenever a Behemoth is Wounded",
+                    "zh": "巨兽部位创裂时回复 125 点生命值"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Heal for 150 whenever a Behemoth is Wounded"
+                    "en": "Heal for 150 whenever a Behemoth is Wounded",
+                    "zh": "巨兽部位创裂时回复 150 点生命值"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Heal for 200 whenever a Behemoth is Wounded"
+                    "en": "Heal for 200 whenever a Behemoth is Wounded",
+                    "zh": "巨兽部位创裂时回复 200 点生命值"
                 },
                 "values": []
             }
@@ -2576,44 +2898,51 @@
         },
         "type": "fortitude",
         "effect": {
-            "en": "Protects against Chilled and Frozen status effects."
+            "en": "Protects against Chilled and Frozen status effects.",
+            "zh": "可抵御冰缓和冻结状态效果。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "Reduces duration of Frozen status by 30%"
+                    "en": "Reduces duration of Frozen status by 30%",
+                    "zh": "冻结状态的持续时间缩短30%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Reduces duration of Frozen status by 60%"
+                    "en": "Reduces duration of Frozen status by 60%",
+                    "zh": "冻结状态的持续时间缩短60%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Immune to being Frozen"
+                    "en": "Immune to being Frozen",
+                    "zh": "免疫冻结状态"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Immune to being Frozen\n\nReduces duration of Chilled status by 30%"
+                    "en": "Immune to being Frozen\n\nReduces duration of Chilled status by 30%",
+                    "zh": "免疫冰冻状态\n\n冰缓状态持续时间缩短 30%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Immune to being Frozen\n\nReduces duration of Chilled status by 60%"
+                    "en": "Immune to being Frozen\n\nReduces duration of Chilled status by 60%",
+                    "zh": "免疫冰冻状态\n\n冰缓状态持续时间缩短 60%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Immune to being Frozen\n\nImmune to being Chilled"
+                    "en": "Immune to being Frozen\n\nImmune to being Chilled",
+                    "zh": "免疫冰冻状态\n\n免疫冰缓状态"
                 },
                 "values": []
             }
@@ -2634,44 +2963,51 @@
         },
         "type": "finesse",
         "effect": {
-            "en": "Adds a flat amount of Stagger damage on hit. At later ranks, allows more weapon attacks to interrupt."
+            "en": "Adds a flat amount of Stagger damage on hit. At later ranks, allows more weapon attacks to interrupt.",
+            "zh": "命中时额外造成固定数值的气绝伤害。更高等级时，允许更多武器攻击将能够打断巨兽。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "+5 Stagger Damage on Hit"
+                    "en": "+5 Stagger Damage on Hit",
+                    "zh": "+5 命中时气绝伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+10 Stagger Damage on Hit"
+                    "en": "+10 Stagger Damage on Hit",
+                    "zh": "+10 命中时气绝伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+15 Stagger Damage on Hit"
+                    "en": "+15 Stagger Damage on Hit",
+                    "zh": "+15 命中时造成的气绝伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+20 Stagger Damage on Hit\n\n+200 Stagger after dodging through an attack"
+                    "en": "+20 Stagger Damage on Hit\n\n+200 Stagger after dodging through an attack",
+                    "zh": "命中时 +20 点气绝伤害\n\n闪避穿过攻击后 +200 点气绝伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+30 Stagger Damage on Hit\n\n+200 Stagger after dodging through an attack"
+                    "en": "+30 Stagger Damage on Hit\n\n+200 Stagger after dodging through an attack",
+                    "zh": "命中时 +30 点气绝伤害\n\n闪避穿过攻击后 +200 点气绝伤害"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+40 Stagger Damage on Hit\n\n+400 Stagger after dodging through an attack\n\nRanged swings and missiles interrupt unstable Behemoth attacks"
+                    "en": "+40 Stagger Damage on Hit\n\n+400 Stagger after dodging through an attack\n\nRanged swings and missiles interrupt unstable Behemoth attacks",
+                    "zh": "命中时 +40 点气绝伤害\n\n闪避穿过攻击后 +400 点气绝伤害\n\n远程挥击与飞弹可打断巨兽不稳定的攻击"
                 },
                 "values": []
             }
@@ -2680,48 +3016,56 @@
     "48": {
         "id": 48,
         "name": {
-            "en": "Wild Frenzy"
+            "en": "Wild Frenzy",
+            "zh": "绝命狂乱"
         },
         "type": "finesse",
         "effect": {
-            "en": "Increases Attack Speed when at low health."
+            "en": "Increases Attack Speed when at low health.",
+            "zh": "低生命值时，提高攻击速度。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "When under 50% health, increase attack speed by 7.5%"
+                    "en": "When under 50% health, increase attack speed by 7.5%",
+                    "zh": "生命值低于 50% 时，攻击速度提升 7.5%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "When under 50% health, increase attack speed by 10%"
+                    "en": "When under 50% health, increase attack speed by 10%",
+                    "zh": "生命值低于 50% 时，攻击速度提升 10%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "When under 50% health, increase attack speed by 12.5%"
+                    "en": "When under 50% health, increase attack speed by 12.5%",
+                    "zh": "生命值低于 50% 时，攻击速度提升 12.5%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "When under 50% health, increase attack speed by 15%"
+                    "en": "When under 50% health, increase attack speed by 15%",
+                    "zh": "生命值低于 50% 时，攻击速度提升 15%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "When under 50% health, increase attack speed by 17.5%"
+                    "en": "When under 50% health, increase attack speed by 17.5%",
+                    "zh": "生命值低于 50% 时，攻击速度提升 17.5%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "When under 50% health, increase attack speed by 20%"
+                    "en": "When under 50% health, increase attack speed by 20%",
+                    "zh": "生命值低于 50% 时，攻击速度提升 20%"
                 },
                 "values": []
             }
@@ -2740,44 +3084,51 @@
         },
         "type": "finesse",
         "effect": {
-            "en": "Reduces max health. Dealing damage stacks increased damage dealt for a short period."
+            "en": "Reduces max health. Dealing damage stacks increased damage dealt for a short period.",
+            "zh": "降低最大生命值。造成伤害时，短时间内叠加提高造成的伤害。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "-50 max health\n\nAfter dealing damage, gain +1% damage for 3 seconds. Stacks 10 times."
+                    "en": "-50 max health\n\nAfter dealing damage, gain +1% damage for 3 seconds. Stacks 10 times.",
+                    "zh": "-50 生命上限\n\n造成伤害后，获得 +1% 伤害，持续 3 秒。最多叠加 10 次。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "-100 max health\n\nAfter dealing damage, gain +1.5% damage for 3 seconds. Stacks 10 times."
+                    "en": "-100 max health\n\nAfter dealing damage, gain +1.5% damage for 3 seconds. Stacks 10 times.",
+                    "zh": "-100 生命上限\n\n造成伤害后，获得 +1.5% 伤害，持续 3 秒。最多叠加 10 次。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "-150 max health\n\nAfter dealing damage, gain +2% damage for 3 seconds. Stacks 10 times."
+                    "en": "-150 max health\n\nAfter dealing damage, gain +2% damage for 3 seconds. Stacks 10 times.",
+                    "zh": "-150 生命上限\n\n造成伤害后，获得 +2% 伤害，持续 3 秒。最多叠加 10 次。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "-200 max health\n\nAfter dealing damage, gain +2.5% damage for 3 seconds. Stacks 10 times."
+                    "en": "-200 max health\n\nAfter dealing damage, gain +2.5% damage for 3 seconds. Stacks 10 times.",
+                    "zh": "-200 生命上限\n\n造成伤害后，获得 +2.5% 伤害，持续 3 秒。最多叠加 10 次。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "-250 max health\n\nAfter dealing damage, gain +3% damage for 3 seconds. Stacks 10 times."
+                    "en": "-250 max health\n\nAfter dealing damage, gain +3% damage for 3 seconds. Stacks 10 times.",
+                    "zh": "-250 生命上限\n\n造成伤害后，获得 +3% 伤害，持续 3 秒。最多叠加 10 次。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "-300 max health\n\nAfter dealing damage, gain +3.5% damage for 3 seconds. Stacks 10 times."
+                    "en": "-300 max health\n\nAfter dealing damage, gain +3.5% damage for 3 seconds. Stacks 10 times.",
+                    "zh": "-300 生命上限\n\n造成伤害后，获得 +3.5% 伤害，持续 3 秒。最多叠加 10 次。"
                 },
                 "values": []
             }
@@ -2798,44 +3149,51 @@
         },
         "type": "insight",
         "effect": {
-            "en": "Reduces healing from Slayer flask. Increases range of pylons."
+            "en": "Reduces healing from Slayer flask. Increases range of pylons.",
+            "zh": "降低屠戮者药瓶的治疗量。但扩大旋塔的范围。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "Your Flask heals for 30 less\n\n+35% increase Pylon range"
+                    "en": "Your Flask heals for 30 less\n\n+35% increase Pylon range",
+                    "zh": "你的药瓶回复量减少 30\n\n旋塔范围 +35%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Your Flask heals for 60 less\n\n+50% increase Pylon range"
+                    "en": "Your Flask heals for 60 less\n\n+50% increase Pylon range",
+                    "zh": "你的药瓶回复量减少 60\n\n旋塔范围 +50%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Your Flask heals for 90 less\n\n+65% increase Pylon range"
+                    "en": "Your Flask heals for 90 less\n\n+65% increase Pylon range",
+                    "zh": "你的药瓶回复量减少 90\n\n旋塔范围 +65%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Your Flask heals for 120 less\n\n+80% increase Pylon range"
+                    "en": "Your Flask heals for 120 less\n\n+80% increase Pylon range",
+                    "zh": "你的药瓶回复量减少 120\n\n旋塔范围 +80%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Your Flask heals for 150 less\n\n+115% increase Pylon range"
+                    "en": "Your Flask heals for 150 less\n\n+115% increase Pylon range",
+                    "zh": "你的药瓶回复量减少 150\n\n旋塔范围 +115%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Your Flask heals for 180 less\n\n+150% increase Pylon range"
+                    "en": "Your Flask heals for 180 less\n\n+150% increase Pylon range",
+                    "zh": "你的药瓶回复量减少 180\n\n旋塔范围 +150%"
                 },
                 "values": []
             }
@@ -2857,44 +3215,51 @@
         },
         "type": "fortitude",
         "effect": {
-            "en": "Reduces max health. Dodging through Behemoth attacks grants health shields to all Slayers."
+            "en": "Reduces max health. Dodging through Behemoth attacks grants health shields to all Slayers.",
+            "zh": "降低最大生命值。精准闪避巨兽攻击后，为所有屠戮者赋予生命护盾。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "-50 max health\n\nAfter dodging through an attack, grant 25 health shield to all slayers"
+                    "en": "-50 max health\n\nAfter dodging through an attack, grant 25 health shield to all slayers",
+                    "zh": "-50 生命上限\n\n闪避穿过攻击后，为所有屠戮者提供 25 点生命护盾"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "-100 max health\n\nAfter dodging through an attack, grant 50 health shield to all slayers"
+                    "en": "-100 max health\n\nAfter dodging through an attack, grant 50 health shield to all slayers",
+                    "zh": "-100 生命上限\n\n闪避穿过攻击后，为所有屠戮者提供 50 点生命护盾"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "-150 max health\n\nAfter dodging through an attack, grant 75 health shield to all slayers"
+                    "en": "-150 max health\n\nAfter dodging through an attack, grant 75 health shield to all slayers",
+                    "zh": "-150 生命上限\n\n闪避穿过攻击后，为所有屠戮者提供 75 点生命护盾"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "-200 max health\n\nAfter dodging through an attack, grant 100 health shield to all slayers"
+                    "en": "-200 max health\n\nAfter dodging through an attack, grant 100 health shield to all slayers",
+                    "zh": "-200 生命上限\n\n闪避穿过攻击后，为所有屠戮者提供 100 点生命护盾"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "-250 max health\n\nAfter dodging through an attack, grant 125 health shield to all slayers"
+                    "en": "-250 max health\n\nAfter dodging through an attack, grant 125 health shield to all slayers",
+                    "zh": "-250 生命上限\n\n闪避穿过攻击后，为所有屠戮者提供 125 点生命护盾"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "-300 max health\n\nAfter dodging through an attack, grant 150 health shield to all slayers"
+                    "en": "-300 max health\n\nAfter dodging through an attack, grant 150 health shield to all slayers",
+                    "zh": "-300 生命上限\n\n闪避穿过攻击后，为所有屠戮者提供 150 点生命护盾"
                 },
                 "values": []
             }
@@ -2915,44 +3280,51 @@
         },
         "type": "brutality",
         "effect": {
-            "en": "Prevents you from having over half health. Increases critical strike chance."
+            "en": "Prevents you from having over half health. Increases critical strike chance.",
+            "zh": "生命值无法超过50%，但会提高暴击率。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "+2.5% critical strike chance\n\nHealth is limited to 50% of max health"
+                    "en": "+2.5% critical strike chance\n\nHealth is limited to 50% of max health",
+                    "zh": "+2.5% 暴击率\n\n生命值上限限制为生命上限的 50%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+5.0% critical strike chance\n\nHealth is limited to 50% of max health"
+                    "en": "+5.0% critical strike chance\n\nHealth is limited to 50% of max health",
+                    "zh": "+5.0% 暴击率\n\n生命值上限限制为生命上限的 50%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+7.5% critical strike chance\n\nHealth is limited to 50% of max health"
+                    "en": "+7.5% critical strike chance\n\nHealth is limited to 50% of max health",
+                    "zh": "+7.5% 暴击率\n\n生命值上限限制为生命上限的 50%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+10.0% critical strike chance\n\nHealth is limited to 50% of max health"
+                    "en": "+10.0% critical strike chance\n\nHealth is limited to 50% of max health",
+                    "zh": "+10.0% 暴击率\n\n生命值上限限制为生命上限的 50%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+12.5% critical strike chance\n\nHealth is limited to 50% of max health"
+                    "en": "+12.5% critical strike chance\n\nHealth is limited to 50% of max health",
+                    "zh": "+12.5% 暴击率\n\n生命值上限限制为生命上限的 50%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+15% critical strike chance\n\nHealth is limited to 50% of max health"
+                    "en": "+15% critical strike chance\n\nHealth is limited to 50% of max health",
+                    "zh": "+15% 暴击率\n\n生命值上限限制为生命上限的 50%"
                 },
                 "values": []
             }
@@ -2961,48 +3333,56 @@
     "53": {
         "id": 53,
         "name": {
-            "en": "Mender"
+            "en": "Mender",
+            "zh": "战地医师"
         },
         "type": "insight",
         "effect": {
-            "en": "Reduces healing from Slayer Flask. Using your flask restores other Slayers' health."
+            "en": "Reduces healing from Slayer Flask. Using your flask restores other Slayers' health.",
+            "zh": "降低屠戮者药瓶的治疗量。使用药瓶时会为其他屠戮者恢复生命值。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "Your Flask heals for 30 less\n\nUsing your Flask also heals all other Slayers for 45"
+                    "en": "Your Flask heals for 30 less\n\nUsing your Flask also heals all other Slayers for 45",
+                    "zh": "你的药瓶回复量减少 30\n\n使用药瓶时，同时为其他屠戮者回复 45 点生命值"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Your Flask heals for 60 less\n\nUsing your Flask also heals all other Slayers for 90"
+                    "en": "Your Flask heals for 60 less\n\nUsing your Flask also heals all other Slayers for 90",
+                    "zh": "你的药瓶回复量减少 60\n\n使用药瓶时，同时为其他屠戮者回复 90 点生命值"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Your Flask heals for 90 less\n\nUsing your Flask also heals all other Slayers for 135"
+                    "en": "Your Flask heals for 90 less\n\nUsing your Flask also heals all other Slayers for 135",
+                    "zh": "你的药瓶回复量减少 90\n\n使用药瓶时，同时为其他屠戮者回复 135 点生命值"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Your Flask heals for 120 less\n\nUsing your Flask also heals all other Slayers for 180"
+                    "en": "Your Flask heals for 120 less\n\nUsing your Flask also heals all other Slayers for 180",
+                    "zh": "你的药瓶回复量减少 120\n\n使用药瓶时，同时为其他屠戮者回复 180 点生命值"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Your Flask heals for 150 less\n\nUsing your Flask also heals all other Slayers for 225"
+                    "en": "Your Flask heals for 150 less\n\nUsing your Flask also heals all other Slayers for 225",
+                    "zh": "你的药瓶回复量减少 150\n\n使用药瓶时，同时为其他屠戮者回复 225 点生命值"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "Your Flask heals for 180 less\n\nUsing your Flask also heals all other Slayers for 270"
+                    "en": "Your Flask heals for 180 less\n\nUsing your Flask also heals all other Slayers for 270",
+                    "zh": "你的药瓶回复量减少 180\n\n使用药瓶时，同时为其他屠戮者回复 270 点生命值"
                 },
                 "values": []
             }
@@ -3022,44 +3402,51 @@
         },
         "type": "alacrity",
         "effect": {
-            "en": "Reduces max stamina. Increases movespeed and reduces sprint cost."
+            "en": "Reduces max stamina. Increases movespeed and reduces sprint cost.",
+            "zh": "降低最大体力。提高移动速度，并降低奔跑消耗。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "-5 max stamina\n\n+5% movement speed and -5% reduced sprint cost"
+                    "en": "-5 max stamina\n\n+5% movement speed and -5% reduced sprint cost",
+                    "zh": "-5 体力上限\n\n+5% 移动速度，冲刺消耗 -5%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "-10 max stamina\n\n+7.5% movement speed and -7.5% reduced sprint cost"
+                    "en": "-10 max stamina\n\n+7.5% movement speed and -7.5% reduced sprint cost",
+                    "zh": "-10 体力上限\n\n+7.5% 移动速度，冲刺消耗 -7.5%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "-15 max stamina\n\n+10% movement speed and -10% reduced sprint cost"
+                    "en": "-15 max stamina\n\n+10% movement speed and -10% reduced sprint cost",
+                    "zh": "-15 体力上限\n\n+10% 移动速度，冲刺消耗 -10%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "-20 max stamina\n\n+12.5% movement speed and -12.5% reduced sprint cost"
+                    "en": "-20 max stamina\n\n+12.5% movement speed and -12.5% reduced sprint cost",
+                    "zh": "-20 体力上限\n\n+12.5% 移动速度，冲刺消耗 -12.5%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "-25 max stamina\n\n+15% movement speed and -15% reduced sprint cost"
+                    "en": "-25 max stamina\n\n+15% movement speed and -15% reduced sprint cost",
+                    "zh": "-25 体力上限\n\n+15% 移动速度，冲刺消耗 -15%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "-30 max stamina\n\n+17.5% movement speed and -17.5% reduced sprint cost"
+                    "en": "-30 max stamina\n\n+17.5% movement speed and -17.5% reduced sprint cost",
+                    "zh": "-30 体力上限\n\n+17.5% 移动速度，冲刺消耗 -17.5%"
                 },
                 "values": []
             }
@@ -3081,44 +3468,51 @@
         },
         "type": "alacrity",
         "effect": {
-            "en": "Sprinting increases movespeed. At higher levels, converts increased movespeed to attack speed."
+            "en": "Sprinting increases movespeed. At higher levels, converts increased movespeed to attack speed.",
+            "zh": "奔跑时提高移动速度。高等级时，会将额外移动速度转化为攻击速度。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "While sprinting\n\ngain movespeed up to 5%"
+                    "en": "While sprinting\n\ngain movespeed up to 5%",
+                    "zh": "冲刺时，移动速度最多提升 5%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "While sprinting\n\ngain movespeed up to 8%"
+                    "en": "While sprinting\n\ngain movespeed up to 8%",
+                    "zh": "冲刺时，移动速度最多提升 8%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "While sprinting\n\ngain movespeed up to 11%"
+                    "en": "While sprinting\n\ngain movespeed up to 11%",
+                    "zh": "冲刺时，移动速度最多提升 11%"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "While sprinting\n\ngain movespeed up to 14%\n\nAfter sprinting, gain attack speed equal to Grace's bonus movespeed for 10 seconds"
+                    "en": "While sprinting\n\ngain movespeed up to 14%\n\nAfter sprinting, gain attack speed equal to Grace's bonus movespeed for 10 seconds",
+                    "zh": "冲刺时，移动速度最多提升 14%\n\n冲刺结束后，获得等同于巽风之赐额外移动速度的攻击速度，持续 10 秒"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "While sprinting\n\ngain movespeed up to 17%\n\nAfter sprinting, gain attack speed equal to Grace's bonus movespeed for 10 seconds"
+                    "en": "While sprinting\n\ngain movespeed up to 17%\n\nAfter sprinting, gain attack speed equal to Grace's bonus movespeed for 10 seconds",
+                    "zh": "冲刺时，移动速度最多提升 17%\n\n冲刺结束后，获得等同于巽风之赐额外移动速度的攻击速度，持续 10 秒"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "While sprinting\n\ngain movespeed up to 20%\n\nAfter sprinting, gain attack speed equal to Grace's bonus movespeed for 10 seconds"
+                    "en": "While sprinting\n\ngain movespeed up to 20%\n\nAfter sprinting, gain attack speed equal to Grace's bonus movespeed for 10 seconds",
+                    "zh": "冲刺时，移动速度最多提升 20%\n\n冲刺结束后，获得等同于巽风之赐额外移动速度的攻击速度，持续 10 秒"
                 },
                 "values": []
             }
@@ -3127,48 +3521,56 @@
     "56": {
         "id": 56,
         "name": {
-            "en": "Zeal"
+            "en": "Zeal",
+            "zh": "狂热"
         },
         "type": "insight",
         "effect": {
-            "en": "Increases Lantern tap ability effectiveness."
+            "en": "Increases Lantern tap ability effectiveness.",
+            "zh": "提升灯笼短按能力效果。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "+15% Lantern tap ability effectiveness"
+                    "en": "+15% Lantern tap ability effectiveness",
+                    "zh": "+15% 灯笼短按能力效果"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+25% Lantern tap ability effectiveness"
+                    "en": "+25% Lantern tap ability effectiveness",
+                    "zh": "+25% 灯笼短按能力效果"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+35% Lantern tap ability effectiveness"
+                    "en": "+35% Lantern tap ability effectiveness",
+                    "zh": "+35% 灯笼短按能力效果"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+45% Lantern tap ability effectiveness"
+                    "en": "+45% Lantern tap ability effectiveness",
+                    "zh": "+45% 灯笼短按能力效果"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+55% Lantern tap ability effectiveness"
+                    "en": "+55% Lantern tap ability effectiveness",
+                    "zh": "+55% 灯笼短按能力效果"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+65% Lantern tap ability effectiveness"
+                    "en": "+65% Lantern tap ability effectiveness",
+                    "zh": "+65% 灯笼短按能力效果"
                 },
                 "values": []
             }
@@ -3190,44 +3592,51 @@
         },
         "type": "insight",
         "effect": {
-            "en": "Increases effectiveness of Tonics. At later ranks, increases duration as well."
+            "en": "Increases effectiveness of Tonics. At later ranks, increases duration as well.",
+            "zh": "提高药剂效果。达到更高等级时，还会延长药剂持续时间。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "+10% Tonic Effectiveness"
+                    "en": "+10% Tonic Effectiveness",
+                    "zh": "+10% 药剂效果"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+20% Tonic Effectiveness"
+                    "en": "+20% Tonic Effectiveness",
+                    "zh": "+20% 药剂效果"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+30% Tonic Effectiveness"
+                    "en": "+30% Tonic Effectiveness",
+                    "zh": "+30% 药剂效果"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+40% Tonic Effectiveness\n\n+20% Tonic Duration"
+                    "en": "+40% Tonic Effectiveness\n\n+20% Tonic Duration",
+                    "zh": "+40% 药剂效果\n\n+20% 药剂持续时间"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+50% Tonic Effectiveness\n\n+40% Tonic Duration"
+                    "en": "+50% Tonic Effectiveness\n\n+40% Tonic Duration",
+                    "zh": "+50% 药剂效果\n\n+40% 药剂持续时间"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "+60% Tonic Effectiveness\n\n+60% Tonic Duration"
+                    "en": "+60% Tonic Effectiveness\n\n+60% Tonic Duration",
+                    "zh": "+60% 药剂效果\n\n+60% 药剂持续时间"
                 },
                 "values": []
             }
@@ -3248,44 +3657,51 @@
         },
         "type": "brutality",
         "effect": {
-            "en": "Gain bonus damage based on current HP. At higher levels, gain bonus critical strike chance based on current shield."
+            "en": "Gain bonus damage based on current HP. At higher levels, gain bonus critical strike chance based on current shield.",
+            "zh": "根据当前生命值提高伤害。达到更高等级后，根据当前护盾值提高暴击几率。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "For every 100 current HP, gain 0.33% bonus damage"
+                    "en": "For every 100 current HP, gain 0.33% bonus damage",
+                    "zh": "每拥有 100 当前生命值，获得 0.33% 伤害加成。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "For every 100 current HP, gain 0.66% bonus damage"
+                    "en": "For every 100 current HP, gain 0.66% bonus damage",
+                    "zh": "每拥有 100 当前生命值，获得 0.66% 伤害加成。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "For every 100 current HP, gain 1% bonus damage"
+                    "en": "For every 100 current HP, gain 1% bonus damage",
+                    "zh": "每拥有 100 当前生命值，获得 1% 伤害加成。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "For every 100 current HP, gain 1.33% bonus damage\n\nFor every 100 Shield gain 1% bonus critical strike chance"
+                    "en": "For every 100 current HP, gain 1.33% bonus damage\n\nFor every 100 Shield gain 1% bonus critical strike chance",
+                    "zh": "每 100 点当前生命值，获得 1.33% 额外伤害\n\n每 100 点护盾，获得 1% 额外暴击率"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "For every 100 current HP, gain 1.66% bonus damage\n\nFor every 75 Shield gain 1% bonus critical strike chance"
+                    "en": "For every 100 current HP, gain 1.66% bonus damage\n\nFor every 75 Shield gain 1% bonus critical strike chance",
+                    "zh": "每 100 点当前生命值，获得 1.66% 额外伤害\n\n每 75 点护盾，获得 1% 额外暴击率"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "For every 100 current HP, gain 2% bonus damage\n\nFor every 50 Shield gain 1% bonus critical strike chance"
+                    "en": "For every 100 current HP, gain 2% bonus damage\n\nFor every 50 Shield gain 1% bonus critical strike chance",
+                    "zh": "每 100 点当前生命值，获得 2% 额外伤害\n\n每 50 点护盾，获得 1% 额外暴击率"
                 },
                 "values": []
             }
@@ -3306,38 +3722,44 @@
         },
         "type": "fortitude",
         "effect": {
-            "en": "When you take damage, it gets delayed and instead dealt over time. While taking delayed damage, gain lifesteal."
+            "en": "When you take damage, it gets delayed and instead dealt over time. While taking delayed damage, gain lifesteal.",
+            "zh": "受到的伤害会被延迟并随时间结算。承受延迟伤害期间获得生命偷取。"
         },
         "values": [],
         "threshold": 6,
         "ranks": [
             {
                 "description": {
-                    "en": "When you take damage, 10% of it is delayed and instead dealt over 10 seconds. While you take delayed damage, gain 5% lifesteal. Does not apply to damage under 10% of your max HP."
+                    "en": "When you take damage, 10% of it is delayed and instead dealt over 10 seconds. While you take delayed damage, gain 5% lifesteal. Does not apply to damage under 10% of your max HP.",
+                    "zh": "受到伤害时，10% 的伤害会转化为延迟伤害，并在 10 秒内逐渐结算。受到延迟伤害期间，获得 5% 生命偷取。低于自身最大生命值 10% 的伤害时无法生效。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "When you take damage, 15% of it is delayed and instead dealt over 10 seconds. While you take delayed damage, gain 5% lifesteal. Does not apply to damage under 10% of your max HP."
+                    "en": "When you take damage, 15% of it is delayed and instead dealt over 10 seconds. While you take delayed damage, gain 5% lifesteal. Does not apply to damage under 10% of your max HP.",
+                    "zh": "受到伤害时，15% 的伤害会转化为延迟伤害，并在 10 秒内逐渐结算。受到延迟伤害期间，获得 5% 生命偷取。低于自身最大生命值 10% 的伤害时无法生效。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "When you take damage, 20% of it is delayed and instead dealt over 10 seconds. While you take delayed damage, gain 5% lifesteal. Does not apply to damage under 10% of your max HP."
+                    "en": "When you take damage, 20% of it is delayed and instead dealt over 10 seconds. While you take delayed damage, gain 5% lifesteal. Does not apply to damage under 10% of your max HP.",
+                    "zh": "受到伤害时，20% 的伤害会转化为延迟伤害，并在 10 秒内逐渐结算。受到延迟伤害期间，获得 5% 生命偷取。低于自身最大生命值 10% 的伤害时无法生效。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "When you take damage, 25% of it is delayed and instead dealt over 10 seconds. While you take delayed damage, gain 5% lifesteal. Does not apply to damage under 10% of your max HP."
+                    "en": "When you take damage, 25% of it is delayed and instead dealt over 10 seconds. While you take delayed damage, gain 5% lifesteal. Does not apply to damage under 10% of your max HP.",
+                    "zh": "受到伤害时，25% 的伤害会转化为延迟伤害，并在 10 秒内逐渐结算。受到延迟伤害期间，获得 5% 生命偷取。低于自身最大生命值 10% 的伤害时无法生效。"
                 },
                 "values": []
             },
             {
                 "description": {
-                    "en": "When you take damage, 30% of it is delayed and instead dealt over 10 seconds. While you take delayed damage, gain 5% lifesteal. Does not apply to damage under 10% of your max HP."
+                    "en": "When you take damage, 30% of it is delayed and instead dealt over 10 seconds. While you take delayed damage, gain 5% lifesteal. Does not apply to damage under 10% of your max HP.",
+                    "zh": "受到伤害时，30% 的伤害会转化为延迟伤害，并在 10 秒内逐渐结算。受到延迟伤害期间，获得 5% 生命偷取。低于自身最大生命值 10% 的伤害时无法生效。"
                 },
                 "values": []
             },

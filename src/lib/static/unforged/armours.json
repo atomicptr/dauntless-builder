@@ -142,7 +142,7 @@
             "ja": "ボレアルマイト",
             "pt": "Força Boreal",
             "ru": "Могущество севера",
-            "zh": "彻骨的强权",
+            "zh": "傲骨的强权",
             "zx": "徹骨的強權"
         },
         "type": "arms",
@@ -266,7 +266,8 @@
     "5": {
         "id": 5,
         "name": {
-            "en": "The Skullforge"
+            "en": "The Skullforge",
+            "zh": "锻铁颅骨"
         },
         "type": "head",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/charrogg/TheSkullforge.png",
@@ -288,7 +289,8 @@
                     {
                         "title": null,
                         "description": {
-                            "en": "1.5% of all damage dealt becomes a stamina shield (max 50) that depletes first when spending stamina. Depletes slowly after 5 seconds not dealing damage."
+                            "en": "1.5% of all damage dealt becomes a stamina shield (max 50) that depletes first when spending stamina. Depletes slowly after 5 seconds not dealing damage.",
+                            "zh": "所造成伤害的 1.5% 转化为体力护盾（最多 50 点），消耗体力时优先消耗该护盾。5 秒内未造成伤害时，护盾会缓慢消退。"
                         },
                         "values": []
                     }
@@ -853,7 +855,7 @@
             "ja": "フレイムプレート",
             "pt": "Peitoral Ardente",
             "ru": "Пламенный нагрудник",
-            "zh": "炽热胸甲",
+            "zh": "炽烈胸甲",
             "zx": "熾熱胸甲"
         },
         "type": "torso",
@@ -1109,7 +1111,8 @@
     "18": {
         "id": 18,
         "name": {
-            "en": "Recruit's Breastplate"
+            "en": "Recruit's Breastplate",
+            "zh": "新兵胸甲"
         },
         "type": "torso",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/generic/RecruitsBreastplate.png",
@@ -1137,7 +1140,8 @@
     "19": {
         "id": 19,
         "name": {
-            "en": "Recruit's Gloves"
+            "en": "Recruit's Gloves",
+            "zh": "新兵护手"
         },
         "type": "arms",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/generic/RecruitsGloves.png",
@@ -1165,7 +1169,8 @@
     "20": {
         "id": 20,
         "name": {
-            "en": "Recruit's Greaves"
+            "en": "Recruit's Greaves",
+            "zh": "新兵护腿"
         },
         "type": "legs",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/generic/RecruitsGreaves.png",
@@ -1193,7 +1198,8 @@
     "21": {
         "id": 21,
         "name": {
-            "en": "Recruit's Mask"
+            "en": "Recruit's Mask",
+            "zh": "新兵面罩"
         },
         "type": "head",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/generic/RecruitsMask.png",
@@ -2483,7 +2489,7 @@
             "ja": "ショッキングストライド",
             "pt": "Passo Chocante",
             "ru": "Диэлектрическая сапоги",
-            "zh": "震撼之歩",
+            "zh": "震撼之步",
             "zx": "震撼之歩"
         },
         "type": "legs",
@@ -3275,7 +3281,7 @@
             "ja": "極光の足甲",
             "pt": "Caminhada da Luz",
             "ru": "Вознесение света",
-            "zh": "光之歩伐",
+            "zh": "光之步伐",
             "zx": "光之歩伐"
         },
         "type": "legs",
@@ -3333,7 +3339,8 @@
     "54": {
         "id": 54,
         "name": {
-            "en": "Prismatic Grace"
+            "en": "Prismatic Grace",
+            "zh": "辉耀恩典"
         },
         "type": "head",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/rezakiri/PrismaticGrace.png",
@@ -3355,21 +3362,24 @@
                     {
                         "title": null,
                         "description": {
-                            "en": "After reviving another player, grant them a Radiant Prism that blocks incoming damage for 5 seconds."
+                            "en": "After reviving another player, grant them a Radiant Prism that blocks incoming damage for 5 seconds.",
+                            "zh": "复活另一名玩家后，赋予其一个辉光棱镜，可阻挡所受伤害，持续 5 秒。"
                         },
                         "values": []
                     },
                     {
                         "title": null,
                         "description": {
-                            "en": "The first time you take lethal damage, gain a Radiant Prism that blocks incoming damage for 10 seconds."
+                            "en": "The first time you take lethal damage, gain a Radiant Prism that blocks incoming damage for 10 seconds.",
+                            "zh": "首次受到致命伤害时，获得一个辉光棱镜，可阻挡所受伤害，持续 10 秒。"
                         },
                         "values": []
                     },
                     {
                         "title": null,
                         "description": {
-                            "en": "While active, reviving another player fully restores both players but removes the Prism even at full danger."
+                            "en": "While active, reviving another player fully restores both players but removes the Prism even at full danger.",
+                            "zh": "生效期间，复活另一名玩家会使双方完全恢复生命值，但即使危险度已满也会消耗棱镜。"
                         },
                         "values": []
                     }
@@ -4190,7 +4200,8 @@
     "67": {
         "id": 67,
         "name": {
-            "en": "Tragic Echo"
+            "en": "Tragic Echo",
+            "zh": "悲鸣回响"
         },
         "type": "head",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/shrowd/TragicEcho.png",
@@ -4212,7 +4223,8 @@
                     {
                         "title": null,
                         "description": {
-                            "en": "Upon your first death, become a shadow clone that deals 100% increased damage for 15 seconds."
+                            "en": "Upon your first death, become a shadow clone that deals 100% increased damage for 15 seconds.",
+                            "zh": "首次死亡时，你化为影子分身，造成伤害提升 100%，持续 15 秒。"
                         },
                         "values": []
                     }
@@ -4249,7 +4261,7 @@
             "ja": "ハートオブストーン",
             "pt": "Coração de Pedra",
             "ru": "Бастион камня",
-            "zh": "盘岩之心",
+            "zh": "磐岩之心",
             "zx": "磐岩之心"
         },
         "type": "torso",
@@ -4315,7 +4327,7 @@
             "ja": "マイトオブストーン",
             "pt": "Força Rochosa",
             "ru": "Мощь камня",
-            "zh": "盘岩之力",
+            "zh": "磐岩之力",
             "zx": "磐岩之力"
         },
         "type": "arms",
@@ -4381,7 +4393,7 @@
             "ja": "ピラーオブストーン",
             "pt": "Pilares de Pedra",
             "ru": "Каменные опоры",
-            "zh": "盘岩之柱",
+            "zh": "磐岩之柱",
             "zx": "磐岩之柱"
         },
         "type": "legs",
@@ -4447,7 +4459,7 @@
             "ja": "サイトオブストーン",
             "pt": "Visão de Pedra",
             "ru": "Каменная корона",
-            "zh": "盘岩之视",
+            "zh": "磐岩之视",
             "zx": "磐岩之視"
         },
         "type": "head",
@@ -4645,7 +4657,7 @@
             "ja": "フロストウィングヘルム",
             "pt": "Capacete Skraewing",
             "ru": "Скрейвокрылый Шлем",
-            "zh": "速歩头盔",
+            "zh": "速步头盔",
             "zx": "速歩頭盔"
         },
         "type": "head",
@@ -5305,7 +5317,7 @@
             "ja": "マルカリオンの掌握",
             "pt": "Aperto de Malkarion",
             "ru": "Неприклонность Малкариона",
-            "zh": "雷风恒",
+            "zh": "风雷恒",
             "zx": "雷風恒"
         },
         "type": "arms",

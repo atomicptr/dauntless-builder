@@ -20,7 +20,8 @@
             "fr": "Accroissez tous les boucliers appliqués sur vous de {percentShieldIncrease}%. Lorsque vous infligez des dégâts, vous avez une chance d'obtenir {shield}boucliers pendant {shieldTime}s ({maxShields}boucliers maximum).",
             "it": "Aumenta tutti gli scudi ricevuti di un {percentShieldIncrease}%. Quando infliggi danni, hai una probabilità di ottenere {shield} scudi per {shieldTime} s (massimo {maxShields} scudi).",
             "pt": "Aumenta todos os escudos recebidos em {percentShieldIncrease}%. Causar dano tem uma chance de conceder um escudo de {shield} de vida acumulável e renovável que dura por {shieldTime} segundos (máximo de {maxShields} escudos).",
-            "ru": "Увеличивает все наложенные на вас щиты на {percentShieldIncrease}%. Нанесение урона дает шанс на накопление щита в размере {shield} на протяжении {shieldTime} секунд (максимальный щит: {maxShields})."
+            "ru": "Увеличивает все наложенные на вас щиты на {percentShieldIncrease}%. Нанесение урона дает шанс на накопление щита в размере {shield} на протяжении {shieldTime} секунд (максимальный щит: {maxShields}).",
+            "zh": "获得的全部护盾提升 {percentShieldIncrease}%。造成伤害时有概率获得可叠加、刷新持续时间的 {shield} 点生命护盾，持续 {shieldTime} 秒（最多 {maxShields} 个护盾）。"
         },
         "passive_values": [
             {
@@ -51,7 +52,8 @@
             "fr": "<b>Nova de protection :</b> consommez vos boucliers et infligez {percentShieldDamage}% de la quantité consommée aux ennemis proches. \n<b>Rechargement :</b> {damageCooldown}s.",
             "it": "<b>Scudo dell'Aurora:</b> consuma i tuoi scudi e infliggi un {percentShieldDamage}% della quantità consumata come danni ai nemici vicini. \n <b>Ricarica:</b> {damageCooldown}s.",
             "pt": "Salte para frente e bata no chão, consumindo todos os escudos em uma explosão de energia que causa dano aos alvos próximos igual a {percentShieldDamage}% da quantidade de escudos consumidos. Tempo de recarga de {damageCooldown} segundos.",
-            "ru": "Прыжок вперед с ударом о землю, преобразует все щиты во взрыв энергии который наносит урон по ближайшим целям в размере {percentShieldDamage}% поглощенных щитов. Перезарядка - {damageCooldown} секунд."
+            "ru": "Прыжок вперед с ударом о землю, преобразует все щиты во взрыв энергии который наносит урон по ближайшим целям в размере {percentShieldDamage}% поглощенных щитов. Перезарядка - {damageCooldown} секунд.",
+            "zh": "向前跃起并砸击地面，消耗所有护盾并以能量冲击波对附近目标造成相当于所消耗护盾 {percentShieldDamage}% 的伤害。冷却时间 {damageCooldown} 秒。"
         },
         "active_values": [
             {
@@ -88,7 +90,8 @@
             "fr": "+{percentCritChanceAndCritDamage}% de chance de coup critique, +{percentCritChanceAndCritDamage}% de dégâts critiques, -{percentHealingReduction}% de guérison <b>Discipliné :</b> lorsque vous avez gagné 4 charges de Feu intérieur. +{percentCritChance}% de chance de coup critique et +{percentDamageReceived}% aux dégâts subis pendant {critChanceTime} s. Vous perdez toutes vos charges de Feu intérieur.",
             "it": "+{percentCritChanceAndCritDamage}% di probabilità di critico, +{percentCritChanceAndCritDamage}% di danni critici, -{percentHealingReduction}% di cure\n<b>Stato Maestro di Disciplina:</b> si attiva con 4 cariche di Fuoco interiore. +{percentCritChance}% di probabilità di critico e +{percentDamageReceived}% dei danni ricevuti per {critChanceTime}s. Consuma tutte le cariche di Fuoco interiore.",
             "pt": "A chance e o dano de golpes críticos aumentam em {percentCritChanceAndCritDamage}%. A cura é reduzida em {percentHealingReduction}%. Alcançar o número máximo de acúmulos de Punho Flamejante torna você Disciplinado, aumentando sua chance de acerto crítico em {percentCritChance}% por {critChanceTime} segundos, mas o dano recebido é aumentado em {percentDamageReceived}%. Quando a Disciplina termina, os acúmulos são zerados.",
-            "ru": "Шанс критического удара и критический урон повышены на {percentCritChanceAndCritDamage}%. Лечение понижено на {percentHealingReduction}%. По достижении максимального заряда Пылающего Кулака вы входите в состояние Сосредоточенности, которое увеличивает шанс критического удара на {percentCritChance}% в течении {critChanceTime} секунд, но увеличивается получаемый урон на {percentDamageReceived}%. После окончания Сосредоточенности заряд Пылающего кулака обнулятеся."
+            "ru": "Шанс критического удара и критический урон повышены на {percentCritChanceAndCritDamage}%. Лечение понижено на {percentHealingReduction}%. По достижении максимального заряда Пылающего Кулака вы входите в состояние Сосредоточенности, которое увеличивает шанс критического удара на {percentCritChance}% в течении {critChanceTime} секунд, но увеличивается получаемый урон на {percentDamageReceived}%. После окончания Сосредоточенности заряд Пылающего кулака обнулятеся.",
+            "zh": "暴击率与暴击伤害提升 {percentCritChanceAndCritDamage}%。治疗效果降低 {percentHealingReduction}%。烈焰之拳叠满层数后进入自律状态，暴击率提升 {percentCritChance}%，持续 {critChanceTime} 秒，但受到的伤害提升 {percentDamageReceived}%。自律结束时，层数被清除。"
         },
         "passive_values": [
             {
@@ -124,7 +127,8 @@
             "fr": "Poing enflammé: {blazeDamage}points de dégâts incandescents. Parerez les attaques.\n\n<b>Feu intérieur :</b> lorsque vous parez, infligez +{percentParryDamage}% de dégâts et obtenez {stacks} charge de Feu intérieur, ce qui vous confère +{percentCritDamage}% de dégâts critiques. \n<b>Rechargement :</b> {cooldown}s",
             "it": "<b>Pugno ardente:</b> {blazeDamage} danni ardenti. Para gli attacchi in arrivo.\n<b>Fuoco interiore:</b> quando pari, infliggi +{percentParryDamage}% danni e ottieni 1 carica di Fuoco interiore, che fornisce +{percentCritDamage}% di danni critici.\n<b>Ricarica:</b> {cooldown}s",
             "pt": "Desfere um soco de bloqueio rápido que causa {blazeDamage} de dano ígneo. Bloquear um ataque causa +{percentParryDamage}% de dano e concede um acúmulo de Punho Flamejante, fornecendo +{percentCritDamage}% de dano crítico. Isso pode ser acumulado {stacks} vezes. Tempo de recarga de {cooldown} segundos.",
-            "ru": "Парирующий (прерывающий) удар с пламенным уроном в {blazeDamage} единиц. Парирование атак добавляет {percentParryDamage}% парирующего урона и заряд Пылающего Кулака (максимально {stacks}), дающий {percentCritDamage}% к критическому урону. Накопив {stacks} заряда Пылающего кулака вы входите в стотояние Сосредоточенности. Перезарядка: {cooldown} секунд."
+            "ru": "Парирующий (прерывающий) удар с пламенным уроном в {blazeDamage} единиц. Парирование атак добавляет {percentParryDamage}% парирующего урона и заряд Пылающего Кулака (максимально {stacks}), дающий {percentCritDamage}% к критическому урону. Накопив {stacks} заряда Пылающего кулака вы входите в стотояние Сосредоточенности. Перезарядка: {cooldown} секунд.",
+            "zh": "迅速出一记招架拳，造成 {blazeDamage} 点火焰伤害。招架攻击时造成 +{percentParryDamage}% 伤害并获得一层烈焰之拳，提供 +{percentCritDamage}% 暴击伤害。最多叠加 {stacks} 次。冷却时间 {cooldown} 秒。"
         },
         "active_values": [
             {
@@ -177,7 +181,8 @@
             "fr": "+{maxHealth} points de santé +{percentLifesteal}% de Vol de vie et +{percentDamageReduction}% de réduction de dégâts pour chaque tranche de {missingHealth} points de vie perdus. Lorsque vous subissez des dégâts, réduisez le rechargement de Lance de glace de {cooldownReduction} (une fois toutes les {cooldown}s).",
             "it": "Aumenta la salute massima di {maxHealth}. Guadagni {percentLifesteal}% di ruba vita e {percentDamageReduction}% riduzione danni, per ogni {missingHealth} salute mancante. Subire danni riduce il tempo di recupero dell'Abilità Attiva di {cooldownReduction} secondi (solo una volta ogni {cooldown} secondi).",
             "pt": "Aumenta a vida máxima em {maxHealth}. Ganha roubo de vida de {percentLifesteal}% e redução de dano de {percentDamageReduction}%, e novamente para cada {missingHealth} de vida perdida. Sofrer dano reduz o tempo de recarga da Habilidade Ativa em {cooldownReduction} segundos (apenas uma vez a cada {cooldown} segundos).",
-            "ru": "+ {maxHealth} к здоровью. +{percentDamageReduction}% к вампиризму, снижает получаемый урон на {percentDamageReduction}% и на {percentDamageReduction}% за каждые {missingHealth} потерянного здоровья. При получении урона перезарядка умения снижается на {cooldownReduction} секунд (не чаще чем раз в {cooldown} секунд)."
+            "ru": "+ {maxHealth} к здоровью. +{percentDamageReduction}% к вампиризму, снижает получаемый урон на {percentDamageReduction}% и на {percentDamageReduction}% за каждые {missingHealth} потерянного здоровья. При получении урона перезарядка умения снижается на {cooldownReduction} секунд (не чаще чем раз в {cooldown} секунд).",
+            "zh": "生命上限提升 {maxHealth}。获得 {percentLifesteal}% 生命偷取与 {percentDamageReduction}% 减伤，每损失 {missingHealth} 点生命值则再次获得上述效果。受到伤害会使主动能力的冷却时间缩短 {cooldownReduction} 秒（每 {cooldown} 秒仅生效一次）。"
         },
         "passive_values": [
             {
@@ -218,7 +223,8 @@
             "fr": "<b>Lance de glace: </b>{frostDamage} points de dégâts de givre (dégâts doublés si votre santé est au maximum). Protection contre les étourdissements et +{percentLifesteal}% de Vol de vie pendant {lifestealTime}s. \n <b>Rechargement :</b> {cooldown}s.",
             "it": "Lancia una lancia di ghiaccio che infligge {frostDamage} danni di tipo gelo, raddoppiati se lanciata in piena salute. Inoltre ti impedisce di barcollare e concede +{percentLifesteal}% di ruba vita per {lifestealTime} secondi. Tempo di recupero: {cooldown} secondi.",
             "pt": "Dispara uma lança de gelo que causa {frostDamage} de dano gélido, o dobro de dano se for lançada com a vida cheia. Também impede que você seja atordoado e concede +{percentLifesteal}% de roubo de vida por {lifestealTime} segundos. Recarga de {cooldown} segundos.",
-            "ru": "Ледяное копье: наносит {frostDamage} единиц ледяного урона, двойной урон при полном здоровье. Защищает вас от оглушения и дает +{percentLifesteal}% вампиризма на {lifestealTime} секунд. Перезарядка: {cooldown} секунд."
+            "ru": "Ледяное копье: наносит {frostDamage} единиц ледяного урона, двойной урон при полном здоровье. Защищает вас от оглушения и дает +{percentLifesteal}% вампиризма на {lifestealTime} секунд. Перезарядка: {cooldown} секунд.",
+            "zh": "投掷一柄冰枪，造成 {frostDamage} 点冰霜伤害，生命值满时投掷则伤害翻倍。同时免疫气绝并获得 +{percentLifesteal}% 生命偷取，持续 {lifestealTime} 秒。冷却时间 {cooldown} 秒。"
         },
         "active_values": [
             {
@@ -266,7 +272,8 @@
             "fr": "+{percentAttackSpeed}% de vitesse d‘attaque <b>Vélocité : </b>gagnez une charge de Vélocité lorsque vous esquivez une attaque. +{percentMovespeed}% de vitesse de mouvement pendant {stackTime}s (5 charges maximum)",
             "it": "+{percentAttackSpeed}% di velocità di attacco\n<b>Velocità:</b> Ottieni una carica di Velocità quando schivi un attacco. +{percentMovespeed}% di velocità di movimento per {stackTime}s (massimo 5 cariche).",
             "pt": "+{percentAttackSpeed}% de velocidade de ataque. Esquivar-se de ataques concede um acúmulo de Velocidade. Cada acúmulo dura {stackTime} segundos e aumenta a velocidade de movimento em {percentMovespeed}%",
-            "ru": "Скорость атаки +{percentAttackSpeed}%. Уклонение от атаки добавляет заряд Скорости (максимум 5 зарядов). Каждый заряд длится {stackTime} секунд и повышает скорость движения на {percentMovespeed}%"
+            "ru": "Скорость атаки +{percentAttackSpeed}%. Уклонение от атаки добавляет заряд Скорости (максимум 5 зарядов). Каждый заряд длится {stackTime} секунд и повышает скорость движения на {percentMovespeed}%",
+            "zh": "攻击速度 +{percentAttackSpeed}%。闪避穿过攻击可获得一层疾速。每层持续 {stackTime} 秒，并使移动速度提升 {percentMovespeed}%。"
         },
         "passive_values": [
             {
@@ -292,7 +299,8 @@
             "fr": "<b>Sprint tempestueux : </b>{shockDamage}points de dégâts foudroyants. +{percentMovementIncreaseThreshold}% de dégâts aux membres non brisés pour chaque tranche de {percentDamageToUnbrokenPart}% d‘augmentation de vitesse de mouvement. Privilégie les membres non brisés. Consomme une charge de Vélocité. \n<b>Rechargement :</b> {cooldown}s.",
             "it": "<b>Scatto tempestoso:</b> {shockDamage} danni folgoranti. +{percentDamageToUnbrokenPart}% di danno alle parti non lacerate per ogni {percentMovementIncreaseThreshold}% di incremento alla velocità di movimento. Dà la priorità alle parti non lacerate. Consuma una carica di Velocità.\n<b>Ricarica:</b> {cooldown}s.",
             "pt": "Consuma um acúmulo de Velocidade para avançar rapidamente e causar {shockDamage} de dano elétrico a um alvo próximo, priorizando partes do Behemoth não quebradas. Para cada aumento de {percentMovementIncreaseThreshold}% na velocidade de movimento, cause +{percentDamageToUnbrokenPart}% de dano a partes não quebradas. Os acúmulos são renovadas ao usar. Tempo de recarga de {cooldown} segundos.",
-            "ru": "Поглощает заряд Скорости для выполнения рывка вперед и нанесения {shockDamage} электрического урона ближайшей цели (в приоритете несломаные части тела Чудовища). За каждые {percentMovementIncreaseThreshold}% повышения скорости движения добавляет {percentDamageToUnbrokenPart}% урона по целой части. Заряды траятся при использовании. Перезарядка: {cooldown} секунд."
+            "ru": "Поглощает заряд Скорости для выполнения рывка вперед и нанесения {shockDamage} электрического урона ближайшей цели (в приоритете несломаные части тела Чудовища). За каждые {percentMovementIncreaseThreshold}% повышения скорости движения добавляет {percentDamageToUnbrokenPart}% урона по целой части. Заряды траятся при использовании. Перезарядка: {cooldown} секунд.",
+            "zh": "消耗一层疾速向前冲刺，对附近目标造成 {shockDamage} 点雷电伤害，优先选择未被破坏的巨兽部位。移动速度每提升 {percentMovementIncreaseThreshold}%，对未破坏部位造成的伤害提升 +{percentDamageToUnbrokenPart}%。使用时刷新层数。冷却时间 {cooldown} 秒。"
         },
         "active_values": [
             {
@@ -340,7 +348,8 @@
             "fr": "+{percentLifesteal}% de Vol de vie <b>État de Spectre : </b>empêche toute guérison pendant 15 s. Lorsque l'état de Spectre prend fin, récupérez {health} points de santé pendant {healthTime}s pour chaque charge d'Ênergie du Vide en votre possession.",
             "it": "+{percentLifesteal}% di rubavita\n<b>Stato Redivivo:</b> impedisce tutte le cure per 15s. Quando lo stato di Redivivo termina, recuperi {health} salute nell'arco di {healthTime}s per ogni carica di energia del vuoto che possiedi.",
             "pt": "Roubo de vida +{percentLifesteal}%. Quando o Estado Aparição termina, cada acúmulo de Energia do Vazio concede {health} de vida por segundo durante {healthTime} segundos.",
-            "ru": "Вампиризм +{percentLifesteal}%. По окончанию состояния Ревенанта каждый заряд энергии Бездны исцеляет на {health} единиц здоровья в секунду {healthTime} секунд."
+            "ru": "Вампиризм +{percentLifesteal}%. По окончанию состояния Ревенанта каждый заряд энергии Бездны исцеляет на {health} единиц здоровья в секунду {healthTime} секунд.",
+            "zh": "生命偷取 +{percentLifesteal}%。亡者状态结束时，每层虚空能量使其每秒回复 {health} 点生命值，持续 {healthTime} 秒。"
         },
         "passive_values": [
             {
@@ -366,7 +375,8 @@
             "fr": "<b>Pacte obscur : </b>Passez en état de Spectre, générez un Orbe du Vide et sacrifiez jusqu'à {healthDrain} points de santé. Pour chaque tranche de {drainedHealth} points de santé perdus, créez une vigne qui inflige {umbralDamage} de dégâts obscurs et génère un Orbe du Vide à l‘impact. \n<b>Orbe du Vide : </b>touchez pour gagner une charge d'Énergie du Vide qui confère +{percentDamage}% de dégâts et prolonge la durée de l'état de Spectre de {revenantDurationExtend}s. \n<b>Rechargement : </b> 10s.",
             "it": "<b>Patto oscuro:</b> entra nello stato Redivivo, crea una Sfera del vuoto e sacrifica fino a {healthDrain} salute. Per ogni {drainedHealth} di salute perso, crei un viticcio che infligge {umbralDamage} danni oscuri e genera una Sfera del vuoto all'impatto.\n<b>Sfera del vuoto:</b> tocca per ottenere una carica di energia del vuoto, che fornisce +{percentDamage}% danni e aumenta la durata dello stato Redivivo di {revenantDurationExtend}s.\n<b>Ricarica:</b> {revenantTime}s.",
             "pt": "Drene até {healthDrain} de vida para entrar no estado de Aparição e gerar um Orbe do Vazio. Para cada {drainedHealth} de vida drenada, invoque um Tentáculo Umbral que causa {umbralDamage} de dano umbral. Se um Tentáculo Umbral atingir um alvo, ele gera um Orbe do Vazio adicional no impacto. Ao coletar um Orbe do Vazio, você ganha uma pilha de Energia do Vazio, que proporciona +{percentDamage}% de dano e estende o estado de Aparição em {revenantDurationExtend} segundo. O estado de Aparição dura {revenantTime} segundos e impede todo tipo de cura.",
-            "ru": "Вы жертвуете {healthDrain} здоровья для входа в состояние Ревенанта и призываете сферу Бездны. За каждые {drainedHealth} пожертвованные единицы здоровья призывается Сумрачное Щупальце наносящее {umbralDamage} сумрачного урона. За каждое попадание Щупальца по цели призывается дополнительная сфера Бездны. При сборе сфер Бездны вы получаете заряд энергии Бездны, которая дает вам {percentDamage}% урона и продлевает состояние Ревенанта на {revenantDurationExtend} секунд. Состояние Ревенанта длится {revenantTime} секунд и блокирует все входящее лечение."
+            "ru": "Вы жертвуете {healthDrain} здоровья для входа в состояние Ревенанта и призываете сферу Бездны. За каждые {drainedHealth} пожертвованные единицы здоровья призывается Сумрачное Щупальце наносящее {umbralDamage} сумрачного урона. За каждое попадание Щупальца по цели призывается дополнительная сфера Бездны. При сборе сфер Бездны вы получаете заряд энергии Бездны, которая дает вам {percentDamage}% урона и продлевает состояние Ревенанта на {revenantDurationExtend} секунд. Состояние Ревенанта длится {revenantTime} секунд и блокирует все входящее лечение.",
+            "zh": "抽取至多 {healthDrain} 点生命值进入亡者状态，并生成一颗虚空之球。每抽取 {drainedHealth} 点生命值，召唤一条造成 {umbralDamage} 点暗影伤害的暗影触须。若暗影触须命中目标，命中时额外生成一颗虚空之球。拾取虚空之球可获得一层虚空能量，提供 +{percentDamage}% 伤害并延长亡者状态 {revenantDurationExtend} 秒。亡者状态持续 {revenantTime} 秒，期间无法进行任何治疗。"
         },
         "active_values": [
             {
@@ -425,7 +435,8 @@
             "it": "Aumenta la quantità di salute e scudi forniti da aura dell'Artificiere di {healingAndShielding} per ogni {currentHealth} di salute che possiedi al momento dell'attivazione.",
             "pt": "A quantidade de cura e escudo concedida por segundo é aumentada em {healingAndShielding} a cada {currentHealth} de vida atual quando ativado.",
             "ru": "После активации: количество здоровья и щитов увеличивается на {healingAndShielding} в секунду за каждые {currentHealth} текущего здоровья.",
-            "tr": "Etkinleştirildiğinde saniye başına verilen iyileştirme ve koruma miktarı, mevcut her {currentHealth} sağlık için {healingAndShielding} artırılır."
+            "tr": "Etkinleştirildiğinde saniye başına verilen iyileştirme ve koruma miktarı, mevcut her {currentHealth} sağlık için {healingAndShielding} artırılır.",
+            "zh": "激活时，每 {currentHealth} 点当前生命值使每秒获得的治疗与护盾量提升 {healingAndShielding}。"
         },
         "passive_values": [
             {
@@ -446,7 +457,8 @@
             "fr": "<b>Commandes : </b>votre drone agit en fonction de la cible. \n<b>1. Slayer : </b>retirez les effets de statut négatifs et conférez l'aura Artificier pendant {statusRemovalTime}s. \n<b>2. Sol : </b>créez un mur qui bloque les projectiles hostiles et confère l'aura Artificier aux Slayers proches pendant {wallTime}s. \n<b>3. Behemoth : </b>marquez un membre qui subira +{percentDamage}% de dégâts pendant {damageTime}s. \n<b>4. Slayer à terre : </b>ressuscitez votre cible et conférez lui l'aura Artificier pendant {reviveAuraTime}s (une fois toutes les {reviveCooldown}s). \n<b>Aura Artificier : </b>Restaurez {auraShield} points de santé/seconde. Une fois la santé au maximum, confère {auraShield} boucliers/seconde qui durent {shieldTime}s ({maxShields} boucliers maximum) \n\n<b>Rechargement : </b>{cooldown}s",
             "it": "<b>Comando:</b> il tuo drone agisce in base al bersaglio.\n<b>1. Slayer:</b> rimuove gli effetti di stato negativi e fornisce un aura dell'Artificiere per {statusRemovalTime}s.\n <b>2. Terreno:</b> crea un muro che blocca i proiettili ostili e fornisce un aura dell'Artificiere agli Slayer vicini per {wallTime}\n <b>3. Behemoth:</b> marchia una parte che subisce +{percentDamage}% di danni per {damageTime}s.\n <b>4. Slayer a terra:</b> rianima e fornisce aura dell'Artificiere per{reviveAuraTime}s (una volta ogni {reviveCooldown}s).\n <b>Aura dell'Artificiere:</b> ripristina {auraHeal} salute/secondo. A piena salute, fornisce {auraShield} scudi/secondo che durano per {shieldTime}s (massimo {maxShields} scudi)\n <b>Ricarica:</b> {cooldown}s",
             "pt": "<b>Comando:</b> Seu drone age com base no alvo.\n <b>1. Caçador:</b> Remove efeitos negativos e concede Aura do Artífice por {statusRemovalTime}s.\n <b>2. No Chão:</b> Cria uma parede que bloqueia projéteis hostis e concede Aura do Artífice aos Caçadores próximos por {wallTime}s.\n <b>3. Behemoth:</b> Marque uma parte para receber +{percentDamage}% de dano por {damageTime}s.\n <b>4. Caçador Derrubado:</b> Reviva e conceda Aura do Artífice por {reviveAuraTime}s (uma vez a cada {reviveCooldown}s).\n <b>Aura do Artífice:</b> Restaura {auraHeal} de vida por segundo. Com a vida cheia, concede {auraShield} de Escudos por segundo que duram {shieldTime}s (máximo de {maxShields} Escudos)\n <b>Tempo de Recarga:</b> {cooldown}s",
-            "ru": "<b>Команда:</b> эффект дрона завист от цели.\n <b>1. Следопыт:</b> снимает негативные статусные эффектыи дарует ауру Творца на {statusRemovalTime} секунд.\n <b>2. Область:</b> создает стену, защищающую от вражеских снарядов и дающую ауру Творца ближайшим Следопытам на {wallTime} секунд.\n <b>3. Чудовище:</b> увеличивает урон по одной части тела на +{percentDamage}% на {damageTime} секунд.\n <b>4. Потерявший сознание Следопыт:</b> приводит в чувство и дареут ауру Творца на {reviveAuraTime} секунд (раз в {reviveCooldown} секунд).\n <b>Аура Творца:</b> восстаравливает {auraHeal} здоровья в секунду. При полном здоровье дарует {auraShield} единиц щита в секунду, щиты действуют {shieldTime} секунд (максимально щитов: {maxShields})\n <b>Перезарядка:</b> {cooldown}секунд"
+            "ru": "<b>Команда:</b> эффект дрона завист от цели.\n <b>1. Следопыт:</b> снимает негативные статусные эффектыи дарует ауру Творца на {statusRemovalTime} секунд.\n <b>2. Область:</b> создает стену, защищающую от вражеских снарядов и дающую ауру Творца ближайшим Следопытам на {wallTime} секунд.\n <b>3. Чудовище:</b> увеличивает урон по одной части тела на +{percentDamage}% на {damageTime} секунд.\n <b>4. Потерявший сознание Следопыт:</b> приводит в чувство и дареут ауру Творца на {reviveAuraTime} секунд (раз в {reviveCooldown} секунд).\n <b>Аура Творца:</b> восстаравливает {auraHeal} здоровья в секунду. При полном здоровье дарует {auraShield} единиц щита в секунду, щиты действуют {shieldTime} секунд (максимально щитов: {maxShields})\n <b>Перезарядка:</b> {cooldown}секунд",
+            "zh": "<b>指令：</b>你的无人机根据目标作出行动。\n <b>1. 屠戮者：</b>移除负面状态效果并赋予工匠光环，持续 {statusRemovalTime} 秒。\n <b>2. 地面：</b>创造一道阻挡敌方投射物的墙壁，并为附近屠戮者赋予工匠光环，持续 {wallTime} 秒。\n <b>3. 巨兽：</b>使某部位受到伤害提升 +{percentDamage}%，持续 {damageTime} 秒。\n <b>4. 倒地屠戮者：</b>复活并赋予工匠光环，持续 {reviveAuraTime} 秒（每 {reviveCooldown} 秒一次）。\n <b>工匠光环：</b>每秒回复 {auraHeal} 点生命值。生命值满时，每秒提供 {auraShield} 个护盾，持续 {shieldTime} 秒（最多 {maxShields} 个护盾）\n <b>冷却时间：</b>{cooldown} 秒"
         },
         "active_values": [
             {

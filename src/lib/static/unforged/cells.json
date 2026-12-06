@@ -2,7 +2,8 @@
     "1": {
         "id": 1,
         "name": {
-            "en": "+1 Assassin's Vigour Cell"
+            "en": "+1 Assassin's Vigour Cell",
+            "zh": "+1 杀戮盛宴"
         },
         "icon": null,
         "perk": 8,
@@ -12,7 +13,8 @@
     "2": {
         "id": 2,
         "name": {
-            "en": "+2 Assassin's Vigour Cell"
+            "en": "+2 Assassin's Vigour Cell",
+            "zh": "+2 杀戮盛宴"
         },
         "icon": null,
         "perk": 8,
@@ -22,7 +24,8 @@
     "3": {
         "id": 3,
         "name": {
-            "en": "+3 Assassin's Vigour Cell"
+            "en": "+3 Assassin's Vigour Cell",
+            "zh": "+3 杀戮盛宴"
         },
         "icon": null,
         "perk": 8,
@@ -32,7 +35,8 @@
     "4": {
         "id": 4,
         "name": {
-            "en": "+1 Bloodless Cell"
+            "en": "+1 Bloodless Cell",
+            "zh": "+1 铜皮铁骨"
         },
         "icon": null,
         "perk": 11,
@@ -42,7 +46,8 @@
     "5": {
         "id": 5,
         "name": {
-            "en": "+2 Bloodless Cell"
+            "en": "+2 Bloodless Cell",
+            "zh": "+2 铜皮铁骨"
         },
         "icon": null,
         "perk": 11,
@@ -52,7 +57,8 @@
     "6": {
         "id": 6,
         "name": {
-            "en": "+3 Bloodless Cell"
+            "en": "+3 Bloodless Cell",
+            "zh": "+3 铜皮铁骨"
         },
         "icon": null,
         "perk": 11,
@@ -62,7 +68,8 @@
     "7": {
         "id": 7,
         "name": {
-            "en": "+1 Fireproof Cell"
+            "en": "+1 Fireproof Cell",
+            "zh": "+1 阻燃"
         },
         "icon": null,
         "perk": 20,
@@ -72,7 +79,8 @@
     "8": {
         "id": 8,
         "name": {
-            "en": "+2 Fireproof Cell"
+            "en": "+2 Fireproof Cell",
+            "zh": "+2 阻燃"
         },
         "icon": null,
         "perk": 20,
@@ -82,7 +90,8 @@
     "9": {
         "id": 9,
         "name": {
-            "en": "+3 Fireproof Cell"
+            "en": "+3 Fireproof Cell",
+            "zh": "+3 阻燃"
         },
         "icon": null,
         "perk": 20,
@@ -92,7 +101,8 @@
     "10": {
         "id": 10,
         "name": {
-            "en": "+1 Fortress Cell"
+            "en": "+1 Fortress Cell",
+            "zh": "+1 坚实壁垒"
         },
         "icon": null,
         "perk": 22,
@@ -102,7 +112,8 @@
     "11": {
         "id": 11,
         "name": {
-            "en": "+2 Fortress Cell"
+            "en": "+2 Fortress Cell",
+            "zh": "+2 坚实壁垒"
         },
         "icon": null,
         "perk": 22,
@@ -112,7 +123,8 @@
     "12": {
         "id": 12,
         "name": {
-            "en": "+3 Fortress Cell"
+            "en": "+3 Fortress Cell",
+            "zh": "+3 坚实壁垒"
         },
         "icon": null,
         "perk": 22,
@@ -122,7 +134,8 @@
     "13": {
         "id": 13,
         "name": {
-            "en": "+1 Guardian Cell"
+            "en": "+1 Guardian Cell",
+            "zh": "+1 守护天使"
         },
         "icon": null,
         "perk": 23,
@@ -132,7 +145,8 @@
     "14": {
         "id": 14,
         "name": {
-            "en": "+2 Guardian Cell"
+            "en": "+2 Guardian Cell",
+            "zh": "+2 守护天使"
         },
         "icon": null,
         "perk": 23,
@@ -142,7 +156,8 @@
     "15": {
         "id": 15,
         "name": {
-            "en": "+3 Guardian Cell"
+            "en": "+3 Guardian Cell",
+            "zh": "+3 守护天使"
         },
         "icon": null,
         "perk": 23,
@@ -152,7 +167,8 @@
     "16": {
         "id": 16,
         "name": {
-            "en": "+1 Iceborne Cell"
+            "en": "+1 Iceborne Cell",
+            "zh": "+1 冰脉"
         },
         "icon": null,
         "perk": 24,
@@ -162,7 +178,8 @@
     "17": {
         "id": 17,
         "name": {
-            "en": "+2 Iceborne Cell"
+            "en": "+2 Iceborne Cell",
+            "zh": "+2 冰脉"
         },
         "icon": null,
         "perk": 24,
@@ -172,7 +189,8 @@
     "18": {
         "id": 18,
         "name": {
-            "en": "+3 Iceborne Cell"
+            "en": "+3 Iceborne Cell",
+            "zh": "+3 冰脉"
         },
         "icon": null,
         "perk": 24,
@@ -182,7 +200,8 @@
     "19": {
         "id": 19,
         "name": {
-            "en": "+1 Insulated Cell"
+            "en": "+1 Insulated Cell",
+            "zh": "+1 绝缘"
         },
         "icon": null,
         "perk": 25,
@@ -192,7 +211,8 @@
     "20": {
         "id": 20,
         "name": {
-            "en": "+2 Insulated Cell"
+            "en": "+2 Insulated Cell",
+            "zh": "+2 绝缘"
         },
         "icon": null,
         "perk": 25,
@@ -202,7 +222,8 @@
     "21": {
         "id": 21,
         "name": {
-            "en": "+3 Insulated Cell"
+            "en": "+3 Insulated Cell",
+            "zh": "+3 绝缘"
         },
         "icon": null,
         "perk": 25,
@@ -212,7 +233,8 @@
     "22": {
         "id": 22,
         "name": {
-            "en": "+1 Nine Lives Cell"
+            "en": "+1 Nine Lives Cell",
+            "zh": "+1 九命猫"
         },
         "icon": null,
         "perk": 32,
@@ -222,7 +244,8 @@
     "23": {
         "id": 23,
         "name": {
-            "en": "+2 Nine Lives Cell"
+            "en": "+2 Nine Lives Cell",
+            "zh": "+2 九命猫"
         },
         "icon": null,
         "perk": 32,
@@ -232,7 +255,8 @@
     "24": {
         "id": 24,
         "name": {
-            "en": "+3 Nine Lives Cell"
+            "en": "+3 Nine Lives Cell",
+            "zh": "+3 九命猫"
         },
         "icon": null,
         "perk": 32,
@@ -242,7 +266,8 @@
     "25": {
         "id": 25,
         "name": {
-            "en": "+1 Shellshock Resist Cell"
+            "en": "+1 Shellshock Resist Cell",
+            "zh": "+1 恐慌抗性"
         },
         "icon": null,
         "perk": 40,
@@ -252,7 +277,8 @@
     "26": {
         "id": 26,
         "name": {
-            "en": "+2 Shellshock Resist Cell"
+            "en": "+2 Shellshock Resist Cell",
+            "zh": "+2 恐慌抗性"
         },
         "icon": null,
         "perk": 40,
@@ -262,7 +288,8 @@
     "27": {
         "id": 27,
         "name": {
-            "en": "+3 Shellshock Resist Cell"
+            "en": "+3 Shellshock Resist Cell",
+            "zh": "+3 恐慌抗性"
         },
         "icon": null,
         "perk": 40,
@@ -272,7 +299,8 @@
     "28": {
         "id": 28,
         "name": {
-            "en": "+1 Sturdy Cell"
+            "en": "+1 Sturdy Cell",
+            "zh": "+1 不动如山"
         },
         "icon": null,
         "perk": 42,
@@ -282,7 +310,8 @@
     "29": {
         "id": 29,
         "name": {
-            "en": "+2 Sturdy Cell"
+            "en": "+2 Sturdy Cell",
+            "zh": "+2 不动如山"
         },
         "icon": null,
         "perk": 42,
@@ -292,7 +321,8 @@
     "30": {
         "id": 30,
         "name": {
-            "en": "+3 Sturdy Cell"
+            "en": "+3 Sturdy Cell",
+            "zh": "+3 不动如山"
         },
         "icon": null,
         "perk": 42,
@@ -302,7 +332,8 @@
     "31": {
         "id": 31,
         "name": {
-            "en": "+1 Tough Cell"
+            "en": "+1 Tough Cell",
+            "zh": "+1 强健体魄"
         },
         "icon": null,
         "perk": 44,
@@ -312,7 +343,8 @@
     "32": {
         "id": 32,
         "name": {
-            "en": "+2 Tough Cell"
+            "en": "+2 Tough Cell",
+            "zh": "+2 强健体魄"
         },
         "icon": null,
         "perk": 44,
@@ -322,7 +354,8 @@
     "33": {
         "id": 33,
         "name": {
-            "en": "+3 Tough Cell"
+            "en": "+3 Tough Cell",
+            "zh": "+3 强健体魄"
         },
         "icon": null,
         "perk": 44,
@@ -332,7 +365,8 @@
     "34": {
         "id": 34,
         "name": {
-            "en": "+1 Warmth Cell"
+            "en": "+1 Warmth Cell",
+            "zh": "+1 抗冰"
         },
         "icon": null,
         "perk": 46,
@@ -342,7 +376,8 @@
     "35": {
         "id": 35,
         "name": {
-            "en": "+2 Warmth Cell"
+            "en": "+2 Warmth Cell",
+            "zh": "+2 抗冰"
         },
         "icon": null,
         "perk": 46,
@@ -352,7 +387,8 @@
     "36": {
         "id": 36,
         "name": {
-            "en": "+3 Warmth Cell"
+            "en": "+3 Warmth Cell",
+            "zh": "+3 抗冰"
         },
         "icon": null,
         "perk": 46,
@@ -362,7 +398,8 @@
     "37": {
         "id": 37,
         "name": {
-            "en": "+1 Agility Cell"
+            "en": "+1 Agility Cell",
+            "zh": "+1 轻灵"
         },
         "icon": null,
         "perk": 7,
@@ -372,7 +409,8 @@
     "38": {
         "id": 38,
         "name": {
-            "en": "+2 Agility Cell"
+            "en": "+2 Agility Cell",
+            "zh": "+2 轻灵"
         },
         "icon": null,
         "perk": 7,
@@ -382,7 +420,8 @@
     "39": {
         "id": 39,
         "name": {
-            "en": "+3 Agility Cell"
+            "en": "+3 Agility Cell",
+            "zh": "+3 轻灵"
         },
         "icon": null,
         "perk": 7,
@@ -392,7 +431,8 @@
     "40": {
         "id": 40,
         "name": {
-            "en": "+1 Conditioning Cell"
+            "en": "+1 Conditioning Cell",
+            "zh": "+1 战斗动能"
         },
         "icon": null,
         "perk": 12,
@@ -402,7 +442,8 @@
     "41": {
         "id": 41,
         "name": {
-            "en": "+2 Conditioning Cell"
+            "en": "+2 Conditioning Cell",
+            "zh": "+2 战斗动能"
         },
         "icon": null,
         "perk": 12,
@@ -412,7 +453,8 @@
     "42": {
         "id": 42,
         "name": {
-            "en": "+3 Conditioning Cell"
+            "en": "+3 Conditioning Cell",
+            "zh": "+3 战斗动能"
         },
         "icon": null,
         "perk": 12,
@@ -422,7 +464,8 @@
     "43": {
         "id": 43,
         "name": {
-            "en": "+1 Endurance Cell"
+            "en": "+1 Endurance Cell",
+            "zh": "+1 战斗续行"
         },
         "icon": null,
         "perk": 16,
@@ -432,7 +475,8 @@
     "44": {
         "id": 44,
         "name": {
-            "en": "+2 Endurance Cell"
+            "en": "+2 Endurance Cell",
+            "zh": "+2 战斗续行"
         },
         "icon": null,
         "perk": 16,
@@ -442,7 +486,8 @@
     "45": {
         "id": 45,
         "name": {
-            "en": "+3 Endurance Cell"
+            "en": "+3 Endurance Cell",
+            "zh": "+3 战斗续行"
         },
         "icon": null,
         "perk": 16,
@@ -452,7 +497,8 @@
     "46": {
         "id": 46,
         "name": {
-            "en": "+1 Evasion Cell"
+            "en": "+1 Evasion Cell",
+            "zh": "+1 移形遁影"
         },
         "icon": null,
         "perk": 18,
@@ -462,7 +508,8 @@
     "47": {
         "id": 47,
         "name": {
-            "en": "+2 Evasion Cell"
+            "en": "+2 Evasion Cell",
+            "zh": "+2 移形遁影"
         },
         "icon": null,
         "perk": 18,
@@ -472,7 +519,8 @@
     "48": {
         "id": 48,
         "name": {
-            "en": "+3 Evasion Cell"
+            "en": "+3 Evasion Cell",
+            "zh": "+3 移形遁影"
         },
         "icon": null,
         "perk": 18,
@@ -482,7 +530,8 @@
     "49": {
         "id": 49,
         "name": {
-            "en": "+1 Fleet Footed Cell"
+            "en": "+1 Fleet Footed Cell",
+            "zh": "+1 动如疾风"
         },
         "icon": null,
         "perk": 21,
@@ -492,7 +541,8 @@
     "50": {
         "id": 50,
         "name": {
-            "en": "+2 Fleet Footed Cell"
+            "en": "+2 Fleet Footed Cell",
+            "zh": "+2 动如疾风"
         },
         "icon": null,
         "perk": 21,
@@ -502,7 +552,8 @@
     "51": {
         "id": 51,
         "name": {
-            "en": "+3 Fleet Footed Cell"
+            "en": "+3 Fleet Footed Cell",
+            "zh": "+3 动如疾风"
         },
         "icon": null,
         "perk": 21,
@@ -512,7 +563,8 @@
     "52": {
         "id": 52,
         "name": {
-            "en": "+1 Nimble Cell"
+            "en": "+1 Nimble Cell",
+            "zh": "+1 身轻如燕"
         },
         "icon": null,
         "perk": 31,
@@ -522,7 +574,8 @@
     "53": {
         "id": 53,
         "name": {
-            "en": "+2 Nimble Cell"
+            "en": "+2 Nimble Cell",
+            "zh": "+2 身轻如燕"
         },
         "icon": null,
         "perk": 31,
@@ -532,7 +585,8 @@
     "54": {
         "id": 54,
         "name": {
-            "en": "+3 Nimble Cell"
+            "en": "+3 Nimble Cell",
+            "zh": "+3 身轻如燕"
         },
         "icon": null,
         "perk": 31,
@@ -542,7 +596,8 @@
     "55": {
         "id": 55,
         "name": {
-            "en": "+1 Swift Cell"
+            "en": "+1 Swift Cell",
+            "zh": "+1 临战姿态"
         },
         "icon": null,
         "perk": 43,
@@ -552,7 +607,8 @@
     "56": {
         "id": 56,
         "name": {
-            "en": "+2 Swift Cell"
+            "en": "+2 Swift Cell",
+            "zh": "+2 临战姿态"
         },
         "icon": null,
         "perk": 43,
@@ -562,7 +618,8 @@
     "57": {
         "id": 57,
         "name": {
-            "en": "+3 Swift Cell"
+            "en": "+3 Swift Cell",
+            "zh": "+3 临战姿态"
         },
         "icon": null,
         "perk": 43,
@@ -572,7 +629,8 @@
     "58": {
         "id": 58,
         "name": {
-            "en": "+1 Aetherhunter Cell"
+            "en": "+1 Aetherhunter Cell",
+            "zh": "+1 灵能猎手"
         },
         "icon": null,
         "perk": 4,
@@ -582,7 +640,8 @@
     "59": {
         "id": 59,
         "name": {
-            "en": "+2 Aetherhunter Cell"
+            "en": "+2 Aetherhunter Cell",
+            "zh": "+2 灵能猎手"
         },
         "icon": null,
         "perk": 4,
@@ -592,7 +651,8 @@
     "60": {
         "id": 60,
         "name": {
-            "en": "+3 Aetherhunter Cell"
+            "en": "+3 Aetherhunter Cell",
+            "zh": "+3 灵能猎手"
         },
         "icon": null,
         "perk": 4,
@@ -602,7 +662,8 @@
     "61": {
         "id": 61,
         "name": {
-            "en": "+1 Deconstruction Cell"
+            "en": "+1 Deconstruction Cell",
+            "zh": "+1 构造解析"
         },
         "icon": null,
         "perk": 15,
@@ -612,7 +673,8 @@
     "62": {
         "id": 62,
         "name": {
-            "en": "+2 Deconstruction Cell"
+            "en": "+2 Deconstruction Cell",
+            "zh": "+2 构造解析"
         },
         "icon": null,
         "perk": 15,
@@ -622,7 +684,8 @@
     "63": {
         "id": 63,
         "name": {
-            "en": "+3 Deconstruction Cell"
+            "en": "+3 Deconstruction Cell",
+            "zh": "+3 构造解析"
         },
         "icon": null,
         "perk": 15,
@@ -632,7 +695,8 @@
     "64": {
         "id": 64,
         "name": {
-            "en": "+1 Knockout King Cell"
+            "en": "+1 Knockout King Cell",
+            "zh": "+1 撼地者"
         },
         "icon": null,
         "perk": 26,
@@ -642,7 +706,8 @@
     "65": {
         "id": 65,
         "name": {
-            "en": "+2 Knockout King Cell"
+            "en": "+2 Knockout King Cell",
+            "zh": "+2 撼地者"
         },
         "icon": null,
         "perk": 26,
@@ -652,7 +717,8 @@
     "66": {
         "id": 66,
         "name": {
-            "en": "+3 Knockout King Cell"
+            "en": "+3 Knockout King Cell",
+            "zh": "+3 撼地者"
         },
         "icon": null,
         "perk": 26,
@@ -662,7 +728,8 @@
     "67": {
         "id": 67,
         "name": {
-            "en": "+1 Overpower Cell"
+            "en": "+1 Overpower Cell",
+            "zh": "+1 无匹之力"
         },
         "icon": null,
         "perk": 33,
@@ -672,7 +739,8 @@
     "68": {
         "id": 68,
         "name": {
-            "en": "+2 Overpower Cell"
+            "en": "+2 Overpower Cell",
+            "zh": "+2 无匹之力"
         },
         "icon": null,
         "perk": 33,
@@ -682,7 +750,8 @@
     "69": {
         "id": 69,
         "name": {
-            "en": "+3 Overpower Cell"
+            "en": "+3 Overpower Cell",
+            "zh": "+3 无匹之力"
         },
         "icon": null,
         "perk": 33,
@@ -692,7 +761,8 @@
     "70": {
         "id": 70,
         "name": {
-            "en": "+1 Pacifier Cell"
+            "en": "+1 Pacifier Cell",
+            "zh": "+1 息怒者"
         },
         "icon": null,
         "perk": 34,
@@ -702,7 +772,8 @@
     "71": {
         "id": 71,
         "name": {
-            "en": "+2 Pacifier Cell"
+            "en": "+2 Pacifier Cell",
+            "zh": "+2 息怒者"
         },
         "icon": null,
         "perk": 34,
@@ -712,7 +783,8 @@
     "72": {
         "id": 72,
         "name": {
-            "en": "+3 Pacifier Cell"
+            "en": "+3 Pacifier Cell",
+            "zh": "+3 息怒者"
         },
         "icon": null,
         "perk": 34,
@@ -722,7 +794,8 @@
     "73": {
         "id": 73,
         "name": {
-            "en": "+1 Rage Cell"
+            "en": "+1 Rage Cell",
+            "zh": "+1 背水一战"
         },
         "icon": null,
         "perk": 36,
@@ -732,7 +805,8 @@
     "74": {
         "id": 74,
         "name": {
-            "en": "+2 Rage Cell"
+            "en": "+2 Rage Cell",
+            "zh": "+2 背水一战"
         },
         "icon": null,
         "perk": 36,
@@ -742,7 +816,8 @@
     "75": {
         "id": 75,
         "name": {
-            "en": "+3 Rage Cell"
+            "en": "+3 Rage Cell",
+            "zh": "+3 背水一战"
         },
         "icon": null,
         "perk": 36,
@@ -752,7 +827,8 @@
     "76": {
         "id": 76,
         "name": {
-            "en": "+1 Ragehunter Cell"
+            "en": "+1 Ragehunter Cell",
+            "zh": "+1 愤怒猎手"
         },
         "icon": null,
         "perk": 37,
@@ -762,7 +838,8 @@
     "77": {
         "id": 77,
         "name": {
-            "en": "+2 Ragehunter Cell"
+            "en": "+2 Ragehunter Cell",
+            "zh": "+2 愤怒猎手"
         },
         "icon": null,
         "perk": 37,
@@ -772,7 +849,8 @@
     "78": {
         "id": 78,
         "name": {
-            "en": "+3 Ragehunter Cell"
+            "en": "+3 Ragehunter Cell",
+            "zh": "+3 愤怒猎手"
         },
         "icon": null,
         "perk": 37,
@@ -782,7 +860,8 @@
     "79": {
         "id": 79,
         "name": {
-            "en": "+1 Sharpened Cell"
+            "en": "+1 Sharpened Cell",
+            "zh": "+1 锐不可当"
         },
         "icon": null,
         "perk": 39,
@@ -792,7 +871,8 @@
     "80": {
         "id": 80,
         "name": {
-            "en": "+2 Sharpened Cell"
+            "en": "+2 Sharpened Cell",
+            "zh": "+2 锐不可当"
         },
         "icon": null,
         "perk": 39,
@@ -802,7 +882,8 @@
     "81": {
         "id": 81,
         "name": {
-            "en": "+3 Sharpened Cell"
+            "en": "+3 Sharpened Cell",
+            "zh": "+3 锐不可当"
         },
         "icon": null,
         "perk": 39,
@@ -812,7 +893,8 @@
     "82": {
         "id": 82,
         "name": {
-            "en": "+1 Acidic Cell"
+            "en": "+1 Acidic Cell",
+            "zh": "+1 刚柔并济"
         },
         "icon": null,
         "perk": 1,
@@ -822,7 +904,8 @@
     "83": {
         "id": 83,
         "name": {
-            "en": "+2 Acidic Cell"
+            "en": "+2 Acidic Cell",
+            "zh": "+2 刚柔并济"
         },
         "icon": null,
         "perk": 1,
@@ -832,7 +915,8 @@
     "84": {
         "id": 84,
         "name": {
-            "en": "+3 Acidic Cell"
+            "en": "+3 Acidic Cell",
+            "zh": "+3 刚柔并济"
         },
         "icon": null,
         "perk": 1,
@@ -842,7 +926,8 @@
     "85": {
         "id": 85,
         "name": {
-            "en": "+1 Adrenaline Cell"
+            "en": "+1 Adrenaline Cell",
+            "zh": "+1 势如破竹"
         },
         "icon": null,
         "perk": 2,
@@ -852,7 +937,8 @@
     "86": {
         "id": 86,
         "name": {
-            "en": "+2 Adrenaline Cell"
+            "en": "+2 Adrenaline Cell",
+            "zh": "+2 势如破竹"
         },
         "icon": null,
         "perk": 2,
@@ -862,7 +948,8 @@
     "87": {
         "id": 87,
         "name": {
-            "en": "+3 Adrenaline Cell"
+            "en": "+3 Adrenaline Cell",
+            "zh": "+3 势如破竹"
         },
         "icon": null,
         "perk": 2,
@@ -872,7 +959,8 @@
     "88": {
         "id": 88,
         "name": {
-            "en": "+1 Barbed Cell"
+            "en": "+1 Barbed Cell",
+            "zh": "+1 歃血之怒"
         },
         "icon": null,
         "perk": 9,
@@ -882,7 +970,8 @@
     "89": {
         "id": 89,
         "name": {
-            "en": "+2 Barbed Cell"
+            "en": "+2 Barbed Cell",
+            "zh": "+2 歃血之怒"
         },
         "icon": null,
         "perk": 9,
@@ -892,7 +981,8 @@
     "90": {
         "id": 90,
         "name": {
-            "en": "+3 Barbed Cell"
+            "en": "+3 Barbed Cell",
+            "zh": "+3 歃血之怒"
         },
         "icon": null,
         "perk": 9,
@@ -902,7 +992,8 @@
     "91": {
         "id": 91,
         "name": {
-            "en": "+1 Bladestorm Cell"
+            "en": "+1 Bladestorm Cell",
+            "zh": "+1 剑刃风暴"
         },
         "icon": null,
         "perk": 10,
@@ -912,7 +1003,8 @@
     "92": {
         "id": 92,
         "name": {
-            "en": "+2 Bladestorm Cell"
+            "en": "+2 Bladestorm Cell",
+            "zh": "+2 剑刃风暴"
         },
         "icon": null,
         "perk": 10,
@@ -922,7 +1014,8 @@
     "93": {
         "id": 93,
         "name": {
-            "en": "+3 Bladestorm Cell"
+            "en": "+3 Bladestorm Cell",
+            "zh": "+3 剑刃风暴"
         },
         "icon": null,
         "perk": 10,
@@ -932,7 +1025,8 @@
     "94": {
         "id": 94,
         "name": {
-            "en": "+1 Cunning Cell"
+            "en": "+1 Cunning Cell",
+            "zh": "+1 致命一击"
         },
         "icon": null,
         "perk": 14,
@@ -942,7 +1036,8 @@
     "95": {
         "id": 95,
         "name": {
-            "en": "+2 Cunning Cell"
+            "en": "+2 Cunning Cell",
+            "zh": "+2 致命一击"
         },
         "icon": null,
         "perk": 14,
@@ -952,7 +1047,8 @@
     "96": {
         "id": 96,
         "name": {
-            "en": "+3 Cunning Cell"
+            "en": "+3 Cunning Cell",
+            "zh": "+3 致命一击"
         },
         "icon": null,
         "perk": 14,
@@ -962,7 +1058,8 @@
     "97": {
         "id": 97,
         "name": {
-            "en": "+1 Evasive Fury Cell"
+            "en": "+1 Evasive Fury Cell",
+            "zh": "+1 回马枪"
         },
         "icon": null,
         "perk": 19,
@@ -972,7 +1069,8 @@
     "98": {
         "id": 98,
         "name": {
-            "en": "+2 Evasive Fury Cell"
+            "en": "+2 Evasive Fury Cell",
+            "zh": "+2 回马枪"
         },
         "icon": null,
         "perk": 19,
@@ -982,7 +1080,8 @@
     "99": {
         "id": 99,
         "name": {
-            "en": "+3 Evasive Fury Cell"
+            "en": "+3 Evasive Fury Cell",
+            "zh": "+3 回马枪"
         },
         "icon": null,
         "perk": 19,
@@ -992,7 +1091,8 @@
     "100": {
         "id": 100,
         "name": {
-            "en": "+1 Merciless Cell"
+            "en": "+1 Merciless Cell",
+            "zh": "+1 乘胜追击"
         },
         "icon": null,
         "perk": 29,
@@ -1002,7 +1102,8 @@
     "101": {
         "id": 101,
         "name": {
-            "en": "+2 Merciless Cell"
+            "en": "+2 Merciless Cell",
+            "zh": "+2 乘胜追击"
         },
         "icon": null,
         "perk": 29,
@@ -1012,7 +1113,8 @@
     "102": {
         "id": 102,
         "name": {
-            "en": "+3 Merciless Cell"
+            "en": "+3 Merciless Cell",
+            "zh": "+3 乘胜追击"
         },
         "icon": null,
         "perk": 29,
@@ -1022,7 +1124,8 @@
     "103": {
         "id": 103,
         "name": {
-            "en": "+1 Molten Cell"
+            "en": "+1 Molten Cell",
+            "zh": "+1 熔铸"
         },
         "icon": null,
         "perk": 30,
@@ -1032,7 +1135,8 @@
     "104": {
         "id": 104,
         "name": {
-            "en": "+2 Molten Cell"
+            "en": "+2 Molten Cell",
+            "zh": "+2 熔铸"
         },
         "icon": null,
         "perk": 30,
@@ -1042,7 +1146,8 @@
     "105": {
         "id": 105,
         "name": {
-            "en": "+3 Molten Cell"
+            "en": "+3 Molten Cell",
+            "zh": "+3 熔铸"
         },
         "icon": null,
         "perk": 30,
@@ -1052,7 +1157,8 @@
     "106": {
         "id": 106,
         "name": {
-            "en": "+1 Predator Cell"
+            "en": "+1 Predator Cell",
+            "zh": "+1 弱肉强食"
         },
         "icon": null,
         "perk": 35,
@@ -1062,7 +1168,8 @@
     "107": {
         "id": 107,
         "name": {
-            "en": "+2 Predator Cell"
+            "en": "+2 Predator Cell",
+            "zh": "+2 弱肉强食"
         },
         "icon": null,
         "perk": 35,
@@ -1072,7 +1179,8 @@
     "108": {
         "id": 108,
         "name": {
-            "en": "+3 Predator Cell"
+            "en": "+3 Predator Cell",
+            "zh": "+3 弱肉强食"
         },
         "icon": null,
         "perk": 35,
@@ -1082,7 +1190,8 @@
     "109": {
         "id": 109,
         "name": {
-            "en": "+1 Savagery Cell"
+            "en": "+1 Savagery Cell",
+            "zh": "+1 残虐"
         },
         "icon": null,
         "perk": 38,
@@ -1092,7 +1201,8 @@
     "110": {
         "id": 110,
         "name": {
-            "en": "+2 Savagery Cell"
+            "en": "+2 Savagery Cell",
+            "zh": "+2 残虐"
         },
         "icon": null,
         "perk": 38,
@@ -1102,7 +1212,8 @@
     "111": {
         "id": 111,
         "name": {
-            "en": "+3 Savagery Cell"
+            "en": "+3 Savagery Cell",
+            "zh": "+3 残虐"
         },
         "icon": null,
         "perk": 38,
@@ -1112,7 +1223,8 @@
     "112": {
         "id": 112,
         "name": {
-            "en": "+1 Weighted Strikes Cell"
+            "en": "+1 Weighted Strikes Cell",
+            "zh": "+1 沉重打击"
         },
         "icon": null,
         "perk": 47,
@@ -1122,7 +1234,8 @@
     "113": {
         "id": 113,
         "name": {
-            "en": "+2 Weighted Strikes Cell"
+            "en": "+2 Weighted Strikes Cell",
+            "zh": "+2 沉重打击"
         },
         "icon": null,
         "perk": 47,
@@ -1132,7 +1245,8 @@
     "114": {
         "id": 114,
         "name": {
-            "en": "+3 Weighted Strikes Cell"
+            "en": "+3 Weighted Strikes Cell",
+            "zh": "+3 沉重打击"
         },
         "icon": null,
         "perk": 47,
@@ -1142,7 +1256,8 @@
     "115": {
         "id": 115,
         "name": {
-            "en": "+1 Wild Frenzy Cell"
+            "en": "+1 Wild Frenzy Cell",
+            "zh": "+1 绝命狂乱"
         },
         "icon": null,
         "perk": 48,
@@ -1152,7 +1267,8 @@
     "116": {
         "id": 116,
         "name": {
-            "en": "+2 Wild Frenzy Cell"
+            "en": "+2 Wild Frenzy Cell",
+            "zh": "+2 绝命狂乱"
         },
         "icon": null,
         "perk": 48,
@@ -1162,7 +1278,8 @@
     "117": {
         "id": 117,
         "name": {
-            "en": "+3 Wild Frenzy Cell"
+            "en": "+3 Wild Frenzy Cell",
+            "zh": "+3 绝命狂乱"
         },
         "icon": null,
         "perk": 48,
@@ -1172,7 +1289,8 @@
     "118": {
         "id": 118,
         "name": {
-            "en": "+1 Aetherborne Cell"
+            "en": "+1 Aetherborne Cell",
+            "zh": "+1 灵能受体"
         },
         "icon": null,
         "perk": 3,
@@ -1182,7 +1300,8 @@
     "119": {
         "id": 119,
         "name": {
-            "en": "+2 Aetherborne Cell"
+            "en": "+2 Aetherborne Cell",
+            "zh": "+2 灵能受体"
         },
         "icon": null,
         "perk": 3,
@@ -1192,7 +1311,8 @@
     "120": {
         "id": 120,
         "name": {
-            "en": "+3 Aetherborne Cell"
+            "en": "+3 Aetherborne Cell",
+            "zh": "+3 灵能受体"
         },
         "icon": null,
         "perk": 3,
@@ -1202,7 +1322,8 @@
     "121": {
         "id": 121,
         "name": {
-            "en": "+1 Aetheric Attunement Cell"
+            "en": "+1 Aetheric Attunement Cell",
+            "zh": "+1 灵能调和"
         },
         "icon": null,
         "perk": 5,
@@ -1212,7 +1333,8 @@
     "122": {
         "id": 122,
         "name": {
-            "en": "+2 Aetheric Attunement Cell"
+            "en": "+2 Aetheric Attunement Cell",
+            "zh": "+2 灵能调和"
         },
         "icon": null,
         "perk": 5,
@@ -1222,7 +1344,8 @@
     "123": {
         "id": 123,
         "name": {
-            "en": "+3 Aetheric Attunement Cell"
+            "en": "+3 Aetheric Attunement Cell",
+            "zh": "+3 灵能调和"
         },
         "icon": null,
         "perk": 5,
@@ -1232,7 +1355,8 @@
     "124": {
         "id": 124,
         "name": {
-            "en": "+1 Aetheric Frenzy Cell"
+            "en": "+1 Aetheric Frenzy Cell",
+            "zh": "+1 灵能狂乱"
         },
         "icon": null,
         "perk": 6,
@@ -1242,7 +1366,8 @@
     "125": {
         "id": 125,
         "name": {
-            "en": "+2 Aetheric Frenzy Cell"
+            "en": "+2 Aetheric Frenzy Cell",
+            "zh": "+2 灵能狂乱"
         },
         "icon": null,
         "perk": 6,
@@ -1252,7 +1377,8 @@
     "126": {
         "id": 126,
         "name": {
-            "en": "+3 Aetheric Frenzy Cell"
+            "en": "+3 Aetheric Frenzy Cell",
+            "zh": "+3 灵能狂乱"
         },
         "icon": null,
         "perk": 6,
@@ -1262,7 +1388,8 @@
     "127": {
         "id": 127,
         "name": {
-            "en": "+1 Conduit Cell"
+            "en": "+1 Conduit Cell",
+            "zh": "+1 能量导管"
         },
         "icon": null,
         "perk": 13,
@@ -1272,7 +1399,8 @@
     "128": {
         "id": 128,
         "name": {
-            "en": "+2 Conduit Cell"
+            "en": "+2 Conduit Cell",
+            "zh": "+2 能量导管"
         },
         "icon": null,
         "perk": 13,
@@ -1282,7 +1410,8 @@
     "129": {
         "id": 129,
         "name": {
-            "en": "+3 Conduit Cell"
+            "en": "+3 Conduit Cell",
+            "zh": "+3 能量导管"
         },
         "icon": null,
         "perk": 13,
@@ -1292,7 +1421,8 @@
     "130": {
         "id": 130,
         "name": {
-            "en": "+1 Energized Cell"
+            "en": "+1 Energized Cell",
+            "zh": "+1 得心应手"
         },
         "icon": null,
         "perk": 17,
@@ -1302,7 +1432,8 @@
     "131": {
         "id": 131,
         "name": {
-            "en": "+2 Energized Cell"
+            "en": "+2 Energized Cell",
+            "zh": "+2 得心应手"
         },
         "icon": null,
         "perk": 17,
@@ -1312,7 +1443,8 @@
     "132": {
         "id": 132,
         "name": {
-            "en": "+3 Energized Cell"
+            "en": "+3 Energized Cell",
+            "zh": "+3 得心应手"
         },
         "icon": null,
         "perk": 17,
@@ -1322,7 +1454,8 @@
     "133": {
         "id": 133,
         "name": {
-            "en": "+1 Lucent Cell"
+            "en": "+1 Lucent Cell",
+            "zh": "+1 朦胧"
         },
         "icon": null,
         "perk": 27,
@@ -1332,7 +1465,8 @@
     "134": {
         "id": 134,
         "name": {
-            "en": "+2 Lucent Cell"
+            "en": "+2 Lucent Cell",
+            "zh": "+2 朦胧"
         },
         "icon": null,
         "perk": 27,
@@ -1342,7 +1476,8 @@
     "135": {
         "id": 135,
         "name": {
-            "en": "+3 Lucent Cell"
+            "en": "+3 Lucent Cell",
+            "zh": "+3 朦胧"
         },
         "icon": null,
         "perk": 27,
@@ -1352,7 +1487,8 @@
     "136": {
         "id": 136,
         "name": {
-            "en": "+1 Medic Cell"
+            "en": "+1 Medic Cell",
+            "zh": "+1 妙手回春"
         },
         "icon": null,
         "perk": 28,
@@ -1362,7 +1498,8 @@
     "137": {
         "id": 137,
         "name": {
-            "en": "+2 Medic Cell"
+            "en": "+2 Medic Cell",
+            "zh": "+2 妙手回春"
         },
         "icon": null,
         "perk": 28,
@@ -1372,7 +1509,8 @@
     "138": {
         "id": 138,
         "name": {
-            "en": "+3 Medic Cell"
+            "en": "+3 Medic Cell",
+            "zh": "+3 妙手回春"
         },
         "icon": null,
         "perk": 28,
@@ -1382,7 +1520,8 @@
     "139": {
         "id": 139,
         "name": {
-            "en": "+1 Stunning Vigour Cell"
+            "en": "+1 Stunning Vigour Cell",
+            "zh": "+1 强者气魄"
         },
         "icon": null,
         "perk": 41,
@@ -1392,7 +1531,8 @@
     "140": {
         "id": 140,
         "name": {
-            "en": "+2 Stunning Vigour Cell"
+            "en": "+2 Stunning Vigour Cell",
+            "zh": "+2 强者气魄"
         },
         "icon": null,
         "perk": 41,
@@ -1402,7 +1542,8 @@
     "141": {
         "id": 141,
         "name": {
-            "en": "+3 Stunning Vigour Cell"
+            "en": "+3 Stunning Vigour Cell",
+            "zh": "+3 强者气魄"
         },
         "icon": null,
         "perk": 41,
@@ -1412,7 +1553,8 @@
     "142": {
         "id": 142,
         "name": {
-            "en": "+1 Vampiric Cell"
+            "en": "+1 Vampiric Cell",
+            "zh": "+1 嗜血渴望"
         },
         "icon": null,
         "perk": 45,
@@ -1422,7 +1564,8 @@
     "143": {
         "id": 143,
         "name": {
-            "en": "+2 Vampiric Cell"
+            "en": "+2 Vampiric Cell",
+            "zh": "+2 嗜血渴望"
         },
         "icon": null,
         "perk": 45,
@@ -1432,7 +1575,8 @@
     "144": {
         "id": 144,
         "name": {
-            "en": "+3 Vampiric Cell"
+            "en": "+3 Vampiric Cell",
+            "zh": "+3 嗜血渴望"
         },
         "icon": null,
         "perk": 45,
@@ -1442,7 +1586,8 @@
     "145": {
         "id": 145,
         "name": {
-            "en": "+1 Berserker Cell"
+            "en": "+1 Berserker Cell",
+            "zh": "+1 狂战士"
         },
         "icon": null,
         "perk": 49,
@@ -1452,7 +1597,8 @@
     "146": {
         "id": 146,
         "name": {
-            "en": "+2 Berserker Cell"
+            "en": "+2 Berserker Cell",
+            "zh": "+2 狂战士"
         },
         "icon": null,
         "perk": 49,
@@ -1462,7 +1608,8 @@
     "147": {
         "id": 147,
         "name": {
-            "en": "+3 Berserker Cell"
+            "en": "+3 Berserker Cell",
+            "zh": "+3 狂战士"
         },
         "icon": null,
         "perk": 49,
@@ -1472,7 +1619,8 @@
     "148": {
         "id": 148,
         "name": {
-            "en": "+1 Strategist Cell"
+            "en": "+1 Strategist Cell",
+            "zh": "+1 战略家"
         },
         "icon": null,
         "perk": 51,
@@ -1482,7 +1630,8 @@
     "149": {
         "id": 149,
         "name": {
-            "en": "+2 Strategist Cell"
+            "en": "+2 Strategist Cell",
+            "zh": "+2 战略家"
         },
         "icon": null,
         "perk": 51,
@@ -1492,7 +1641,8 @@
     "150": {
         "id": 150,
         "name": {
-            "en": "+3 Strategist Cell"
+            "en": "+3 Strategist Cell",
+            "zh": "+3 战略家"
         },
         "icon": null,
         "perk": 51,
@@ -1502,7 +1652,8 @@
     "151": {
         "id": 151,
         "name": {
-            "en": "+1 Engineer Cell"
+            "en": "+1 Engineer Cell",
+            "zh": "+1 工程师"
         },
         "icon": null,
         "perk": 50,
@@ -1512,7 +1663,8 @@
     "152": {
         "id": 152,
         "name": {
-            "en": "+2 Engineer Cell"
+            "en": "+2 Engineer Cell",
+            "zh": "+2 工程师"
         },
         "icon": null,
         "perk": 50,
@@ -1522,7 +1674,8 @@
     "153": {
         "id": 153,
         "name": {
-            "en": "+3 Engineer Cell"
+            "en": "+3 Engineer Cell",
+            "zh": "+3 工程师"
         },
         "icon": null,
         "perk": 50,
@@ -1532,7 +1685,8 @@
     "154": {
         "id": 154,
         "name": {
-            "en": "+1 Discipline Cell"
+            "en": "+1 Discipline Cell",
+            "zh": "+1 殉道者"
         },
         "icon": null,
         "perk": 52,
@@ -1542,7 +1696,8 @@
     "155": {
         "id": 155,
         "name": {
-            "en": "+2 Discipline Cell"
+            "en": "+2 Discipline Cell",
+            "zh": "+2 殉道者"
         },
         "icon": null,
         "perk": 52,
@@ -1552,7 +1707,8 @@
     "156": {
         "id": 156,
         "name": {
-            "en": "+3 Discipline Cell"
+            "en": "+3 Discipline Cell",
+            "zh": "+3 殉道者"
         },
         "icon": null,
         "perk": 52,
@@ -1562,7 +1718,8 @@
     "157": {
         "id": 157,
         "name": {
-            "en": "+1 Sprinter Cell"
+            "en": "+1 Sprinter Cell",
+            "zh": "+1 短跑健将"
         },
         "icon": null,
         "perk": 54,
@@ -1572,7 +1729,8 @@
     "158": {
         "id": 158,
         "name": {
-            "en": "+2 Sprinter Cell"
+            "en": "+2 Sprinter Cell",
+            "zh": "+2 短跑健将"
         },
         "icon": null,
         "perk": 54,
@@ -1582,7 +1740,8 @@
     "159": {
         "id": 159,
         "name": {
-            "en": "+3 Sprinter Cell"
+            "en": "+3 Sprinter Cell",
+            "zh": "+3 短跑健将"
         },
         "icon": null,
         "perk": 54,
@@ -1592,7 +1751,8 @@
     "160": {
         "id": 160,
         "name": {
-            "en": "+1 Mender Cell"
+            "en": "+1 Mender Cell",
+            "zh": "+1 战地医师"
         },
         "icon": null,
         "perk": 53,
@@ -1602,7 +1762,8 @@
     "161": {
         "id": 161,
         "name": {
-            "en": "+2 Mender Cell"
+            "en": "+2 Mender Cell",
+            "zh": "+2 战地医师"
         },
         "icon": null,
         "perk": 53,
@@ -1612,7 +1773,8 @@
     "162": {
         "id": 162,
         "name": {
-            "en": "+3 Mender Cell"
+            "en": "+3 Mender Cell",
+            "zh": "+3 战地医师"
         },
         "icon": null,
         "perk": 53,
@@ -1622,7 +1784,8 @@
     "163": {
         "id": 163,
         "name": {
-            "en": "+1 Grace Cell"
+            "en": "+1 Grace Cell",
+            "zh": "+1 巽风之赐"
         },
         "icon": null,
         "perk": 55,
@@ -1632,7 +1795,8 @@
     "164": {
         "id": 164,
         "name": {
-            "en": "+2 Grace Cell"
+            "en": "+2 Grace Cell",
+            "zh": "+2 巽风之赐"
         },
         "icon": null,
         "perk": 55,
@@ -1642,7 +1806,8 @@
     "165": {
         "id": 165,
         "name": {
-            "en": "+3 Grace Cell"
+            "en": "+3 Grace Cell",
+            "zh": "+3 巽风之赐"
         },
         "icon": null,
         "perk": 55,
@@ -1652,7 +1817,8 @@
     "166": {
         "id": 166,
         "name": {
-            "en": "+1 Zeal Cell"
+            "en": "+1 Zeal Cell",
+            "zh": "+1 狂热"
         },
         "icon": null,
         "perk": 56,
@@ -1662,7 +1828,8 @@
     "167": {
         "id": 167,
         "name": {
-            "en": "+2 Zeal Cell"
+            "en": "+2 Zeal Cell",
+            "zh": "+2 狂热"
         },
         "icon": null,
         "perk": 56,
@@ -1672,7 +1839,8 @@
     "168": {
         "id": 168,
         "name": {
-            "en": "+3 Zeal Cell"
+            "en": "+3 Zeal Cell",
+            "zh": "+3 狂热"
         },
         "icon": null,
         "perk": 56,
@@ -1682,7 +1850,8 @@
     "169": {
         "id": 169,
         "name": {
-            "en": "+1 Catalyst Cell"
+            "en": "+1 Catalyst Cell",
+            "zh": "+1 生物催化"
         },
         "icon": null,
         "perk": 57,
@@ -1692,7 +1861,8 @@
     "170": {
         "id": 170,
         "name": {
-            "en": "+2 Catalyst Cell"
+            "en": "+2 Catalyst Cell",
+            "zh": "+2 生物催化"
         },
         "icon": null,
         "perk": 57,
@@ -1702,7 +1872,8 @@
     "171": {
         "id": 171,
         "name": {
-            "en": "+3 Catalyst Cell"
+            "en": "+3 Catalyst Cell",
+            "zh": "+3 生物催化"
         },
         "icon": null,
         "perk": 57,
@@ -1712,7 +1883,8 @@
     "172": {
         "id": 172,
         "name": {
-            "en": "+1 Tenacious Cell"
+            "en": "+1 Tenacious Cell",
+            "zh": "+1 泰坦之握"
         },
         "icon": null,
         "perk": 58,
@@ -1722,7 +1894,8 @@
     "173": {
         "id": 173,
         "name": {
-            "en": "+2 Tenacious Cell"
+            "en": "+2 Tenacious Cell",
+            "zh": "+2 泰坦之握"
         },
         "icon": null,
         "perk": 58,
@@ -1732,7 +1905,8 @@
     "174": {
         "id": 174,
         "name": {
-            "en": "+3 Tenacious Cell"
+            "en": "+3 Tenacious Cell",
+            "zh": "+3 泰坦之握"
         },
         "icon": null,
         "perk": 58,
@@ -1742,7 +1916,8 @@
     "175": {
         "id": 175,
         "name": {
-            "en": "+1 Parasitic Cell"
+            "en": "+1 Parasitic Cell",
+            "zh": "+1 忘却痛楚"
         },
         "icon": null,
         "perk": 59,
@@ -1752,7 +1927,8 @@
     "176": {
         "id": 176,
         "name": {
-            "en": "+2 Parasitic Cell"
+            "en": "+2 Parasitic Cell",
+            "zh": "+2 忘却痛楚"
         },
         "icon": null,
         "perk": 59,
@@ -1762,7 +1938,8 @@
     "177": {
         "id": 177,
         "name": {
-            "en": "+3 Parasitic Cell"
+            "en": "+3 Parasitic Cell",
+            "zh": "+3 忘却痛楚"
         },
         "icon": null,
         "perk": 59,
