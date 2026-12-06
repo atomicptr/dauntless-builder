@@ -22,7 +22,7 @@
                 "fr": "Déchaîne de l'énergie dans une explosion concentrée, infligeant {damageBlast} dégâts au premier ennemi touché. lnflige jusqu'à +{damage}% de dégâts quand les effets de Forme tempétueuse et Briseur de Karma sont actifs.",
                 "pt": "Libera energia em uma explosão direcionada, causando {damageBlast} de dano ao primeiro inimigo atingido. Causa até +{damage}% de dano quando os efeitos da Forma Tempestuosa e de Quebra Karma estão ativos.",
                 "ru": "Направьте энергию в сфокусированный поток, наносящий {damageBlast} единиц урона первому противнику на пути. Наносит на {damage}% больше урона, если активны форма Бури и Кармический разлом.",
-                "zh": "凝聚能量释放一次集中爆发，对命中的第一个敌人造成 {damageBlast} 点伤害。当迅风疾影步与金刚通背拳的效果同时生效时，伤害最多提升 +{damage}%。"
+                "zh": "跃起向前方发射激光炮，对首个命中的敌人造成 {damageBlast} 伤害。当迅风疾影步和金刚通背拳效果激活时，伤害最多提高{damage}%。"
             },
             "values": [
                 {
@@ -48,7 +48,7 @@
                 "ja": "旋風のストライクプレート",
                 "pt": "Placa ciclônica",
                 "ru": "Ураганная ударная пластина",
-                "zh": "气旋打击板"
+                "zh": "风必摧之"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/aetherstrikers/mods/CyclonicStrikeplate.png",
             "slot": "mod",
@@ -59,7 +59,7 @@
                 "fr": "La durée de Forme tempétueuse est augmentée de {timeIncreased} secondes. Lorsque Forme tempétueuse a moins de {timeLess} secondes restantes, infligez +{damage}% de dégâts aux membres.",
                 "pt": "Duração da Forma Tempestuosa aumentada em {timeIncreased} segundos. Quando a Forma Tempestuosa tem menos de {timeLess} segundos restantes, cause +{damage}% de dano.",
                 "ru": "Форма бури длится на {timeIncreased} секунд дольше. Когда у формы Бури остается меньше {timeLess} секунд заряда, вы наносите на {damage}% больше урона части тела.",
-                "zh": "迅风疾影步的持续时间延长 {timeIncreased} 秒。当迅风疾影步剩余时间不足 {timeLess} 秒时，造成 +{damage}% 伤害。"
+                "zh": "迅风疾影步的持续时间延长 {timeIncreased} 秒。当迅风疾影步的剩余时间少于 {timeLess} 秒时，造成的伤害+{damage}%。"
             },
             "values": [
                 {
@@ -134,7 +134,7 @@
                 "ja": "エコーブレイスドライバー",
                 "pt": "Braçadeira de Eco",
                 "ru": "Резонансная оправа",
-                "zh": "回响臂铠"
+                "zh": "化骨绵掌"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/aetherstrikers/mods/EchoBracedriver.png",
             "slot": "mod",
@@ -145,7 +145,7 @@
                 "fr": "Les coups critiques augmentent les dégâts sur le temps infligés par Briseur de Karma de {damage}% jusqu'à ce que le malus se termine ou soit rafraîchi.",
                 "pt": "Golpes críticos aumentam o dano causado pelo efeito ao longo do tempo de Quebra Karma em {damage}% até que o efeito termine ou seja renovado.",
                 "ru": "Критические удары повышают урон Кармическим разломом на {damage}% до тех пор, пока усиление не закончится или не будет обновлено.",
-                "zh": "暴击会使金刚通背拳的持续伤害提升 {damage}%，直至减益结束或被刷新。"
+                "zh": "暴击会使金刚通背拳的持续伤害提高{damage}%，直到该减益效果结束或刷新"
             },
             "values": [
                 {
@@ -166,7 +166,7 @@
                 "ja": "慣性のフィストガード",
                 "pt": "Guarda-punho Inercial",
                 "ru": "Инертные перчатки",
-                "zh": "惯性拳套"
+                "zh": "流必湍之"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/aetherstrikers/mods/InertialFistguard.png",
             "slot": "mod",
@@ -177,7 +177,7 @@
                 "fr": "Afflux inflige +{damage}% de dégâts. Après un afflux, gagnez +{speed}% de vitesse de déplacement pendant {speedTime} secondes. Se cumule jusqu'à {speedStack} fois.",
                 "pt": "Surto causa +{damage}% de dano. Após usar o surto, ganhe +{speed}% de velocidade de movimento por {speedTime} segundos. Acumula até {speedStack} vezes.",
                 "ru": "Порыв наносит на {damage}% больше урона. После Порыва вы получаете +{speed}% к скорости движения на {speedTime} секунд. Эффект суммируется до {speedStack} раз.",
-                "zh": "涌动造成 +{damage}% 伤害。涌动后获得 +{speed}% 移动速度，持续 {speedTime} 秒。最多叠加 {speedStack} 次。"
+                "zh": "浪啸潮涌的伤害提高{damage}%。使用浪啸潮涌后获得 +{speed}% 移动速度，持续 {speedTime} 秒。最多叠加 {speedStack} 层。"
             },
             "values": [
                 {
@@ -226,7 +226,7 @@
                 "fr": "Les déplacements tout en chargeant des frappes horizontales sont maintenant accélérés au lieu d'être ralentis et ne coutent plus d'Endurance.",
                 "pt": "A velocidade de movimento durante a execução de Ataques Horizontais agora é aumentada em vez de diminuída, e não consome estamina para manter.",
                 "ru": "Скорость передвижения во время зарядки Горизонтального удара увеличивается вместо того, чтобы уменьшаться, а на ее поддержку больше не расходуется выносливость.",
-                "zh": "蓄力横斩时的移动速度由降低改为提升，且维持蓄力不再消耗体力。"
+                "zh": "蓄力横斩攻击时的移动速度现在会提高，而非降低，并且维持状态不再消耗体力。"
             },
             "values": [],
             "element": null
@@ -252,7 +252,7 @@
                 "fr": "La détermination peut maintenant s'accumuler jusqu'à {times} fois.",
                 "pt": "Determinação agora pode acumular até {times} vezes.",
                 "ru": "Эффект Решимости может суммироваться до {times} раз.",
-                "zh": "陷阵之志现在最多可叠加 {times} 次。"
+                "zh": "陷阵之志现在最多可叠加 {times} 层。"
             },
             "values": [
                 {
@@ -284,7 +284,7 @@
                 "fr": "Les attaques chargées infligent des dégâts de zone aux ennemis proches pour chaque niveau de charge.",
                 "pt": "Ataques carregados causam dano em área aos inimigos próximos em cada nível de carga.",
                 "ru": "Заряжая атаки вы наносите урон ближайшим врагам.",
-                "zh": "蓄力攻击在每一级蓄力时对附近敌人造成范围伤害。"
+                "zh": "蓄力攻击会基于蓄力等级造成范围伤害。"
             },
             "values": [],
             "element": null
@@ -363,7 +363,7 @@
                 "fr": "Les toniques utilisés pendant que votre hache est lancée ont +{effect}% d'efficacité.",
                 "pt": "Elixires consumidos enquanto seu machado é arremessado têm +{effect}% de eficácia.",
                 "ru": "Выпитые во время полета секиры зелья на {effect}% эффективней.",
-                "zh": "投掷猎斧期间消耗的药剂效果提升 +{effect}%。"
+                "zh": "当你的斧头处于投掷状态时，使用的药剂效果+{effect}%。"
             },
             "values": [
                 {
@@ -398,7 +398,7 @@
                 "hu": "Hajítsd el a fejszét ami megsebzi az ellenséget ami az útjába kerül. Kapd el, hogy újra elhajítsd {axeThrow} még több alkalommal a következő {axeThrowTime} másodpercben. Okozz{axeDamage1}/{axeDamage2}/{axeDamage3} sebzést (elszántság növelés). Nem készít mérőt.",
                 "pt": "Lance o machado para frente, causando dano aos inimigos em seu caminho. Pegue o machado para lançá-lo novamente até mais {axeThrow} vezes nos próximos {axeThrowTime} segundos, causando {axeDamage1}/{axeDamage2}/{axeDamage3} de dano (aumentado ainda mais pela determinação). Não acumula medidor.",
                 "ru": "Бросок секиры, наносящий урон врагам на своем пути. Поймайте секиру, чтобы получить возможность совершить вплоть до {axeThrow} дополнительных бросков в течении следующих {axeThrowTime} секунд, нанося {axeDamage1}/{axeDamage2}/{axeDamage3} единиц урона соответственно (урон дополнительно увеличиватеся за счет решимости). Броски секиры не заряжают шкалу способности.",
-                "zh": "向前猛掷猎斧，对路径上的敌人造成伤害。接住猎斧可在接下来 {axeThrowTime} 秒内再投掷最多 {axeThrow} 次，分别造成 {axeDamage1}/{axeDamage2}/{axeDamage3} 点伤害（可被陷阵之志进一步提升）。不积累能量。"
+                "zh": "向前投掷猎斧，对路径上的敌人造成伤害。在接下来的 {axeThrow} 秒内接住斧头，可最多再投掷 {axeThrowTime} 次，每次造成 {axeDamage1}/{axeDamage2}/{axeDamage3} 伤害（伤害还会根据陷阵之志等级进一步提升）。不会积累能量槽。"
             },
             "values": [
                 {
@@ -439,7 +439,7 @@
                 "ja": "激怒のアックスコア",
                 "pt": "Núcleo de Machado Furioso",
                 "ru": "Яростный сердечник",
-                "zh": "怒不可遏"
+                "zh": "狂暴斧心"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/axe/mods/FuriousAxecore.png",
             "slot": "mod",
@@ -450,7 +450,7 @@
                 "fr": "Les attaques chargées parfaitement donnent +{meter} de jauge par coup, mais n'accordent plus «Résolution».",
                 "pt": "Ataques carregados perfeitamente concedem +{meter} de medidor por golpe, mas não concedem determinação.",
                 "ru": "Максимально заряженные атаки дают +{meter} единиц к заряду шкалы способности, но не дают заряд Решимости/Непоколебимости.",
-                "zh": "完美蓄力攻击命中时获得 +{meter} 点能量，但不再获得霸体。"
+                "zh": "完美蓄力攻击命中时额外获得 {meter} 能量，但不再获得霸体。"
             },
             "values": [
                 {
@@ -474,7 +474,7 @@
                 "ja": "ハリケーンブレード",
                 "pt": "Lâminas Furacão",
                 "ru": "Ураганные клинки",
-                "zh": "飓风双刃"
+                "zh": "疾风怒涛"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/chainblades/mods/HurricaneBlades.png",
             "slot": "mod",
@@ -486,7 +486,7 @@
                 "hu": "A Blade Spin használatával lehetővé teszed az ütések halmozását amely más támadások során keletkezik.",
                 "pt": "Usar o Vórtice de Lâminas concede acúmulo de dano no próximo golpe que é consumido ao usar outros ataques.",
                 "ru": "При использовании Вращения клинков, каждый удар накапливает заряды увеличения урона, которые тратятся при использовании другой атаки.",
-                "zh": "使用刃旋会获得可叠加的下一次命中伤害，在使用其他攻击时消耗。"
+                "zh": "使用回旋乱舞会叠加下一次命中的伤害加成，并在使用其他攻击时消耗。"
             },
             "values": [],
             "element": null
@@ -514,7 +514,7 @@
                 "hu": "Növeld a láncaid hosszát +{lengthBonus}%. A lánchúzás +{damage}% sebzést okoz és további{meter} mérőt generál.",
                 "pt": "Aumenta o alcance de suas correntes em +{lengthBonus}%. Seu Puxão de Corrente causa +{damage}% de dano e gera um medidor adicional de {meter}.",
                 "ru": "Увеличивает длину цепи на {lengthBonus}%. Притягивание цепью наносит на {damage}% больше урона и дает дополнительные {meter} зарядов шкалы.",
-                "zh": "锁链长度提升 +{lengthBonus}%。你的锁镰牵引造成 +{damage}% 伤害，并额外生成 {meter} 点能量。"
+                "zh": "将你的锁镰长度增加+{lengthBonus}%。并使镰之突进造成伤害 +{damage}% 并额外延长 {meter} 米。"
             },
             "values": [
                 {
@@ -546,7 +546,7 @@
                 "ja": "ノコギリ刃",
                 "pt": "Lâminas Serrilhadas",
                 "ru": "Зазубренные клинки",
-                "zh": "锯齿双刃"
+                "zh": "伺机而动"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/chainblades/mods/SerratedBlades.png",
             "slot": "mod",
@@ -558,7 +558,7 @@
                 "hu": "A pengetámadásoknak meg van arra az esélyük, hogy a következő {attacks} sebzéses támadások után +{damage}% seb sebzést adnak.",
                 "pt": "Ataques com lâminas têm a chance de fazer com que seus próximos {attacks} ataques lacerantes causem +{damage}% de dano de ferida.",
                 "ru": "Атака клинками может увеличить ранящий урон следующих {attacks} режущих атак на {damage}%.",
-                "zh": "斩击类攻击有概率使你接下来的 {attacks} 次撕裂攻击造成 +{damage}% 创裂伤害。"
+                "zh": "斩击攻击有几率使接下来 {attacks} 次撕裂攻击造成 +{damage}% 创裂伤害。"
             },
             "values": [
                 {
@@ -597,7 +597,7 @@
                 "hu": "Teleportálj előre sebezhetetlenül, és üsd meg a legközelebbi Behemoth testrészét {damage} sebzést okozva, és sebzést okozó jelet alkalmazva {damageMark} okozzon további másodpercenkénti sebzést {damageMarkTime} másodpercig. Amikor egy jelölő lejár, {damageMarkExpires} sebzést okoz az adott időpontban aktív jelölőknek. A jelölés időtartama {timeMarkIncreased} másodpercre nő, ha a teleportálás során elkerülöd a támadást.",
                 "pt": "Teleporte para frente com invulnerabilidade e atinja a parte mais próxima do Behemoth, causando {damage} de dano e aplicando uma marca que causa {damageMark} de dano por segundo por {damageMarkTime} segundos. Quando uma marca expira, ela causa {damageMarkExpires} de dano para cada marca ativa naquele momento. A duração da marca é aumentada para {timeMarkIncreased} segundos se um ataque for evitado durante o teleporte.",
                 "ru": "Телепортирует вперед с неуязвимостью и наносит {damage} единиц урона ближайшей части тела Чудовища, ставит метку, которая наносит {damageMark} единиц урона в секунду на протяжении {damageMarkTime} секунд. Когда срок действия метки истекает, она наносит {damageMarkExpires} единиц урона за каждую активную в это время метку. Длительность действия метки увеличивается на {timeMarkIncreased} секунд, если удалось избежать атаки во время телепорта.",
-                "zh": "向前传送并处于无敌状态，击中最近的巨兽部位，造成 {damage} 点伤害并施加一个印记，每秒造成 {damageMark} 点伤害，持续 {damageMarkTime} 秒。印记到期时，会对当时生效的其他每个印记造成 {damageMarkExpires} 点伤害。若在传送期间闪避了攻击，印记持续时间延长至 {timeMarkIncreased} 秒。"
+                "zh": "以无敌状态向前瞬移，击中最近的巨兽部位，造成 {damage} 点伤害并施加一层标记，每秒造成 {damageMark} 点伤害，持续 {damageMarkTime} 秒。标记到期时，场上每存在一层其他标记，便额外造成 {damageMarkExpires} 点伤害。若在瞬移期间躲开一次攻击，标记持续时间延长至 {timeMarkIncreased} 秒。"
             },
             "values": [
                 {
@@ -652,7 +652,7 @@
                 "hu": "Taszítsd el a közeli célpontot sebezhetetlenül, majd használj elsődleges vagy másodlagos támadásokat a nyomonkövetéshez. Elsődleges: {momentum} lendületet felemésztő támadás a célpont felé. Másodlagos: Egy pörgő slam amely felemészti az összes lendületet és nagymértékben megnövelt sebzést okoz teljesen elhasznált (Ha nem történik nyomonkövetés, használjon {momentumIfNoFollow} lendületet)",
                 "pt": "Afaste-se um alvo próximo com invulnerabilidade e, em seguida, use ataques primários ou secundários para acompanhar. Primário: Um ataque de investida no alvo que consome {momentum} de impulso. Secundário: Um golpe giratório que consome todo o impulso e causa um aumento significativo de dano por impulso consumido. (Consuma {momentumIfNoFollow} de impulso se nenhum acompanhamento for realizado.)",
                 "ru": "Отталкивает от ближайшей цели с неуязвимостью, дает возможность использовать основную или альтернативную атаку. Основная атака: неуязвимый атакующий рывок расходует {momentum} заряд инерции. Если удалось увернуться от атаки, дает 30 единиц щита выносливости. Альтернативная атака: вращающийся удар, поглащающий все заряды инерции. Наносит урон значительно увеличенный поглащенными зарядами инерции. (Поглощает {momentumIfNoFollow} заряд инерции, если атака не проводится)",
-                "zh": "推开附近目标并处于无敌状态，随后使用主攻击或副攻击进行追击。主攻击：冲向目标的突进攻击，消耗 {momentum} 点动势。副攻击：旋身重击，消耗全部动势，每消耗一点动势都会造成大幅提升的伤害。（若未进行追击，则消耗 {momentumIfNoFollow} 点动势）"
+                "zh": "以无敌状态蹬开附近目标，随后用主攻击或副攻击发动追击。主攻击：冲向目标的突进攻击，消耗 {momentum} 点动量。副攻击：旋转猛砸，耗光全部动量，每消耗 {momentumIfNoFollow} 点动量便大幅提升伤害。（若未发动追击，则消耗 1 点动量。）"
             },
             "values": [
                 {
@@ -678,7 +678,7 @@
                 "ja": "モーメンタムブレード",
                 "pt": "Lâminas Inerciais",
                 "ru": "Инертные лезвия",
-                "zh": "动势双刃"
+                "zh": "云踪魅影"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/chainblades/mods/MomentumBlades.png",
             "slot": "mod",
@@ -770,7 +770,7 @@
                 "ja": "デモリションブレード",
                 "pt": "Lâminas de Demolição",
                 "ru": "Осадные клинки",
-                "zh": "爆破双刃"
+                "zh": "开山破水"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/chainblades/mods/DemolitionBlades.png",
             "slot": "mod",
@@ -782,7 +782,7 @@
                 "hu": "Okozz +{damage}% sebzést a csatlósokon, állatvilágon és a tárgyakon amiket a Behemotok készítettek. Egy csatlós, állatvilág vagy tárgy megölésekor {momentum} lendületet nyersz.",
                 "pt": "Causa +{damage}% de dano a lacaios, fauna e objetos criados por Behemoths. Ao eliminar um lacaio, fauna ou objeto, ganhe {momentum} de impulso.",
                 "ru": "Наносят на {damage}% больше урона миньонам, фауне и объектам, которые создают Чудовища. Уничтожение миньона, фауны или объекта дает {momentum} заряд инерции.",
-                "zh": "对小怪、野兽和巨兽造物造成 +{damage}% 伤害。击杀小怪、野兽或造物时获得 {momentum} 点动势。"
+                "zh": "对巨兽召唤的爪牙、野兽及造物造成 +{damage}% 伤害。击杀爪牙、野兽或造物时，获得 {momentum} 层蓄势。"
             },
             "values": [
                 {
@@ -822,7 +822,7 @@
                 "hu": "A lőszer mennyisége {ammoIncrease} nő.",
                 "pt": "Munição aumentada para {ammoIncrease}.",
                 "ru": "Боезапас увеличен до {ammoIncrease}.",
-                "zh": "弹药上限提升至 {ammoIncrease}。"
+                "zh": "弹药增加至 {ammoIncrease} 发。"
             },
             "values": [
                 {
@@ -855,7 +855,7 @@
                 "hu": "Az Aerial Strike megnövelt sebzést biztosít {damageTime} másodpercig. A bónusz duplázódik ha egy Behemoth fejét megütöd.",
                 "pt": "O Golpe Aéreo concede aumento de dano causado por {damageTime} segundos. O bônus é duplicado se a cabeça de um Behemoth for atingida.",
                 "ru": "Удар в прыжке увеличивает наносимый урон на {damageTime} секунд. Эффект удваивается, если поражена голова Чудовища.",
-                "zh": "空中打击使造成的伤害提升，持续 {damageTime} 秒。若击中巨兽头部则加成翻倍。"
+                "zh": "火箭跳锤可使造成的伤害提高，持续 {damageTime} 秒。若击中巨兽头部，该加成效果翻倍。"
             },
             "values": [
                 {
@@ -915,7 +915,7 @@
                 "hu": "Elengedés előtt lőszert tölt a kalapácsba, amely megsérti és sebzi a Behemotokat.",
                 "pt": "Carrega munição no martelo antes de liberar a carga, causando dano e interrompendo Behemoths.",
                 "ru": "Удерживайте, чтобы зарядить боеприпасы в молот. Отпустите, чтобы провести залп, наносящий до 360 единиц урона в зависимости от качества боеприпасов. Способен прерывать атаки Чудовищ. Дистанция выстрела увеличивается за счет количества боеприпасов в обойме.",
-                "zh": "释放前先将弹药装入炮锤，可造成伤害并打断巨兽。"
+                "zh": "先为炮锤装填弹药，再释放伤害并打断巨兽。"
             },
             "values": [],
             "element": null
@@ -970,7 +970,7 @@
                 "hu": "A lőszer {ammoDecrease} -re csökkent, de az aethercharged lőszer sebzése {percentDamage}% nő.",
                 "pt": "Munição reduzida para {ammoDecrease}, mas o bônus da munição energizada por éter é aumentado em {percentDamage}%.",
                 "ru": "Боезапас уменьшен до {ammoDecrease}, но эффективность эфирозаряженых боеприпасов увеличена на {percentDamage}%.",
-                "zh": "弹药上限降低至 {ammoDecrease}，但灵能爆发弹药提供的加成提升 {percentDamage}%。"
+                "zh": "弹药减少至 {ammoDecrease} 发，但充能弹药的加成提高{percentDamage}%。"
             },
             "values": [
                 {
@@ -1008,7 +1008,7 @@
                 "hu": "Tartsd lenyomva, hogy lőszert tölts a kalapácsba. Elengedés után egy aether nyílást hoz létre ami buffolja azokat a játékosokat akik átmennek rajta amellyel +{percentDamageReduction}% sebzettség csökkenést és akár {healing} gyógyulást biztosít {healingTime} másodpercig amíg aethercharged állapotban vannak.",
                 "pt": "Mantenha pressionado para carregar munição no martelo. Solte para criar uma fenda de éter que fortalece os jogadores que a atravessam, concedendo a eles uma redução de dano de +{percentDamageReduction}% e até {healing} de cura ao longo de {healingTime} segundos quando carregados etericamente.",
                 "ru": "Удерживайте, чтобы зарядить боеприпасы в молот. Отпустите, чтобы создать эфирный источник, который усиливает проходящих по нему Следопытов, снижая получаемый ими урон на {percentDamageReduction}% и восстанавливая им до {healing} единиц здоровья на протяжении {healingTime} секунд, если боеприпасы были дополнительно эфирозаряжены.",
-                "zh": "长按以将弹药装入炮锤。释放后创造一道灵能裂隙，为踏过它的玩家提供增益，使其获得 +{percentDamageReduction}% 减伤，并在灵能爆发时于 {healingTime} 秒内最多回复 {healing} 点生命值。"
+                "zh": "按住以装填炮锤弹药。松开以施放一个强化灵能裂隙，为经过的玩家提供增益；强化装填时，获得 +{percentDamageReduction}% 伤害减免，并在 {healing} 秒内最多恢复 {healingTime} 生命值。"
             },
             "values": [
                 {
@@ -1051,7 +1051,7 @@
                 "hu": "A támadások elindítása növeli a támadási sebességet {percentAttackSpeed}% -kal a kombó végéig. Stackelhető.",
                 "pt": "Ataques carregados aumentam a velocidade de ataque em {percentAttackSpeed}% até o fim do combo. Acumula.",
                 "ru": "Каждый заряженный удар молота увеличивает скорость атаки на {percentAttackSpeed}% до конца комбо. Эффект суммируется.",
-                "zh": "预热攻击使攻击速度提升 {percentAttackSpeed}%，持续至连段结束。可叠加。"
+                "zh": "蓄力攻击会使攻击速度提高 {percentAttackSpeed}%，持续至连招结束。可叠加。"
             },
             "values": [
                 {
@@ -1139,7 +1139,7 @@
                 "hu": "Egy robbanó rakétát lő ki egyenesen és ütközéskor {damage} becsapódáskor sebzést okoz.\n\nFelhatalmazott: {missiles} rakétát lő ki szétterülésben.",
                 "pt": "Dispara um míssil explosivo em linha, causando {damage} de dano em uma área no momento do impacto.\n\nFortalecido: Dispara {missiles} Projéteis em cone.",
                 "ru": "Выпускает по прямой взрывной снаряд, наносящий {damage} единиц урона при попадании.\n\nУсиленный: выстреливает {missiles} снаряда веером и наносит увеличенный урон.",
-                "zh": "朝一个方向发射爆炸导弹，命中时对一片区域造成 {damage} 点伤害。强化：改为散射发射 {missiles} 枚导弹。"
+                "zh": "发射一枚直线飞行的爆炸导弹，命中时对范围内造成 {damage} 伤害。强化后：发射 {missiles} 枚呈散射状的导弹。"
             },
             "values": [
                 {
@@ -1177,7 +1177,7 @@
                 "hu": "Összegyűjthető buffokat szór ki kis távolságban. Ha összegyüjtöd {percentAttackSpeed}% megnövelt támadási sebességet kapsz {attackSpeedTime} másodpercig.\n\nFelhatalmazott: Ugyanolyan buffot biztosít minden Slayernek.",
                 "pt": "Lança um buff coletável a uma curta distância, concedendo {percentAttackSpeed}% de aumento na velocidade de ataque por {attackSpeedTime} segundos quando coletado.\n\nFortalecido: Concede a mesma vantagem para todos os Slayers.",
                 "ru": "Запускает на небольшое расстояние усилитель, который увеличивает скорость атаки подобравшего на {percentAttackSpeed}% в течении {attackSpeedTime} секунд.\n\nУсиленный: эффект распространяется на всех Следопытов.",
-                "zh": "向短距离投出一个可拾取的增益物，拾取后获得 {percentAttackSpeed}% 攻击速度提升，持续 {attackSpeedTime} 秒。强化：为所有屠戮者提供同样的增益。"
+                "zh": "向短距离处发射一个可拾取的增益效果。拾取后获得 {percentAttackSpeed}% 攻击速度，持续 {attackSpeedTime} 秒。强化后：为所有屠戮者提供相同的增益效果。"
             },
             "values": [
                 {
@@ -1215,7 +1215,7 @@
                 "hu": "Elindít egy robbanó aknát ami {damage} sebzést okoz. Az akna rövid időn belül feltöltődik amivel {increasedDamage} megnövelt sebzést okoz.\n\nFelhatalmazott: {empoweredDamage} sebzést okoz feltöltött állapotban és megszakíthatja a Behemotokat.",
                 "pt": "Lança uma mina explosiva que causa {damage} de dano. A mina carrega após um curto período, aumentando o dano para {increasedDamage}.\n\nFortalecido: Causa {empoweredDamage} de dano quando carregada e pode interromper Behemoths.",
                 "ru": "Запускает мину, наносящую {damage} единиц урона. Спустя некоторое время мина заряжается, увеличивая наносимый ею урон до {increasedDamage} единиц.\n\nУсиленный: мина наносит {empoweredDamage} единиц урона при полном заряде и может прерывать атаки Чудовищ.",
-                "zh": "投出一枚爆炸地雷，造成 {damage} 点伤害。地雷在短暂蓄力后充能完毕，伤害提升至 {increasedDamage}。强化：充能完毕后造成 {empoweredDamage} 点伤害并可打断巨兽。"
+                "zh": "发射一枚爆炸地雷，造成 {damage} 伤害。地雷会在短时间内充能，使伤害提高至{increasedDamage}。强化后：充能完成时造成 {empoweredDamage} 伤害，并可以打断巨兽。"
             },
             "values": [
                 {
@@ -1246,7 +1246,7 @@
                 "ja": "エーテル伝達マガジン",
                 "pt": "Munição Capacitiva",
                 "ru": "Вместительный магазин",
-                "zh": "电容弹匣模组"
+                "zh": "电容弹夹"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/repeaters/mods/CapacitiveMagazine.png",
             "slot": "mod",
@@ -1257,7 +1257,7 @@
                 "fr": "Utiliser une capacité rend {ammo} munitions standard au chargeur.",
                 "pt": "Usar uma habilidade retorna {ammo} de munição padrão para o pente.",
                 "ru": "Использование способности возвращает {ammo} стандартных боеприпасов в магазин.",
-                "zh": "使用能力后返还 {ammo} 发标准弹药至弹匣。"
+                "zh": "使用能力后返还 {ammo} 发普通弹药至弹匣。"
             },
             "values": [
                 {
@@ -1278,7 +1278,7 @@
                 "ja": "抽出触媒",
                 "pt": "Catalisador de Extração",
                 "ru": "Катализатор поглощения",
-                "zh": "萃取催化剂"
+                "zh": "枪斗术"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/repeaters/mods/ExtractionCatalyst.png",
             "slot": "mod",
@@ -1289,7 +1289,7 @@
                 "fr": "Réduit les délais de récupération de toutes les capacités de {cooldownReduction} secondes en esquivant à travers l'attaque d‘un Behemoth.",
                 "pt": "Reduza ambos os tempos de recarga de habilidades em {cooldownReduction} segundos ao esquivar-se dos ataques do Behemoth.",
                 "ru": "Идеальные уклонения уменьшают время перезарядки обеих способностей на {cooldownReduction} секунды.",
-                "zh": "闪避穿过巨兽攻击时，两个能力的冷却时间均缩短 {cooldownReduction} 秒。"
+                "zh": "闪避巨兽攻击后，使两个技能的冷却时间缩短 {cooldownReduction} 秒。"
             },
             "values": [
                 {
@@ -1310,7 +1310,7 @@
                 "ja": "軽量フレーム",
                 "pt": "Moldura Leve",
                 "ru": "Облегченный каркас",
-                "zh": "轻量机架"
+                "zh": "脚底抹油"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/repeaters/mods/LightweightFrame.png",
             "slot": "mod",
@@ -1321,7 +1321,7 @@
                 "fr": "Vitesse de mouvement accrue de {percentMovespeed}% quand vous avez {currentAmmo} munitions restantes ou moins.",
                 "pt": "Ganhe {percentMovespeed}% de aumento na velocidade de movimento quando estiver com {currentAmmo} ou menos de munição.",
                 "ru": "Когда у вас остается {currentAmmo} или меньше патронов, вы передвигаетесь на {percentMovespeed}% быстрее.",
-                "zh": "弹药为 {currentAmmo} 发或更少时，移动速度提升 {percentMovespeed}%。"
+                "zh": "弹夹内剩余{percentMovespeed} 发或更少时，移动速度提高{currentAmmo}%。"
             },
             "values": [
                 {
@@ -1347,7 +1347,7 @@
                 "ja": "ラッキーマガジン",
                 "pt": "Munição da Sorte",
                 "ru": "Магазин счастливчика",
-                "zh": "幸运弹匣"
+                "zh": "轮盘赌"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/repeaters/mods/LuckyMagazine.png",
             "slot": "mod",
@@ -1358,7 +1358,7 @@
                 "fr": "Donne {percentCritChance}% de chance de coup critique pour chaque munition manquante dans le chargeur.",
                 "pt": "Concede {percentCritChance}% de chance de acerto crítico para cada munição faltando no pente.",
                 "ru": "Дает {percentCritChance}% к шансу критической атаки за каждый отсутствующий патрон в магазине.",
-                "zh": "弹匣中每缺少一发弹药，获得 {percentCritChance}% 暴击率。"
+                "zh": "弹匣中每缺少一发弹药，获得{percentCritChance}%暴击几率。"
             },
             "values": [
                 {
@@ -1379,7 +1379,7 @@
                 "ja": "精密スコープ",
                 "pt": "Miras precisas",
                 "ru": "Бронебойные патроны",
-                "zh": "精准瞄准镜"
+                "zh": "罗宾汉"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/repeaters/mods/PrecisionSights.png",
             "slot": "mod",
@@ -1390,7 +1390,7 @@
                 "fr": "Dégâts accrus de {damage} lors d'attaques successives sur la même partie. Se cumule jusqu'à {stacks} fois.",
                 "pt": "Cause {damage} de dano aumentado ao atacar a mesma parte várias vezes. Acumula até {stacks} vezes.",
                 "ru": "Наносите на {damage} единиц больше урона, атакуя одну и ту же часть тела. Эффект суммируется до {stacks} раз.",
-                "zh": "连续攻击同一部位时，造成的伤害提升 {damage}。最多叠加 {stacks} 次。"
+                "zh": "连续攻击同一部位时，造成的伤害提高 {damage} 点，最多可叠加 {stacks} 层。"
             },
             "values": [
                 {
@@ -1416,7 +1416,7 @@
                 "ja": "補助照準器",
                 "pt": "Mira Ampliada",
                 "ru": "Оптический прицел",
-                "zh": "镜筒瞄准镜"
+                "zh": "狙击手"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/repeaters/mods/ScopedSights.png",
             "slot": "mod",
@@ -1427,7 +1427,7 @@
                 "fr": "Augmente la portée optimale de {damageFalloff}%",
                 "pt": "Aumenta a distância de redução de dano em {damageFalloff}%",
                 "ru": "На {damageFalloff}% увеличивает дистанцию, при которой уменьшается наносимый урон",
-                "zh": "伤害衰减范围提升 {damageFalloff}%"
+                "zh": "有效射程提高{damageFalloff}%。"
             },
             "values": [
                 {
@@ -1460,7 +1460,7 @@
                 "hu": "Egy átütő csavart lő ki ami leesés közben folyamatos sebzést okoz.\n\nFelhatalmazva: Nagymértékben sebzést okoz és hátralöki a Slayert.",
                 "pt": "Dispara um projétil perfurante em linha reta, causando dano que reduz conforme a distância.\n\nFortalecido: Causa um aumento significativo de dano e empurra o caçador para trás.",
                 "ru": "Выпускает по прямой пронзающий снаряд, урон которого убывает с расстоянием.\n\nУсиленный: наносит гораздо больше урона и отталкивает Следопыта назад.",
-                "zh": "朝一个方向发射一枚穿透弹，伤害随飞行距离衰减。强化：造成大幅提升的伤害，并将屠戮者向后推开。"
+                "zh": "沿直线射出一枚贯穿弹矢，伤害随飞行递减。强化后：伤害大幅提升，并将屠戮者向后推开。"
             },
             "values": [],
             "element": null
@@ -1475,7 +1475,7 @@
                 "ja": "戦術家のマガジン",
                 "pt": "Cartucho do Estrategista",
                 "ru": "Магазин тактика",
-                "zh": "战术家弹匣"
+                "zh": "精打细算"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/repeaters/mods/TacticiansMagazine.png",
             "slot": "mod",
@@ -1486,7 +1486,7 @@
                 "fr": "Un chargeur vide rechargé avec un rechargement aetherochargé réduit le rechargement des deux capacités de {cooldownReduction} secondes.",
                 "pt": "Fazer uma Recarga Fortalecida com exatamente {currentAmmo} de munição diminui o tempo de recarga de ambas as habilidades em {cooldownReduction} segundos.",
                 "ru": "Перезарядка с усилением при пустой обойме уменьшает время восстановления обеих способностей на {cooldownReduction} секунды.",
-                "zh": "在弹药恰为 {currentAmmo} 发时进行强化装填，两个能力的冷却时间均缩短 {cooldownReduction} 秒。"
+                "zh": "在弹药恰好为 {currentAmmo} 时进行强化装填，会使两个技能的冷却时间缩短 {cooldownReduction} 秒。"
             },
             "values": [
                 {
@@ -1512,7 +1512,7 @@
                 "ja": "デモリションサイト",
                 "pt": "Mira de Demolição",
                 "ru": "Фугасные снаряды",
-                "zh": "爆破瞄准镜"
+                "zh": "结构洞悉"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/repeaters/mods/DemolitionSights.png",
             "slot": "mod",
@@ -1613,7 +1613,7 @@
                 "fr": "Activez avec une jauge pleine pour entrer en mode Surcharge, gagnant +{percentAttackSpeed}% de vitesse d'attaque et ajoutant +{aoeDamageMin}-{aoeDamageMax} de dégâts de zone aux attaques. Confère {valour} Vaillance immédiatement puis {valourRegen} Vaillance toutes les {valourTime} secondes. Réactivez pour vous ruer dans une direction (coûte {valourCost} Vaillance).",
                 "pt": "Ative com medidor cheio para entrar em Sobrecarga, ganhando +{percentAttackSpeed}% de velocidade de ataque e fazendo com que os ataques causem +{aoeDamageMin}-{aoeDamageMax} de dano em área. Concede {valour} de Bravura imediatamente e depois {valourRegen} de Bravura a cada {valourTime} segundos. Reative para dar um salto em uma direção (Custo de {valourCost} Valour).",
                 "ru": "Активируйте при полной шкале способности, чтобы войти в состояние Ража. Скорость атаки увеличивается на {percentAttackSpeed}%, а ваши удары наносят {aoeDamageMin}-{aoeDamageMax} единиц урона по области. Генерирует {valour} заряд Отваги, а затем еще по {valourRegen} каждые {valourTime} секунды. При повторном применении вы совершаете рывок (расходует {valourCost} заряд Отваги).",
-                "zh": "能量全满时激活以进入剑心解放状态，获得 +{percentAttackSpeed}% 攻击速度，且攻击造成 +{aoeDamageMin}-{aoeDamageMax} 点范围伤害。立即获得 {valour} 点勇气，之后每 {valourTime} 秒获得 {valourRegen} 点勇气。再次激活可朝一个方向冲刺（消耗 {valourCost} 点勇气）。"
+                "zh": "满能量时激活进入解放状态，获得 +{percentAttackSpeed}% 攻击速度，攻击额外造成 {aoeDamageMin}-{aoeDamageMax} 范围伤害。立即获得 {valour} 点勇气值，之后每 {valourRegen} 秒获得 {valourTime} 格勇气。再次激活可向指定方向冲刺（消耗 {valourCost} 格勇气）。"
             },
             "values": [
                 {
@@ -1676,7 +1676,7 @@
                 "fr": "Activez avec une jauge pleine pour entrer en mode Surcharge, gagnant +{percentAttackSpeed}% de vitesse d'attaque et ajoutant +{aoeDamageMin}-{aoeDamageMax} de dégâts de zone aux attaques. Réactivez pour parer une attaque de Behemoth et riposter en infligeant {damage} de dégâts en cas de succès, donnant {valour} Vaillance en cas de succès ({valourCooldown} secondes de recharge)",
                 "pt": "Ative com o medidor cheio para entrar em Sobrecarga, ganhando +{percentAttackSpeed}% de velocidade de ataque e causando ataques que infligem +{aoeDamageMin}-{aoeDamageMax} de dano em área. Reative para cancelar e devolva um ataque de Behemoth, causando {damage} de dano e concedendo {valour} de Bravura quando bem-sucedido (cooldown de {valourCooldown} segundos)",
                 "ru": "Активируется при полной шкале способности, чтобы войти в состояние Ража. Скорость атаки увеличивается на {percentAttackSpeed}%, а ваши удары наносят {aoeDamageMin}-{aoeDamageMax} единиц урона по области. При повторном применении вы парируете атаку Чудовища и совершаете контрудар, наносящий {damage} единиц урона и генерирующий {valour} заряд Отваги при успешном парировании (восстановление {valourCooldown} секунд)",
-                "zh": "能量全满时激活以进入剑心解放状态，获得 +{percentAttackSpeed}% 攻击速度，且攻击造成 +{aoeDamageMin}-{aoeDamageMax} 点范围伤害。再次激活可招架并反击巨兽的攻击，造成 {damage} 点伤害，成功时获得 {valour} 点勇气（冷却时间 {valourCooldown} 秒）"
+                "zh": "能量槽充满时激活，进入解放状态，获得 +{percentAttackSpeed}% 攻击速度，并使攻击额外造成 +{aoeDamageMin}-{aoeDamageMax} 范围伤害。再次激活可招架并反击巨兽攻击，成功招架后造成 {damage} 伤害，并获得 {valour} 格勇气（冷却时间 {valourCooldown} 秒）。"
             },
             "values": [
                 {
@@ -1722,7 +1722,7 @@
                 "ja": "力強い刃核",
                 "pt": "Núcleo Dinâmico",
                 "ru": "Динамический сердечник",
-                "zh": "灵动剑芯"
+                "zh": "迭浪斩铁"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/sword/mods/DynamicBladecore.png",
             "slot": "mod",
@@ -1733,7 +1733,7 @@
                 "fr": "Après avoir utilisé n'importe quel combo de Vaillance, votre prochain combo de Vaillance dans les {damageTime} secondes inflige +{percentDamage}% de dégâts.",
                 "pt": "Após usar qualquer combo de Bravura, seu próximo combo de Bravura dentro de {damageTime} segundos causa +{percentDamage}% de dano.",
                 "ru": "После выполнения любого комбо Отваги, следующее комбо Отваги выполненное в течении {damageTime} секунд нанесет на {percentDamage}% больше урона.",
-                "zh": "使用任意勇气连招后，{damageTime} 秒内你的下一次勇气连招造成 +{percentDamage}% 伤害。"
+                "zh": "在施放任意消耗勇气的勇气剑技后，{damageTime}秒内的下一次勇气剑技造成的伤害提高{percentDamage}%。"
             },
             "values": [
                 {
@@ -1759,7 +1759,7 @@
                 "ja": "鋭い刃",
                 "pt": "Lâmina Afiada",
                 "ru": "Заточенный клинок",
-                "zh": "锐锋"
+                "zh": "削金断玉"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/sword/mods/KeenEdge.png",
             "slot": "mod",
@@ -1770,7 +1770,7 @@
                 "fr": "Après avoir infligé des dégâts avec le projection de « Déferlement de lame », vous gagnez {percentMovespeed}% de vitesse de mouvement pendant {movespeedTime} secondes. De plus, après que le projectile de « Déferlement de lame » a parcouru une courte distance, les dégâts sont augmentés de {percentDamage}%.",
                 "pt": "Após causar dano com Sobrecarga laminar, aumenta sua velocidade de movimento em {percentMovespeed}% por {movespeedTime} segundos. Além disso, depois que a Sobrecarga laminar percorre uma curta distância, o dano é aumentado em {percentDamage}%.",
                 "ru": "Нанесение урона снарядом Высвобождения эфира увеличивает вашу скорость передвижения на {percentMovespeed}% на {movespeedTime} секунд. Когда снаряд Высвобождения эфира преодолевает небольшое расстояние, его урон увеличивается на {percentDamage}%.",
-                "zh": "使用剑涌弹体造成伤害后，移动速度提升 {percentMovespeed}%，持续 {movespeedTime} 秒。此外，剑涌弹体飞行一小段距离后，其伤害提升 {percentDamage}%。"
+                "zh": "使用剑涌斩出的剑气造成伤害后，移动速度提高{percentMovespeed}%，持续 {movespeedTime} 秒。此外，剑涌斩出的剑气在飞行一小段距离后，造成的伤害提高{percentDamage}%。"
             },
             "values": [
                 {
@@ -1801,7 +1801,7 @@
                 "ja": "修復する刃核",
                 "pt": "Núcleo Curativo",
                 "ru": "Исцеляющий сердечник",
-                "zh": "疗愈剑芯"
+                "zh": "心剑愈体"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/sword/mods/MendingBladecore.png",
             "slot": "mod",
@@ -1812,7 +1812,7 @@
                 "fr": "Chaque Vaillance gagnée ou dépensée restaure {health} points de vie",
                 "pt": "Cada Bravura ganha ou gasta restaura {health} de vida",
                 "ru": "Каждый полученный или потраченный заряд Отваги восстанавливает {health} единиц здоровья",
-                "zh": "每次获得或消耗勇气时，回复 {health} 点生命值"
+                "zh": "每获得或消耗一格勇气，恢复 {health} 生命值。"
             },
             "values": [
                 {
@@ -1833,7 +1833,7 @@
                 "ja": "集力の剣",
                 "pt": "Foco Laminar Carregado",
                 "ru": "Заряженный фокус",
-                "zh": "蓄能剑核"
+                "zh": "金铁交鸣"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/sword/mods/ChargedSwordfocus.png",
             "slot": "mod",
@@ -1844,7 +1844,7 @@
                 "fr": "Au lieu d'infliger des dégâts dans le temps, « Echo retentissant » inflige des dégâts une fois qu'il a expiré et inflige +{percentDamage}% de dégâts totaux.",
                 "pt": "Em vez de causar dano ao longo do tempo, o Eco Ressoante causa dano uma vez após expirar e inflige +{percentDamage}% de dano total.",
                 "ru": "Резонирующее эхо срабатывает лишь один раз по истечению действия эффекта, но наносит на {percentDamage}% больше урона.",
-                "zh": "刀剑啸不再持续造成伤害，而是在到期时一次性造成伤害，总伤害提升 +{percentDamage}%。"
+                "zh": "刀剑啸不再造成持续伤害，而是在效果结束后一次性结算，并造成 +{percentDamage}% 总伤害。"
             },
             "values": [
                 {
@@ -1865,7 +1865,7 @@
                 "ja": "再起の柄",
                 "pt": "Empunhadura Recursiva",
                 "ru": "Рекурсивная рукоять",
-                "zh": "递归剑柄"
+                "zh": "走剑行刀"
             },
             "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/reforged/parts/sword/mods/RecursiveHilt.png",
             "slot": "mod",
@@ -1876,7 +1876,7 @@
                 "fr": "lnfliger des dégâts avec « Ruée de lame » restaure {stamina} points d‘endurance et génère {valour} Vaillances en {valourTime} secondes. Ne se cumule pas.",
                 "pt": "Causar dano com Corrida Ofensiva restaura {stamina} de estamina e gera {valour} de Bravura durante {valourTime} segundos. Não acumula.",
                 "ru": "Нанесение урона стальным рывком восстанавливает {stamina} единиц выносливости и генерирует {valour} заряда Отваги в течении {valourTime} секунд. Эффект не складывается.",
-                "zh": "使用刃冲造成伤害后，回复 {stamina} 点体力，并在 {valourTime} 秒内生成 {valour} 点勇气。不可叠加。"
+                "zh": "刃冲造成伤害时，恢复 {stamina} 体力并在 {valour} 秒内生成 {valourTime} 格勇气。效果不可叠加。"
             },
             "values": [
                 {
@@ -1920,7 +1920,7 @@
                 "fr": "Augmente les dégâts infligés de {damageIncreasePierceAndHarvest}% chaque fois que des attaques perçantes et absorbantes sont alternées. Aprés la cinquième attaque alternée, les dégats infligés augmentent de {damageIncreaseAfterFifthAttack}% pendant {duration} secondes. Réinitialisé à la fin du combo.",
                 "pt": "Aumenta o dano causado em {damageIncreasePierceAndHarvest}% cada vez que os ataques de Perfuração e Colheita são alternados. Após o quinto ataque alternado, aumenta o dano causado em {damageIncreaseAfterFifthAttack}% por {duration} segundos. Reinicia ao finalizar o combo.",
                 "ru": "Урон увеличивается на {damageIncreasePierceAndHarvest}% за каждый переход между колющей и круговой атакой. После пяти чередующихся атак урон увеличивается на {damageIncreaseAfterFifthAttack}% на {duration} секунд. Сбрасывается при завершении комбо.",
-                "zh": "每次交替使用贯穿与收割攻击，造成的伤害提升 {damageIncreasePierceAndHarvest}%。在第五次交替攻击后，造成的伤害提升 {damageIncreaseAfterFifthAttack}%，持续 {duration} 秒。连段结束时重置。"
+                "zh": "每次交替使用穿刺与收割攻击，造成的伤害提高 {damageIncreasePierceAndHarvest}%。第五次交替攻击后，造成的伤害提高 +{damageIncreaseAfterFifthAttack}%，持续 {duration} 秒。连击结束时重置。"
             },
             "values": [
                 {
@@ -1962,7 +1962,7 @@
                 "fr": "L'attaque de charge à la lance ne coûte plus d'Endurance et est toujours critique.",
                 "pt": "O ataque carregado do Pique de Guerra não gasta mais estamina e sempre causa acertos críticos.",
                 "ru": "Натиск больше не расходует выносливость и всегда наносит критический урон.",
-                "zh": "战矛蓄力攻击不再消耗体力，且必定暴击。"
+                "zh": "战矛的冲锋攻击不再消耗体力，且必定暴击。"
             },
             "values": [],
             "element": null
@@ -1988,7 +1988,7 @@
                 "fr": "La qualité des munitions stockées augmente lentement au fil du temps, jusqu'au maximum. La qualité des munitions stockées est\naméliorée de {ammoQuality}% supplémentaires.",
                 "pt": "A qualidade da munição armazenada aumenta lentamente ao longo do tempo, até o máximo. A qualidade da munição armazenada também é aumentada em mais {ammoQuality}%.",
                 "ru": "Качество сохраненных снарядов постепенно улучшается до максимального. Качество сохраненных снарядов дополнительно улучшается на {ammoQuality}%.",
-                "zh": "储存的弹药品质随时间缓慢提升，直至上限。储存的弹药品质另有 {ammoQuality}% 的提升。"
+                "zh": "储备弹药的品质会随时间缓慢提升，直至上限。储备弹药品质还会额外提升 {ammoQuality}%。"
             },
             "values": [
                 {
@@ -2020,7 +2020,7 @@
                 "fr": "Appuyez pour convertir la jauge en munitions. Maintenez pour dépenser des munitions et tirer un missile qui peut interrompre les Behemoths, infligeant jusqu'à {damage} points de dégâts suivant la qualité des munitions.",
                 "pt": "Pressione para converter medidor em munição. Mantenha pressionado para gastar munição e disparar um míssil que causa até {damage} de dano com base na qualidade da munição e pode interromper Behemoths.",
                 "ru": "Нажмите, чтобы конвертировать заряд шкалы способности в снаряд. Удерживайте, чтобы выпустить снаряд, способный прервать атаки Чудовищ и наносящий до {damage} единиц урона в зависимости от качества снаряда.",
-                "zh": "短按可将能量转化为弹药。长按可消耗弹药发射一枚导弹，依据弹药品质造成至多 {damage} 点伤害，并可打断巨兽。"
+                "zh": "按下将能量转化为弹药。长按消耗弹药发射导弹，根据弹药品质最高造成 {damage} 伤害，并可打断巨兽。"
             },
             "values": [
                 {
@@ -2052,7 +2052,7 @@
                 "fr": "Appuyez pour convertir la jauge en munitions. Maintenez pour dépenser des munitions et créer une aura qui augmente de +{percentCritChance}% les chances de coup critique des alliés proches pendant {critChanceTime} secondes selon la qualité des munitions.",
                 "pt": "Pressione para converter medidor em munição. Mantenha pressionado para gastar munição e criar uma aura que fortalece aliados próximos com até +{percentCritChance}% de chance de ataque crítico com base na qualidade da munição por {critChanceTime} segundos.",
                 "ru": "Нажмите, чтобы конвертировать заряд шкалы способности в снаряд. Удерживайте, чтобы потратить снаряд и создать ауру, на {critChanceTime} секунд дающую ближайшим союзникам до {percentCritChance}% к шансу нанести критический урон в зависимости от качества снаряда.",
-                "zh": "短按可将能量转化为弹药。长按可消耗弹药创造一道光环，依据弹药品质为附近队友提供至多 +{percentCritChance}% 暴击率，持续 {critChanceTime} 秒。"
+                "zh": "按下将能量槽转化为弹药。长按消耗弹药，生成一道光环，根据弹药品质为附近队友提供最多 +{percentCritChance}% 暴击几率，持续 {critChanceTime} 秒。"
             },
             "values": [
                 {
@@ -2089,7 +2089,7 @@
                 "fr": "Après une attaque d'esquive perçante, augmente les dégâts mutilants de {percentWoundDamage}% pendant {woundDamageTime} secondes.",
                 "pt": "Após esquivar-se de um ataque perfurante, ganhe +{percentWoundDamage}% de dano de ferida por {woundDamageTime} segundos.",
                 "ru": "Совершенный после уклонения пронзающий удар увеличивает на {percentWoundDamage}% наносимый ранящий урон в течении {woundDamageTime} секунд.",
-                "zh": "闪避贯穿攻击后，获得 +{percentWoundDamage}% 创裂伤害，持续 {woundDamageTime} 秒。"
+                "zh": "使用闪避突刺攻击（闪避后左键）后，获得 +{percentWoundDamage}% 创裂伤害，持续 {woundDamageTime} 秒。"
             },
             "values": [
                 {

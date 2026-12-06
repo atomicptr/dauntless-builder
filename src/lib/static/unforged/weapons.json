@@ -5039,7 +5039,7 @@
                         "title": null,
                         "description": {
                             "en": "10% chance for attacks to Hit twice.",
-                            "zh": "+10% 几率使攻击命中两次"
+                            "zh": "10% 几率使攻击命中两次。"
                         },
                         "values": []
                     }
@@ -5112,7 +5112,7 @@
                         "title": null,
                         "description": {
                             "en": "10% chance for attacks to Hit twice.",
-                            "zh": "+10% 几率使攻击命中两次"
+                            "zh": "10% 几率使攻击命中两次。"
                         },
                         "values": []
                     }
@@ -5185,7 +5185,7 @@
                         "title": null,
                         "description": {
                             "en": "10% chance for attacks to Hit twice.",
-                            "zh": "+10% 几率使攻击命中两次"
+                            "zh": "10% 几率使攻击命中两次。"
                         },
                         "values": []
                     }
@@ -5258,7 +5258,7 @@
                         "title": null,
                         "description": {
                             "en": "10% chance for attacks to Hit twice.",
-                            "zh": "+10% 几率使攻击命中两次"
+                            "zh": "10% 几率使攻击命中两次。"
                         },
                         "values": []
                     }
@@ -5331,7 +5331,7 @@
                         "title": null,
                         "description": {
                             "en": "10% chance for attacks to Hit twice.",
-                            "zh": "+10% 几率使攻击命中两次"
+                            "zh": "10% 几率使攻击命中两次。"
                         },
                         "values": []
                     }
@@ -9242,7 +9242,7 @@
                         "title": null,
                         "description": {
                             "en": "10% chance for attacks to Hit twice.",
-                            "zh": "+10% 几率使攻击命中两次"
+                            "zh": "10% 几率使攻击命中两次。"
                         },
                         "values": []
                     }
