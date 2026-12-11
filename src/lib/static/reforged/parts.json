@@ -2128,7 +2128,7 @@
                 "pt": "Pressione para converter a barra de energia em munição. Mantenha pressionado para gastar munição e realizar um ataque de mergulho aéreo que causa até {damage} de dano, com base na distância e na qualidade da munição.",
                 "ru": "Нажмите, чтобы конвертировать заряд шкалы способности в снаряд. Удерживайте, чтобы потратить снаряд и совершить выпад в полете, наносящий до {damage} единиц урона в зависимости от дистанции и качества снаряда.",
                 "zh": "将武器能量转化为弹药，长按进行一次长距离的跳跃攻击，根据弹药质量和跳跃距离最多造成{damage}点伤害。",
-                "zx": "將武器能量轉化為彈藥，長按進行一次長距離的跳躍攻擊，根據彈藥質量和跳躍距離最多造成{damage}點傷害。"
+                "zx": ""
             },
             "values": [
                 {

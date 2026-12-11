@@ -12,7 +12,7 @@
             "tr": "Acidic",
             "hu": "Acidic",
             "zh": "刚柔并济",
-            "zx": "剛柔並濟",
+            "zx": "",
             "en": "Acidic"
         },
         "type": "finesse",
@@ -27,7 +27,7 @@
             "tr": "You deal {woundDamage}% increased Wound Damage as long as you have at least {might} MIGHT.",
             "hu": "You deal {woundDamage}% increased Wound Damage as long as you have at least {might} MIGHT.",
             "zh": "获得最少{might}层力量时，造成的创裂伤害提高{woundDamage}%。",
-            "zx": "獲得最少{might}層力量時，造成的創裂傷害提高{woundDamage}%。",
+            "zx": "",
             "en": "You deal {woundDamage}% increased Wound Damage as long as you have at least {might} MIGHT."
         },
         "values": [
@@ -73,7 +73,7 @@
             "tr": "You gain {might} held stack of MIGHT for every {stamina} stamina missing.",
             "hu": "You gain {might} held stack of MIGHT for every {stamina} stamina missing.",
             "zh": "毎消耗{stamina}点体力，获得{might}层力量。",
-            "zx": "毎消耗{stamina}点體力，獲得{might}層力量。",
+            "zx": "",
             "en": "You gain {might} held stack of MIGHT for every {stamina} stamina missing."
         },
         "values": [
@@ -104,7 +104,7 @@
             "tr": "Aegis",
             "hu": "Aegis",
             "zh": "护盾之拥",
-            "zx": "護盾之擁",
+            "zx": "",
             "en": "Aegis"
         },
         "type": "fortitude",
@@ -119,7 +119,7 @@
             "tr": "Increases all shields received by +{shield}%.",
             "hu": "Increases all shields received by +{shield}%.",
             "zh": "获得的所有护盾値+{shield}%。",
-            "zx": "獲得的所有護盾値+{shield}%。",
+            "zx": "",
             "en": "Increases all shields received by +{shield}%."
         },
         "values": [
@@ -144,7 +144,7 @@
             "tr": "Aether Syphon",
             "hu": "Aether Syphon",
             "zh": "灵能虹吸",
-            "zx": "灵能虹吸",
+            "zx": "",
             "en": "Aether Syphon"
         },
         "type": "insight",
@@ -159,7 +159,7 @@
             "tr": "Destroying a Behemoth created object grants {buff} stack of MIGHT, SPEED, and ENDURANCE.",
             "hu": "Destroying a Behemoth created object grants {buff} stack of MIGHT, SPEED, and ENDURANCE.",
             "zh": "摧毁一个巨兽创造的物体获得{buff}层临时力量，速度和体力。",
-            "zx": "摧毀一个巨獸創造的物體獲得{buff}層臨時力量，速度和體力。",
+            "zx": "",
             "en": "Destroying a Behemoth created object grants {buff} stack of MIGHT, SPEED, and ENDURANCE."
         },
         "values": [
@@ -199,7 +199,7 @@
             "tr": "When using an Aether Vent, gain an additional +{healing} healing and have a {chance}% chance to not consume a vent charge.",
             "hu": "When using an Aether Vent, gain an additional +{healing} healing and have a {chance}% chance to not consume a vent charge.",
             "zh": "{chance}%机率不消耗裂隙使用次数，同时额外恢复{healing}点血量。",
-            "zx": "{chance}%机率不消耗裂隙使用次数，同时额外恢復{healing}点血量。",
+            "zx": "",
             "en": "When using an Aether Vent, gain an additional +{healing} healing and have a {chance}% chance to not consume a vent charge."
         },
         "values": [
@@ -244,7 +244,7 @@
             "tr": "Gain {might} temporary MIGHT when a Behemoth enters Aether-Charge",
             "hu": "Gain {might} temporary MIGHT when a Behemoth enters Aether-Charge",
             "zh": "当巨兽进入灵能爆发状态时，获得{might}层临时力量",
-            "zx": "當巨獸進入灵能爆發状態時，獲得{might}層臨時力量。",
+            "zx": "",
             "en": "Gain {might} temporary MIGHT when a Behemoth enters Aether-Charge"
         },
         "values": [
@@ -270,7 +270,7 @@
             "tr": "Aetheric Armour",
             "hu": "Aetheric Armour",
             "zh": "灵能装甲",
-            "zx": "灵能裝甲",
+            "zx": "",
             "en": "Aetheric Armour"
         },
         "type": "fortitude",
@@ -285,7 +285,7 @@
             "tr": "Give {defense} stacks of temporary DEFENSE to all nearby Slayers after drinking from an Aether Vent",
             "hu": "Give {defense} stacks of temporary DEFENSE to all nearby Slayers after drinking from an Aether Vent",
             "zh": "饮用灵能裂隙时，使范围内猎人获得{defense}层临时防御",
-            "zx": "飲用灵能裂隙時，使範圍内獵人獲得{defense}層臨時防御。",
+            "zx": "",
             "en": "Give {defense} stacks of temporary DEFENSE to all nearby Slayers after drinking from an Aether Vent"
         },
         "values": [
@@ -326,7 +326,7 @@
             "tr": "Reduce stamina cost of Dodge Roll by {staminaReduce}%",
             "hu": "Reduce stamina cost of Dodge Roll by {staminaReduce}%",
             "zh": "减少闪避所消耗的体力{staminaReduce}%",
-            "zx": "減少閃避所消耗的體力{staminaReduce}%",
+            "zx": "",
             "en": "Reduce stamina cost of Dodge Roll by {staminaReduce}%"
         },
         "values": [
@@ -351,7 +351,7 @@
             "tr": "Armoured",
             "hu": "Armoured",
             "zh": "装甲",
-            "zx": "裝甲",
+            "zx": "",
             "en": "Armoured"
         },
         "type": "fortitude",
@@ -366,7 +366,7 @@
             "tr": "You have 3 Permanent stacks of DEFENSE",
             "hu": "You have 3 Permanent stacks of DEFENSE",
             "zh": "获得3层防御",
-            "zx": "獲得3層防御。",
+            "zx": "",
             "en": "You have 3 Permanent stacks of DEFENSE"
         },
         "values": [],
@@ -385,7 +385,7 @@
             "tr": "Assassin's Bulwark",
             "hu": "Assassin's Bulwark",
             "zh": "杀戮壁垒",
-            "zx": "殺戮壁壘",
+            "zx": "",
             "en": "Assassin's Bulwark"
         },
         "type": "fortitude",
@@ -400,7 +400,7 @@
             "tr": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of DEFENSE",
             "hu": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of DEFENSE",
             "zh": "毎当巨兽部位破坏或协助破坏，获得3层临时防御",
-            "zx": "毎當巨獸部位破壞或協助破壞，獲得3層臨時防御。",
+            "zx": "",
             "en": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of DEFENSE"
         },
         "values": [],
@@ -419,7 +419,7 @@
             "tr": "Assassin's Edge",
             "hu": "Assassin's Edge",
             "zh": "看破",
-            "zx": "看破",
+            "zx": "",
             "en": "Assassin's Edge"
         },
         "type": "finesse",
@@ -434,7 +434,7 @@
             "tr": "Each time you break or assist breaking a Behemoth part, gain {critical} temporary stacks of CRITICAL",
             "hu": "Each time you break or assist breaking a Behemoth part, gain {critical} temporary stacks of CRITICAL",
             "zh": "毎当巨兽部位破坏或协助破坏，获得{critical}层临时暴击",
-            "zx": "毎當巨獸部位破壞或協助破壞，獲得{critical}層臨時暴擊。",
+            "zx": "",
             "en": "Each time you break or assist breaking a Behemoth part, gain {critical} temporary stacks of CRITICAL"
         },
         "values": [
@@ -460,7 +460,7 @@
             "tr": "Assassin's Frenzy",
             "hu": "Assassin's Frenzy",
             "zh": "杀戮狂乱",
-            "zx": "殺戮狂亂",
+            "zx": "",
             "en": "Assassin's Frenzy"
         },
         "type": "finesse",
@@ -475,7 +475,7 @@
             "tr": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of SPEED",
             "hu": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of SPEED",
             "zh": "毎当巨兽部位破坏或协助破坏，获得3层临时速度",
-            "zx": "毎當巨獸部位破壞或協助破壞，獲得3層臨時速度。",
+            "zx": "",
             "en": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of SPEED"
         },
         "values": [],
@@ -494,7 +494,7 @@
             "tr": "Assassin's Momentum",
             "hu": "Assassin's Momentum",
             "zh": "浑身",
-            "zx": "渾身",
+            "zx": "",
             "en": "Assassin's Momentum"
         },
         "type": "alacrity",
@@ -509,7 +509,7 @@
             "tr": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of ENDURANCE",
             "hu": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of ENDURANCE",
             "zh": "毎当巨兽部位破坏或协助破坏，获得3层临时体力",
-            "zx": "毎當巨獸部位破壞或協助破壞，獲得3層臨時體力。",
+            "zx": "",
             "en": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of ENDURANCE"
         },
         "values": [],
@@ -543,7 +543,7 @@
             "tr": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of VITALITY",
             "hu": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of VITALITY",
             "zh": "毎当巨兽部位破坏或协助破坏，获得3层临时生命",
-            "zx": "毎當巨獸部位破壞或協助破壞，獲得3層臨時生命。",
+            "zx": "",
             "en": "Each time you break or assist breaking a Behemoth part, gain 3 temporary stacks of VITALITY"
         },
         "values": [],
@@ -577,7 +577,7 @@
             "tr": "After dodging through an attack, your next attack deals 400 wound damage",
             "hu": "After dodging through an attack, your next attack deals 400 wound damage",
             "zh": "闪避攻击后，下一击造成+400点创裂伤害",
-            "zx": "閃避攻擊后，下一擊造成+400點創裂傷害。",
+            "zx": "",
             "en": "After dodging through an attack, your next attack deals 400 wound damage"
         },
         "values": [],
@@ -611,7 +611,7 @@
             "tr": "Gain 4 permanent negative VITALITY. When you deal damage, gain one temporary stack of MIGHT. This can only happen once every 30 seconds",
             "hu": "Gain 4 permanent negative VITALITY. When you deal damage, gain one temporary stack of MIGHT. This can only happen once every 30 seconds",
             "zh": "减少4层生命。造成伤害时，获得一层临时力量。毎30秒触发一次",
-            "zx": "減少4層生命。造成傷害時，獲得一層臨時力量。毎30秒觸發一次。",
+            "zx": "",
             "en": "Gain 4 permanent negative VITALITY. When you deal damage, gain one temporary stack of MIGHT. This can only happen once every 30 seconds"
         },
         "values": [],
@@ -645,7 +645,7 @@
             "tr": "+{damage} part damage.",
             "hu": "+{damage} part damage.",
             "zh": "+{damage} 点破坏伤害。",
-            "zx": "+{damage} 點破壞傷害。",
+            "zx": "",
             "en": "+{damage} part damage."
         },
         "values": [
@@ -670,7 +670,7 @@
             "tr": "Carve",
             "hu": "Carve",
             "zh": "重击",
-            "zx": "重擊",
+            "zx": "",
             "en": "Carve"
         },
         "type": "finesse",
@@ -685,7 +685,7 @@
             "tr": "When a behemoth is staggered, gain 3 temporary CRITICAL",
             "hu": "When a behemoth is staggered, gain 3 temporary CRITICAL",
             "zh": "当巨兽气绝时，获得3层临时暴击",
-            "zx": "當巨獸氣絕時，獲得3層臨時暴擊。",
+            "zx": "",
             "en": "When a behemoth is staggered, gain 3 temporary CRITICAL"
         },
         "values": [],
@@ -704,7 +704,7 @@
             "tr": "Cascade",
             "hu": "Cascade",
             "zh": "助推剂",
-            "zx": "助推劑",
+            "zx": "",
             "en": "Cascade"
         },
         "type": "insight",
@@ -719,7 +719,7 @@
             "tr": "On Omnicell activation, randomly generate 4 of the following Boosts: Healing, Stamina, Power",
             "hu": "On Omnicell activation, randomly generate 4 of the following Boosts: Healing, Stamina, Power",
             "zh": "灯笼核心激活时，随机掉落4种效果的拾取球体：治疗，体力，力量",
-            "zx": "燈籠核心激活時，隨機掉落4種效果的拾取球體：治療，體力，力量",
+            "zx": "",
             "en": "On Omnicell activation, randomly generate 4 of the following Boosts: Healing, Stamina, Power"
         },
         "values": [],
@@ -738,7 +738,7 @@
             "tr": "Catalyst",
             "hu": "Catalyst",
             "zh": "生物催化",
-            "zx": "生物催化",
+            "zx": "催化",
             "en": "Catalyst"
         },
         "type": "insight",
@@ -753,7 +753,7 @@
             "tr": "Tonics grant +{amount} Stacks of the same type to other Slayers, either when consumed or when its bonus conditions are met.",
             "hu": "Tonics grant +{amount} Stacks of the same type to other Slayers, either when consumed or when its bonus conditions are met.",
             "zh": "药剂在消耗或满足加成条件时，使其他猎人们获得{amount}层相同类型的效果。",
-            "zx": "藥劑在消耗或滿足加成條件時，使其他獵人們獲得{amount}層相同類型的效果。",
+            "zx": "",
             "en": "Tonics grant +{amount} Stacks of the same type to other Slayers, either when consumed or when its bonus conditions are met."
         },
         "values": [
@@ -793,7 +793,7 @@
             "tr": "Using your Weapon Active Ability also grants 2 temporary SPEED to all Slayers.",
             "hu": "Using your Weapon Active Ability also grants 2 temporary SPEED to all Slayers.",
             "zh": "武器能力激活时，使范围内所有猎人获得2层临时速度。",
-            "zx": "武器能力激活時，使範圍内所有獵人獲得2層臨時速度。",
+            "zx": "",
             "en": "Using your Weapon Active Ability also grants 2 temporary SPEED to all Slayers."
         },
         "values": [],
@@ -812,7 +812,7 @@
             "tr": "Conservation",
             "hu": "Conservation",
             "zh": "守恒",
-            "zx": "守恆",
+            "zx": "",
             "en": "Conservation"
         },
         "type": "fortitude",
@@ -827,7 +827,7 @@
             "tr": "When a stack of SPEED is lost, gain 200 Shields.",
             "hu": "When a stack of SPEED is lost, gain 200 Shields.",
             "zh": "当失去一层速度时，获得200点护盾。",
-            "zx": "當失去一層速度時，獲得200點護盾。",
+            "zx": "",
             "en": "When a stack of SPEED is lost, gain 200 Shields."
         },
         "values": [],
@@ -861,7 +861,7 @@
             "tr": "Gain {critical} held stacks of CRITICAL.",
             "hu": "Gain {critical} held stacks of CRITICAL.",
             "zh": "获得{critical}层暴击。",
-            "zx": "獲得{critical}層暴擊。",
+            "zx": "",
             "en": "Gain {critical} held stacks of CRITICAL."
         },
         "values": [
@@ -902,7 +902,7 @@
             "tr": "Deal 50% more damage to objects created by Behemoths.",
             "hu": "Deal 50% more damage to objects created by Behemoths.",
             "zh": "对巨兽创造的物体造成的伤害提高50%。",
-            "zx": "對巨獸創造的物體造成的傷害提高50%。",
+            "zx": "",
             "en": "Deal 50% more damage to objects created by Behemoths."
         },
         "values": [],
@@ -921,7 +921,7 @@
             "tr": "Defiance",
             "hu": "Defiance",
             "zh": "反抗",
-            "zx": "反抗",
+            "zx": "",
             "en": "Defiance"
         },
         "type": "alacrity",
@@ -936,7 +936,7 @@
             "tr": "Gain 3 temp DEFENSE when a Behemoth enters Rage.",
             "hu": "Gain 3 temp DEFENSE when a Behemoth enters Rage.",
             "zh": "当巨兽进入愤怒状态时，获得3层临时防御。",
-            "zx": "當巨獸進入憤怒状態時，獲得3層臨時防御。",
+            "zx": "",
             "en": "Gain 3 temp DEFENSE when a Behemoth enters Rage."
         },
         "values": [],
@@ -955,7 +955,7 @@
             "tr": "Drop",
             "hu": "Drop",
             "zh": "气力",
-            "zx": "气力",
+            "zx": "",
             "en": "Drop"
         },
         "type": "finesse",
@@ -970,7 +970,7 @@
             "tr": "Gain 4 permanent negative ENDURANCE, while stamina is full, you have 4 permanent SPEED.",
             "hu": "Gain 4 permanent negative ENDURANCE, while stamina is full, you have 4 permanent SPEED.",
             "zh": "减少4层体力，体力满时，获得4层速度。",
-            "zx": "減少4層體力，體力满時，獲得4層速度。",
+            "zx": "",
             "en": "Gain 4 permanent negative ENDURANCE, while stamina is full, you have 4 permanent SPEED."
         },
         "values": [],
@@ -989,7 +989,7 @@
             "tr": "Earth",
             "hu": "Earth",
             "zh": "盾影",
-            "zx": "盾影",
+            "zx": "",
             "en": "Earth"
         },
         "type": "brutality",
@@ -1004,7 +1004,7 @@
             "tr": "Hitting a Behemoth with a weapon attack while shields are over 200 will detonate all your shields, depleating them and dealing damage equal to 400% of the value of the removed shield.",
             "hu": "Hitting a Behemoth with a weapon attack while shields are over 200 will detonate all your shields, depleating them and dealing damage equal to 400% of the value of the removed shield.",
             "zh": "当护盾超过200时，用武器攻击巨兽将引爆你的所有护盾，并造成等同于被消耗的护盾値400%伤害。",
-            "zx": "當護盾超過200時，用武器攻擊巨獸將引爆你的所有護盾，並造成等同於被消耗的護盾値400%傷害。",
+            "zx": "",
             "en": "Hitting a Behemoth with a weapon attack while shields are over 200 will detonate all your shields, depleating them and dealing damage equal to 400% of the value of the removed shield."
         },
         "values": [],
@@ -1038,7 +1038,7 @@
             "tr": "Gain 3 permanent ENDURANCE",
             "hu": "Gain 3 permanent ENDURANCE",
             "zh": "获得3层体力",
-            "zx": "獲得3层體力。",
+            "zx": "",
             "en": "Gain 3 permanent ENDURANCE"
         },
         "values": [],
@@ -1072,7 +1072,7 @@
             "tr": "Increase weapon charge rate for weapons with meter by 30%",
             "hu": "Increase weapon charge rate for weapons with meter by 30%",
             "zh": "武器能量的充能效率提高30%",
-            "zx": "武器能量的充能效率提高30%",
+            "zx": "",
             "en": "Increase weapon charge rate for weapons with meter by 30%"
         },
         "values": [],
@@ -1106,7 +1106,7 @@
             "tr": "Increase Pylon range by 100%",
             "hu": "Increase Pylon range by 100%",
             "zh": "旋塔的覆盖范围扩大100%",
-            "zx": "旋塔的覆蓋範圍擴大100%。",
+            "zx": "",
             "en": "Increase Pylon range by 100%"
         },
         "values": [],
@@ -1140,7 +1140,7 @@
             "tr": "Increase Dodge invulnerability windows by 40%",
             "hu": "Increase Dodge invulnerability windows by 40%",
             "zh": "闪避动作的无敌时间延长40%",
-            "zx": "閃避動作的無敵時間延長40%。",
+            "zx": "",
             "en": "Increase Dodge invulnerability windows by 40%"
         },
         "values": [],
@@ -1174,7 +1174,7 @@
             "tr": "After dodging through an attack, gain 1 temporary stack of SPEED",
             "hu": "After dodging through an attack, gain 1 temporary stack of SPEED",
             "zh": "闪避攻击后，获得1层临时速度",
-            "zx": "閃避攻擊後，獲得1層臨時速度。",
+            "zx": "",
             "en": "After dodging through an attack, gain 1 temporary stack of SPEED"
         },
         "values": [],
@@ -1193,7 +1193,7 @@
             "tr": "Fire",
             "hu": "Fire",
             "zh": "战火",
-            "zx": "戰火",
+            "zx": "",
             "en": "Fire"
         },
         "type": "finesse",
@@ -1208,7 +1208,7 @@
             "tr": "Gain 5 permanent stacks of SPEED, but take damage equal to 5% of your max health on hitting a Behemoth",
             "hu": "Gain 5 permanent stacks of SPEED, but take damage equal to 5% of your max health on hitting a Behemoth",
             "zh": "获得5层速度，使用武器攻击巨兽时，损失相当于你最大生命値5%的血量",
-            "zx": "获得5层速度，使用武器攻擊巨獸時，損失相當於你最大生命値5%的血量。",
+            "zx": "",
             "en": "Gain 5 permanent stacks of SPEED, but take damage equal to 5% of your max health on hitting a Behemoth"
         },
         "values": [],
@@ -1242,7 +1242,7 @@
             "tr": "Immune to On Fire status.",
             "hu": "Immune to On Fire status.",
             "zh": "免疫着火。",
-            "zx": "免疫着火。",
+            "zx": "",
             "en": "Immune to On Fire status."
         },
         "values": [],
@@ -1276,7 +1276,7 @@
             "tr": "After not taking hostile damage for 10 seconds, gain a {shield} health shield. Stacks {times} times.",
             "hu": "After not taking hostile damage for 10 seconds, gain a {shield} health shield. Stacks {times} times.",
             "zh": "10秒内未受到伤害则获得{shield}点护盾。可迭加{times}次。",
-            "zx": "10秒内未受到傷害則獲得{shield}點護盾。可疊加{times}次。",
+            "zx": "",
             "en": "After not taking hostile damage for 10 seconds, gain a {shield} health shield. Stacks {times} times."
         },
         "values": [
@@ -1306,7 +1306,7 @@
             "tr": "Galvanized",
             "hu": "Galvanized",
             "zh": "镀金",
-            "zx": "鍍金",
+            "zx": "",
             "en": "Galvanized"
         },
         "type": "finesse",
@@ -1321,7 +1321,7 @@
             "tr": "For every 150 shield, gain one permanent CRITICAL stack.",
             "hu": "For every 150 shield, gain one permanent CRITICAL stack.",
             "zh": "毎有150点护盾，获得一层暴击。",
-            "zx": "毎有150點護盾，獲得一層暴擊。",
+            "zx": "",
             "en": "For every 150 shield, gain one permanent CRITICAL stack."
         },
         "values": [],
@@ -1340,7 +1340,7 @@
             "tr": "Generator",
             "hu": "Generator",
             "zh": "再生",
-            "zx": "再生",
+            "zx": "",
             "en": "Generator"
         },
         "type": "alacrity",
@@ -1355,7 +1355,7 @@
             "tr": "When you gain any source of Shields, gain 1 temporary stack of ENDURANCE",
             "hu": "When you gain any source of Shields, gain 1 temporary stack of ENDURANCE",
             "zh": "从任何来源获得护盾时，获得1层体力",
-            "zx": "從任何來源獲得護盾時，獲得1層體力。",
+            "zx": "",
             "en": "When you gain any source of Shields, gain 1 temporary stack of ENDURANCE"
         },
         "values": [],
@@ -1389,7 +1389,7 @@
             "tr": "After sprinting for 4 seconds, gain 4 permanent SPEED. This speed is lost after 4 seconds.",
             "hu": "After sprinting for 4 seconds, gain 4 permanent SPEED. This speed is lost after 4 seconds.",
             "zh": "奔跑4秒后，获得4层速度。此效果会在4秒后消失。",
-            "zx": "奔跑4秒后，獲得4層速度。此效果會在4秒后消失。",
+            "zx": "",
             "en": "After sprinting for 4 seconds, gain 4 permanent SPEED. This speed is lost after 4 seconds."
         },
         "values": [],
@@ -1423,7 +1423,7 @@
             "tr": "20% of Shields applied to you is also applied to your nearest ally for 15 seconds",
             "hu": "20% of Shields applied to you is also applied to your nearest ally for 15 seconds",
             "zh": "自身所获得的20%的护盾同时也会作用于最近的队友，持续15秒",
-            "zx": "自身所獲得的20%的護盾同時也會作用於最近的隊友，持續15秒。",
+            "zx": "",
             "en": "20% of Shields applied to you is also applied to your nearest ally for 15 seconds"
         },
         "values": [],
@@ -1442,7 +1442,7 @@
             "tr": "Inertia",
             "hu": "Inertia",
             "zh": "惯量",
-            "zx": "慣量",
+            "zx": "",
             "en": "Inertia"
         },
         "type": "alacrity",
@@ -1457,7 +1457,7 @@
             "tr": "After sprinting for 4 seconds, your next attack within 2 seconds be a Critical Hit",
             "hu": "After sprinting for 4 seconds, your next attack within 2 seconds be a Critical Hit",
             "zh": "奔跑4秒后，2秒内你的下一次攻击将造成暴击",
-            "zx": "奔跑4秒后，2秒内你的下一次攻擊將造成暴擊。",
+            "zx": "",
             "en": "After sprinting for 4 seconds, your next attack within 2 seconds be a Critical Hit"
         },
         "values": [],
@@ -1491,7 +1491,7 @@
             "tr": "Immune to Shocked status.",
             "hu": "Immune to Shocked status.",
             "zh": "免疫麻痹。",
-            "zx": "免疫麻痹。",
+            "zx": "",
             "en": "Immune to Shocked status."
         },
         "values": [],
@@ -1510,7 +1510,7 @@
             "tr": "Iron Stomach",
             "hu": "Iron Stomach",
             "zh": "钢铁之肤",
-            "zx": "鋼鐵之膚",
+            "zx": "",
             "en": "Iron Stomach"
         },
         "type": "fortitude",
@@ -1525,7 +1525,7 @@
             "tr": "Gain 2 temp DEFENSE after drinking a healing Flask.",
             "hu": "Gain 2 temp DEFENSE after drinking a healing Flask.",
             "zh": "喝下治疗药水，获得2层临时防御。",
-            "zx": "喝下治療藥水，獲得2層臨時防御。",
+            "zx": "",
             "en": "Gain 2 temp DEFENSE after drinking a healing Flask."
         },
         "values": [],
@@ -1559,7 +1559,7 @@
             "tr": "Deal 30% increased Stagger Damage",
             "hu": "Deal 30% increased Stagger Damage",
             "zh": "提高30%的气绝伤害",
-            "zx": "提高30%的氣絕傷害。",
+            "zx": "",
             "en": "Deal 30% increased Stagger Damage"
         },
         "values": [],
@@ -1593,7 +1593,7 @@
             "tr": "Your flask heals over 20 seconds but for 20% increased healing. It also gives this healing to nearby slayers each tick.",
             "hu": "Your flask heals over 20 seconds but for 20% increased healing. It also gives this healing to nearby slayers each tick.",
             "zh": "药水的治疗效果由瞬间治疗改为20秒内缓慢生效，但治疗总量增加20% - 你的队友也会获得这个随时间推移的治疗效果。",
-            "zx": "藥水的治療效果由瞬間治療改爲20秒内緩慢生效，但治療總量增加20% - 你的隊友也會獲得這個隨時間推移的治療效果。",
+            "zx": "",
             "en": "Your flask heals over 20 seconds but for 20% increased healing. It also gives this healing to nearby slayers each tick."
         },
         "values": [],
@@ -1627,7 +1627,7 @@
             "tr": "When reviving an ally, they are healed an additional 40%. Increases Revive speed by 66%",
             "hu": "When reviving an ally, they are healed an additional 40%. Increases Revive speed by 66%",
             "zh": "复活队友时, 队友获得额外的40%血量恢复。复活速度加快66%",
-            "zx": "復活隊友時, 隊友獲得額外的40%血量恢復。復活速度加快66%。",
+            "zx": "",
             "en": "When reviving an ally, they are healed an additional 40%. Increases Revive speed by 66%"
         },
         "values": [],
@@ -1661,7 +1661,7 @@
             "tr": "Add 100 wound damage to attacks against staggered behemoths. Increases the duration of wounds by 40%",
             "hu": "Add 100 wound damage to attacks against staggered behemoths. Increases the duration of wounds by 40%",
             "zh": "对气绝的巨兽额外造成100点创裂伤害，伤口的持续时间延长40%",
-            "zx": "對氣絕的巨獸額外造成100點創裂傷害，傷口的持續時間延長40%。",
+            "zx": "",
             "en": "Add 100 wound damage to attacks against staggered behemoths. Increases the duration of wounds by 40%"
         },
         "values": [],
@@ -1695,7 +1695,7 @@
             "tr": "Dealing damage generates a Molten Heart on a 35 second cooldown. They grant immunity to burning and give 1 stack of SPEED. Cannot be collected while at max SPEED.",
             "hu": "Dealing damage generates a Molten Heart on a 35 second cooldown. They grant immunity to burning and give 1 stack of SPEED. Cannot be collected while at max SPEED.",
             "zh": "造成伤害时会掉落一颗熔火之心，拾取后免疫燃烧并获得1层临时速度。达到上限时无法收集。冷却时间35秒。",
-            "zx": "造成傷害時會掉落一顆熔火之心，拾取后免疫燃燒並獲得1層臨時速度。達到上限時無法收集。冷卻時間35秒。",
+            "zx": "",
             "en": "Dealing damage generates a Molten Heart on a 35 second cooldown. They grant immunity to burning and give 1 stack of SPEED. Cannot be collected while at max SPEED."
         },
         "values": [],
@@ -1729,7 +1729,7 @@
             "tr": "After dodging through an attack, gain 30 stamina.",
             "hu": "After dodging through an attack, gain 30 stamina.",
             "zh": "闪避攻击后，回复30点体力。",
-            "zx": "閃避攻擊后，回復30點體力。",
+            "zx": "",
             "en": "After dodging through an attack, gain 30 stamina."
         },
         "values": [],
@@ -1763,7 +1763,7 @@
             "tr": "10% chance to half incoming damage. If you would be knocked out, stay up and heal for 400, 5 min cooldown.",
             "hu": "10% chance to half incoming damage. If you would be knocked out, stay up and heal for 400, 5 min cooldown.",
             "zh": "10%机率使伤害减半。如果你倒地不起，自动复活并恢复400 点血量，5分钟冷却时间。",
-            "zx": "10%機率使傷害減半。如果你倒地不起，自動复活并恢復400 点血量，5分钟冷却時間。",
+            "zx": "",
             "en": "10% chance to half incoming damage. If you would be knocked out, stay up and heal for 400, 5 min cooldown."
         },
         "values": [],
@@ -1797,7 +1797,7 @@
             "tr": "When a behemoth is staggered, gain 3 temporary MIGHT.",
             "hu": "When a behemoth is staggered, gain 3 temporary MIGHT.",
             "zh": "当巨兽气绝时，获得3层临时力量。",
-            "zx": "當巨獸氣絕時，獲得3層臨時力量。",
+            "zx": "",
             "en": "When a behemoth is staggered, gain 3 temporary MIGHT."
         },
         "values": [],
@@ -1831,7 +1831,7 @@
             "tr": "Deal 60% increased stagger damage vs. Enraged Behemoths",
             "hu": "Deal 60% increased stagger damage vs. Enraged Behemoths",
             "zh": "对愤怒状态下的巨兽造成的气绝伤害提高60%",
-            "zx": "對憤怒状態下的巨獸造成的氣絕傷害提高60%。",
+            "zx": "",
             "en": "Deal 60% increased stagger damage vs. Enraged Behemoths"
         },
         "values": [],
@@ -1850,7 +1850,7 @@
             "tr": "Pack Caller",
             "hu": "Pack Caller",
             "zh": "兽军",
-            "zx": "獸軍",
+            "zx": "",
             "en": "Pack Caller"
         },
         "type": "insight",
@@ -1865,7 +1865,7 @@
             "tr": "Spawn {chaox} Chaox when a Behemoth part is broken.",
             "hu": "Spawn {chaox} Chaox when a Behemoth part is broken.",
             "zh": "巨兽部位破坏时，召唤{chaox}只迅猛龙。",
-            "zx": "巨獸部位破壞時，召喚{chaox}只迅猛龍。",
+            "zx": "",
             "en": "Spawn {chaox} Chaox when a Behemoth part is broken."
         },
         "values": [
@@ -1890,7 +1890,7 @@
             "tr": "Pack Hunter",
             "hu": "Pack Hunter",
             "zh": "兽狩",
-            "zx": "獸狩",
+            "zx": "",
             "en": "Pack Hunter"
         },
         "type": "brutality",
@@ -1905,7 +1905,7 @@
             "tr": "Gain 1 stack of temp MIGHT and one stack of temp DEFENSE after killing a Creature.",
             "hu": "Gain 1 stack of temp MIGHT and one stack of temp DEFENSE after killing a Creature.",
             "zh": "每击杀一个生物，获得1层临时力量和临时防御。",
-            "zx": "每擊殺一個生物，獲得1層臨時力量和臨時防御。",
+            "zx": "",
             "en": "Gain 1 stack of temp MIGHT and one stack of temp DEFENSE after killing a Creature."
         },
         "values": [],
@@ -1924,7 +1924,7 @@
             "tr": "Pack Walker",
             "hu": "Pack Walker",
             "zh": "兽力",
-            "zx": "獸力",
+            "zx": "",
             "en": "Pack Walker"
         },
         "type": "alacrity",
@@ -1939,7 +1939,7 @@
             "tr": "Gain 3 stacks of permanent SPEED while near a Creature. This is lost when too far away from a Creature.",
             "hu": "Gain 3 stacks of permanent SPEED while near a Creature. This is lost when too far away from a Creature.",
             "zh": "在生物附近时获得3层速度。距离生物太远时，效果消失。",
-            "zx": "在生物附近時獲得3層速度。距離生物太遠時，效果消失。",
+            "zx": "",
             "en": "Gain 3 stacks of permanent SPEED while near a Creature. This is lost when too far away from a Creature."
         },
         "values": [],
@@ -2007,7 +2007,7 @@
             "tr": "After not taking damage for 15 seconds, gain 3 permanent MIGHT. This is lost when you take damage.",
             "hu": "After not taking damage for 15 seconds, gain 3 permanent MIGHT. This is lost when you take damage.",
             "zh": "15秒内未受到伤害，获得3层力量。受到伤害时，失去此效果。",
-            "zx": "15秒内未受到傷害，獲得3層力量。受到傷害時，失去此效果。",
+            "zx": "",
             "en": "After not taking damage for 15 seconds, gain 3 permanent MIGHT. This is lost when you take damage."
         },
         "values": [],
@@ -2026,7 +2026,7 @@
             "tr": "Pulse",
             "hu": "Pulse",
             "zh": "脉冲",
-            "zx": "脈衝",
+            "zx": "",
             "en": "Pulse"
         },
         "type": "finesse",
@@ -2041,7 +2041,7 @@
             "tr": "Every 6th hit with your weapon is a Critical Strike",
             "hu": "Every 6th hit with your weapon is a Critical Strike",
             "zh": "攻击命中6次时必然造成暴击",
-            "zx": "攻擊命中六次時必然造成暴擊。",
+            "zx": "",
             "en": "Every 6th hit with your weapon is a Critical Strike"
         },
         "values": [],
@@ -2075,7 +2075,7 @@
             "tr": "Gain 3 temp MIGHT when a Behemoth enters Rage.",
             "hu": "Gain 3 temp MIGHT when a Behemoth enters Rage.",
             "zh": "当巨兽进入愤怒状态时，获得3层临时力量。",
-            "zx": "當巨獸進入憤怒状態時，獲得3層臨時力量。",
+            "zx": "",
             "en": "Gain 3 temp MIGHT when a Behemoth enters Rage."
         },
         "values": [],
@@ -2094,7 +2094,7 @@
             "tr": "Recycle",
             "hu": "Recycle",
             "zh": "精准",
-            "zx": "精準",
+            "zx": "",
             "en": "Recycle"
         },
         "type": "brutality",
@@ -2109,7 +2109,7 @@
             "tr": "Dealing damage to the same part 5 times in a row grants you a stack of MIGHT.",
             "hu": "Dealing damage to the same part 5 times in a row grants you a stack of MIGHT.",
             "zh": "连续5次对同一部位造成伤害，获得一层临时力量。",
-            "zx": "連續5次對同一部位造成傷害，獲得一層臨時力量。",
+            "zx": "",
             "en": "Dealing damage to the same part 5 times in a row grants you a stack of MIGHT."
         },
         "values": [],
@@ -2128,7 +2128,7 @@
             "tr": "Reduce",
             "hu": "Reduce",
             "zh": "转换",
-            "zx": "轉換",
+            "zx": "",
             "en": "Reduce"
         },
         "type": "brutality",
@@ -2143,7 +2143,7 @@
             "tr": "Gain 4 permanent MIGHT. Gain 4 permanent negative SPEED.",
             "hu": "Gain 4 permanent MIGHT. Gain 4 permanent negative SPEED.",
             "zh": "获得4层力量，但减少4层速度。",
-            "zx": "獲得4層力量，但減少4層速度。",
+            "zx": "",
             "en": "You gain {might} held stacks of MIGHT.\nYou gain {speed} negative held stacks of SPEED."
         },
         "values": [
@@ -2175,7 +2175,7 @@
             "tr": "Relentless",
             "hu": "Relentless",
             "zh": "无情",
-            "zx": "無情",
+            "zx": "",
             "en": "Relentless"
         },
         "type": "finesse",
@@ -2190,7 +2190,7 @@
             "tr": "Increase the duration of your Aether Rush by 50%. Increases the effects of your Aether Rush by 100%",
             "hu": "Increase the duration of your Aether Rush by 50%. Increases the effects of your Aether Rush by 100%",
             "zh": "灵能冲刺的持续时间延长50%。灵能冲刺效果提高100%",
-            "zx": "灵能衝刺的持續時間延長50%。灵能冲刺效果提高100%。",
+            "zx": "",
             "en": "Increase the duration of your Aether Rush by 50%. Increases the effects of your Aether Rush by 100%"
         },
         "values": [],
@@ -2209,7 +2209,7 @@
             "tr": "Reuse",
             "hu": "Reuse",
             "zh": "回心",
-            "zx": "回心",
+            "zx": "",
             "en": "Reuse"
         },
         "type": "finesse",
@@ -2224,7 +2224,7 @@
             "tr": "{chance}% chance on breaking a Behemoth part to grant {speed} stacks of SPEED to all allies and self. Else gain {speedSelf} stacks of SPEED yourself only.",
             "hu": "{chance}% chance on breaking a Behemoth part to grant {speed} stacks of SPEED to all allies and self. Else gain {speedSelf} stacks of SPEED yourself only.",
             "zh": "巨兽部位破坏时，{chance}%的几率使自己和所有队友获得{speed}层临时速度。否则仅自身获得{speedSelf}层临时速度。",
-            "zx": "巨獸部位破壞時，{chance}%的幾率使自己和所有隊友獲得{speed}層臨時速度。否則僅自身獲得{speedSelf}層臨時速度。",
+            "zx": "",
             "en": "{chance}% chance on breaking a Behemoth part to grant {speed} stacks of SPEED to all allies and self. Else gain {speedSelf} stacks of SPEED yourself only."
         },
         "values": [
@@ -2261,7 +2261,7 @@
             "tr": "Roll",
             "hu": "Roll",
             "zh": "回避",
-            "zx": "回避",
+            "zx": "",
             "en": "Roll"
         },
         "type": "alacrity",
@@ -2276,7 +2276,7 @@
             "tr": "Staggering a Behemoth grants you 5 temporary ENDURANCE stacks.",
             "hu": "Staggering a Behemoth grants you 5 temporary ENDURANCE stacks.",
             "zh": "当巨兽气绝时，获得5层临时体力。",
-            "zx": "當巨獸氣絕時，獲得5層臨時體力。",
+            "zx": "",
             "en": "Staggering a Behemoth grants you 5 temporary ENDURANCE stacks."
         },
         "values": [],
@@ -2295,7 +2295,7 @@
             "tr": "Rushdown",
             "hu": "Rushdown",
             "zh": "冲刺",
-            "zx": "衝刺",
+            "zx": "",
             "en": "Rushdown"
         },
         "type": "alacrity",
@@ -2310,7 +2310,7 @@
             "tr": "Interrupting a Behemoth restores 100% of maximum stamina and grants 3 temporary stacks of SPEED.",
             "hu": "Interrupting a Behemoth restores 100% of maximum stamina and grants 3 temporary stacks of SPEED.",
             "zh": "打断巨兽会回复100%最大体力并获得3层临时速度。",
-            "zx": "打斷巨獸會回復100%最大體力並獲得3層臨時速度。",
+            "zx": "",
             "en": "Interrupting a Behemoth restores 100% of maximum stamina and grants 3 temporary stacks of SPEED."
         },
         "values": [],
@@ -2344,7 +2344,7 @@
             "tr": "Deal {damage}% increased damage to Wounded parts.",
             "hu": "Deal {damage}% increased damage to Wounded parts.",
             "zh": "对创裂部位造成的伤害提高{damage}%。",
-            "zx": "對創裂部位造成的傷害提高{damage}%。",
+            "zx": "",
             "en": "Deal {damage}% increased damage to Wounded parts."
         },
         "values": [
@@ -2384,7 +2384,7 @@
             "tr": "Deal 30% increased damage to unbroken parts.",
             "hu": "Deal 30% increased damage to unbroken parts.",
             "zh": "对未破坏部位造成的伤害提高30%。",
-            "zx": "對未破壞部位造成的傷害提高30%。",
+            "zx": "",
             "en": "Deal 30% increased damage to unbroken parts."
         },
         "values": [],
@@ -2418,7 +2418,7 @@
             "tr": "Gain 1 permanent stack of SPEED. Cost of sprinting is reduced by 35%.",
             "hu": "Gain 1 permanent stack of SPEED. Cost of sprinting is reduced by 35%.",
             "zh": "获得1层速度，并降低35%奔跑消耗。",
-            "zx": "獲得1層速度，並降低35%奔跑消耗。",
+            "zx": "",
             "en": "Gain 1 permanent stack of SPEED. Cost of sprinting is reduced by 35%."
         },
         "values": [],
@@ -2437,7 +2437,7 @@
             "tr": "Stop",
             "hu": "Stop",
             "zh": "阻止",
-            "zx": "阻止",
+            "zx": "",
             "en": "Stop"
         },
         "type": "brutality",
@@ -2452,7 +2452,7 @@
             "tr": "Dodging through a Behemoth's physical attack deals 250 stagger damage to its head.",
             "hu": "Dodging through a Behemoth's physical attack deals 250 stagger damage to its head.",
             "zh": "闪避巨兽的物理攻击会对其头部造成250点气绝伤害。",
-            "zx": "閃避巨獸的物理攻擊會對其頭部造成250點氣絕傷害。",
+            "zx": "",
             "en": "Dodging through a Behemoth's physical attack deals 250 stagger damage to its head."
         },
         "values": [],
@@ -2486,7 +2486,7 @@
             "tr": "After dodging through an attack, grant a {shield} health shield to all Slayers. Stacks up to {max} shield.",
             "hu": "After dodging through an attack, grant a {shield} health shield to all Slayers. Stacks up to {max} shield.",
             "zh": "闪避攻击后，使所有队友获得{shield}护盾。最大{max}护盾。",
-            "zx": "閃避攻擊後，使所有隊友獲得{shield}護盾。最大{max}護盾。",
+            "zx": "",
             "en": "After dodging through an attack, grant a {shield} health shield to all Slayers. Stacks up to {max} shield."
         },
         "values": [
@@ -2531,7 +2531,7 @@
             "tr": "Heal for 200 whenever a Behemoth is Staggered.",
             "hu": "Heal for 200 whenever a Behemoth is Staggered.",
             "zh": "巨兽气绝时，自身恢复200点血量。",
-            "zx": "巨獸氣絕時，自身恢復200點血量。",
+            "zx": "",
             "en": "Heal for 200 whenever a Behemoth is Staggered."
         },
         "values": [],
@@ -2565,7 +2565,7 @@
             "tr": "Prevents you from being staggered on a 10 second cooldown.",
             "hu": "Prevents you from being staggered on a 10 second cooldown.",
             "zh": "10秒内免疫巨兽攻击时造成的失衡效果。",
-            "zx": "10秒內免疫巨獸攻擊時造成的失衡效果。",
+            "zx": "",
             "en": "Prevents you from being staggered on a 10 second cooldown."
         },
         "values": [],
@@ -2599,7 +2599,7 @@
             "tr": "While sheathed, you have 6 permanent SPEED. These stacks are lost when unsheathed.",
             "hu": "While sheathed, you have 6 permanent SPEED. These stacks are lost when unsheathed.",
             "zh": "武器收起来时，获得6层速度。武器出鞘后此效果失效。",
-            "zx": "武器收起來時，獲得6層速度。武器出鞘后此效果失效。",
+            "zx": "",
             "en": "While sheathed, you have 6 permanent SPEED. These stacks are lost when unsheathed."
         },
         "values": [],
@@ -2618,7 +2618,7 @@
             "tr": "Tactician",
             "hu": "Tactician",
             "zh": "策略师",
-            "zx": "策略師",
+            "zx": "",
             "en": "Tactician"
         },
         "type": "finesse",
@@ -2633,7 +2633,7 @@
             "tr": "After dodging through an attack, all nearby slayers gain +100% wound damage based on their core damage for their next hit.",
             "hu": "After dodging through an attack, all nearby slayers gain +100% wound damage based on their core damage for their next hit.",
             "zh": "闪避攻击后，使附近所有猎人下一击+100%创裂伤害。基于基础生命伤害。",
-            "zx": "閃避攻擊后，使附近所有獵人下一擊+100%創裂傷害。基於基礎生命傷害",
+            "zx": "",
             "en": "After dodging through an attack, all nearby slayers gain +100% wound damage based on their core damage for their next hit."
         },
         "values": [],
@@ -2667,7 +2667,7 @@
             "tr": "For every 400 HP you currently have, you have 1 Permanent MIGHT.",
             "hu": "For every 400 HP you currently have, you have 1 Permanent MIGHT.",
             "zh": "当前毎拥有400点血量，获得1层力量。",
-            "zx": "当前毎擁有400點血量，獲得1層力量。",
+            "zx": "",
             "en": "For every 400 HP you currently have, you have 1 Permanent MIGHT."
         },
         "values": [],
@@ -2701,7 +2701,7 @@
             "tr": "You have 4 Permanent stacks of VITALITY",
             "hu": "You have 4 Permanent stacks of VITALITY",
             "zh": "获得4层生命",
-            "zx": "獲得4層生命。",
+            "zx": "",
             "en": "You have 4 Permanent stacks of VITALITY"
         },
         "values": [],
@@ -2735,7 +2735,7 @@
             "tr": "Heal for 300 whenever a Behemoth is wounded",
             "hu": "Heal for 300 whenever a Behemoth is wounded",
             "zh": "巨兽部位创裂时，自身恢复300点血量",
-            "zx": "巨獸部位創裂時，自身恢復300點血量。",
+            "zx": "",
             "en": "Heal for 300 whenever a Behemoth is wounded"
         },
         "values": [],
@@ -2769,7 +2769,7 @@
             "tr": "Immune to Chilled status.",
             "hu": "Immune to Chilled status.",
             "zh": "免疫冻伤。",
-            "zx": "免疫凍傷。",
+            "zx": "",
             "en": "Immune to Chilled status."
         },
         "values": [],
@@ -2788,7 +2788,7 @@
             "tr": "Water",
             "hu": "Water",
             "zh": "水行",
-            "zx": "水行",
+            "zx": "",
             "en": "Water"
         },
         "type": "insight",
@@ -2803,7 +2803,7 @@
             "tr": "After dodging through a Behemoth attack, you will be immune to stagger and take 100% less damage from the next Behemoth attack within the next 45 seconds.",
             "hu": "After dodging through a Behemoth attack, you will be immune to stagger and take 100% less damage from the next Behemoth attack within the next 45 seconds.",
             "zh": "闪避攻击后，你将免疫失衡，并在45秒内受到的下一次巨兽攻击伤害降低100%。",
-            "zx": "閃避攻擊后，你將免疫失衡，並在45秒内受到的下一次巨獸攻擊傷害降低100%。",
+            "zx": "",
             "en": "After dodging through a Behemoth attack, you will be immune to stagger and take 100% less damage from the next Behemoth attack within the next 45 seconds."
         },
         "values": [],
@@ -2837,7 +2837,7 @@
             "tr": "After dodging through an attack, your next attack deals +{staggerDamage} stagger damage. Ranged swings and missiles can interrupt behemoth attacks.",
             "hu": "After dodging through an attack, your next attack deals +{staggerDamage} stagger damage. Ranged swings and missiles can interrupt behemoth attacks.",
             "zh": "闪避攻击后，下一击造成+{staggerDamage}%气绝伤害。并且远程攻击和飞弹可以打断巨兽。",
-            "zx": "閃避攻擊后，下一擊造成+{staggerDamage}%氣絕傷害。並且遠程攻擊和飛彈可以打斷巨獸。",
+            "zx": "",
             "en": "After dodging through an attack, your next attack deals +{staggerDamage} stagger damage. Ranged swings and missiles can interrupt behemoth attacks."
         },
         "values": [
@@ -2860,7 +2860,7 @@
             "pt": "Foco",
             "ru": "Focus",
             "zh": "集中",
-            "zx": "集中",
+            "zx": "",
             "tr": "Focus",
             "hu": "Focus",
             "en": "Focus"
@@ -2875,7 +2875,7 @@
             "pt": "Reduz o tempo de recarga da sua habilidade do Núcleo da Lanterna em {cooldown}%.",
             "ru": "Reduce the cooldown of your Lantern Core ability by {cooldown}%.",
             "zh": "灯笼核心能力的冷却时间缩短{cooldown}%。",
-            "zx": "燈籠核心能力的冷卻時間縮短{cooldown}%。",
+            "zx": "",
             "tr": "Reduce the cooldown of your Lantern Core ability by {cooldown}%.",
             "hu": "Reduce the cooldown of your Lantern Core ability by {cooldown}%.",
             "en": "Reduce the cooldown of your Lantern Core ability by {cooldown}%."
