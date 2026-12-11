@@ -10,7 +10,7 @@
             "pt": "Ácido",
             "ru": "Едкость",
             "zh": "刚柔并济",
-            "zx": "剛柔並濟"
+            "zx": ""
         },
         "type": "finesse",
         "effect": {
@@ -3558,7 +3558,7 @@
             "pt": "Galvanizado",
             "ru": "Электризация",
             "zh": "镀金",
-            "zx": "鍍金"
+            "zx": ""
         },
         "type": "finesse",
         "effect": {
@@ -7347,7 +7347,7 @@
             "pt": "Frenesi do Assassino",
             "ru": "Неистовство ассасина",
             "zh": "杀戮狂乱",
-            "zx": "殺戮狂亂"
+            "zx": ""
         },
         "type": "alacrity",
         "effect": {
@@ -8784,7 +8784,7 @@
             "pt": "Catalisador",
             "ru": "Катализация",
             "zh": "生物催化",
-            "zx": "生物催化"
+            "zx": "催化"
         },
         "type": "insight",
         "effect": {
@@ -9342,7 +9342,7 @@
             "pt": "Cascata",
             "ru": "Каскад",
             "zh": "助推剂",
-            "zx": "助推劑"
+            "zx": ""
         },
         "type": "insight",
         "effect": {
@@ -9489,7 +9489,7 @@
             "pt": "Implacável",
             "ru": "Неумолимость",
             "zh": "无情",
-            "zx": "無情"
+            "zx": ""
         },
         "type": "finesse",
         "effect": {
@@ -9641,7 +9641,7 @@
             "pt": "Pulso",
             "ru": "Пульсация",
             "zh": "脉冲",
-            "zx": "脈衝"
+            "zx": ""
         },
         "type": "finesse",
         "effect": {
@@ -9799,7 +9799,7 @@
             "pt": "Estrategista",
             "ru": "Тактик",
             "zh": "策略师",
-            "zx": "策略師"
+            "zx": ""
         },
         "type": "finesse",
         "effect": {
@@ -9995,7 +9995,7 @@
             "pt": "Égide",
             "ru": "Эгида",
             "zh": "护盾之拥",
-            "zx": "護盾之擁"
+            "zx": ""
         },
         "type": "fortitude",
         "effect": {
@@ -10341,7 +10341,7 @@
             "pt": "Disparada",
             "ru": "Наступление",
             "zh": "冲刺",
-            "zx": "衝刺"
+            "zx": ""
         },
         "type": "finesse",
         "effect": {
@@ -10508,7 +10508,7 @@
             "pt": "Descida",
             "ru": "Трофей",
             "zh": "气力",
-            "zx": "气力"
+            "zx": ""
         },
         "type": "insight",
         "effect": {
@@ -10651,7 +10651,7 @@
             "pt": "Rolamento",
             "ru": "Кувырок",
             "zh": "回避",
-            "zx": "回避"
+            "zx": ""
         },
         "type": "alacrity",
         "effect": {
@@ -10786,7 +10786,7 @@
             "pt": "Parar",
             "ru": "Стоп",
             "zh": "阻止",
-            "zx": "阻止"
+            "zx": ""
         },
         "type": "brutality",
         "effect": {
@@ -10922,7 +10922,7 @@
             "ja": "回帰",
             "pt": "Reciclagem",
             "zh": "精准",
-            "zx": "精準"
+            "zx": ""
         },
         "type": "finesse",
         "effect": {
@@ -11087,7 +11087,7 @@
             "ja": "転換",
             "pt": "Redução",
             "zh": "转换",
-            "zx": "轉換"
+            "zx": ""
         },
         "type": "brutality",
         "effect": {
@@ -11246,7 +11246,7 @@
             "ja": "回心",
             "pt": "Reutilizar",
             "zh": "回心",
-            "zx": "回心"
+            "zx": ""
         },
         "type": "insight",
         "effect": {
@@ -11463,7 +11463,7 @@
             "ja": "火",
             "pt": "Fogo",
             "zh": "战火",
-            "zx": "戰火"
+            "zx": ""
         },
         "type": "finesse",
         "effect": {
@@ -11651,7 +11651,7 @@
             "ja": "地",
             "pt": "Terra",
             "zh": "盾影",
-            "zx": "盾影"
+            "zx": ""
         },
         "type": "brutality",
         "effect": {
@@ -11784,7 +11784,7 @@
             "pt": "Água",
             "ja": "水",
             "zh": "水行",
-            "zx": "水行"
+            "zx": ""
         },
         "type": "fortitude",
         "effect": {
@@ -11912,7 +11912,7 @@
             "pt": "Inércia",
             "es": "Inercia",
             "zh": "惯量",
-            "zx": "慣量"
+            "zx": ""
         },
         "type": "alacrity",
         "effect": {
@@ -12309,7 +12309,7 @@
             "pt": "Conservação",
             "es": "Conservación",
             "zh": "守恒",
-            "zx": "守恆"
+            "zx": ""
         },
         "type": "fortitude",
         "effect": {
@@ -12467,7 +12467,7 @@
             "es": "Caza de la manada",
             "ja": "獣狩",
             "zh": "兽狩",
-            "zx": "獸狩"
+            "zx": ""
         },
         "type": "brutality",
         "effect": {
@@ -12655,7 +12655,7 @@
             "es": "Caminante de la manada",
             "ja": "獣力",
             "zh": "兽力",
-            "zx": "獸力"
+            "zx": ""
         },
         "type": "alacrity",
         "effect": {
@@ -12776,7 +12776,7 @@
             "pt": "Chama-Fauna",
             "es": "Llamada de la manada",
             "zh": "兽军",
-            "zx": "獸軍"
+            "zx": ""
         },
         "type": "insight",
         "effect": {

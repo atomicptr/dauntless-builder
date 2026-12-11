@@ -1632,7 +1632,7 @@
             "pt": "Couraça de Placa Infernal",
             "ru": "Адская кираса",
             "zh": "狱鳞胸甲",
-            "zx": "獄鱗胸甲"
+            "zx": ""
         },
         "type": "torso",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/hellion/HellplateCuirass.png",
@@ -1698,7 +1698,7 @@
             "pt": "Grevas de Placa Infernal",
             "ru": "Адские поножи",
             "zh": "狱鳞护腿",
-            "zx": "獄鱗護腿"
+            "zx": ""
         },
         "type": "legs",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/hellion/HellplateGreaves.png",
@@ -1764,7 +1764,7 @@
             "pt": "Garras do Enxame",
             "ru": "Тиски роя",
             "zh": "蜂群之爪",
-            "zx": "蜂群之爪"
+            "zx": ""
         },
         "type": "arms",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/kharabak/ClutchesOfTheSwarm.png",
@@ -1830,7 +1830,7 @@
             "pt": "Dança do Enxame",
             "ru": "Танец роя",
             "zh": "蜂群之舞",
-            "zx": "蜂群之舞"
+            "zx": ""
         },
         "type": "legs",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/kharabak/DanceOfTheSwarm.png",
@@ -1896,7 +1896,7 @@
             "pt": "Olho do Enxame",
             "ru": "Око роя",
             "zh": "蜂群之眼",
-            "zx": "蜂群之眼"
+            "zx": ""
         },
         "type": "head",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/kharabak/EyeOfTheSwarm.png",
@@ -1962,7 +1962,7 @@
             "pt": "Couraça do Enxame",
             "ru": "Панцирь роя",
             "zh": "蜂群之壳",
-            "zx": "蜂群之殼"
+            "zx": ""
         },
         "type": "torso",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/kharabak/ShellOfTheSwarm.png",
@@ -2292,7 +2292,7 @@
             "pt": "Olhar Chocante",
             "ru": "Диэлектрическая маска",
             "zh": "震撼之视",
-            "zx": "震撼之視"
+            "zx": ""
         },
         "type": "head",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/nayzaga/ShockingGaze.png",
@@ -2358,7 +2358,7 @@
             "pt": "Aperto Chocante",
             "ru": "Диэлектрическая перчатки",
             "zh": "震撼之握",
-            "zx": "震撼之握"
+            "zx": ""
         },
         "type": "arms",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/nayzaga/ShockingGrasp.png",
@@ -2424,7 +2424,7 @@
             "pt": "Coração Chocante",
             "ru": "Диэлектрическая сюртук",
             "zh": "震撼之心",
-            "zx": "震撼之心"
+            "zx": ""
         },
         "type": "torso",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/nayzaga/ShockingHeart.png",
@@ -2490,7 +2490,7 @@
             "pt": "Passo Chocante",
             "ru": "Диэлектрическая сапоги",
             "zh": "震撼之步",
-            "zx": "震撼之歩"
+            "zx": ""
         },
         "type": "legs",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/nayzaga/ShockingStride.png",
@@ -2556,7 +2556,7 @@
             "pt": "Braços de Gelo",
             "ru": "Десницы льда",
             "zh": "攀冰之臂",
-            "zx": "攀冰之臂"
+            "zx": ""
         },
         "type": "arms",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/pangar/ArmsOfIce.png",
@@ -2622,7 +2622,7 @@
             "pt": "Testa de Gelo",
             "ru": "Чело льда",
             "zh": "攀冰之眉",
-            "zx": "攀冰之眉"
+            "zx": ""
         },
         "type": "head",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/pangar/BrowOfIce.png",
@@ -2688,7 +2688,7 @@
             "pt": "Cerne de Gelo",
             "ru": "Незыблемость льда",
             "zh": "攀冰之芯",
-            "zx": "攀冰之芯"
+            "zx": ""
         },
         "type": "torso",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/pangar/CoreOfIce.png",
@@ -2754,7 +2754,7 @@
             "pt": "Pé de Gelo",
             "ru": "Стопы льда",
             "zh": "攀冰之足",
-            "zx": "攀冰之足"
+            "zx": ""
         },
         "type": "legs",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/pangar/FeetOfIce.png",
@@ -2820,7 +2820,7 @@
             "pt": "Botas de Espinhos",
             "ru": "Шипастые сапоги",
             "zh": "尖刺长靴",
-            "zx": "尖刺長靴"
+            "zx": ""
         },
         "type": "legs",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/quillshot/QuillspikeBoots.png",
@@ -2886,7 +2886,7 @@
             "pt": "Luvas de Espinhos",
             "ru": "Шипастые перчатки",
             "zh": "尖刺钉握",
-            "zx": "尖刺釘握"
+            "zx": ""
         },
         "type": "arms",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/quillshot/QuillspikeGrips.png",
@@ -2952,7 +2952,7 @@
             "pt": "Jaqueta de Espinhos",
             "ru": "Шипастый жилет",
             "zh": "尖刺外套",
-            "zx": "尖刺外套"
+            "zx": ""
         },
         "type": "torso",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/quillshot/QuillspikeJacket.png",
@@ -3018,7 +3018,7 @@
             "pt": "Máscara de Espinhos",
             "ru": "Шипастая маска",
             "zh": "尖刺面具",
-            "zx": "尖刺面具"
+            "zx": ""
         },
         "type": "head",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/quillshot/QuillspikeMask.png",
@@ -3084,7 +3084,7 @@
             "pt": "Coroa da Luz",
             "ru": "Средоточие света",
             "zh": "光之皇冠",
-            "zx": "光之皇冠"
+            "zx": ""
         },
         "type": "head",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/rezakiri/LightsCrown.png",
@@ -3150,7 +3150,7 @@
             "pt": "Refúgio da Luz",
             "ru": "Пристанище света",
             "zh": "光之庇护",
-            "zx": "光之庇護"
+            "zx": ""
         },
         "type": "arms",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/rezakiri/LightsRefuge.png",
@@ -3216,7 +3216,7 @@
             "pt": "Virtude da Luz",
             "ru": "Добродетель света",
             "zh": "光之美德",
-            "zx": "光之美德"
+            "zx": ""
         },
         "type": "torso",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/rezakiri/LightsVirtue.png",
@@ -3282,7 +3282,7 @@
             "pt": "Caminhada da Luz",
             "ru": "Вознесение света",
             "zh": "光之步伐",
-            "zx": "光之歩伐"
+            "zx": ""
         },
         "type": "legs",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/rezakiri/LightsWalk.png",
@@ -3417,7 +3417,7 @@
             "pt": "Máscara da Fissura",
             "ru": "Личина разлома",
             "zh": "真实的伪装",
-            "zx": "真實的偽裝"
+            "zx": ""
         },
         "type": "head",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/riftstalker/GuiseOfTheRift.png",
@@ -3483,7 +3483,7 @@
             "pt": "Manoplas da Fissura",
             "ru": "Рукавицы разлома",
             "zh": "无私的掠夺",
-            "zx": "無私的掠奪"
+            "zx": ""
         },
         "type": "arms",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/riftstalker/HandsOfTheRift.png",
@@ -3549,7 +3549,7 @@
             "pt": "Manto da Fissura",
             "ru": "Покров разлома",
             "zh": "直白的遮掩",
-            "zx": "直白的遮掩"
+            "zx": ""
         },
         "type": "torso",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/riftstalker/MantleOfTheRift.png",
@@ -3615,7 +3615,7 @@
             "pt": "Passos-longos da Fissura",
             "ru": "Скитальцы разлома",
             "zh": "凝滞的疾驰",
-            "zx": "凝滯的疾馳"
+            "zx": ""
         },
         "type": "legs",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/riftstalker/StridersOfTheRift.png",
@@ -3681,7 +3681,7 @@
             "pt": "Luvas de Plumas de Shrike",
             "ru": "Перчатки из Шрайка",
             "zh": "伯劳鸟护手",
-            "zx": "伯勞鳥護手"
+            "zx": ""
         },
         "type": "arms",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/shrike/ShrikedownGloves.png",
@@ -3747,7 +3747,7 @@
             "pt": "Grevas de Plumas de Shrike",
             "ru": "Поножи из Шрайка",
             "zh": "伯劳鸟长靴",
-            "zx": "伯勞鳥長靴"
+            "zx": ""
         },
         "type": "legs",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/shrike/ShrikedownGreaves.png",
@@ -3813,7 +3813,7 @@
             "pt": "Elmo de Plumas de Shrike",
             "ru": "Шлем из Шрайка",
             "zh": "伯劳鸟头盔",
-            "zx": "伯勞鳥頭盔"
+            "zx": ""
         },
         "type": "head",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/shrike/ShrikedownHelm.png",
@@ -3879,7 +3879,7 @@
             "pt": "Placas de Plumas de Shrike",
             "ru": "Кираса из Шрайка",
             "zh": "伯劳鸟胸甲",
-            "zx": "伯勞鳥胸甲"
+            "zx": ""
         },
         "type": "torso",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/shrike/ShrikedownPlate.png",
@@ -3945,7 +3945,7 @@
             "pt": "Abraço Sombrio",
             "ru": "Повеление тьмы",
             "zh": "黑暗之拥",
-            "zx": "黑暗之擁"
+            "zx": ""
         },
         "type": "arms",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/shrowd/DarkEmbrace.png",
@@ -4011,7 +4011,7 @@
             "pt": "Medula Sombria",
             "ru": "Сущность тьмы",
             "zh": "黑暗魂髓",
-            "zx": "黑暗魂髓"
+            "zx": ""
         },
         "type": "torso",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/shrowd/DarkMarrow.png",
@@ -4077,7 +4077,7 @@
             "pt": "Caminho Sombrio",
             "ru": "Путь тьмы",
             "zh": "黑暗之路",
-            "zx": "黑暗之路"
+            "zx": ""
         },
         "type": "legs",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/shrowd/DarkPath.png",
@@ -4143,7 +4143,7 @@
             "pt": "Vigia Sombrio",
             "ru": "Образ тьмы",
             "zh": "黑暗守望",
-            "zx": "黑暗守望"
+            "zx": ""
         },
         "type": "head",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/shrowd/DarkWatch.png",
@@ -4262,7 +4262,7 @@
             "pt": "Coração de Pedra",
             "ru": "Бастион камня",
             "zh": "磐岩之心",
-            "zx": "磐岩之心"
+            "zx": ""
         },
         "type": "torso",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/skarn/HeartOfStone.png",
@@ -4328,7 +4328,7 @@
             "pt": "Força Rochosa",
             "ru": "Мощь камня",
             "zh": "磐岩之力",
-            "zx": "磐岩之力"
+            "zx": ""
         },
         "type": "arms",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/skarn/MightOfStone.png",
@@ -4394,7 +4394,7 @@
             "pt": "Pilares de Pedra",
             "ru": "Каменные опоры",
             "zh": "磐岩之柱",
-            "zx": "磐岩之柱"
+            "zx": ""
         },
         "type": "legs",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/skarn/PillarsOfStone.png",
@@ -4460,7 +4460,7 @@
             "pt": "Visão de Pedra",
             "ru": "Каменная корона",
             "zh": "磐岩之视",
-            "zx": "磐岩之視"
+            "zx": ""
         },
         "type": "head",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/skarn/SightOfStone.png",
@@ -4526,7 +4526,7 @@
             "pt": "Botas Skraevwing",
             "ru": "Скрейвокрылые Сапоги",
             "zh": "奇异之靴",
-            "zx": "奇異之靴"
+            "zx": ""
         },
         "type": "legs",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/skraev/SkraevwingBoots.png",
@@ -4592,7 +4592,7 @@
             "pt": "Luvas Skraevwing",
             "ru": "Скрейвокрылые Перчатки",
             "zh": "奇异手套",
-            "zx": "奇異手套"
+            "zx": ""
         },
         "type": "arms",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/skraev/SkraevwingGloves.png",
@@ -4658,7 +4658,7 @@
             "pt": "Capacete Skraewing",
             "ru": "Скрейвокрылый Шлем",
             "zh": "速步头盔",
-            "zx": "速歩頭盔"
+            "zx": ""
         },
         "type": "head",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/skraev/SkraevwingHelmet.png",
@@ -4724,7 +4724,7 @@
             "pt": "Jaqueta Skraevwing",
             "ru": "Скрейвокрылая кираса",
             "zh": "斜纹外套",
-            "zx": "斜紋外套"
+            "zx": ""
         },
         "type": "torso",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/skraev/SkraevwingJacket.png",
@@ -4790,7 +4790,7 @@
             "pt": "Botas Relâmpago",
             "ru": "Грозовые сапоги",
             "zh": "闪雷胫足",
-            "zx": "閃雷脛足"
+            "zx": ""
         },
         "type": "legs",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/stormclaw/LightningBoots.png",
@@ -4856,7 +4856,7 @@
             "pt": "Luvas Relâmpago",
             "ru": "Грозовые щитки",
             "zh": "闪雷笼手",
-            "zx": "閃雷籠手"
+            "zx": ""
         },
         "type": "arms",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/stormclaw/LightningGloves.png",
@@ -4922,7 +4922,7 @@
             "pt": "Elmo Relâmpago",
             "ru": "Грозовой шлем",
             "zh": "闪雷武盔",
-            "zx": "閃雷武盔"
+            "zx": ""
         },
         "type": "head",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/stormclaw/LightningHelm.png",
@@ -4988,7 +4988,7 @@
             "pt": "Peitoral Relâmpago",
             "ru": "Грозовая кираса",
             "zh": "闪雷扎甲",
-            "zx": "閃雷扎甲"
+            "zx": ""
         },
         "type": "torso",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/stormclaw/LightningPlate.png",
@@ -5054,7 +5054,7 @@
             "pt": "Égide da Bravura",
             "ru": "Эгида Доблести",
             "zh": "英勇之佑",
-            "zx": "英勇之佑"
+            "zx": ""
         },
         "type": "torso",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/valomyr/AegisOfValour.png",
@@ -5120,7 +5120,7 @@
             "pt": "Elmo da Bravura",
             "ru": "Шлем доблести",
             "zh": "英勇之冠",
-            "zx": "英勇之冠"
+            "zx": ""
         },
         "type": "head",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/valomyr/CrestOfValour.png",
@@ -5186,7 +5186,7 @@
             "pt": "Manoplas da Bravura",
             "ru": "Рукавицы доблести",
             "zh": "英勇之驭",
-            "zx": "英勇之馭"
+            "zx": ""
         },
         "type": "arms",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/valomyr/GauntletsOfValour.png",
@@ -5252,7 +5252,7 @@
             "pt": "Grevas da Bravura",
             "ru": "Рукавицы доблести",
             "zh": "英勇之驾",
-            "zx": "英勇之駕"
+            "zx": ""
         },
         "type": "legs",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/valomyr/GreavesOfValour.png",
@@ -5318,7 +5318,7 @@
             "pt": "Aperto de Malkarion",
             "ru": "Неприклонность Малкариона",
             "zh": "风雷恒",
-            "zx": "雷風恒"
+            "zx": ""
         },
         "type": "arms",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/malkarion/MalkarionsGrasp.png",
@@ -5384,7 +5384,7 @@
             "pt": "Marcha de Malkarion",
             "ru": "Молниеносность Малкариона",
             "zh": "山泽损",
-            "zx": "山澤損"
+            "zx": ""
         },
         "type": "legs",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/malkarion/MalkarionsMarch.png",
@@ -5450,7 +5450,7 @@
             "pt": "Visão de Malkarion",
             "ru": "Лик Малкариона",
             "zh": "风雷益",
-            "zx": "風雷益"
+            "zx": ""
         },
         "type": "head",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/malkarion/MalkarionsSight.png",
@@ -5516,7 +5516,7 @@
             "pt": "Alma de Malkarion",
             "ru": "Душа Малкариона",
             "zh": "山地剥",
-            "zx": "山地剥"
+            "zx": ""
         },
         "type": "torso",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/malkarion/MalkarionsSoul.png",
@@ -5582,7 +5582,7 @@
             "pt": "Apogeu do Torgadoro",
             "ru": "Жерло Торгадоро",
             "zh": "煜熠之尖峰",
-            "zx": "煜熠之尖峰"
+            "zx": ""
         },
         "type": "head",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/torgadoro/TorgadorosApex.png",
@@ -5648,7 +5648,7 @@
             "pt": "Músculo do Torgadoro",
             "ru": "Сила Торгадоро",
             "zh": "儵烁之峦嶂",
-            "zx": "儵爍之巒嶂"
+            "zx": ""
         },
         "type": "arms",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/torgadoro/TorgadorosBrawn.png",
@@ -5714,7 +5714,7 @@
             "pt": "Cerne do Torgadoro",
             "ru": "Ядро Торгадоро",
             "zh": "炎爚之覆罩",
-            "zx": "炎爚之覆罩"
+            "zx": ""
         },
         "type": "torso",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/torgadoro/TorgadorosCore.png",
@@ -5780,7 +5780,7 @@
             "pt": "Passo do Torgadoro",
             "ru": "Рокот Торгадоро",
             "zh": "灼火之基岩",
-            "zx": "灼火之基岩"
+            "zx": ""
         },
         "type": "legs",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/torgadoro/TorgadorosGait.png",
@@ -5846,7 +5846,7 @@
             "pt": "Abraço do Thrax",
             "ru": "Хитрость Тракса",
             "zh": "邪术之拥",
-            "zx": "邪術之擁"
+            "zx": ""
         },
         "type": "arms",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/thrax/ThraxsEmbrace.png",
@@ -5912,7 +5912,7 @@
             "pt": "Astúcia do Thrax",
             "ru": "Изворотливость Тракса",
             "zh": "真主圣意",
-            "zx": "真主聖意"
+            "zx": ""
         },
         "type": "legs",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/thrax/ThraxsGuile.png",
@@ -5978,7 +5978,7 @@
             "pt": "Urro do Thrax",
             "ru": "Рык Тракса",
             "zh": "崩溃尖啸",
-            "zx": "崩潰尖嘯"
+            "zx": ""
         },
         "type": "head",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/thrax/ThraxsScream.png",
@@ -6044,7 +6044,7 @@
             "pt": "Sombra do Thrax",
             "ru": "Тень Тракса",
             "zh": "蠕行暗影",
-            "zx": "蠕行暗影"
+            "zx": ""
         },
         "type": "torso",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/thrax/ThraxsShadow.png",
@@ -6110,7 +6110,7 @@
             "pt": "Tronco Agárico",
             "ru": "Агариковый штамб",
             "zh": "疖肿枝干",
-            "zx": "癤腫枝幹"
+            "zx": ""
         },
         "type": "torso",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/agarus/AgaricBole.png",
@@ -6176,7 +6176,7 @@
             "pt": "Galhos Agáricos",
             "ru": "Агариковые ветви",
             "zh": "乌红藻蕨",
-            "zx": "烏紅藻蕨"
+            "zx": ""
         },
         "type": "arms",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/agarus/AgaricBranches.png",
@@ -6242,7 +6242,7 @@
             "pt": "Copa Agárica",
             "ru": "Агариковая шляпка",
             "zh": "青褶天盖",
-            "zx": "青褶天蓋"
+            "zx": ""
         },
         "type": "head",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/agarus/AgaricCanopy.png",
@@ -6308,7 +6308,7 @@
             "pt": "Raízes Agáricas",
             "ru": "Агариковые корни",
             "zh": "菌囊根茎",
-            "zx": "菌囊根莖"
+            "zx": ""
         },
         "type": "legs",
         "icon": "https://cdn.jsdelivr.net/gh/atomicptr/dauntless-builder@master/static/icons/unforged/armours/agarus/AgaricRoots.png",

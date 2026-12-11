@@ -514,7 +514,7 @@
             "tr": "Hellplate Cuirass",
             "hu": "Hellplate Cuirass",
             "zh": "狱鳞胸甲",
-            "zx": "獄鱗胸甲",
+            "zx": "",
             "en": "Hellplate Cuirass"
         },
         "type": "torso",
@@ -624,7 +624,7 @@
             "tr": "Hellplate Greaves",
             "hu": "Hellplate Greaves",
             "zh": "狱鳞护腿",
-            "zx": "獄鱗護腿",
+            "zx": "",
             "en": "Hellplate Greaves"
         },
         "type": "legs",
@@ -675,7 +675,7 @@
             "tr": "Phaelanx's Spearhead",
             "hu": "Phaelanx's Spearhead",
             "zh": "百战盔",
-            "zx": "百戰盔",
+            "zx": "",
             "en": "Phaelanx's Spearhead"
         },
         "type": "head",
@@ -735,7 +735,7 @@
             "tr": "Phaelanx's Vanguard",
             "hu": "Phaelanx's Vanguard",
             "zh": "钢铁之心",
-            "zx": "鋼鐵之心",
+            "zx": "",
             "en": "Phaelanx's Vanguard"
         },
         "type": "torso",
@@ -785,7 +785,7 @@
             "tr": "Phaelanx's Firearms",
             "hu": "Phaelanx's Firearms",
             "zh": "血之魂",
-            "zx": "血之魂",
+            "zx": "",
             "en": "Phaelanx's Firearms"
         },
         "type": "arms",
@@ -845,7 +845,7 @@
             "tr": "Phaelanx's Heatsinks",
             "hu": "Phaelanx's Heatsinks",
             "zh": "飞翼靴",
-            "zx": "飛翼靴",
+            "zx": "",
             "en": "Phaelanx's Heatsinks"
         },
         "type": "legs",
@@ -896,7 +896,7 @@
             "tr": "Torgadoro's Apex",
             "hu": "Torgadoro's Apex",
             "zh": "煜熠之尖峰",
-            "zx": "煜熠之尖峰",
+            "zx": "",
             "en": "Torgadoro's Apex"
         },
         "type": "head",
@@ -956,7 +956,7 @@
             "tr": "Torgadoro's Core",
             "hu": "Torgadoro's Core",
             "zh": "炎爚之覆罩",
-            "zx": "炎爚之覆罩",
+            "zx": "",
             "en": "Torgadoro's Core"
         },
         "type": "torso",
@@ -1006,7 +1006,7 @@
             "tr": "Torgadoro's Brawn",
             "hu": "Torgadoro's Brawn",
             "zh": "儵烁之峦嶂",
-            "zx": "儵爍之巒嶂",
+            "zx": "",
             "en": "Torgadoro's Brawn"
         },
         "type": "arms",
@@ -1066,7 +1066,7 @@
             "tr": "Torgadoro's Gait",
             "hu": "Torgadoro's Gait",
             "zh": "灼火之基岩",
-            "zx": "灼火之基岩",
+            "zx": "",
             "en": "Torgadoro's Gait"
         },
         "type": "legs",
@@ -1338,7 +1338,7 @@
             "tr": "Wülf Mane",
             "hu": "Wülf Mane",
             "zh": "狼套",
-            "zx": "狼套",
+            "zx": "",
             "en": "Wülf Mane"
         },
         "type": "head",
@@ -1398,7 +1398,7 @@
             "tr": "Wülf Plate",
             "hu": "Wülf Plate",
             "zh": "狼鳞",
-            "zx": "狼鱗",
+            "zx": "",
             "en": "Wülf Plate"
         },
         "type": "torso",
@@ -1448,7 +1448,7 @@
             "tr": "Wülf Claws",
             "hu": "Wülf Claws",
             "zh": "狼爪",
-            "zx": "狼爪",
+            "zx": "",
             "en": "Wülf Claws"
         },
         "type": "arms",
@@ -1508,7 +1508,7 @@
             "tr": "Wülf Paws",
             "hu": "Wülf Paws",
             "zh": "狼腿",
-            "zx": "狼腿",
+            "zx": "",
             "en": "Wülf Paws"
         },
         "type": "legs",
@@ -1559,7 +1559,7 @@
             "tr": "Brow of Ice",
             "hu": "Brow of Ice",
             "zh": "攀冰之眉",
-            "zx": "攀冰之眉",
+            "zx": "",
             "en": "Brow of Ice"
         },
         "type": "head",
@@ -1619,7 +1619,7 @@
             "tr": "Core of Ice",
             "hu": "Core of Ice",
             "zh": "攀冰之芯",
-            "zx": "攀冰之芯",
+            "zx": "",
             "en": "Core of Ice"
         },
         "type": "torso",
@@ -1669,7 +1669,7 @@
             "tr": "Arms of Ice",
             "hu": "Arms of Ice",
             "zh": "攀冰之臂",
-            "zx": "攀冰之臂",
+            "zx": "",
             "en": "Arms of Ice"
         },
         "type": "arms",
@@ -1729,7 +1729,7 @@
             "tr": "Feet of Ice",
             "hu": "Feet of Ice",
             "zh": "攀冰之足",
-            "zx": "攀冰之足",
+            "zx": "",
             "en": "Feet of Ice"
         },
         "type": "legs",
@@ -1780,7 +1780,7 @@
             "tr": "Quillspike Mask",
             "hu": "Quillspike Mask",
             "zh": "尖刺面具",
-            "zx": "尖刺面具",
+            "zx": "",
             "en": "Quillspike Mask"
         },
         "type": "head",
@@ -1840,7 +1840,7 @@
             "tr": "Quillspike Jacket",
             "hu": "Quillspike Jacket",
             "zh": "尖刺外套",
-            "zx": "尖刺外套",
+            "zx": "",
             "en": "Quillspike Jacket"
         },
         "type": "torso",
@@ -1890,7 +1890,7 @@
             "tr": "Quillspike Grips",
             "hu": "Quillspike Grips",
             "zh": "尖刺钉握",
-            "zx": "尖刺釘握",
+            "zx": "",
             "en": "Quillspike Grips"
         },
         "type": "arms",
@@ -1950,7 +1950,7 @@
             "tr": "Quillspike Boots",
             "hu": "Quillspike Boots",
             "zh": "尖刺长靴",
-            "zx": "尖刺長靴",
+            "zx": "",
             "en": "Quillspike Boots"
         },
         "type": "legs",
@@ -2001,7 +2001,7 @@
             "tr": "Skraevwing Helmet",
             "hu": "Skraevwing Helmet",
             "zh": "速歩头盔",
-            "zx": "速歩頭盔",
+            "zx": "",
             "en": "Skraevwing Helmet"
         },
         "type": "head",
@@ -2061,7 +2061,7 @@
             "tr": "Skraevwing Jacket",
             "hu": "Skraevwing Jacket",
             "zh": "斜纹外套",
-            "zx": "斜紋外套",
+            "zx": "",
             "en": "Skraevwing Jacket"
         },
         "type": "torso",
@@ -2111,7 +2111,7 @@
             "tr": "Skraevwing Gloves",
             "hu": "Skraevwing Gloves",
             "zh": "奇异手套",
-            "zx": "奇異手套",
+            "zx": "",
             "en": "Skraevwing Gloves"
         },
         "type": "arms",
@@ -2171,7 +2171,7 @@
             "tr": "Skraevwing Boots",
             "hu": "Skraevwing Boots",
             "zh": "奇异之靴",
-            "zx": "奇異之靴",
+            "zx": "",
             "en": "Skraevwing Boots"
         },
         "type": "legs",
@@ -2222,7 +2222,7 @@
             "tr": "Adversary's Guile",
             "hu": "Adversary's Guile",
             "zh": "霜牙之引",
-            "zx": "霜牙之引",
+            "zx": "",
             "en": "Adversary's Guile"
         },
         "type": "head",
@@ -2282,7 +2282,7 @@
             "tr": "Adversary's Pride",
             "hu": "Adversary's Pride",
             "zh": "霜牙之傲",
-            "zx": "霜牙之傲",
+            "zx": "",
             "en": "Adversary's Pride"
         },
         "type": "torso",
@@ -2332,7 +2332,7 @@
             "tr": "Düşmanın Gazabı",
             "hu": "Adversary's Wrath",
             "zh": "霜牙之怒",
-            "zx": "霜牙之怒",
+            "zx": "",
             "en": "Adversary's Wrath"
         },
         "type": "arms",
@@ -2392,7 +2392,7 @@
             "tr": "Adversary's Drive",
             "hu": "Adversary's Drive",
             "zh": "霜牙之力",
-            "zx": "霜牙之力",
+            "zx": "",
             "en": "Adversary's Drive"
         },
         "type": "legs",
@@ -2664,7 +2664,7 @@
             "tr": "Malkarion's Sight",
             "hu": "Malkarion's Sight",
             "zh": "风雷益",
-            "zx": "風雷益",
+            "zx": "",
             "en": "Malkarion's Sight"
         },
         "type": "head",
@@ -2724,7 +2724,7 @@
             "tr": "Malkarion's Soul",
             "hu": "Malkarion's Soul",
             "zh": "山地剥",
-            "zx": "山地剥",
+            "zx": "",
             "en": "Malkarion's Soul"
         },
         "type": "torso",
@@ -2774,7 +2774,7 @@
             "tr": "Malkarion's Grasp",
             "hu": "Malkarion's Grasp",
             "zh": "雷风恒",
-            "zx": "雷風恒",
+            "zx": "",
             "en": "Malkarion's Grasp"
         },
         "type": "arms",
@@ -2834,7 +2834,7 @@
             "tr": "Malkarion's March",
             "hu": "Malkarion's March",
             "zh": "山泽损",
-            "zx": "山澤損",
+            "zx": "",
             "en": "Malkarion's March"
         },
         "type": "legs",
@@ -2885,7 +2885,7 @@
             "tr": "Shocking Gaze",
             "hu": "Shocking Gaze",
             "zh": "震撼之视",
-            "zx": "震撼之視",
+            "zx": "",
             "en": "Shocking Gaze"
         },
         "type": "head",
@@ -2945,7 +2945,7 @@
             "tr": "Shocking Heart",
             "hu": "Shocking Heart",
             "zh": "震撼之心",
-            "zx": "震撼之心",
+            "zx": "",
             "en": "Shocking Heart"
         },
         "type": "torso",
@@ -2995,7 +2995,7 @@
             "tr": "Shocking Grasp",
             "hu": "Shocking Grasp",
             "zh": "震撼之握",
-            "zx": "震撼之握",
+            "zx": "",
             "en": "Shocking Grasp"
         },
         "type": "arms",
@@ -3055,7 +3055,7 @@
             "tr": "Shocking Stride",
             "hu": "Shocking Stride",
             "zh": "震撼之歩",
-            "zx": "震撼之歩",
+            "zx": "",
             "en": "Shocking Stride"
         },
         "type": "legs",
@@ -3106,7 +3106,7 @@
             "tr": "Bladed Mask",
             "hu": "Bladed Mask",
             "zh": "刃面罩",
-            "zx": "刃面罩",
+            "zx": "",
             "en": "Bladed Mask"
         },
         "type": "head",
@@ -3166,7 +3166,7 @@
             "tr": "Bladed Jacket",
             "hu": "Bladed Jacket",
             "zh": "刃服",
-            "zx": "刃服",
+            "zx": "",
             "en": "Bladed Jacket"
         },
         "type": "torso",
@@ -3216,7 +3216,7 @@
             "tr": "Bladed Gloves",
             "hu": "Bladed Gloves",
             "zh": "刃套",
-            "zx": "刃套",
+            "zx": "",
             "en": "Bladed Gloves"
         },
         "type": "arms",
@@ -3276,7 +3276,7 @@
             "tr": "Bladed Boots",
             "hu": "Bladed Boots",
             "zh": "刃靴",
-            "zx": "刃靴",
+            "zx": "",
             "en": "Bladed Boots"
         },
         "type": "legs",
@@ -3327,7 +3327,7 @@
             "tr": "Shrikedown Helm",
             "hu": "Shrikedown Helm",
             "zh": "伯劳鸟头盔",
-            "zx": "伯勞鳥頭盔",
+            "zx": "",
             "en": "Shrikedown Helm"
         },
         "type": "head",
@@ -3387,7 +3387,7 @@
             "tr": "Shrikedown Plate",
             "hu": "Shrikedown Plate",
             "zh": "伯劳鸟胸甲",
-            "zx": "伯勞鳥胸甲",
+            "zx": "",
             "en": "Shrikedown Plate"
         },
         "type": "torso",
@@ -3437,7 +3437,7 @@
             "tr": "Shrikedown Gloves",
             "hu": "Shrikedown Gloves",
             "zh": "伯劳鸟护手",
-            "zx": "伯勞鳥護手",
+            "zx": "",
             "en": "Shrikedown Gloves"
         },
         "type": "arms",
@@ -3497,7 +3497,7 @@
             "tr": "Shrikedown Greaves",
             "hu": "Shrikedown Greaves",
             "zh": "伯劳鸟长靴",
-            "zx": "伯勞鳥長靴",
+            "zx": "",
             "en": "Shrikedown Greaves"
         },
         "type": "legs",
@@ -3548,7 +3548,7 @@
             "tr": "Lightning Helm",
             "hu": "Lightning Helm",
             "zh": "闪雷武盔",
-            "zx": "閃雷武盔",
+            "zx": "",
             "en": "Lightning Helm"
         },
         "type": "head",
@@ -3608,7 +3608,7 @@
             "tr": "Lightning Plate",
             "hu": "Lightning Plate",
             "zh": "闪雷扎甲",
-            "zx": "閃雷扎甲",
+            "zx": "",
             "en": "Lightning Plate"
         },
         "type": "torso",
@@ -3658,7 +3658,7 @@
             "tr": "Lightning Gloves",
             "hu": "Lightning Gloves",
             "zh": "闪雷笼手",
-            "zx": "閃雷籠手",
+            "zx": "",
             "en": "Lightning Gloves"
         },
         "type": "arms",
@@ -3718,7 +3718,7 @@
             "tr": "Lightning Boots",
             "hu": "Lightning Boots",
             "zh": "闪雷胫足",
-            "zx": "閃雷脛足",
+            "zx": "",
             "en": "Lightning Boots"
         },
         "type": "legs",
@@ -3769,7 +3769,7 @@
             "tr": "Thunderdeep's Capacitor",
             "hu": "Thunderdeep's Capacitor",
             "zh": "电容头盔",
-            "zx": "電容頭盔",
+            "zx": "",
             "en": "Thunderdeep's Capacitor"
         },
         "type": "head",
@@ -3829,7 +3829,7 @@
             "tr": "Thunderdeep's Dynamo",
             "hu": "Thunderdeep's Dynamo",
             "zh": "电机胸甲",
-            "zx": "電機胸甲",
+            "zx": "",
             "en": "Thunderdeep's Dynamo"
         },
         "type": "torso",
@@ -3879,7 +3879,7 @@
             "tr": "Thunderdeep's Regulators",
             "hu": "Thunderdeep's Regulators",
             "zh": "解调器护臂",
-            "zx": "解調器護臂",
+            "zx": "",
             "en": "Thunderdeep's Regulators"
         },
         "type": "arms",
@@ -3939,7 +3939,7 @@
             "tr": "Thunderdeep's Turbines",
             "hu": "Thunderdeep's Turbines",
             "zh": "涡轮机胫甲",
-            "zx": "渦輪機脛甲",
+            "zx": "",
             "en": "Thunderdeep's Turbines"
         },
         "type": "legs",
@@ -3990,7 +3990,7 @@
             "tr": "Agaric Canopy",
             "hu": "Agaric Canopy",
             "zh": "青褶天盖",
-            "zx": "青褶天蓋",
+            "zx": "",
             "en": "Agaric Canopy"
         },
         "type": "head",
@@ -4050,7 +4050,7 @@
             "tr": "Agaric Bole",
             "hu": "Agaric Bole",
             "zh": "疖肿枝干",
-            "zx": "癤腫枝幹",
+            "zx": "",
             "en": "Agaric Bole"
         },
         "type": "torso",
@@ -4100,7 +4100,7 @@
             "tr": "Agaric Branches",
             "hu": "Agaric Branches",
             "zh": "乌红藻蕨",
-            "zx": "烏紅藻蕨",
+            "zx": "",
             "en": "Agaric Branches"
         },
         "type": "arms",
@@ -4160,7 +4160,7 @@
             "tr": "Agaric Roots",
             "hu": "Agaric Roots",
             "zh": "菌囊根茎",
-            "zx": "菌囊根莖",
+            "zx": "",
             "en": "Agaric Roots"
         },
         "type": "legs",
@@ -4211,7 +4211,7 @@
             "tr": "Stonewood Great Helm",
             "hu": "Stonewood Great Helm",
             "zh": "石木头盔",
-            "zx": "石木頭盔",
+            "zx": "",
             "en": "Stonewood Great Helm"
         },
         "type": "head",
@@ -4271,7 +4271,7 @@
             "tr": "Stonewood Chest Plate",
             "hu": "Stonewood Chest Plate",
             "zh": "石木胸甲",
-            "zx": "石木胸甲",
+            "zx": "",
             "en": "Stonewood Chest Plate"
         },
         "type": "torso",
@@ -4321,7 +4321,7 @@
             "tr": "Stonewood Gauntlets",
             "hu": "Stonewood Gauntlets",
             "zh": "石木手套",
-            "zx": "石木手套",
+            "zx": "",
             "en": "Stonewood Gauntlets"
         },
         "type": "arms",
@@ -4381,7 +4381,7 @@
             "tr": "Stonewood Boots",
             "hu": "Stonewood Boots",
             "zh": "石木长靴",
-            "zx": "石木長靴",
+            "zx": "",
             "en": "Stonewood Boots"
         },
         "type": "legs",
@@ -4653,7 +4653,7 @@
             "tr": "Eye of the Swarm",
             "hu": "Eye of the Swarm",
             "zh": "蜂群之眼",
-            "zx": "蜂群之眼",
+            "zx": "",
             "en": "Eye of the Swarm"
         },
         "type": "head",
@@ -4713,7 +4713,7 @@
             "tr": "Shell of the Swarm",
             "hu": "Shell of the Swarm",
             "zh": "蜂群之壳",
-            "zx": "蜂群之殼",
+            "zx": "",
             "en": "Shell of the Swarm"
         },
         "type": "torso",
@@ -4763,7 +4763,7 @@
             "tr": "Clutches of the Swarm",
             "hu": "Clutches of the Swarm",
             "zh": "蜂群之爪",
-            "zx": "蜂群之爪",
+            "zx": "",
             "en": "Clutches of the Swarm"
         },
         "type": "arms",
@@ -4823,7 +4823,7 @@
             "tr": "Dance of the Swarm",
             "hu": "Dance of the Swarm",
             "zh": "蜂群之舞",
-            "zx": "蜂群之舞",
+            "zx": "",
             "en": "Dance of the Swarm"
         },
         "type": "legs",
@@ -5095,7 +5095,7 @@
             "tr": "Sight of Stone",
             "hu": "Sight of Stone",
             "zh": "盘岩之视",
-            "zx": "磐岩之視",
+            "zx": "",
             "en": "Sight of Stone"
         },
         "type": "head",
@@ -5155,7 +5155,7 @@
             "tr": "Heart of Stone",
             "hu": "Heart of Stone",
             "zh": "盘岩之心",
-            "zx": "磐岩之心",
+            "zx": "",
             "en": "Heart of Stone"
         },
         "type": "torso",
@@ -5205,7 +5205,7 @@
             "tr": "Might of Stone",
             "hu": "Might of Stone",
             "zh": "盘岩之力",
-            "zx": "磐岩之力",
+            "zx": "",
             "en": "Might of Stone"
         },
         "type": "arms",
@@ -5265,7 +5265,7 @@
             "tr": "Pillars of Stone",
             "hu": "Pillars of Stone",
             "zh": "盘岩之柱",
-            "zx": "磐岩之柱",
+            "zx": "",
             "en": "Pillars of Stone"
         },
         "type": "legs",
@@ -5316,7 +5316,7 @@
             "tr": "Spellbound Hood",
             "hu": "Spellbound Hood",
             "zh": "咒缚兜帽",
-            "zx": "咒縛兜帽",
+            "zx": "",
             "en": "Spellbound Hood"
         },
         "type": "head",
@@ -5376,7 +5376,7 @@
             "tr": "Spellbound Wings",
             "hu": "Spellbound Wings",
             "zh": "咒缚双翼",
-            "zx": "咒縛雙翼",
+            "zx": "",
             "en": "Spellbound Wings"
         },
         "type": "torso",
@@ -5426,7 +5426,7 @@
             "tr": "Spellbound Gauntlets",
             "hu": "Spellbound Gauntlets",
             "zh": "咒缚护手",
-            "zx": "咒縛護手",
+            "zx": "",
             "en": "Spellbound Gauntlets"
         },
         "type": "arms",
@@ -5486,7 +5486,7 @@
             "tr": "Spellbound Boots",
             "hu": "Spellbound Boots",
             "zh": "咒缚之靴",
-            "zx": "咒縛之靴",
+            "zx": "",
             "en": "Spellbound Boots"
         },
         "type": "legs",
@@ -5537,7 +5537,7 @@
             "tr": "Chronohelm",
             "hu": "Chronohelm",
             "zh": "时空头冠",
-            "zx": "時空頭冠",
+            "zx": "",
             "en": "Chronohelm"
         },
         "type": "head",
@@ -5597,7 +5597,7 @@
             "tr": "Chronoplate",
             "hu": "Chronoplate",
             "zh": "时空板甲",
-            "zx": "時空板甲",
+            "zx": "",
             "en": "Chronoplate"
         },
         "type": "torso",
@@ -5647,7 +5647,7 @@
             "tr": "Chronogrips",
             "hu": "Chronogrips",
             "zh": "时空握把",
-            "zx": "時空握把",
+            "zx": "",
             "en": "Chronogrips"
         },
         "type": "arms",
@@ -5707,7 +5707,7 @@
             "tr": "Chronotreads",
             "hu": "Chronotreads",
             "zh": "时空踏板",
-            "zx": "時空踏板",
+            "zx": "",
             "en": "Chronotreads"
         },
         "type": "legs",
@@ -5758,7 +5758,7 @@
             "tr": "Light's Crown",
             "hu": "Light's Crown",
             "zh": "光之皇冠",
-            "zx": "光之皇冠",
+            "zx": "",
             "en": "Light's Crown"
         },
         "type": "head",
@@ -5818,7 +5818,7 @@
             "tr": "Light's Virtue",
             "hu": "Light's Virtue",
             "zh": "光之美德",
-            "zx": "光之美德",
+            "zx": "",
             "en": "Light's Virtue"
         },
         "type": "torso",
@@ -5868,7 +5868,7 @@
             "tr": "Light's Refuge",
             "hu": "Light's Refuge",
             "zh": "光之庇护",
-            "zx": "光之庇護",
+            "zx": "",
             "en": "Light's Refuge"
         },
         "type": "arms",
@@ -5928,7 +5928,7 @@
             "tr": "Light's Walk",
             "hu": "Light's Walk",
             "zh": "光之歩伐",
-            "zx": "光之歩伐",
+            "zx": "",
             "en": "Light's Walk"
         },
         "type": "legs",
@@ -5979,7 +5979,7 @@
             "tr": "Timeweave Helm",
             "hu": "Timeweave Helm",
             "zh": "时纹头盔",
-            "zx": "時紋頭盔",
+            "zx": "",
             "en": "Timeweave Helm"
         },
         "type": "head",
@@ -6039,7 +6039,7 @@
             "tr": "Timeweave Robes",
             "hu": "Timeweave Robes",
             "zh": "时纹长袍",
-            "zx": "時紋長袍",
+            "zx": "",
             "en": "Timeweave Robes"
         },
         "type": "torso",
@@ -6089,7 +6089,7 @@
             "tr": "Timeweave Gauntlets",
             "hu": "Timeweave Gauntlets",
             "zh": "时纹护手",
-            "zx": "時紋護手",
+            "zx": "",
             "en": "Timeweave Gauntlets"
         },
         "type": "arms",
@@ -6149,7 +6149,7 @@
             "tr": "Timeweave Leggings",
             "hu": "Timeweave Leggings",
             "zh": "时纹护腿",
-            "zx": "時紋護腿",
+            "zx": "",
             "en": "Timeweave Leggings"
         },
         "type": "legs",
@@ -6200,7 +6200,7 @@
             "tr": "Crest of Valour",
             "hu": "Crest of Valour",
             "zh": "英勇之冠",
-            "zx": "英勇之冠",
+            "zx": "",
             "en": "Crest of Valour"
         },
         "type": "head",
@@ -6260,7 +6260,7 @@
             "tr": "Aegis of Valour",
             "hu": "Aegis of Valour",
             "zh": "英勇之佑",
-            "zx": "英勇之佑",
+            "zx": "",
             "en": "Aegis of Valour"
         },
         "type": "torso",
@@ -6310,7 +6310,7 @@
             "tr": "Gauntlets of Valour",
             "hu": "Gauntlets of Valour",
             "zh": "英勇之驭",
-            "zx": "英勇之馭",
+            "zx": "",
             "en": "Gauntlets of Valour"
         },
         "type": "arms",
@@ -6370,7 +6370,7 @@
             "tr": "Greaves of Valour",
             "hu": "Greaves of Valour",
             "zh": "英勇之驾",
-            "zx": "英勇之駕",
+            "zx": "",
             "en": "Greaves of Valour"
         },
         "type": "legs",
@@ -6421,7 +6421,7 @@
             "tr": "Guise of the Rift",
             "hu": "Guise of the Rift",
             "zh": "真实的伪装",
-            "zx": "真實的偽裝",
+            "zx": "",
             "en": "Guise of the Rift"
         },
         "type": "head",
@@ -6481,7 +6481,7 @@
             "tr": "Mantle of the Rift",
             "hu": "Mantle of the Rift",
             "zh": "直白的遮掩",
-            "zx": "直白的遮掩",
+            "zx": "",
             "en": "Mantle of the Rift"
         },
         "type": "torso",
@@ -6531,7 +6531,7 @@
             "tr": "Hands of the Rift",
             "hu": "Hands of the Rift",
             "zh": "无私的掠夺",
-            "zx": "無私的掠奪",
+            "zx": "",
             "en": "Hands of the Rift"
         },
         "type": "arms",
@@ -6591,7 +6591,7 @@
             "tr": "Striders of the Rift",
             "hu": "Striders of the Rift",
             "zh": "凝滞的疾驰",
-            "zx": "凝滯的疾馳",
+            "zx": "",
             "en": "Striders of the Rift"
         },
         "type": "legs",
@@ -6642,7 +6642,7 @@
             "tr": "Dark Watch",
             "hu": "Dark Watch",
             "zh": "黑暗守望",
-            "zx": "黑暗守望",
+            "zx": "",
             "en": "Dark Watch"
         },
         "type": "head",
@@ -6702,7 +6702,7 @@
             "tr": "Dark Marrow",
             "hu": "Dark Marrow",
             "zh": "黑暗魂髓",
-            "zx": "黑暗魂髓",
+            "zx": "",
             "en": "Dark Marrow"
         },
         "type": "torso",
@@ -6752,7 +6752,7 @@
             "tr": "Dark Embrace",
             "hu": "Dark Embrace",
             "zh": "黑暗之拥",
-            "zx": "黑暗之擁",
+            "zx": "",
             "en": "Dark Embrace"
         },
         "type": "arms",
@@ -6812,7 +6812,7 @@
             "tr": "Dark Path",
             "hu": "Dark Path",
             "zh": "黑暗之路",
-            "zx": "黑暗之路",
+            "zx": "",
             "en": "Dark Path"
         },
         "type": "legs",
@@ -6863,7 +6863,7 @@
             "tr": "Thrax's Scream",
             "hu": "Thrax's Scream",
             "zh": "崩溃尖啸",
-            "zx": "崩潰尖嘯",
+            "zx": "",
             "en": "Thrax's Scream"
         },
         "type": "head",
@@ -6923,7 +6923,7 @@
             "tr": "Thrax's Shadow",
             "hu": "Thrax's Shadow",
             "zh": "蠕行暗影",
-            "zx": "蠕行暗影",
+            "zx": "",
             "en": "Thrax's Shadow"
         },
         "type": "torso",
@@ -6973,7 +6973,7 @@
             "tr": "Thrax's Embrace",
             "hu": "Thrax's Embrace",
             "zh": "邪术之拥",
-            "zx": "邪術之擁",
+            "zx": "",
             "en": "Thrax's Embrace"
         },
         "type": "arms",
@@ -7033,7 +7033,7 @@
             "tr": "Thrax's Guile",
             "hu": "Thrax's Guile",
             "zh": "真主圣意",
-            "zx": "真主聖意",
+            "zx": "",
             "en": "Thrax's Guile"
         },
         "type": "legs",
@@ -7084,7 +7084,7 @@
             "tr": "Brineguard Visage",
             "hu": "Brineguard Visage",
             "zh": "防护镜",
-            "zx": "防護鏡",
+            "zx": "",
             "en": "Brineguard Visage"
         },
         "type": "head",
@@ -7144,7 +7144,7 @@
             "tr": "Brineguard Aegis",
             "hu": "Brineguard Aegis",
             "zh": "晶甲",
-            "zx": "晶甲",
+            "zx": "",
             "en": "Brineguard Aegis"
         },
         "type": "torso",
@@ -7194,7 +7194,7 @@
             "tr": "Brineguard Embrace",
             "hu": "Brineguard Embrace",
             "zh": "刺手",
-            "zx": "刺手",
+            "zx": "",
             "en": "Brineguard Embrace"
         },
         "type": "arms",
@@ -7254,7 +7254,7 @@
             "tr": "Brineguard Greaves",
             "hu": "Brineguard Greaves",
             "zh": "刺足",
-            "zx": "刺足",
+            "zx": "",
             "en": "Brineguard Greaves"
         },
         "type": "legs",
