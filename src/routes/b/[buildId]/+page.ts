@@ -1,11 +1,11 @@
-import { version } from "$app/environment";
 import { deserialize, empty, serialize } from "$lib/build/Build";
 import { redirect } from "@sveltejs/kit";
 import type { PageLoad } from "./$types";
 import { validate } from "$lib/build/validate";
-import { createETag } from "$lib/json";
 
-export const load: PageLoad = async ({ parent, params, setHeaders }) => {
+export const prerender = false;
+
+export const load: PageLoad = async ({ params }) => {
     const buildId = params.buildId;
 
     const build = deserialize(buildId);
@@ -18,11 +18,6 @@ export const load: PageLoad = async ({ parent, params, setHeaders }) => {
         const newBuildId = serialize(newBuild).unwrapOr("new"); // this should never fail...
         return redirect(302, `/b/${newBuildId}`);
     }
-
-    setHeaders({
-        ETag: createETag(buildId + version),
-        "Cache-Control": "max-age=3600, must-revalidate",
-    });
 
     return {
         build: validate(build.unwrapOr(empty())),

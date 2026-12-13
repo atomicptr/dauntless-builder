@@ -4,7 +4,7 @@
 	"private": true,
 	"scripts": {
 		"dev": "vite dev",
-		"build": "vite build && npm run check && rm -rf build && cp -r .svelte-kit/cloudflare build",
+		"build": "vite build && npm run check",
 		"preview": "vite preview",
 		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
 		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
@@ -13,8 +13,7 @@
 		"test": "vitest run"
 	},
 	"devDependencies": {
-		"@noble/hashes": "^1.8.0",
-		"@sveltejs/adapter-cloudflare": "^4.9.0",
+		"@sveltejs/adapter-static": "^3.0.11",
 		"@sveltejs/kit": "^2.70.4",
 		"@sveltejs/vite-plugin-svelte": "^4.0.4",
 		"@types/showdown": "^2.0.6",
