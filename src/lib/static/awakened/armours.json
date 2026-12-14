@@ -7084,7 +7084,7 @@
             "tr": "Brineguard Visage",
             "hu": "Brineguard Visage",
             "zh": "防护镜",
-            "zx": "防護鏡",
+            "zx": "",
             "en": "Brineguard Visage"
         },
         "type": "head",
@@ -7144,7 +7144,7 @@
             "tr": "Brineguard Aegis",
             "hu": "Brineguard Aegis",
             "zh": "晶甲",
-            "zx": "晶甲",
+            "zx": "",
             "en": "Brineguard Aegis"
         },
         "type": "torso",
@@ -7194,7 +7194,7 @@
             "tr": "Brineguard Embrace",
             "hu": "Brineguard Embrace",
             "zh": "刺手",
-            "zx": "刺手",
+            "zx": "",
             "en": "Brineguard Embrace"
         },
         "type": "arms",
@@ -7254,7 +7254,7 @@
             "tr": "Brineguard Greaves",
             "hu": "Brineguard Greaves",
             "zh": "刺足",
-            "zx": "刺足",
+            "zx": "",
             "en": "Brineguard Greaves"
         },
         "type": "legs",
